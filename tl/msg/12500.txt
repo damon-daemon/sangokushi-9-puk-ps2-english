@@ -1,0 +1,1972 @@
+@12882
+Jan 197 - Dec 198
+@12883
+Defeat Cao Cao
+@12884
+Hold Wan, Luo Yang and Xu Chang
+@12885
+Zhang Xiu or Jia Xu dies
+@12886
+May 202 - Apr 204
+@12887
+Destroy the Yuan Shang army
+@12888
+Hold Nan Pi, Ping Yuan, Ye and Bei Hai
+@12889
+Destroy the Yuan Tan army
+@12890
+Sep 208 - Aug 210
+@12892
+Hold Jiang Ling, Chai Sang and Lu Jiang
+@12893
+Sun Quan or Zhou Yu dies
+@12894
+Jul 225 - Jun 227
+@12895
+Capture Meng Huo seven times without destroying his army
+@12896
+Liu Shan or Zhuge Liang dies
+@12897
+Nov 279 - Oct 280
+@12898
+Defeat Sun Hao
+@12899
+Destroy the Wu army
+@12900
+Sima Yan or Du Yu dies
+@12901
+Jan 190 - Dec 191
+@12902
+Defeat Dong Zhuo
+@12903
+Hold Chen Liu, Luo Yang and Chang An
+@12904
+May 200 - Apr 203
+@12905
+Destroy every force but your own
+@12906
+Zhao Yun dies
+@12907
+Zhao Yun or Liu Bei dies
+@12908
+Sep 234 - Aug 235
+@12909
+Defeat Yang Yi
+@12910
+Hold Han Zhong and Zi Tong
+@12911
+Wei Yan or Ma Dai dies
+@12912
+Feb 249 - Jan 251
+@12913
+Defeat Sima Yi, Sima Shi and Sima Zhao
+@12914
+Destroy the Wei army
+@12915
+Zhuge Dan dies
+@12916
+Jan 281 - Dec 349
+@12918
+My late uncle's men and what is left of <officer2.ﾚ> and <officer3.ﾚ>'s men are with us. \p Our day to rise cannot be far off. Eh, <officer1.ﾚ>?
+@12919
+<officer1.ﾚ>, this is no time for idle talk. \p <officer2.ﾚ> has learned of our plan, and the capital is sending an army.
+@12920
+What?! They know already? Perhaps we should put off the uprising...
+@12921
+Do not worry. With my stratagems, the size of their army does not matter. \p I have asked <officer1.ﾚ> for reinforcements too. They should arrive next year. \p <place0.ｫ> and <place1.ｫ> are close by. Fight well, and we may command the whole realm.
+@12922
+Oh... I see. Very well, then! I am counting on you, <officer1.ﾚ>!
+@12923
+Curse you, <officer1.ﾚ>! You pass over me, the eldest son, and call yourself the heir?!
+@12924
+That schemer <officer1.ﾚ> and <officer2.ﾚ> must have had a hand in this. \p I must say that the <force0.ﾇ> army now has the upper hand.
+@12925
+I cannot let <officer1.ﾚ> grow any bolder. What should I do?
+@12926
+South of us is the <force0.ﾇ> army <officer1.ﾚ> left. \p Pit the <force0.ﾇ> army against the <force1.ﾇ> army and strike when both are weak. \p A poorer plan is to join <force0.ﾇ> and destroy <force1.ﾇ>.
+@12927
+Ally with <officer1.ﾚ>?! Well, it beats letting <officer2.ﾚ> win... \p Let <officer2.ﾚ> and <officer3.ﾚ> fight while we grow strong. Just wait, <officer2.ﾚ>!
+@12928
+An envoy from <officer1.ﾚ>? What does he say?
+@12929
+He says that if you claim to be the heir, you should first drive off the <force0.ﾇ> army. \p If you cannot, you should give up the position of heir at once.
+@12930
+<officer1.ﾚ>! Is this any time to complain about the succession?! \p He is the eldest son, yet he was not named heir. Can he not see that he lacks the ability?!
+@12931
+The <force0.ﾇ> army has mules like <officer1.ﾚ> and <officer2.ﾚ>. \p Words will not move them. For now, we must build up our forces. \p The <force1.ﾇ> army is closing in as well as <force0.ﾇ>.
+@12932
+<officer1.ﾚ> stays back and hands the command to <officer2.ﾚ>? What an insult! \p I will strike down <officer2.ﾚ> along with <officer3.ﾚ> and avenge my father!
+@12933
+Ah, <officer1.ﾝ>, I have been waiting for you. You have heard the news?
+@12934
+I hear opinions are divided on whether to fight <officer1.ﾚ>.
+@12935
+My late brother said to ask <officer1.ﾝ> about foreign affairs. What do you think?
+@12936
+<officer1.ﾚ> treats the court as his own. Surrender is out of the question. \p <force0.ﾇ> has numbers, but it is a rabble of surrendered men. We are veterans of three generations. \p <officer1.ﾚ> fights on land. On the river, our Wu navy cannot lose.
+@12937
+Very well! I give the command of the navy to <officer1.ﾚ>. Prepare for battle at once. \p From now on, anyone who speaks of surrender will be cut down! Is that clear?
+@12938
+Your Majesty, all is ready to subdue <force0.ﾇ>. \p <officer1.ﾚ> of Shu and the other commanders have their fleets ready and await your orders.
+@12939
+Good. Tell the whole army: the time has come for us to end the age of the Three Kingdoms. \p Let every man keep that mission in mind and fight hard.
+@12940
+Yes, Your Majesty.
+@12941
+We let <officer1.ﾚ> pass away before We could adopt his plan to conquer <force0.ﾇ>. \p To repay his service, We cannot lose this war!
+@12942
+<officer1.ﾚ>, the troops are in position. As leader of the alliance, give your orders.
+@12943
+Very well. \p Hear me, lords! I am <officer0.ﾚ>, leader of the allied army. \p By rights there is no difference in rank between you and me, but from now on you will follow my orders. \p We now march on the capital to strike down the tyrant <officer1.ﾚ>! I count on you all to fight hard!
+@12944
+Hmph, how grand he sounds. Well, never mind. Let him talk for now.
+@12945
+It is for the restoration of the House of Han. I must give my all, even my life.
+@12946
+A fine chance to show the power of my White Horse formation. I must not disgrace myself.
+@12947
+Heh heh heh... I am itching for a fight!
+@12948
+The enemy <officer1.ﾚ> is a match for ten thousand. Careful, <officer2.ﾚ>.
+@12949
+Well? Any news of <officer1.ﾚ>?
+@12950
+No, sorry... I have sent my men to every road leading south, but...
+@12951
+<officer2.ﾚ> left <officer1.ﾚ>'s camp and is sure to pass this way. Keep searching.
+@12952
+<officer1.ﾚ> seems to have noticed our moves and is on his guard. If this goes on...
+@12953
+We cannot lose our base before we welcome <officer1.ﾚ>. We must prepare for battle too.
+@12954
+This is a challenge scenario, but unlike the other challenge scenarios, it has no special victory conditions. \p As in a normal scenario, aim to defeat every force other than your own. \p This scenario is pure fiction, and officers do not age. Now the curtain rises on "Heroes Assemble," where officers of every generation meet together.
+@12955
+<officer1.ﾚ>, <officer2.ﾚ>'s great army is here. What should we do?
+@12956
+Facing them head-on is unwise. We should use a stratagem. \p They say heroes are fond of beauty. Your aunt <officer1.ﾚ> could win <officer2.ﾚ>'s heart. \p I would like to ask for <officer1.ﾚ>'s help. Will you allow it?
+@12957
+Have <officer0.ﾚ> meet <officer1.ﾚ>?
+@12958
+...Very well. I will speak to my aunt at once.
+@12959
+<officer0.ﾚ> sent an envoy to <officer1.ﾚ> with a false offer of surrender and invited <officer1.ﾚ> to <officer2.ﾚ>'s residence.
+@12960
+<officer1.ﾚ>, I have been expecting you.
+@12961
+I heard there was a fine player of the huqin here. So it was you.
+@12962
+<officer0.ﾚ> grew fond of <officer1.ﾚ> and spent all his time at <officer1.ﾚ>'s residence.
+@12963
+<officer1.ﾚ> is completely off guard. Now is our chance to attack! Everyone, charge!
+@12964
+Curse you, <officer1.ﾚ>! You tricked me!
+@12965
+<officer0.ﾚ>'s unit lost many officers and men, and the <force0.ﾇ> army's chain of command fell into disorder.
+@12966
+I cannot sacrifice my aunt! I will strike one last blow, then.
+@12967
+<officer0.ﾚ> did not use <officer1.ﾚ>'s plan.
+@12968
+<officer1.ﾚ>, <officer2.ﾚ> has come. Have you a plan to destroy him?
+@12969
+The east gate of <place0.ｫ> is weakly defended, and <officer1.ﾚ> is sure to aim for it. \p The best plan is to set a trap at the east gate and lure <officer1.ﾚ> in.
+@12970
+Use <officer0.ﾚ>'s plan?
+@12971
+Very well. Now I will destroy <officer1.ﾚ> and seize the realm with my own hands!
+@12972
+Soon <officer0.ﾚ>'s unit arrived and, just as <officer1.ﾚ> had foreseen, threw itself at the east gate.
+@12973
+I have been waiting for you, <officer1.ﾚ>! Take this!
+@12974
+Blast, a trap! Fall back, fall back!
+@12975
+Hmm, will it go that smoothly? Let us think of another plan.
+@12976
+<officer1.ﾚ>, the <force0.ﾇ> army has begun to withdraw.
+@12977
+What?! There is no time to waste. After them at once!
+@12978
+Please wait. <c25>Cao Cao</c> has no reason to fall back now. It is a ploy to lure us out. We must not act rashly.
+@12979
+Follow <officer0.ﾚ>'s advice and call off the pursuit?
+@12980
+V-very well. But is this really <officer1.ﾚ>'s ploy...?
+@12981
+Later, scouts reported that the <force0.ﾇ> army had been waiting for the <force1.ﾇ> army to pursue.
+@12982
+Well done, <officer1.ﾚ>! You see through everything.
+@12983
+It is too early to rejoice. <officer1.ﾚ> is off guard now. We should pursue at once.
+@12984
+V-very well! Men, today we end <officer1.ﾚ>'s life!
+@12985
+Struck by a surprise attack, the <force0.ﾇ> army lost many soldiers, and its chain of command fell into disorder.
+@12986
+How can I let such a chance slip? I will attack!
+@12987
+But as <officer0.ﾚ> had foreseen, the <force0.ﾇ> army lay in wait for the <force1.ﾇ> army to march out.
+@12988
+What have I done! If only I had listened to <officer1.ﾚ>...
+@12989
+The <force0.ﾇ> army lost many soldiers.
+@12990
+<officer1.ﾚ>, <officer2.ﾚ>'s reinforcements have arrived.
+@12991
+Ah, I have been waiting! Show them in at once.
+@12992
+We come at our lord's command. From now on, treat us as your own retainers and use us as you see fit.
+@12993
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ> joined <officer4.ﾚ>'s service.
+@12994
+The families of officers serving <officer0.ﾚ> had been left behind in <place0.ｫ>. Among them was <officer2.ﾚ>, wife of <officer1.ﾚ>.
+@12995
+Well, <officer1.ﾚ>, it has been a long time. You are lovely even with that stiff look.
+@12996
+...And you are well too, Brother.
+@12997
+You are the wife of <officer1.ﾚ>, who defies me. Now, what shall I do with you?
+@12998
+What will you do with <officer0.ﾚ>?
+@12999
+I cannot forgive <officer1.ﾚ>, but <officer2.ﾚ> only follows him. I bear you no grudge either. \p I will let you go. Return to <officer2.ﾚ>.
+@12511
+What nonsense! As if that would work!
+@12511.1
+Our army is not one to fear such things!
+@12511.2
+Useless, useless! That would not even scare a child!
+@12512
+Everyone, do not be deceived! It is only an illusion!
+@12512.1
+I shall now pray to drive out evil! The illusion will be swept away!
+@12512.2
+Everyone, close your eyes! Then the illusion will vanish!
+@12513
+Something so far beyond reason will convince no one.
+@12513.1
+They only used the weather. Calling that <tactic0.a> is quite an overstatement.
+@12513.2
+True, I do see some kind of shadow. But that is all it is.
+@12514
+Don't make me laugh! As if such a trick could work!
+@12514.2
+Useless, useless! That wouldn't even scare a child!
+@12515
+Men, do not be deceived! That is mere illusion!
+@12515.1
+I shall now pray to drive out evil! I will sweep this illusion away!
+@12515.2
+All of you, close your eyes! Then the illusion will vanish!
+@12516
+Something so far beyond reason will fool no one.
+@12516.1
+They merely used the weather. To call that <tactic0.a> is an overstatement.
+@12516.2
+I do see some kind of shadow, true. But that is all it amounts to.
+@12518
+What are you afraid of? This is only an illusion!
+@12518.1
+Calm down! Anyone who makes a fuss will be cut down!
+@12518.2
+Be still, be still! Do you call yourselves soldiers of the <officer0.ﾞ> army?!
+@12519
+The unrest is still small. If we contain it, all will be as before.
+@12519.1
+Now that it has come to this, we must calm the men at once.
+@12519.2
+Only some of them are frightened. Given time, I can calm them.
+@12520
+The men are only a little shaken. It looks as if I can calm them quickly.
+@12520.1
+If I don't restore order quickly, the damage will only spread.
+@12520.2
+Ugh, now the first thing is to calm the men as quickly as possible.
+@12521
+Wh-what outrageous sorcery is this...
+@12521.1
+Th-this is an illusion. It must be an illusion...
+@12521.2
+H-hey! Don't run away and leave me behind!
+@12522
+What are you afraid of? This is mere illusion!
+@12522.1
+Calm down! Anyone who makes a fuss will be cut down!
+@12522.2
+Be still, be still! Do you call yourselves soldiers of the <officer0.ﾞ> army?!
+@12523
+The unrest is still small. If we contain it, all can be set right.
+@12523.1
+Now that it has come to this, we must calm the men at once.
+@12523.2
+Only some of them are frightened. Given time, I can calm them.
+@12524
+The men are only a little shaken. I should be able to calm them quickly.
+@12524.1
+If I don't restore order quickly, the damage will only keep spreading.
+@12524.2
+Ugh, now the first thing is to calm the men as quickly as possible.
+@12525
+Wh-what outrageous sorcery is this...
+@12525.1
+Th-this is an illusion. It must be an illusion...
+@12525.2
+H-hey! Don't you run off and leave me behind!
+@12527
+Now! Crush them with the rocks!
+@12527.1
+They took the bait! Let them be crushed!
+@12527.2
+Here they come! I'll bury them under the rocks!
+@12528
+At the signal, drop the rocks we gathered!
+@12528.1
+Good, now! Cut the ropes and drop the rocks!
+@12528.2
+Now, when the enemy comes, drop all the rocks at once!
+@12529
+So <officer1.ﾚ>'s unit has come. Now, prepare yourselves.
+@12529.1
+How kind of you to come all this way just to be crushed.
+@12529.2
+That is what comes of taking a valley road without thinking.
+@12530
+It is about time to use <tactic0.a>.
+@12530.1
+If we are to drop the rocks, now would be the time.
+@12530.2
+Let us try <tactic0.a> around here.
+@12531
+Now! Crush them with the rocks!
+@12531.1
+They fell for it! Be crushed!
+@12531.2
+Take this! I'll bury you under the rocks!
+@12532.1
+Good, now! Cut the ropes and drop the rocks!
+@12532.2
+Now, when the enemy comes, drop all the rocks at once!
+@12533
+So <officer1.ﾚ>'s unit has come. Now, prepare yourselves.
+@12533.1
+How good of you to come all this way just to be crushed.
+@12533.2
+That is what comes of taking a valley road without a thought.
+@12534
+It is about time to use <tactic0.a>.
+@12534.1
+If we are to drop the rocks, now is the time.
+@12534.2
+Shall we try <tactic0.a> around here?
+@12536
+As if I would fall for <tactic0.a> like this!
+@12536.1
+I will not be crushed in a place like this!
+@12536.2
+Dodge, dodge! Get clear of the rocks!
+@12537
+So they did set a trap. Ride through at full speed!
+@12537.1
+Halt the march! We let the rocks pass.
+@12537.2
+Don't panic! We can dodge something like this.
+@12538
+Halt the march calmly. Let the rocks pass by.
+@12538.1
+"Swift as the wind." Ride through at full speed.
+@12538.2
+So they did set a trap. I will not let us be crushed.
+@12539
+That was close... Luckily the rocks missed us.
+@12539.1
+Had we noticed any later, we would have been in danger...
+@12539.2
+Had we stopped any later, we would have been crushed...
+@12540.2
+Dodge, dodge! Get clear of the rocks!
+@12541
+So they did set a trap. Ride through at full speed!
+@12541.1
+Halt the march! We let the rocks pass.
+@12541.2
+Don't panic! We can dodge something like this.
+@12542
+Have the march halted calmly. We let the rocks pass by.
+@12542.1
+"Swift as the wind." Ride through at full speed.
+@12542.2
+So they did set a trap. I will not be crushed.
+@12543
+That was close... Luckily the rocks missed us.
+@12543.1
+Had we noticed any later, we would have been in danger...
+@12543.2
+Had we stopped any later, we would have been crushed...
+@12545
+Rescue the wounded first. Save as many as you can.
+@12545.1
+Halt the march for now. Help the men who still breathe.
+@12545.2
+We can still save many men. Stay calm and focus on the rescue.
+@12546
+Grr... We kept the losses down, but...
+@12546.1
+I-if only I had noticed a little sooner...
+@12546.2
+Had I been more careful, we could have escaped it completely...
+@12547
+Rescue the wounded first. Save as many as you can.
+@12547.1
+I will halt the march for now. Help the men who still breathe.
+@12547.2
+We can still save many men. Have them stay calm and focus on the rescue.
+@12548
+Ugh... We kept the losses down, but...
+@12548.2
+Had I been more careful, we could have escaped it completely...
+@12550
+Now! Sink the enemy ships!
+@12550.1
+They took the bait! I'll wash them away!
+@12550.2
+I'll give them all the water they can drink!
+@12551
+Drive the enemy ships into <tactic0.a> and sink them!
+@12551.1
+Good, hole their hulls and sink them!
+@12551.2
+There! Let the torrent swallow them, ships and all!
+@12552.1
+Heh heh, we cannot let you pass through here so easily.
+@12552.2
+Prepare <tactic0.a> as planned. Sweep the enemy away in the torrent.
+@12553
+If we are to use <tactic0.a>, it should be around here...
+@12553.1
+If we keep driving them, they will run into <tactic0.a>.
+@12553.2
+It seems they have not noticed <tactic0.a>...
+@12554
+Now! Sink the enemy ships!
+@12554.1
+They fell for it! Be swept away!
+@12554.2
+I'll give them all the water they can drink!
+@12556
+So <officer1.ﾚ>'s unit has come. Now, prepare yourselves.
+@12556.1
+Heh. We cannot let you pass through here so easily.
+@12556.2
+Prepare <tactic0.a> as planned. Sweep the enemy away in the torrent.
+@12557
+If we are to use <tactic0.a>, it should be around here...
+@12557.1
+If we keep driving them, they will run into <tactic0.a>.
+@12557.2
+It seems they have not noticed <tactic0.a>...
+@12559.1
+I refuse to drown in a place like this!
+@12559.2
+Dodge, dodge! Steer clear of <tactic0.a>!
+@12560
+If we read the current, we can easily escape this!
+@12560.1
+We can avoid it if we turn. Row with all your might!
+@12560.2
+With this current we can avoid it. Advance calmly!
+@12561
+With a trap this weak, they could not even catch a fish.
+@12561.1
+Heh heh, I will not be sunk so easily.
+@12561.2
+A trap this weak will only bother the fish that live here.
+@12562
+Well, well... Lucky for us their trap was so sloppy.
+@12562.1
+Had we noticed any later, we would be at the bottom of the river...
+@12562.2
+Had we stopped any later, we would have been caught in it...
+@12563.1
+I will not drown in a place like this!
+@12564
+If we read the current, we can easily escape this!
+@12565
+With a trap this weak, they could not even catch a fish.
+@12565.1
+Heh. I will not be sunk so easily.
+@12565.2
+A trap this weak will only bother the fish that live here.
+@12566
+Well, well... Lucky for us their trap was so sloppy...
+@12566.1
+Had we noticed any later, we would be at the bottom of the river...
+@12566.2
+Had we stopped any later, we would have been caught in it...
+@12568
+This ship is done for. Board the next ship!
+@12568.1
+Save as many of the men who fell overboard as you can!
+@12568.2
+A ship does not sink so easily. Deal with it calmly!
+@12569
+Abandon the damaged ships. The crews are to board the next ships.
+@12569.1
+Stopping the leaks comes first. Everyone, work together.
+@12569.2
+Save the men who fell into the water. Pull out as many as you can.
+@12571
+This ship is done for. Board the next ship!
+@12571.1
+Save as many of the men who fell overboard as you can!
+@12571.2
+A ship does not sink so easily. Deal with it calmly!
+@12572
+Leave the damaged ships. Have the crews board the next ships.
+@12572.1
+Stopping the leaks comes first. Everyone, work together.
+@12572.2
+Save the men who fell into the water. Pull out as many as you can.
+@12573.2
+Had I been more careful, we could have avoided it completely...
+@12575
+Burn, burn! Burn everything to the ground!
+@12575.1
+Set the fires! Burn it all!
+@12575.2
+Loose fire arrows! Turn this place into a sea of flames!
+@12576
+Everyone, is <tactic0.a> ready?!
+@12576.1
+The enemy has not noticed <tactic0.a>. Loose the fire arrows all at once!
+@12576.2
+We lured them in nicely. Now, set the fires!
+@12577
+They came without suspecting a thing. Now, set the fires all at once.
+@12577.1
+They came this way, just as expected. Let them fall prey to <tactic0.a>.
+@12577.2
+Heh heh, like moths to a flame.
+@12578
+If we are to use <tactic0.a>, it should be around here.
+@12578.1
+This area looks like it would burn nicely.
+@12578.2
+If we set the fires now, they will not stand a chance.
+@12579
+Burn, burn! Burn everything to ashes!
+@12580
+Men, is <tactic0.a> ready?!
+@12580.1
+The enemy has not noticed <tactic0.a>. Loose the fire arrows all at once!
+@12580.2
+We lured them in nicely. Now, set the fires!
+@12581
+They came without suspecting a thing. Now, set the fires all at once.
+@12581.1
+They came this way, just as I thought. Let them fall prey to <tactic0.a>.
+@12581.2
+Heh. Like moths to a flame.
+@12582
+If we are to use <tactic0.a>, it should be around here.
+@12582.1
+This area looks like it would burn nicely.
+@12582.2
+If we set the fires now, they will not stand a chance.
+@12584.1
+I refuse to burn to death in a place like this!
+@12584.2
+A fire attack?! That won't work on us!
+@12585
+The fire is spreading slowly. We can easily escape!
+@12585.1
+There are no flames ahead. Ride through at full speed!
+@12585.2
+There is no need to panic. Flee away from the fire!
+@12586
+So you did set a trap. I will not fall for that.
+@12586.1
+This is basic strategy. Did you think I would not notice?
+@12586.2
+If you want to challenge me with fire, choose your ground better.
+@12587
+Well, well... Luckily I noticed the smell.
+@12587.1
+Had I noticed any later, we would have burned to death.
+@12587.2
+Had we stopped, the fire would have surrounded us.
+@12588.1
+I refuse to burn to death in a place like this!
+@12588.2
+A fire attack?! As if that would work!
+@12589
+The fire is spreading slowly. We can easily escape!
+@12589.1
+There are no flames ahead. Ride through at full speed!
+@12589.2
+There is no need to panic. Flee away from the fire!
+@12590
+So you did set a trap. I will not fall for that.
+@12590.1
+This is basic strategy. Did you think I would not notice?
+@12590.2
+If you want to challenge me with fire, choose your ground better.
+@12591
+Well, well... Luckily I noticed the smell.
+@12591.1
+Had I noticed any later, we would have burned to death.
+@12591.2
+Had we stopped, the fire would have surrounded us.
+@12593
+Put out the fires, quickly! Saving the wounded comes first!
+@12593.1
+We can put this out. Keep the damage to a minimum!
+@12593.2
+We can still stop it spreading. Everyone, fight the fire!
+@12594
+Now the best we can do is get as many men upwind as we can.
+@12594.1
+Luckily the wind is not that strong. We should keep the damage small.
+@12595
+Cough, cough... We escaped the smoke somehow, but...
+@12595.1
+Grr... I was not careful enough...
+@12595.2
+Had I been more careful, I could have saved half of them...
+@12596
+Have the fires put out, quickly! Saving the wounded comes first!
+@12596.1
+We can put this out. Keep the damage to a minimum!
+@12597
+Now the best we can do is get as many men upwind as we can.
+@12597.1
+Luckily the wind is not that strong. We should keep the damage small.
+@12598
+Cough, cough... We escaped the smoke somehow, but...
+@12598.1
+Ugh... I was not careful enough...
+@12598.2
+Had I been more careful, I could have saved half of them...
+@12600
+Good, send <officer1.ﾚ>'s unit tumbling down!
+@12600.1
+<officer1.ﾚ>'s unit! Go to the abyss!
+@12600.2
+<officer1.ﾚ>'s unit! You fell for it!
+@12601
+Now, lure the enemy into the pit!
+@12601.1
+Good, draw the enemy out and lure them into the pit!
+@12601.2
+Now, send the enemy down into the abyss!
+@12602
+They came without suspecting a thing. Now, prepare yourselves.
+@12602.1
+They came this way, just as expected, not knowing about the pit.
+@12602.2
+Good, lure the enemy into the pit as planned.
+@12603
+<tactic0.a> is ready. Now if only the enemy passes...
+@12603.1
+At this rate, the enemy will fall into <tactic0.a> too.
+@12603.2
+We must be near where we set <tactic0.a>.
+@12604.2
+<officer1.ﾚ>'s unit! You fell for it!
+@12605
+Now, lure the enemy into the pit!
+@12606
+They came without suspecting a thing. Now, prepare yourselves.
+@12606.1
+They came this way, as I thought, not knowing about the pit.
+@12606.2
+Good, lure the enemy into the pit as planned.
+@12607
+<tactic0.a> is ready. Now if only the enemy passes...
+@12607.1
+At this rate, the enemy will fall into <tactic0.a> too.
+@12607.2
+We must be near where we set <tactic0.a>.
+@12609.1
+A pit?! Blast, fight your way through!
+@12609.2
+Dodge, dodge! Go around the pits!
+@12610
+A trap! All troops, evade it!
+@12610.1
+The enemy has set a trap! Evade it, quickly!
+@12610.2
+A trap in a place like this! That was a close one.
+@12611.1
+Heh heh, <tactic0.a> like this can be avoided with a little care.
+@12611.2
+Did you think I could not see through such a petty trick?
+@12612
+Well, well... Good thing I noticed...
+@12612.1
+Had we gone straight ahead, we would have fallen in...
+@12612.2
+That was close... Our scouting paid off.
+@12614
+A trap! All troops, evade it!
+@12614.1
+The enemy has set a trap! Evade it, quickly!
+@12614.2
+A trap in a place like this! That was a close one.
+@12615
+So you did set a trap. I will not fall for that.
+@12615.1
+Heh. <tactic0.a> like this can be avoided with a little care.
+@12615.2
+Did you think I could not see through such a petty trick?
+@12616.1
+Had we gone straight ahead, we would have fallen in...
+@12616.2
+That was close... Our scouting paid off.
+@12618
+If they hit us, we hit back!
+@12618.1
+Grr! You will pay for this!
+@12618.2
+Curse you! I will never forget this!
+@12619
+Help our wounded! Save as many as you can!
+@12619.1
+Many of our comrades can still be saved! Work together to rescue them!
+@12619.2
+We can regret our blunder later. Rescuing the wounded comes first!
+@12620.1
+Halt the march for now. Help our men who fell into the pit.
+@12621
+Phew, phew... We somehow climbed out, but...
+@12621.2
+How unlike me. I was in too much of a hurry...
+@12622
+If they hit us, we hit back!
+@12622.1
+Grr! You'll pay for this!
+@12622.2
+Curse you! I will never forget this!
+@12623
+Help our wounded! Save as many as you can!
+@12623.1
+Many of our comrades can still be saved! Work together to rescue them!
+@12623.2
+We can regret our blunder later. Rescuing the wounded comes first!
+@12624.1
+I will halt the march for now. Help our men who fell into the pit.
+@12625
+Phew, phew... We somehow climbed out, but...
+@12625.2
+How unlike me. Was I in too much of a hurry...
+@12627
+What's this?! You still mean to follow that fool?!
+@12627.1
+What's this?! You still follow that oaf?!
+@12627.2
+What's this?! You still follow that barbarian?!
+@12628
+Enemy general, come out! Will you let your men do all the fighting?!
+@12628.1
+Enemy general, come out and fight! Are you using your men as a shield?!
+@12628.2
+Enemy general, where are you? Ah, so you ran away!
+@12629
+Bring me your commander! I'll teach him how to fight!
+@12629.1
+Where is your commander? Go on, lose without a plan again today!
+@12629.2
+Your commander is no match for me!
+@12630
+Where is your commander? Try standing at the front for once!
+@12630.1
+Where is your commander? Already planning his escape?!
+@12630.2
+Where is your commander? So he means to abandon his men!
+@12631
+Good. Everyone, hurl insults at the enemy general.
+@12631.1
+Everyone, laugh at the enemy general as loudly as you can.
+@12631.2
+Let us shame the enemy general and sap his men's spirit.
+@12632
+Good, let us have the men insult the enemy general.
+@12632.1
+Let us shower the enemy general with <tactic0.a> and try to unsettle him.
+@12632.2
+Shall we insult the enemy general and try to sap their morale?
+@12634
+Enemy general, where are you? Ah, so you ran away!
+@12635
+Your commander is no match for me!
+@12635.2
+Bring me your commander! I'll teach him how to fight!
+@12636
+Where is your commander? Try standing at the front for once!
+@12636.1
+Where is your commander? Already planning his escape?!
+@12636.2
+Where is your commander? Does he mean to abandon his men?!
+@12637
+Good. Everyone, hurl insults at the enemy general.
+@12637.1
+Men, laugh at the enemy general as loudly as you can.
+@12637.2
+Let us shame the enemy general and sap his men's spirit.
+@12638
+Good, let's have the men insult the enemy general.
+@12638.1
+Let's shower the enemy general with <tactic0.a> and try to unsettle his men.
+@12638.2
+Shall I insult the enemy general and try to sap their morale?
+@12640
+Petty tricks like that won't work on me!
+@12640.1
+Ho ho ho! What a chatterbox you are!
+@12640.2
+Ho ho ho! The weakest dog barks the loudest!
+@12641
+I'll make you regret those insults!
+@12641.1
+Using a trick like this? You must be terrified of fighting!
+@12641.2
+What a petty trick. You are not worth my time!
+@12642
+Heh heh, using a trick like that? It's like a children's quarrel.
+@12642.1
+What a lot of barking. Do try not to hurt your throat.
+@12642.2
+What a vulgar attack. You are not even worth answering.
+@12643
+The men are not shaken... What a relief.
+@12643.1
+So you aim to lower our morale... That will not happen.
+@12643.2
+So you resort to schemes, as expected... I will not fall for it.
+@12644
+As if petty tricks like that could work!
+@12644.1
+Ha ha ha! What a chatterbox you are!
+@12644.2
+Ha ha ha! The weakest dog barks the loudest!
+@12645
+I'll make you regret those insults!
+@12645.1
+Using a trick like this? You must be terrified of fighting!
+@12645.2
+What a petty trick. You are not worth my time!
+@12646
+Heh. Using a trick like that? It's like a children's quarrel.
+@12646.1
+What a lot of barking. Try not to hurt your throat.
+@12646.2
+What a vulgar attack. You are not even worth answering.
+@12647
+The men are not shaken... A relief.
+@12647.1
+So you aim to lower our morale... That will not happen.
+@12647.2
+So you resort to schemes, as expected... I will not fall for it.
+@12649
+Only some of them are shaken! Never mind, leave them be!
+@12649.1
+Why are you dithering? Do not be fooled!
+@12649.2
+Blast it, don't panic! Anyone who won't fight will be cut down!
+@12650
+Grr, I won't just stand here and take this!
+@12650.1
+This battle is not decided yet!
+@12650.2
+Now all we can do is keep the damage as small as possible!
+@12651
+Morale decides battles. We must act quickly.
+@12651.1
+Somehow we must keep the men's spirit up and fighting.
+@12651.2
+We must stop the unrest while it is still small.
+@12652
+Some of the men are shaken... I must do something...
+@12652.1
+Only some of them are shaken. It can still be handled...
+@12652.2
+Th-they got us... But if this is all...
+@12653
+Only some of them are shaken! Never mind, leave them be!
+@12653.1
+Why are you dithering? Do not be fooled!
+@12653.2
+Blast it, don't panic! Anyone who won't fight will be cut down!
+@12654
+Grr, I won't just stand here and take this!
+@12654.1
+This battle is not decided yet!
+@12654.2
+Now keep the damage as small as you can!
+@12655
+Morale decides battles. I must act quickly.
+@12655.1
+Somehow I must keep the men's spirit up and fighting.
+@12655.2
+I must stop the unrest while it is still small.
+@12656
+Some of the men are shaken... I must do something...
+@12656.1
+Only some of them are shaken. It can still be handled...
+@12656.2
+Th-they got us... But if this is all...
+@12658
+Behold my <tactic0.a> plot!
+@12658.1
+I'll settle this at once with a plot!
+@12658.2
+Good, I'll throw them into chaos with my <tactic0.a> plot!
+@12659
+I am about to launch a plot. When the enemy falls into disorder, attack!
+@12659.1
+The enemy's rear is poorly guarded. Use a feint and <tactic0.a> them!
+@12659.2
+Good, break their chain of command so they cannot keep order!
+@12660
+They are troublesome when they move freely. Let us keep them quiet.
+@12660.1
+Now is the time for a plot. Then we go on the attack.
+@12660.2
+Let my plot turn the tide of this battle.
+@12661
+If we throw the enemy into chaos here, we will have the advantage...
+@12661.1
+Shall I stir up their soldiers' fears and try <tactic0.a>...
+@12661.2
+If <tactic0.a> works on the enemy, we can seize victory...
+@12662.1
+Shall I settle this at once with a plot?!
+@12663
+I am about to launch a plot. When the enemy falls into disorder, attack!
+@12663.1
+The enemy's rear is poorly guarded. Use a feint and <tactic0.a> them!
+@12664
+They are troublesome when they move freely. Let's keep them quiet.
+@12664.1
+Now is the time for a plot. Then we go on the attack.
+@12664.2
+Let my plot turn the tide of this battle.
+@12665
+If we throw the enemy into chaos here, we will have the advantage...
+@12665.1
+Shall I stir up their soldiers' fears and try <tactic0.a>...
+@12665.2
+If <tactic0.a> works on the enemy, we can seize victory, but...
+@12667.1
+Trying <tactic0.a> on my unit? How insolent!
+@12667.2
+Ho ho ho! That won't work on me!
+@12668
+What kind of general falls for <tactic0.a> this feeble?
+@12668.1
+Do not be fooled! This is an enemy plot!
+@12668.2
+Do not play into the enemy's hands! Make sure every order is carried out!
+@12669
+So you tried this, as expected. I saw through it long ago.
+@12669.1
+Did you think I would fall for a plot this feeble?
+@12669.2
+Heh heh. As if I would fall for that.
+@12670
+So they used a plot, as expected... Being prepared paid off.
+@12670.1
+I wondered what the commotion was. An enemy plot, then...
+@12670.2
+The enemy is planning a plot... We must be more watchful...
+@12671.2
+Ha ha ha! It won't work, it won't work!
+@12672
+What kind of general falls for <tactic0.a> this feeble?
+@12672.1
+Do not be fooled! This is an enemy plot!
+@12672.2
+Do not play into the enemy's hands! Make sure every order is carried out!
+@12673
+So you tried this, as expected. I saw through it long ago.
+@12673.1
+Did you think I would fall for a plot this feeble?
+@12673.2
+Heh. As if I would fall for that.
+@12674
+So they used a plot, as expected... Being prepared paid off.
+@12674.1
+I wondered what the commotion was. An enemy plot, then...
+@12674.2
+The enemy is planning a plot... We must be more watchful...
+@12676
+Curse you! I will recover at once!
+@12676.1
+Blast it, do not fall back! Anyone who falls back will be cut down!
+@12676.2
+Blast it! Re-form the ranks at once!
+@12677
+<tactic0.a> like this? I will recover at once!
+@12677.2
+Now all I can do is restore order as fast as I can!
+@12678
+This is dangerous. We must re-form the ranks quickly.
+@12678.1
+At this rate defeat is certain. I must calm them myself.
+@12678.2
+Now there is nothing for it but to calm them at once.
+@12679
+W-we must keep the damage to a minimum somehow...
+@12679.1
+Th-this is an enemy plot... I must contain it quickly...
+@12679.2
+Th-they got us... If only I had been more careful...
+@12680
+Curse you! I will recover at once!
+@12680.1
+Blast it, do not fall back! Anyone who falls back will be cut down!
+@12681
+<tactic0.a> like this? I will recover at once!
+@12681.2
+Now all I can do is restore order as fast as I can!
+@12682
+This is dangerous. We must re-form the ranks quickly.
+@12682.2
+Now there is nothing for it but to calm them at once.
+@12683
+W-we must keep the damage to a minimum somehow...
+@12683.1
+Th-this is an enemy plot... I must contain it quickly...
+@12683.2
+Th-they got us... If only I had been more careful...
+@12685
+Trying to confuse my unit in <c25>Guard</c> formation? How foolish!
+@12685.1
+In this formation, <c25>Confuse</c> will not work on us!
+@12685.2
+My unit is in <c25>Guard</c> formation. No spy can slip in!
+@12686
+In <c25>Guard</c> formation, I can see every move your spies make.
+@12686.1
+Trying to confuse a <c25>Guard</c> formation? What a dim schemer.
+@12686.2
+Trying to confuse my unit in <c25>Guard</c> formation? How foolish.
+@12687
+We are in <c25>Guard</c> formation. I can see every move your spies make.
+@12687.1
+Trying to confuse a <c25>Guard</c> formation? What a pointless thing to do.
+@12687.2
+Trying to confuse my unit in <c25>Guard</c> formation? How reckless.
+@12688.1
+In this formation, <c25>Confuse</c> will not work on us!
+@12688.2
+My unit is in <c25>Guard</c> formation. No spy can slip in!
+@12689
+In <c25>Guard</c> formation, I can see every move your spies make.
+@12689.1
+Trying to confuse a <c25>Guard</c> formation? What a dim schemer.
+@12690
+We are in <c25>Guard</c> formation. I can see every move your spies make.
+@12690.1
+Trying to confuse a <c25>Guard</c> formation? What a pointless thing to do.
+@12692
+Why the long faces? Pull yourselves together!
+@12692.1
+If we lose, our lives are forfeit! Fight as if your lives depend on it!
+@12692.2
+Keep beating the war drums! Raise a battle cry!
+@12693
+Raise your voices! We go on the attack!
+@12693.1
+Summon your courage! This is the moment of truth!
+@12693.2
+Good, I will go to the front myself and rouse the men!
+@12694
+Give the men wine. Raise their morale.
+@12694.1
+Have the musicians play. Stir up the men's spirit.
+@12694.2
+I will thank the men myself and lift their morale.
+@12695
+If we are to <tactic0.a>, now would be good...
+@12695.1
+Shall we raise morale around here...
+@12695.2
+It is about time to <tactic0.a> and raise morale...
+@12696
+Why the long faces? Pull yourselves together!
+@12696.1
+If we lose, our lives are forfeit! Fight as if your lives depend on it!
+@12696.2
+Keep beating the war drums! Raise a battle cry!
+@12697
+Raise your voices! We go on the attack!
+@12697.1
+Summon your courage! This is the moment of truth!
+@12697.2
+Good, I'll go to the front myself and rouse the men!
+@12698
+Give the men wine. Raise their morale.
+@12698.1
+I'll have the musicians play. Stir up the men's spirit.
+@12698.2
+I will thank the men myself and lift their morale.
+@12699
+If we are to <tactic0.a>, now would be good...
+@12699.1
+I shall raise morale around here...
+@12699.2
+It is about time to <tactic0.a> and raise morale...
+@12700
+All right! One more push!
+@12700.1
+We've come this far. Let's see it through to the end!
+@12700.2
+Somehow I'm getting fired up!
+@12702
+Blast! How could this happen?!
+@12702.1
+Now there is nothing more to be done!
+@12702.2
+How pathetic!
+@12703
+I was caught off guard!
+@12703.1
+And I call myself <officer0.ﾚ>!
+@12703.2
+How shameful!
+@12704
+I must do something, quickly.
+@12704.1
+What a miscalculation.
+@12704.2
+How unlike me, <officer0.ﾚ>...
+@12705
+Wh-what is happening...
+@12705.1
+A-at this rate...
+@12705.2
+Why has it come to this...
+@12706
+Blast! How could this happen?!
+@12706.1
+Now there is nothing more to be done!
+@12707
+I was caught off guard!
+@12708
+I must do something, quickly.
+@12708.1
+What a miscalculation.
+@12709
+Wh-what is happening...
+@12711
+Break through! Smash it to pieces!
+@12711.1
+Strike, strike, and keep striking!
+@12711.2
+Keep up the attack! Don't stop!
+@12712
+Break through in one push!
+@12712.1
+The enemy is quite tough.
+@12712.2
+That's it! Keep it up!
+@12713
+Break down the weakest point of their defense.
+@12713.1
+Strike at the enemy's weak point. That is the basis of war.
+@12713.2
+There is no perfect defense. Strike at their blind spot.
+@12714
+Break through! Smash it to pieces!
+@12714.2
+Keep up the attack! Don't stop!
+@12715.1
+The enemy is quite tough.
+@12715.2
+That's it! Keep it up!
+@12716
+Break down the weakest point of their defense.
+@12716.1
+Strike at the enemy's weak point. That is the basis of war.
+@12716.2
+There is no perfect defense. Strike at their blind spot.
+@12718
+Shoot, shoot!
+@12718.1
+Don't let up!
+@12718.2
+Keep on shooting!
+@12719
+Don't let up until the signal!
+@12719.1
+They are quite stubborn.
+@12719.2
+That's it! Keep shooting!
+@12720
+Keep shooting and give them no time to strike back.
+@12720.1
+Do not spare the arrows. What we must not waste is time.
+@12720.2
+Rain arrows on them and break the enemy's spirit.
+@12721.2
+Keep on shooting!
+@12722.1
+They are quite stubborn.
+@12722.2
+That's it! Keep shooting!
+@12723
+Keep shooting. Give them no time to strike back.
+@12723.1
+Do not spare the arrows. Spare time instead.
+@12723.2
+Rain arrows on them and break the enemy's spirit.
+@12725
+Go, go! Keep hitting them!
+@12725.1
+Launch, launch! Launch more!
+@12725.2
+No need to hold back! Keep it up!
+@12726
+They must be in a panic in there by now.
+@12726.1
+The enemy is holding out well.
+@12726.2
+Good, a hit! Keep it up!
+@12727
+It is a big target. Take aim calmly.
+@12727.1
+The front right is weakly defended. Aim there.
+@12727.2
+Their center is crumbling. Concentrate your fire there.
+@12728
+Go, go! Keep hitting them!
+@12728.2
+Don't hold back! Keep it up!
+@12729
+They must be in a panic in there by now.
+@12729.1
+The enemy is holding out rather well.
+@12729.2
+Good, a hit! Keep it up!
+@12730
+It is a big target. Take aim calmly.
+@12730.1
+The front right is weakly defended. Aim there.
+@12730.2
+Their center is crumbling. Concentrate your fire there.
+@12732
+Charge on! Crush the enemy!
+@12732.1
+There, there! Break right through them!
+@12732.2
+Ho ho ho! The elephants' might has left them speechless!
+@12733
+We'll crush them like this. Show them what we can do!
+@12733.1
+It is about time we settled this.
+@12734.1
+Do not let up the attack.
+@12734.2
+Facing the elephants' huge bulk, the enemy will be terrified.
+@12735
+Charge on! Crush the enemy!
+@12735.2
+Ha ha ha! The elephants' might has left them speechless!
+@12736
+We'll crush them like this. Show them what we can do!
+@12736.1
+It is about time we settled this.
+@12736.2
+That's it! Keep them at it!
+@12737.1
+Do not let up the attack.
+@12737.2
+Facing the elephants' huge bulk, the enemy must be terrified.
+@12739
+Shoot, shoot! Turn them into pincushions!
+@12739.1
+Shoot, shoot, and keep shooting!
+@12739.2
+Fire every arrow we have!
+@12740
+Good, keep on shooting!
+@12740.1
+That's it! Keep it up!
+@12740.2
+Shower them with even more arrows!
+@12741
+Keep shooting until the arrows run out.
+@12741.1
+Rain arrows down on them.
+@12741.2
+Keep shooting. Let the arrows blot out the sky.
+@12743
+Good, keep on shooting!
+@12743.1
+That's it! Keep it up!
+@12743.2
+Shower them with even more arrows!
+@12744
+Keep shooting until the arrows run out.
+@12744.1
+Rain arrows down on them.
+@12744.2
+Keep shooting. Let the arrows blot out the sky.
+@12746
+Good, now! Follow me!
+@12746.1
+There! Break through in one push!
+@12746.2
+Don't dawdle! Close in on the enemy!
+@12747
+Don't flinch! Push in deeper!
+@12747.1
+Ready? We cut our way in all at once!
+@12747.2
+Break the enemy's lines!
+@12748
+Come alongside the enemy's flank.
+@12748.1
+Bring the ships in close. Read the current.
+@12748.2
+Keep the ships in line. Move as ordered.
+@12749
+Men, don't fall behind!
+@12749.1
+Good, go! Break through in one push!
+@12749.2
+Don't dawdle! Close in on the enemy!
+@12750.1
+Ready? We cut our way in all at once!
+@12751
+Come alongside the enemy's flank.
+@12751.1
+Bring the ships in close. Read the current.
+@12751.2
+Keep the ships in line. Move as ordered.
+@12753
+Don't let them board us!
+@12753.1
+Don't flinch! Fight back!
+@12753.2
+I won't just stand here and take this!
+@12754
+Fight back! Hold on a little longer.
+@12754.1
+Don't flinch! The enemy is tired too.
+@12754.2
+The enemy is holding out well. We can't lose to them.
+@12755
+There is no need to panic. We are prepared.
+@12755.1
+"Immovable as the mountain." Deal with it calmly.
+@12755.2
+Do not fight back rashly. Follow the signals.
+@12756
+We must get through this somehow...
+@12756.1
+At this rate...
+@12756.2
+How long can the enemy's supplies hold out...
+@12757.2
+I won't just take this!
+@12758
+Fight back! Hold on a little longer.
+@12758.1
+Don't flinch! The enemy is tired too.
+@12758.2
+The enemy is holding out rather well. We can't lose to them.
+@12759
+Don't panic. We are prepared.
+@12759.1
+"Immovable as the mountain." Deal with it calmly.
+@12759.2
+Do not fight back rashly. Follow the signals.
+@12760
+We must get through this somehow...
+@12760.2
+How long can the enemy's supplies hold out...
+@12762
+Come on, come on! Is there no one worth fighting?!
+@12762.1
+Out of my way! Small fry, begone!
+@12762.2
+Get in my way and I'll show no mercy!
+@12763
+Find the enemy general!
+@12763.1
+Anyone who blocks my path will be cut down!
+@12763.2
+If you value your life, stay away from me!
+@12764
+Out of the way! Make way for <officer0.ﾚ>!
+@12764.1
+I told you, small fry, get out of my way!
+@12764.2
+Clear the road! Do you want to die that badly?!
+@12765
+Come on, come on! Is there no one worth fighting?!
+@12765.1
+Out of the way! Small fry, stay back!
+@12765.2
+Get in my way and I'll show no mercy!
+@12766.1
+Anyone who blocks my path will be cut down!
+@12766.2
+If you value your life, stay away!
+@12768
+I'll cut, and cut, and keep on cutting!
+@12768.1
+Blast, they just keep coming! There's no end to them!
+@12768.2
+Blast, what a nuisance! Come on, I'll take you all at once!
+@12769
+Now we have no choice but to steel ourselves and fight.
+@12769.1
+Now is the time to stand firm. Don't give in!
+@12769.2
+Stay calm and break their coordination!
+@12770
+First, deal with the enemy in front.
+@12770.1
+We must endure. Strengthen the defense.
+@12770.2
+Stay calm. Break their coordination.
+@12771
+Th-this is turning into a war of attrition...
+@12771.1
+This is bad. I must do something...
+@12771.2
+A-at this rate, our losses will only grow...
+@12772
+I'll cut, and cut, and keep on cutting!
+@12772.1
+Blast, they just keep coming! There's no end to them!
+@12773
+Now we have no choice but to steel ourselves and fight.
+@12773.1
+Now is the time to stand firm. Don't give in!
+@12774
+First, deal with the enemy in front.
+@12774.1
+Strengthen the defense. Don't let them break through.
+@12774.2
+Stay calm and break their coordination.
+@12775
+Th-this is turning into a war of attrition...
+@12775.1
+This is bad. I must do something...
+@12775.2
+A-at this rate, our losses will only grow...
+@12777
+I'll crush them just like this!
+@12777.1
+I'll finish them off with my own hands!
+@12777.2
+Anyone in my way goes to the next world!
+@12778
+Good, now let's overwhelm the enemy!
+@12778.2
+We'll break into the enemy lines. All troops, follow me!
+@12779
+Coordinate with the other units.
+@12779.1
+We have the advantage. Fight calmly.
+@12779.2
+Strike at the enemy's rear.
+@12780
+Move together with the other units.
+@12780.1
+If we strike their weak point, we should win...
+@12780.2
+It seems Heaven has abandoned <officer1.ﾚ>'s unit...
+@12781
+I'll crush them just like this!
+@12781.1
+I'll finish them off with my own hands!
+@12781.2
+Anyone in my way goes to the next world!
+@12782
+Good, now let's overwhelm the enemy!
+@12782.2
+We'll break into the enemy lines. All troops, follow me!
+@12783
+Don't rush ahead alone. Coordinate with the other units.
+@12783.1
+We have the advantage. Fight calmly.
+@12783.2
+Don't clash head-on. Strike at the enemy's rear.
+@12784
+Move together with the other units.
+@12784.1
+If we strike their weak point, we should win...
+@12784.2
+It seems Heaven has abandoned <officer1.ﾚ>'s unit...
+@12786
+Push, push, push!
+@12786.1
+Ho ho ho! This battle is mine!
+@12786.2
+Go, go! Cut them to shreds!
+@12787
+This battle is mine. All troops, go on the attack!
+@12787.1
+Men, don't fall behind!
+@12787.2
+We must not miss this chance! Push forward together!
+@12788
+Keep attacking without pause. Overwhelm the enemy.
+@12788.1
+Our numbers will win this. Scatter them as you are.
+@12788.2
+We still have the advantage. Fight calmly.
+@12789
+It looks as if we can beat <officer1.ﾚ>'s unit...
+@12789.1
+<officer1.ﾚ>'s unit should retreat soon...
+@12789.2
+If only they would retreat soon...
+@12790.1
+Ha ha ha! This battle is mine!
+@12791
+This battle is mine. All troops, go on the attack!
+@12791.2
+Don't miss this chance! Push forward together!
+@12792
+Keep attacking without pause. Give the enemy no rest.
+@12792.1
+Our numbers will win this. Scatter them as you are.
+@12792.2
+We still have the advantage. Fight calmly.
+@12793
+It looks as if we can beat <officer1.ﾚ>'s unit...
+@12793.1
+<officer1.ﾚ>'s unit should retreat soon...
+@12793.2
+If only they would retreat soon...
+@12795
+Blast, don't flinch! I won't forgive anyone who runs!
+@12795.1
+Now all that is left is to fight to the death!
+@12795.2
+I refuse to die in a place like this!
+@12796
+Blast, counterattack! This is the moment of truth.
+@12796.1
+Men, now is the time to fight with all your might!
+@12796.2
+Don't turn your backs on the enemy! Take courage and fight!
+@12797
+Numbers do not decide who wins.
+@12797.1
+Do not stop moving. Speed makes up for our lack of numbers.
+@12797.2
+If we seize the momentum, we can win. Hold out until then.
+@12798
+We cannot fight any longer...
+@12798.1
+This is bad...
+@12798.2
+Knowing when to withdraw is what matters...
+@12799.1
+Now all that is left is to fight to the death!
+@12799.2
+I refuse to die in a place like this!
+@12800
+Blast, counterattack! This is the moment of truth.
+@12800.1
+Men, now is the time to fight with all your might!
+@12801
+Numbers do not decide who wins.
+@12801.1
+Don't stop moving. Speed makes up for our lack of numbers.
+@12801.2
+If we seize the momentum, we can win. Hold out until then.
+@12802
+We cannot fight any longer...
+@12802.1
+This is bad...
+@12802.2
+Knowing when to withdraw is what matters...
+@12804
+Shoot, shoot! Keep on shooting!
+@12805
+First archers, loose!
+@12805.1
+Second archers, draw!
+@12805.2
+Third archers, make ready!
+@12806.1
+Keep the rain of arrows falling.
+@12806.2
+Loose arrows like rain and break the enemy's spirit.
+@12807.1
+Fire every arrow we have at them!
+@12809.1
+Keep the rain of arrows falling.
+@12809.2
+Loose arrows like rain and break the enemy's spirit.
+@12811
+Hurry! Stop dawdling!
+@12811.1
+Don't slack off!
+@12812
+That's it! Keep going!
+@12812.1
+Smash it until nothing is left!
+@12813
+Work as efficiently as you can.
+@12813.1
+Carry out the duties you were given properly.
+@12814
+It is quite sturdy...
+@12814.1
+It looks like this will take a while longer...
+@12815.1
+Don't slack off!
+@12816
+That's it! Keep going!
+@12816.1
+Smash it until nothing is left!
+@12817
+Work as efficiently as you can.
+@12817.1
+Carry out the duties you were given properly.
+@12818
+It is quite sturdy...
+@12818.1
+It looks like this will take a while longer...
+@12820
+There, there! Keep it coming!
+@12820.1
+Break through in one push!
+@12820.2
+Push, push!
+@12821
+Break the enemy's formation!
+@12821.1
+Men, strike as one!
+@12821.2
+What is <officer1.ﾚ>'s unit to us?!
+@12822
+Aim for the weakest point of their defense.
+@12822.1
+Find the enemy's weak point. That is the basis of war.
+@12822.2
+There is no perfect defense. Strike their blind spot and they will fall.
+@12823
+There, there! Keep it coming!
+@12824.1
+Men, strike as one!
+@12825
+Aim for the weakest point of their defense.
+@12825.1
+Find the enemy's weak point. That is the basis of war.
+@12825.2
+There is no perfect defense. Strike their blind spot and they will fall.
+@12827
+Why the long faces? Straighten up!
+@12827.1
+Stop dawdling! What if they attack us now?!
+@12827.2
+You there! You've stopped moving!
+@12828
+Just a little longer. Keep at it!
+@12828.1
+I know it is hard. Do not stop marching!
+@12828.2
+We have come this far. Just a little more effort!
+@12829
+The men's morale is low. They may be at their limit.
+@12829.1
+The men are starting to stop. This is bad.
+@12829.2
+The men are worn out. They will not last much longer.
+@12830
+The men have lost their nerve...
+@12830.1
+Morale is poor...
+@12830.2
+It is about time to withdraw...
+@12831
+Why the long faces? Straighten up!
+@12831.1
+Stop dawdling! What if they attack us now?!
+@12831.2
+You there! You've stopped moving!
+@12832
+Just a little longer. Keep marching!
+@12832.1
+I know it is hard. Do not stop marching!
+@12832.2
+We have come this far. Just a little more effort!
+@12833
+The men's morale is low. They are near their limit.
+@12833.1
+The men are starting to stop. This is bad.
+@12833.2
+The men are worn out. They will not last much longer.
+@12834
+The men have lost their nerve...
+@12834.1
+Morale is poor...
+@12834.2
+Is it time to withdraw...
+@12836
+Forward, forward! The enemy is near!
+@12836.1
+Dawdle and I'll leave you behind!
+@12836.2
+I'm itching for a fight already.
+@12837
+Be ready for battle so we can fight at any moment!
+@12837.1
+The enemy may be lying in wait. Stay alert as you advance!
+@12837.2
+The battle has already begun. Stay on your guard!
+@12838
+If they pin us down, we cannot win. March swiftly.
+@12838.1
+The enemy may be close. Do not let your guard down.
+@12838.2
+We must be ready to respond whenever the enemy comes.
+@12839
+We must advance with care so we are not caught off guard...
+@12839.1
+I would rather avoid needless battles...
+@12839.2
+I wonder how the enemy will move...
+@12840
+Forward, forward! The enemy is near!
+@12840.1
+Dawdle and I'll leave you behind!
+@12840.2
+I'm itching for a fight already.
+@12841.1
+The enemy may be lying in wait. Stay alert as you advance!
+@12841.2
+The battle has already begun. Stay on your guard!
+@12842
+If they pin us down, we cannot win. March swiftly.
+@12842.1
+The enemy may be close. Do not let your guard down.
+@12842.2
+We must be ready to respond whenever the enemy comes.
+@12843
+We must advance with care so we are not caught off guard...
+@12843.1
+I would rather avoid needless battles...
+@12843.2
+I wonder how the enemy will move...
+@12845
+Are we there yet?
+@12845.1
+Don't stop marching!
+@12845.2
+Advance without breaking ranks!
+@12846
+Keep watch all around!
+@12846.1
+Stay alert until we arrive!
+@12846.2
+Keep advancing like this!
+@12847
+So far the march is going well.
+@12847.1
+At this pace we will arrive on schedule.
+@12847.2
+Advance without breaking ranks.
+@12848
+Are we there yet...
+@12848.1
+I hope we reach <place0.ｬ> safely...
+@12848.2
+Advance with care.
+@12849.2
+Advance without breaking ranks!
+@12850.1
+Stay alert until we arrive!
+@12850.2
+Keep advancing like this!
+@12851
+So far the march is going well.
+@12851.1
+At this pace we will arrive on schedule.
+@12851.2
+Advance without breaking ranks.
+@12852
+Are we there yet...
+@12852.1
+I hope we reach <place0.ｬ> safely...
+@12852.2
+Advance with care.
+@12854
+It's almost finished.
+@12854.1
+Don't dawdle! Keep hauling!
+@12854.2
+Don't you cut corners, right to the end!
+@12855
+It's almost finished. Do it properly to the end!
+@12855.1
+I can hardly wait for it to be finished.
+@12855.2
+Don't let your guard down until it is finished!
+@12856
+Stay focused to the end and report your progress.
+@12856.1
+It is coming along nicely. Let us keep working like this.
+@12856.2
+It is starting to look like a real <place0.?>.
+@12857
+At this rate it will be finished soon...
+@12857.1
+It looks as if it will be finished...
+@12857.2
+Well, well... It is almost finished.
+@12858
+It's almost finished.
+@12858.1
+Don't dawdle! Keep hauling!
+@12858.2
+Don't you cut corners, right to the end!
+@12859
+It's almost finished. Do it properly to the end!
+@12859.1
+I can hardly wait for it to be finished.
+@12859.2
+Don't let your guard down until it is finished!
+@12860
+Stay focused to the end and report your progress.
+@12860.1
+It is coming along nicely. Keep working like this.
+@12860.2
+It is starting to look like a real <place0.?>.
+@12861
+At this rate it should be finished soon...
+@12861.1
+It looks as if it will be finished...
+@12861.2
+Well, well... It is almost finished.
+@12863
+Your hands have stopped! Get moving!
+@12863.1
+You there, what are you doing? No slacking!
+@12863.2
+Build it, quickly!
+@12864
+Good work. Keep it up!
+@12864.1
+Our army's strategy depends on this. No cutting corners!
+@12864.2
+If anything happens, report it at once.
+@12865
+Work calmly so there are no flaws.
+@12865.1
+Make the footings nice and firm.
+@12865.2
+There is no need to rush. Keep the work moving steadily.
+@12866
+I hope the enemy does not interfere...
+@12866.1
+I hope it gets finished safely...
+@12867
+Your hands have stopped! Get to work!
+@12867.1
+You there, what are you doing? No slacking!
+@12867.2
+Build it, quickly!
+@12868
+Good work. Keep it up!
+@12868.1
+Our army's strategy depends on this. No cutting corners!
+@12868.2
+If anything happens, report it at once.
+@12869
+Work calmly so there are no flaws.
+@12869.1
+Make the footings nice and firm.
+@12869.2
+There is no need to rush. Keep the work moving steadily.
+@12870
+I hope the enemy does not interfere...
+@12870.1
+I hope it gets finished safely...
+@12872
+Finally, the waypoint. Let's move on quickly!
+@12872.1
+Just because this is a waypoint doesn't mean you can rest.
+@12873
+We've reached the waypoint. Let's keep going like this!
+@12873.1
+We've finally reached the waypoint. Hurry!
+@12874
+We have come as far as the waypoint. Let us stay alert.
+@12874.1
+We have reached the waypoint. Let us hurry on, but stay watchful.
+@12875
+At last, the waypoint. Let us go on carefully.
+@12875.1
+Only the waypoint at last... There is still a long way to go.
+@12876
+This is the waypoint. Never mind it, keep moving!
+@12876.1
+This is only the waypoint. Anyone who falls behind will pay for it!
+@12877
+We've reached the waypoint. Keep your eyes forward and march!
+@12877.1
+The waypoint. We have no time to dawdle!
+@12878
+We've come as far as the waypoint. Just a little more, keep at it.
+@12878.1
+We've reached the waypoint. I'm counting on you for the rest.
+@12879
+Only the waypoint at last... The hardship goes on.
+@12879.1
+We've finally reached the waypoint. Will we get there safely?
+@12880
+The <force0.ﾇ> army is destroyed
+@12881
+<officer0.ﾚ> dies
+@12500.1
+Th-this is an illusion. It has to be an illusion.
+@12500.2
+H-hey! D-don't lose your nerve!
+@12502
+Oh ho ho ho! Take this!
+@12502.2
+Here I come! Learn the horror of <tactic0.a>!
+@12503
+Right, my <tactic0.a> will send you to the next world!
+@12503.1
+Learn well the power of my <tactic0.a>!
+@12503.2
+The time is right. Take my <tactic0.a>!
+@12504
+Allow me to show you the secrets of <tactic0.a> that I have mastered.
+@12504.1
+Let me teach you that war is not only fought head on.
+@12504.2
+Heh heh, the time is about right. Shall I put on a flashy show?
+@12505.1
+This wind, this humidity... A fine chance for <tactic0.a>.
+@12505.2
+Let us try using <tactic0.a> around here.
+@12506
+Ha ha ha! Take this!
+@12506.2
+Here I come! Learn the horror of <tactic0.a>!
+@12507
+Right, my <tactic0.a> shall send you to the next world!
+@12507.2
+The time is right. Take my <tactic0.a>!
+@12508
+Allow me to show you the secrets of <tactic0.a> that I have mastered.
+@12508.1
+Learn firsthand that war is not only fought head on.
+@12508.2
+Hm, the time is about right. Shall I put on a flashy show?
+@12509.1
+This wind, this humidity... A fine chance for <tactic0.a>.
+@12509.2
+Perhaps I shall try using <tactic0.a> around here.

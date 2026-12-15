@@ -1,0 +1,1138 @@
+@9116
+\nThe Chain Stratagem, Part 1\n
+@9117
+\nThe Chain Stratagem, Part 2\n
+@9118
+\nThree Visits, Part 1\n
+@9119
+\nThree Visits, Part 2\n
+@9120
+\nThe Battle of Guan Du\n
+@9121
+\nThe Battle of Chi Bi\n
+@9122
+\nGazing at Penglai\n
+@9123
+\nThe Feng and Shan Rites\n
+@9124
+\nKing of Han Zhong\n
+@9125
+\nDuke of Shan Yang\n
+@9126
+\nThe Memorial on Deploying the Army\n
+@9127
+\nFive Tiger Generals\n
+@9128
+\nThe Two Qiaos\n
+@9129
+\nSun Shangxiang\n
+@9140
+Return to Title Screen
+@9149
+Select the officers who will carry it out.
+@9150
+Choose officers with <g F0BC> and press OK (multiple allowed).
+@9151
+Select the target officer.
+@9153
+Select the target force.
+@9154
+Cancel this setting.
+@9155
+Select the district's policy.
+@9156
+Select what to delegate.
+@9157
+Select an item.
+@9158
+Select a district.
+@9159
+No district has been formed or changed.
+@9160
+Select a city.
+@9161
+Choose cities with <g F0BC> and press OK (multiple allowed).
+@9162
+No more districts can be formed.
+@9163
+Select the delegation policy.
+@9164
+Select the officer to appoint as Advisor.
+@9165
+No ranks have been granted.
+@9166
+No ranks have been changed.
+@9167
+Select the destination.
+@9168
+Select the area to search.
+@9169
+Choose an area to search (the lit areas) with <g F0BC>.
+@9170
+Select the target unit.
+@9171
+Select the enemy force.
+@9172
+Select a menu item.
+@9173
+Start a new game.
+@9174
+There is no saved data.
+@9175
+Resume the game from where you saved.
+@9176
+Learn how to play the game.
+@9177
+Create your very own original officers.
+@9178
+There are no movies you can watch yet.
+@9179
+Watch the movies you have seen in the game.
+@9180
+Listen to the BGM played in the game.
+@9181
+Quit the game.
+@9182
+Select a scenario.
+@9183
+A scenario that follows history.
+@9184
+A fictional scenario that never happened in history.
+@9185
+Go on to the next step.
+@9186
+Return to the main menu.
+@9187
+Select a force.
+@9188
+Choose forces with <g F0BC> and press OK (multiple allowed).
+@9189
+Choose the force you will play.
+@9190
+There is no city where a new force can be placed.
+@9191
+There are no custom officers to choose.
+@9192
+Create an original force.
+@9193
+There are no custom officers to place.
+@9194
+Place custom officers in cities.
+@9195
+No officers have been placed.
+@9196
+Undo the placements.
+@9198
+Choose the custom officers who will appear.
+@9199
+Select the force you will play.
+@9201
+Discard the changes and go back.
+@9202
+Create a new force.
+@9203
+Choose the officer who will rule the new force.
+@9204
+Choose the home city of the new force.
+@9205
+Clear the ruler and location.
+@9206
+Select a ruler and a location.
+@9207
+Finish creating.
+@9208
+Discard the changes and finish.
+@9209
+Select the officer whose location you will set.
+@9211
+Select the officer whose location you will clear.
+@9213
+Deselect the officers who should not appear.
+@9214
+Remove officers who should not appear with <g F0BC> (multiple allowed).
+@9215
+Set up the game options.
+@9216
+Normal settings.
+@9217
+Settings for experienced players.
+@9218
+Officers' affinity and lifespan follow history.
+@9219
+Officers' affinity and lifespan change at random.
+@9220
+Press <g F0BC> to go on to the next message.
+@9221
+Go on to the next message automatically.
+@9222
+Go on to the next message after a short time.
+@9223
+Play the BGM in stereo.
+@9224
+Play the BGM in mono.
+@9225
+Turn sound effects ON.
+@9226
+Turn sound effects OFF.
+@9227
+Start the game with these settings.
+@9228
+Go back.
+@9229
+Select the data to load.
+@9231
+Select the movie you want to watch.
+@9232
+Play this movie.
+@9233
+Select the tune you want to hear.
+@9234
+Play this tune.
+@9235
+Select a tune.
+@9236
+Stop playback.
+@9238
+No more officers can be created.
+@9239
+Create a new officer.
+@9240
+No officers have been registered.
+@9241
+Edit a custom officer.
+@9243
+Delete a custom officer.
+@9244
+Export custom officers to a file for trading.
+@9245
+Load downloaded officer data.
+@9246
+Load custom officer data from Romance of the Three Kingdoms VIII.
+@9247
+Nothing has been changed.
+@9248
+Save the data and return to the main menu.
+@9249
+Return to the main menu without saving the data.
+@9250
+Create a new officer.
+@9251
+Change the face.
+@9252
+Select a face.
+@9253
+You can choose a parent.
+@9254
+Select the officer who will be the parent.
+@9255
+A parent has been chosen, so affinity follows the parent.
+@9256
+Set the affinity.
+@9257
+Remove the selected officer.
+@9258
+Select an officer to be on good terms with.
+@9259
+Has a strong sense of justice and lofty ambitions.
+@9260
+Values duty above personal gain.
+@9261
+Worldly, with an ordinary wish to get ahead.
+@9262
+Full of drive and eager for change.
+@9263
+Ambitious and set on personal advancement.
+@9264
+Brave and daring, afraid of nothing.
+@9265
+Combines courage with a cool head.
+@9266
+Stays calm and judges the situation.
+@9267
+Always prepares thoroughly before acting.
+@9268
+Enter the surname and given name.
+@9270
+Finish without saving the data.
+@9271
+Select the officer to edit.
+@9272
+Select the officer to delete.
+@9274
+Select the officers to export to a file.
+@9275
+Select the officers to load.
+@9279
+The troops have not been changed.
+@9280
+The food has not been changed.
+@9281
+Select the officer to view.
+@9282
+Select the city to view.
+@9283
+Select the force to view.
+@9284
+Select the unit to view.
+@9285
+Select the district to view.
+@9286
+Select the structure to view.
+@9287
+Select the item to view.
+@9288
+Select the unit that will carry it out.
+@9289
+Choose the unit that will carry it out.
+@9290
+Choose the officers who will carry it out.
+@9291
+Decide the troops.
+@9292
+Choose a structure.
+@9293
+Select a structure.
+@9294
+Cancel the order.
+@9295
+Choose an item.
+@9296
+Choose the target officer.
+@9297
+Set each one separately.
+@9298
+Set them all at once.
+@9299
+Choose the target facility.
+@9300
+Choose the target area.
+@9301
+Choose the target unit.
+@9302
+Select the target facility.
+@9303
+Choose the target facility with <g F0BC>.
+@9304
+Select the enemy facility.
+@9305
+Choose the enemy facility with <g F0BC>.
+@9306
+Choose the target force.
+@9307
+Choose the enemy force.
+@9308
+Decide the gold.
+@9309
+Decide the food.
+@9310
+Create a new one.
+@9311
+Change the selected one.
+@9312
+Disband the selected one.
+@9313
+There are no units that can be chosen.
+@9314
+Nothing has been changed.
+@9315
+Choose the formation of the marching units.
+@9316
+Choose the tactics of each officer.
+@9317
+March out with these unit settings.
+@9318
+Carry out the construction.
+@9319
+Assign the garrison that defends the facility.
+@9320
+Choose the district whose delegation you will change.
+@9321
+Choose the cities to delegate.
+@9322
+Choose the Viceroy who will lead the district.
+@9323
+Choose the district's delegation policy.
+@9324
+Delegate the district with these settings.
+@9325
+There are no officers who can be appointed Advisor.
+@9326
+Confirm the Advisor.
+@9327
+Reward this officer.
+@9328
+Award it to one of your officers.
+@9329
+Confiscate it from one of your officers.
+@9330
+Confirm the new rank.
+@9331
+Execute this officer.
+@9332
+Dismiss this officer.
+@9333
+Carry out Patrol.
+@9334
+Carry out Commerce.
+@9335
+Carry out Cultivate.
+@9336
+Carry out Repair.
+@9337
+Carry out Draft.
+@9338
+Carry out Drill.
+@9339
+Carry out Barter.
+@9340
+Carry out Call.
+@9341
+Carry out Move.
+@9342
+Carry out Search.
+@9343
+Carry out Employ.
+@9344
+Carry out Mislead.
+@9345
+Carry out Disrupt.
+@9346
+Carry out Inspire.
+@9347
+Carry out Rescue.
+@9348
+Carry out Alienate.
+@9349
+Carry out Raze.
+@9350
+Carry out Raid.
+@9351
+Carry out Rumor.
+@9352
+Select a gift.
+@9353
+Send the gift.
+@9354
+Send the request.
+@9355
+Select a prisoner.
+@9356
+Carry out the exchange.
+@9357
+Send the ultimatum.
+@9358
+Lower the value by 1
+@9359
+Raise the value by 1
+@9360
+Show the unit list
+@9361
+Show the officer list
+@9362
+Show the facility list
+@9363
+Switch to the large map
+@9364
+Switch to the overview map
+@9365
+Switch to the small map
+@9366
+Show the help screen
+@9367
+Close
+@9369
+Change page
+@9370
+Foot class
+@9371
+Horse class
+@9372
+Bow class
+@9373
+Navy class
+@9374
+Siege class
+@9375
+Protect class
+@9376
+Snare class
+@9377
+Ploy class
+@9378
+Proceed to the Action Phase.
+@9379
+Switch to choosing on the map.
+@9380
+Confirm the selection.
+@9381
+Nothing has been selected yet.
+@9382
+Cancel the selection and return to the previous screen.
+@9383
+Select automatically, starting from the top.
+@9384
+Clear all selections.
+@9385
+Save, load, quit and more.
+@9386
+Check all kinds of information.
+@9387
+Open the tutorial and the glossary.
+@9388
+Select the officer to appoint as Viceroy.
+@9389
+Select the officer who will be ruler.
+@9390
+Select tactics.
+@9391
+Choose tactics with <g F0BC> and press OK (multiple allowed).
+@9392
+Select a formation.
+@9393
+Select a kingdom.
+@9394
+Select a rank.
+@9395
+Save the current data.
+@9396
+Load saved data.
+@9397
+Check information on the city.
+@9398
+Check the officers in the city.
+@9399
+Check information on the unit.
+@9400
+Check the officers in the unit.
+@9401
+Check information on the force.
+@9402
+Check the officers of the force.
+@9403
+Check information on the district.
+@9404
+Check the officers of the district.
+@9405
+Check information on all officers.
+@9406
+Check information on all cities.
+@9407
+Check information on all forces.
+@9408
+Check information on all units.
+@9409
+Check information on all items.
+@9410
+Change the settings.
+@9413
+Check information on all court titles.
+@9414
+Switch to the unit list.
+@9415
+Switch to the officer list.
+@9416
+Switch to the facility list.
+@9417
+Switch to the large map.
+@9418
+Switch to the overview map.
+@9419
+Switch to the small map.
+@9420
+There are no custom officers aged 15 to 90.
+@9421
+There are no cities to choose.
+@9422
+There is no data to load.
+@9423
+Choose a prisoner.
+@9424
+Return to the title screen. Are you sure?
+@9425
+Order a marching unit to retreat.
+@9426
+Choose what to delegate to the district.
+@9427
+Accept.
+@9428
+Refuse.
+@9429
+Set no condition.
+@9430
+Set to the minimum.
+@9431
+Set to the maximum.
+@9432
+Remove one digit from the value.
+@9433
+Enter a number.
+@9434
+Set the value to 0.
+@9435
+There is nothing that can be a condition.
+@9436
+This is the minimum.
+@9437
+This is the maximum.
+@9438
+It cannot be lowered any further.
+@9439
+The value is 0.
+@9440
+Show or hide force colors.
+@9441
+Show or hide facilities.
+@9442
+Show or hide units.
+@9443
+Set the unit's action policy.
+@9444
+Set how the unit acts when enemies approach.
+@9445
+Set whether the unit may retreat on its own.
+@9446
+Set whether to pursue enemy units.
+@9447
+Select a facility.
+@9448
+Select an area.
+@9449
+This cannot be entered.
+@9450
+There are no items.
+@9451
+The district holds no prisoners.
+@9452
+Execute the prisoner.
+@9453
+Release the prisoner and let them go free.
+@9454
+Leave the running of the district to the Viceroy.
+@9455
+Focus on domestic affairs and build up national strength.
+@9456
+There are no forces that can be targeted.
+@9457
+Concentrate military action on defeating a chosen force.
+@9458
+There are no facilities that can be targeted.
+@9459
+Concentrate military action on taking a chosen facility.
+@9460
+Accept the gift.
+@9461
+Refuse the gift.
+@9462
+Agree to the request for troops.
+@9463
+Refuse the request for troops.
+@9464
+Agree to the prisoner exchange.
+@9465
+Refuse the prisoner exchange.
+@9466
+Accept the surrender ultimatum.
+@9467
+Reject the surrender ultimatum.
+@9468
+Not enough gold.
+@9469
+Call off the request.
+@9470
+Call off the exchange.
+@9471
+Show district info.
+@9472
+There are no cities under its rule.
+@9473
+Show city info.
+@9474
+Show area info.
+@9475
+There are no units here.
+@9476
+Show unit info.
+@9477
+There are no officers here.
+@9478
+Show officer info.
+@9479
+Return to the previous screen.
+@9480
+Holds no items.
+@9481
+Show item info.
+@9482
+Showing force info.
+@9483
+Showing district info.
+@9484
+Showing city info.
+@9485
+Showing area info.
+@9486
+Showing unit info.
+@9487
+Showing officer info.
+@9488
+Showing item info.
+@9489
+Switch to officer status info.
+@9490
+Switch to tactics info.
+@9491
+Check information on all districts.
+@9492
+Check information on all areas.
+@9493
+Check information on the area.
+@9494
+There are no officers in this area.
+@9495
+Check the officers in the area.
+@9496
+There are no units anywhere.
+@9497
+No one holds any items.
+@9498
+No districts have been formed.
+@9499
+There are no cities that can be chosen.
+@9130
+<officer0.ﾚ>, <officer1.ﾚ> requests an audience.
+@9131
+I am always keenly aware of my own lack of talent, and I want to work even harder.
+@9131.1
+I constantly lament my lack of talent and feel keenly that I must apply myself further.
+@9131.2
+I have long been painfully aware of my lack of talent. I must apply myself even harder.
+@9132
+So I have a request. Would you give me, <officer0.ﾚ>, the <item0.C>?
+@9132.1
+And so, I humbly ask... Might you grant your humble <officer0.ﾚ> the <item0.C>?
+@9132.2
+So here is my request. Will you hand the <item0.C> over to me, <officer0.ﾚ>?
+@9133
+Give the <item0.C> to <officer0.ﾚ>?
+@9134
+Thank you. I promise to accomplish even more from now on.
+@9134.1
+Thank you very much. Please watch what I achieve from now on.
+@9134.2
+I am grateful. Just watch what I achieve from now on.
+@9134.3
+Thank you very much. Behold what I shall achieve from now on.
+@9135
+I see... A pity.
+@9135.1
+That is regrettable... Then, should another chance arise, I will ask again.
+@9135.2
+I see... Then I will give up this time.
+@9136
+Return to the main menu without saving the current data?\nAre you sure?
+@9137
+Overwrite slot <num0> with the new data.\nAre you sure?
+@9138
+Save to slot <num0>.\nAre you sure?
+@9139
+Load other data without saving the current data?\nAre you sure?
+@9141
+Leave <officer0.ﾚ> to the computer
+@9142
+Leave all forces to the computer
+@9143
+Return to the title screen without saving the current data?\nAre you sure?
+@9144
+Return to the title screen.\nAre you sure?
+@9145
+Leave <officer0.ﾚ> to the computer without saving the current data?\nAre you sure?
+@9146
+Leave <officer0.ﾚ> to the computer.\nAre you sure?
+@9147
+Leave all forces to the computer without saving the current data?\nAre you sure?
+@9148
+Leave all forces to the computer.\nAre you sure?
+@9000
+I would like to do business around here. Would you allow it?
+@9000.1
+I would like to put on a stage show around here. Would that be all right?
+@9001
+Just as I expected of you, <officer1.ﾚ>. Thank you for your kind consent.
+@9001.1
+The people of the <force0.ﾇ> army are as generous as they say.
+@9001.2
+I thought you would gladly agree, <officer1.ﾚ>.
+@9002
+...Very well. I will pay as much as is needed.
+@9002.1
+With the <force0.ﾇ> forces, it is money first in everything, I see.
+@9002.2
+What! The <force0.ﾇ> army takes money even from travelers?
+@9003
+I see... It cannot be helped. I will try elsewhere.
+@9003.1
+In the lands of the <force0.ﾇ> army, nothing can be done freely.
+@9003.2
+Very well. I have no wish to stay long either.
+@9004
+When <officer0.ﾚ> came, <place0.｢> was in the middle of a festival.
+@9004.1
+When <officer0.ﾚ> arrived, people in their finest clothes were enjoying a festival in <place0.｢>.
+@9005
+<officer1.ﾚ>, won't you join in the fun with us?
+@9005.1
+<officer1.ﾚ>, won't you join the festival?
+@9005.2
+You have come at just the right time. <officer1.ﾚ>, why not join us?
+@9006
+Well then, let the festivities begin!
+@9006.1
+<officer1.ﾚ>, please have a cup to start.
+@9006.2
+To enjoy the festival together with you, <officer1.ﾚ>, is more joy than I could have hoped for.
+@9007
+I see... That is a shame.
+@9007.1
+<officer1.ﾚ>, are you too busy, perhaps?
+@9007.2
+Let us enjoy it together next time!
+@9008
+The people left <officer1.ﾚ> and went back to the festival.
+@9008.1
+The people went back to the festival.
+@9009
+Wh-what are you doing...?! We were only enjoying our yearly festival...
+@9009.1
+Why must this happen to us...? ...Ugh...
+@9009.2
+Eeek... Wh-what are you doing?! ...Gwah...
+@9010
+<officer0.ﾚ> punished those at the festival as a show of authority to the people.
+@9010.1
+<officer0.ﾚ> punished the people and tightened discipline in the land.
+@9010.2
+<officer0.ﾚ> punished the people at the festival as an example against idleness.
+@9011
+The local god has cursed us... <officer1.ﾚ>! Please help us!
+@9011.1
+<officer1.ﾚ>! Please save us from the wrath of the local god!
+@9011.2
+Please help! My daughter is to be sacrificed to calm the local god's curse...!
+@9012
+Thanks to <officer0.ﾚ>, the bandit posing as the local god was handed over to the villagers.
+@9012.1
+<officer0.ﾚ> unmasked the bandit posing as the local god and drove him out of <place0.｢>.
+@9012.2
+<officer0.ﾚ> did away with the bandit who had taken the local god's name.
+@9013
+Attacked by the local god, <officer0.ﾚ> fled from <place0.｢>.
+@9013.1
+The local god's curse turned the tables on <officer0.ﾚ>.
+@9013.2
+<officer0.ﾚ> was soundly beaten by the local god.
+@9014
+<officer0.ﾚ> talked the bandits round with <num0> gold and curbed their raids.
+@9014.1
+With <num0> gold, <officer0.ﾚ> came to terms with the bandits.
+@9014.2
+<officer0.ﾚ> won the bandits over with <num0> gold.
+@9015
+A traveler chased by <str0> begged <officer0.ﾚ> for help.
+@9015.1
+As <officer0.ﾚ> passed through <place0.｢>, a traveler was being chased by <str0>.
+@9015.2
+When <officer0.ﾚ> visited <place0.｢>, a traveler chased by <str0> came running up.
+@9016
+<officer0.ﾚ> received <num0> gold as a reward.
+@9016.1
+<officer0.ﾚ> was given <num0> gold as thanks.
+@9016.2
+The traveler gave <officer0.ﾚ> <num0> gold as thanks.
+@9017
+When <officer0.ﾚ> came to <place0.｢>, rival <str0> were fighting over territory.
+@9018
+What? Who the hell are you? We are busy! Get lost!
+@9018.1
+Hey! If you don't want to get hurt, stay out of this, stranger!
+@9018.2
+What does a stranger want here? Get lost!
+@9019
+<officer0.ﾚ> skillfully settled the quarrel between the <str0>.
+@9019.1
+<officer0.ﾚ> punished both sides of the <str0> quarrel alike.
+@9020
+That red headband... L-Lord <c25>Sun Jian</c>! Y-you have returned!\pYou have been good to us for so long, and you see us like this... Please forgive us with this.
+@9020.1
+Those ears! Those arms! That face! Y-you are... could it be... our star of chivalry, Lord <c25>Liu Bei</c>!\pThis is, uh... We have been terribly rude. Please accept this and forgive us.
+@9020.2
+Th-that armor and helmet... Surely not the General of Divine Might?! I did not recognize you!\pI had no idea, and was terribly rude. Please, have mercy...
+@9020.3
+Th-that halberd...?! Surely you are not the peerless Lord <c25>Lu Bu</c>!\pI-I am so sorry. We were rude to you... Please, spare my life...
+@9020.4
+Forgive us, we didn't know who you were. Please let us join your ranks too.
+@9021
+Y-you are... one of <force0.ﾇ>'s people! Forgive us for that ugly scene...\pWe are very sorry. Please keep this from <force0.ﾉ>. This is our thanks for settling it.
+@9022
+Stay out of this!
+@9023
+In <place0.｢>, <str0> were running wild and doing the people great harm.
+@9023.1
+Visiting <place0.｢>, <officer0.ﾚ> met people living in fear of <str0>.
+@9023.2
+When <officer0.ﾚ> came, <str0> were running wild in <place0.｢>.
+@9024
+<officer0.ﾚ> captured the bandit chief of the <str0> and drove the bandits away.
+@9024.1
+The bandit chief of the <str0> was captured by <officer0.ﾚ>.
+@9024.2
+<officer0.ﾚ> beat off the bandits and captured the bandit chief of the <str0>.
+@9025
+What will you do with the bandit chief of the <str0>?\nOfficer: <officer0.ﾚ>
+@9026
+When <officer0.ﾚ> visited <place0.｢>, many people were suffering from <str0>.
+@9026.1
+When <officer0.ﾚ> came, the people of <place0.｢> were living in terror of <str0>.
+@9027
+We cannot live in peace while <str0> is here. Please help us...
+@9027.1
+<str0> took my family... <officer1.ﾚ>, please help us.
+@9027.2
+<officer1.ﾚ>, please defeat <str0>.
+@9028.1
+Thanks to <officer0.ﾚ>, <str0> was driven from the mountain.
+@9028.2
+<officer0.ﾚ> struck down <str0> in fine style.
+@9029
+Attacked by <str0>, <officer0.ﾚ> fled as fast as possible.
+@9029.1
+<officer0.ﾚ> barely escaped from <str0>.
+@9029.2
+The fierce attack of <str0> drove <officer0.ﾚ> out of <place0.｢>.
+@9030
+When <officer0.ﾚ> visited <place0.｢>, <str0> appeared with an eerie gust of wind.
+@9031
+What will you do?\nOfficer: <officer0.ﾚ>\nWar: <num0>
+@9032
+After a fight to the death, <officer0.ﾚ> struck down <str0>.
+@9033
+<officer0.ﾚ> barely escaped from <str0> with their life.
+@9034
+<officer0.ﾚ> fled from <str0> as fast as possible.
+@9035
+While <officer0.ﾚ> was exploring, the <c25>Bronze Pheasant</c> in the palace gave off a mysterious glow.
+@9036
+Propose building the Bronze Pheasant Terrace for <num0> gold?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9037
+On <officer0.ﾚ>'s report, <force0.ﾉ> built the Bronze Pheasant Terrace and held a grand banquet.
+@9038
+<officer0.ﾚ> did not propose the Bronze Pheasant Terrace to <force0.ﾉ>.
+@9039
+<place0.｢> was known as a place linked to <str0>.
+@9039.1
+When <officer0.ﾚ> came, the people of <place0.｢> were honoring the ancients and old sites of their land.
+@9040
+Spend <num0> gold to raise a stone inscription for <str0> and hold rites?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9041
+After purifying body and mind, <officer0.ﾚ> offered rites to the ancients in heaven before the inscription for <str0>.
+@9042
+<officer0.ﾚ> gave up on raising the inscription for <str0>.
+@9043
+<place0.｢> was known as a place linked to <str0>.
+@9043.1
+When <officer0.ﾚ> visited <place0.｢>, the <item0.C> in hand began to shine.
+@9044
+Spend <num0> gold to hold rites for <str0>?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9045
+<officer0.ﾚ> took the <item0.C>, offered prayers to <str0> and held the rites.
+@9045.1
+Thinking of <str0>, <officer0.ﾚ> offered the <item0.C> up to heaven.
+@9046
+<officer0.ﾚ> gave up on holding rites for <str0>.
+@9047
+The lay of the land in <place0.｢> was ideal for training in <str0>.
+@9047.1
+<place0.｢> was the ideal place to train in <str0>.
+@9047.2
+Training in <str0> was often held in <place0.｢>.
+@9048
+Spend <num0> gold to train in <str0>?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9049
+<officer0.ﾚ> gathered followers in <place0.｢> and trained hard in <str0>.
+@9049.1
+<officer0.ﾚ> trained in <str0> again and again.
+@9049.2
+<officer0.ﾚ> trained in <str0> at length in <place0.｢>.
+@9050
+<officer0.ﾚ>'s feel for <str0> has grown sharper.
+@9050.1
+<officer0.ﾚ> clearly feels the progress made in <str0>.
+@9050.2
+<officer0.ﾚ>'s skill in <str0> has improved greatly.
+@9051
+<officer0.ﾚ> has got the knack of <str0>.
+@9051.1
+<officer0.ﾚ> feels the progress made in <str0>.
+@9051.2
+<officer0.ﾚ>'s skill in <str0> has improved.
+@9052
+<officer0.ﾚ> has got a little feel for <str0>.
+@9052.1
+<officer0.ﾚ> felt little progress in <str0>.
+@9052.2
+<officer0.ﾚ>'s skill in <str0> has improved a little.
+@9053
+<officer0.ﾚ> called off the training in <str0>.
+@9053.1
+<officer0.ﾚ> simply left <place0.｢>.
+@9053.2
+<officer0.ﾚ> gave up on training in <place0.｢>.
+@9054
+<place0.｢> was known as a base for <str0> merchants.
+@9054.1
+In <place0.｢>, the <str0> were trading busily.
+@9054.2
+When <officer0.ﾚ> came, the <str0> in <place0.｢> were in the middle of a deal.
+@9055
+What do you say? Would you invest in the <str0> too, <officer1.ﾚ>?
+@9055.1
+<officer1.ﾚ>, why not invest in the <str0>?
+@9055.2
+<officer1.ﾚ>, why not invest a little? We will double it for you in trade.
+@9056
+Set the amount to invest.
+@9057
+Leave it to us. We will make it a success, you will see.
+@9057.1
+We will not betray your hopes, <officer1.ﾚ>. Rest assured.
+@9057.2
+<num0> gold, then. We have received it. Await good news.
+@9058
+The <str0> merchant has returned.
+@9059
+Rejoice! This venture was a splendid success.
+@9059.1
+This venture was a success. Please accept your share.
+@9059.2
+<officer1.ﾚ>, this venture was a success.
+@9060
+We are sorry. This time it failed. Please look forward to the next one.
+@9060.1
+<officer1.ﾚ>, I regret to say this venture was a failure.
+@9060.2
+We are sorry. This trade venture failed.
+@9061
+<officer0.ﾚ> lost the <num0> gold invested.
+@9062
+Well then, if another chance comes up, please call on us.
+@9062.1
+<officer1.ﾚ>, next time let us aim to strike it rich!
+@9062.2
+What a shame! Then we hope you will join us next time.
+@9063
+The <str0> merchant left.
+@9064
+Why must this happen to me...? ...Ugh...
+@9064.1
+I-is this how the <force0.ﾇ> army treats the people...?
+@9064.2
+D-do you think this will be forgiven...?
+@9065
+From now on, the <force0.ﾇ> army can no longer trade with the <str0> merchants.
+@9066
+Pay <num0> gold and ask <c25>Zuo Ci</c> to teach you?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9067
+Return the <c25>Book of Illusions</c> to <c25>Zuo Ci</c>?\nOfficer: <officer0.ﾚ>
+@9068
+What will you do with the insolent <c25>Mi Heng</c>?\nOfficer: <officer0.ﾚ>
+@9069
+Pay <num0> gold for <officer0.ﾚ>?\nOfficer: <officer1.ﾚ>\nDistrict Gold: <num1>
+@9070
+Grant the people's petition?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num0>   District Food: <num1>
+@9071
+Add <num0> volunteers to your army?\nOfficer: <officer0.ﾚ>
+@9072
+How will you deal with the villain the people complained of?\nOfficer: <officer0.ﾚ>\nWar: <num0>   Politics: <num1>
+@9073
+Accept the bribe of <num0> gold?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num1>
+@9074
+Grant the traveler's request?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num0>
+@9075
+Join the people in the festival?\nOfficer: <officer0.ﾚ>
+@9076
+Rid the people of the monster?\nOfficer: <officer0.ﾚ>\nWar: <num0>   Politics: <num1>
+@9077
+Rid the people of the bandits?\nOfficer: <officer0.ﾚ>\nLeadership: <num0>   District Gold: <num1>
+@9078
+Drive off the bandits and save the traveler?\nOfficer: <officer0.ﾚ>\nLeadership: <num0>
+@9079
+Settle the bandits' quarrel?\nOfficer: <officer0.ﾚ>\nWar: <num0>   Politics: <num1>
+@9080
+Slay the tiger for the people?\nOfficer: <officer0.ﾚ>\nWar: <num0>
+@9081
+Invest gold with the merchant?\nOfficer: <officer0.ﾚ>\nDistrict Gold: <num0>
+@9082
+One day, <officer0.ﾚ> was invited by <officer1.ﾚ>.
+@9083
+<officer1.ﾚ>, are you applying yourself to your studies?
+@9084
+With respect, a warrior like me has no need of learning.
+@9085
+Learning will surely help you grow as a general. Trust me and give it a try.
+@9086
+From that day on, <officer0.ﾚ> devoted every spare hour to study.
+@9087
+Through hard study, <officer0.ﾚ>'s Intelligence is now <num0> (+<num1>).
+@9089
+<officer1.ﾚ>, how are your studies going?
+@9090
+I read when I have the chance, but I am so busy that I make little progress.
+@9091
+I study between affairs of state myself. You have a quick mind, so make more time to learn.
+@9092
+From that day on, <officer0.ﾚ> had a change of heart and studied all the harder.
+@9093
+Through even harder study, <officer0.ﾚ>'s Intelligence is now <num0> (+<num1>).
+@9094
+One day, <officer0.ﾚ> was invited by <officer1.ﾚ>.\pThe two discussed tactics.
+@9095
+Splendid! One day you may surpass even <officer1.ﾝ>.
+@9096
+I have little talent and am no match for you, <officer1.ﾚ>. I must work harder still...
+@9097
+With all your experience, you still strive to better yourself. An admirable attitude.\pKeep working hard for our army.
+@9098
+<officer0.ﾚ> kept up the studies and became indispensable in matters of strategy.
+@9100
+One day, <officer0.ﾚ> visited the residence of <officer1.ﾚ>.
+@9101
+When I was young, I read the ancient classics and gained a great deal.\p<officer1.ﾚ>, why not read them too?
+@9102
+I think that to live in the present, present knowledge is enough.
+@9103
+How to use the records the ancients left is up to each of us.\pYou are quick-witted, so you could put them to many uses. Do try.
+@9104
+From that day on, <officer0.ﾚ> had a change of heart and began studying the classics of the past.
+@9105
+With a broader outlook, <officer0.ﾚ>'s Politics is now <num0> (+<num1>).
+@9106
+One day, <officer0.ﾚ> visited the residence of <officer1.ﾚ> and they discussed strategy.\pOnce <officer1.ﾚ> knew only valor, but now argued with remarkable skill.
+@9107
+You have come a long way. Is this really the Ah Meng from the streets of Wu?
+@9108
+When a man of worth has been away three days, look at him with new eyes, as they say.
+@9109
+I see. If I am careless, you will overtake me too.
+@9110
+<officer0.ﾚ> went on reading widely, far more than even the Confucian scholars.
+@9111
+With deeper insight, <officer0.ﾚ>'s Politics is now <num0> (+<num1>).
+@9112
+One day, <officer0.ﾚ> was visited by <officer1.ﾚ>. The two discussed tactics.
+@9113
+As you are now, you could fight with stratagems too. Why not learn?
+@9114
+...Indeed. Then I shall start learning at once.
+@9115
+<officer0.ﾚ> learned <tactic0.a> and <tactic1.a> through self-study.
+@9115.1
+<officer0.ﾚ> learned <tactic0.a> through self-study.

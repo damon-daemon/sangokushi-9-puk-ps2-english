@@ -1,0 +1,1870 @@
+@6500
+There is no gold.
+@6501
+There is not enough gold.
+@6502
+There are no officers who can be appointed.
+@6503
+There are no prisoners.
+@6504
+Execute a captured officer.
+@6505
+There are no officers who can be dismissed.
+@6506
+Dismiss an officer in your service or a captured officer.
+@6507
+Appoint an advisor.
+@6508
+The commander cannot be changed.
+@6509
+Appoint a commander.
+@6510
+There are no items.
+@6511
+Give an item to an officer in your service.
+@6512
+No serving officer or prisoner holds an item.
+@6513
+Confiscate an item from an officer in your service.
+@6514
+Grant a rank to an officer in your service.
+@6515
+There are no cities that can be delegated.
+@6516
+Form, disband or change districts.
+@6517
+The draft has already been held.
+@6518
+The draft pool is empty.
+@6520
+Gather the city's men and prepare for war.
+@6521
+There is no merchant.
+@6522
+There is neither gold nor food.
+@6523
+There is not enough food.
+@6524
+Buy and sell food.
+@6525
+The status is neither Normal nor In Battle.
+@6526
+Organize a unit.
+@6527
+The status is not Normal.
+@6528
+Change an officer's policy.
+@6529
+Search for officers and items.
+@6530
+Order <officer0.ﾚ>\nto search <place0.｣>.\nIs this all right?
+@6531
+There are no units to attack.
+@6532
+Attack the units or facilities of another force.
+@6533
+Choose a target.
+@6534
+Order <officer0.ﾚ>'s unit\nto attack <officer1.ﾚ>'s unit.\nChoose the next orders.
+@6535
+Order <officer0.ﾚ>'s unit\nto attack <place0.｣>.\nChoose the next orders.
+@6536
+Order <officer0.ﾚ>'s unit\nto attack <officer1.ﾚ>'s unit.\nIs this all right?
+@6537
+Order <officer0.ﾚ>'s unit\nto attack <place0.｣>.\nIs this all right?
+@6538
+There is nowhere to build.
+@6539
+Set up facilities or obstacles.
+@6540
+A simple frontline facility.
+@6541
+A frontline facility stronger than a camp.
+@6542
+A facility that extends attack range.
+@6543
+A sturdy frontline facility.
+@6544
+A simple obstacle.
+@6545
+An obstacle made by dropping earth and rocks from a cliff.
+@6546
+A sturdy obstacle.
+@6547
+An obstacle that harms whoever destroys it.
+@6548
+Faces east and west.
+@6549
+Faces north and south.
+@6550
+Choose a building site.
+@6551
+Choose a building site (a lit square) with the <g F0BC> button.
+@6552
+Order <officer0.ﾚ>'s unit\nto build <str0>.\nChoose the next orders.
+@6553
+There are no facilities that can be repaired.
+@6554
+Raise a facility's durability and prepare for war.
+@6555
+Choose the facility to repair.
+@6556
+Order <officer0.ﾚ>'s unit\nto repair <place0.｣>.\nChoose the next orders.
+@6557
+There are no structures that can be destroyed.
+@6558
+Destroy a structure.
+@6559
+Choose the structure to destroy.
+@6560
+Order <officer0.ﾚ>'s unit\nto destroy <place0.｣>.\nChoose the next orders.
+@6561
+Use a ploy.
+@6562
+Set a pit trap on open ground.
+@6563
+Set a fire trap in a forest.
+@6564
+Set a whirlpool trap in the water.
+@6565
+Set a rockslide trap on top of a cliff.
+@6566
+Cast an illusion.
+@6567
+Cast magic.
+@6568
+Heal the wounded troops of your force.
+@6569
+Choose the spot for the ploy.
+@6570
+Only foot-type troops can do this.
+@6571
+There are no officers who can be made viceroy.
+@6572
+There are no officers serving you.
+@6573
+There are no officers who can do this.
+@6574
+There are no officers to employ.
+@6575
+Employ an officer of another force or a free officer.
+@6576
+Choose the officer to employ.
+@6577
+There are no military commands available.
+@6578
+Give military orders to units.
+@6579
+There are no plots available.
+@6580
+Order an officer to carry out a plot.
+@6581
+There are no diplomatic commands available.
+@6582
+Send an officer as envoy to conduct diplomacy.
+@6583
+Set each officer's policy one by one.
+@6584
+There are no forces to target.
+@6585
+Worsen the relations between two forces.
+@6586
+Choose the force.
+@6587
+Choose the enemy force.
+@6589
+Request troops against an enemy facility.
+@6591
+Choose the enemy facility.
+@6592
+Choose the enemy facility with the <g F0BC> button.
+@6593
+No officers are being held prisoner.
+@6594
+Negotiate the exchange of prisoners.
+@6595
+Choose a prisoner.
+@6596
+<officer0.ﾚ>, your orders?
+@6597
+Choose a facility or unit to give orders to.
+@6598
+There are no serving officers to choose.
+@6599
+No force has serving officers.
+@6600
+Order <officer0.ﾚ>'s unit\nto advance on <place0.｣>.\nChoose the next orders.
+@6601
+There are no orders available.
+@6602
+Give orders to officers.
+@6603
+This cannot be done in a confused facility.
+@6604
+This cannot be done while in battle.
+@6605
+That command has already been carried out.
+@6606
+Trust is already high enough.
+@6607
+Patrol the city and win the people's trust.
+@6608
+This city is already well developed.
+@6609
+Raise the city's gold income.
+@6610
+No more land can be cultivated.
+@6611
+Raise the city's food harvest.
+@6612
+The facility's durability is high enough.
+@6613
+Raise the facility's durability and strengthen its defenses.
+@6614
+No more drilling is possible.
+@6615
+Raise the troops' morale and prepare for war.
+@6616
+There are no units that can be ordered to build.
+@6617
+Choose the unit to order to build.
+@6618
+There are no units in the field.
+@6619
+There are no units that can be ordered to retreat.
+@6620
+Order a unit in the field to retreat.
+@6621
+Choose the unit to retreat.
+@6622
+Order <officer0.ﾚ>'s unit\nto retreat to <place0.｣>.\nIs this all right?
+@6623
+There are no units that can be ordered to defend.
+@6624
+Order a unit to defend a facility.
+@6625
+Choose the unit to defend.
+@6626
+Demolish a structure.
+@6627
+Demolish <place0.｣>.\nIs this all right?
+@6628
+Send a unit into the field.
+@6629
+Choose the unit to send out.
+@6630
+Choose a target.
+@6631
+Choose a target with the <g F0BC> button.
+@6632
+Choose the goal facility.
+@6633
+Choose the goal facility with the <g F0BC> button.
+@6635
+At least <num0> gold is needed.
+@6636
+There are no serving officers in the facility.
+@6637
+No officer in your service has loyalty under <num0>.
+@6638
+There are no officers who can be rewarded.
+@6639
+Raise the loyalty of an officer in your service.
+@6640
+There are no officers who can be persuaded.
+@6641
+There are no enemy units that can be misled.
+@6642
+Feed false reports to an enemy unit and make it retreat.
+@6643
+Choose the enemy unit to mislead.
+@6644
+Choose the enemy unit to mislead with the <g F0BC> button.
+@6645
+There are no enemy units that can be disrupted.
+@6646
+Throw an enemy unit into disarray for a time.
+@6647
+Choose the enemy unit to disrupt.
+@6648
+Choose the enemy unit to disrupt with the <g F0BC> button.
+@6649
+There are no facilities to target.
+@6650
+Infiltrate an enemy facility and steal supplies.
+@6651
+Choose the facility to infiltrate.
+@6652
+Choose the facility to infiltrate with the <g F0BC> button.
+@6653
+Set fire to an enemy facility and lower its durability.
+@6654
+Choose the facility to raze.
+@6655
+Choose the facility to raze with the <g F0BC> button.
+@6656
+Lower the loyalty of another force's officer.
+@6657
+Choose the enemy officer to alienate.
+@6658
+At least <num0> troops are needed.
+@6659
+There are no allied units that can be rescued.
+@6660
+Send reinforcements to an allied unit.
+@6661
+Choose the allied unit to rescue.
+@6662
+Choose the allied unit to rescue with the <g F0BC> button.
+@6663
+There are no allied units that can be inspired.
+@6664
+Briefly raise an allied unit's morale and cure its status ailments.
+@6665
+Choose the allied unit to inspire.
+@6666
+Choose the allied unit to inspire with the <g F0BC> button.
+@6667
+There are no gifts to present.
+@6668
+Send a gift to improve relations.
+@6669
+Choose the force to receive the gift.
+@6670
+Call on another force to surrender.
+@6671
+Choose the force to call on.
+@6672
+There are no other facilities.
+@6673
+There are no other facilities with Normal status.
+@6674
+There are no other facilities that are not in battle.
+@6675
+There are no officers who can be called.
+@6676
+There are no facilities to move to.
+@6677
+Call officers of your force to a facility.
+@6678
+Move officers of your district to a facility.
+@6679
+Call <officer0.ﾚ> and\nothers, <num0> officers in all,\nto <place0.｣>.\nIs this all right?
+@6680
+Move <officer0.ﾚ> and\nothers, <num0> officers in all,\nto <place0.｣>.\nIs this all right?
+@6681
+There are no officers to choose.
+@6682
+This will dissolve the\ncoalition against <officer0.ﾚ>.\nIs this all right?
+@6682.1
+You will leave the\ncoalition against <officer0.ﾚ>.\nIs this all right?
+@6683
+The promise made to the <force0.ﾇ> army\nin answer to its request will be broken.\nIs this all right?
+@6684
+Before we begin our strategy, let us review the state of our army.
+@6684.1
+Before we begin our strategy, let us look over the state of our army.
+@6684.2
+Before we begin our strategy, I'll go over the state of our army. I, <officer0.ﾚ>, shall serve as your advisor.
+@6684.3
+Before we begin our strategy, let us review the state of our army. I, <officer0.ﾚ>, shall serve as your advisor.
+@6684.4
+Before we begin our strategy, let's look over the state of our army. I, <officer0.ﾚ>, will be your advisor.
+@6684.6
+Before we begin our strategy, I'll go over the state of our army.
+@6684.8
+Before we begin our strategy, let's look over the state of our army.
+@6685
+We have joined the coalition against <officer2.ﾚ>. The coalition lasts one year.
+@6685.1
+We are part of the coalition against <officer2.ﾚ>. It lasts one year.
+@6685.3
+We have the honor of belonging to the coalition against <officer2.ﾚ>. The coalition lasts one year.
+@6686
+First, a coalition led by <officer2.ﾚ> has been formed to bring us down.
+@6686.1
+First, a coalition under <officer2.ﾚ> has formed to bring us down.
+@6686.3
+First, I must report that a coalition led by <officer2.ﾚ> has been formed to bring us down.
+@6687
+First, we are hostile with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.1
+First, we are at odds with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.2
+First, we are hostile with the <force0.ﾇ> army.
+@6687.3
+First, we are at odds with the <force0.ﾇ> army.
+@6687.4
+First, we are not especially hostile with any force.
+@6687.5
+First, no force is especially hostile to us.
+@6687.16
+First, there is no force we are especially at odds with.
+@6688
+Also, we are on friendly terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.1
+Also, we are on good terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.2
+Also, we are on friendly terms with the <force0.ﾇ> army.
+@6688.3
+Also, we are on good terms with the <force0.ﾇ> army.
+@6688.4
+Also, we are not especially friendly with any force.
+@6688.5
+Also, no force is especially friendly with us.
+@6689
+We must pay our officers a stipend in gold and feed our troops with food. Gold comes in every season, food in the fall. Let us take care never to run short.
+@6689.1
+Officers must be paid a stipend in gold, and troops must be fed. Gold comes in every season, food in the fall. See that we never run short.
+@6689.2
+Officers must be paid a stipend in gold, and troops must be fed. Gold comes in every season and food in the fall, so let's take care never to run short.
+@6690
+At present our strength cannot even support the troops we have. We should secure a city soon.
+@6690.1
+At present our strength cannot even keep the troops we have. We had best secure a city soon.
+@6690.2
+Right now our strength can't even support the troops we have. We should secure a city soon.
+@6691
+<c25>Cao Cao</c>'s army will soon be upon us. Let us ready our forces and wait for our chance.
+@6691.1
+We can never live side by side with <c25>Yuan Shang</c>'s army. To win, we must not be choosy about our means.
+@6691.2
+With <c25>Cao Cao</c> away, now is our chance. Let us expand at a stroke and prepare for the next decisive battle.
+@6691.3
+Only <c25>Cai Mao</c> and the other former <c25>Liu Biao</c> generals can fight on water for <c25>Cao Cao</c>. Let us shut them down first.
+@6691.4
+We are fully ready for battle on the water. Watch us crush the <c25>Wu</c> navy with unstoppable force.
+@6691.5
+Ours is the just cause: to remove the tyrant troubling the Han. The rest is up to <c25>Yuan Shao</c>'s command.
+@6691.6
+Everyone here is devoted to Lord <c25>Liu Bei</c>. We long to see him soon.
+@6691.7
+"The Azure Sky is already dead; the Yellow Sky shall rise." Our age is close at hand.
+@6691.8
+To restore the authority of the court, let us crush <c25>Zhang Jiao</c> and his band as soon as we can.
+@6691.9
+If <c25>Bofu</c> and I join our strength, we can pacify Jiangdong. We will avenge our late lord ourselves.
+@6691.10
+<c25>Cao Cao</c> will surely come to take back <c25>Chen Liu</c>. Let us prepare for the decisive battle too.
+@6691.11
+<c25>Yuan Shao</c>'s army is mighty, but his generals are not united. Attacking their hearts may be one way.
+@6691.12
+We may have the upper hand, but we must not grow careless. Let us keep watch on <c25>Cao Cao</c>'s moves.
+@6691.13
+The war in Hebei is over. <c25>Cao Cao</c> will soon march south. Let us keep our eyes open and be ready.
+@6691.15
+<c25>Tong Gate</c> is not secure. To break <c25>Ma Chao</c>'s momentum, we must guard the west at once.
+@6691.16
+We will surely strike down <c25>Cao Cao</c> and offer his head to the spirit of Lord <c25>Ma Teng</c>.
+@6691.17
+They may be on the rise, but <c25>Liu Bei</c>'s army has only just grown. There are gaps aplenty for us to exploit.
+@6691.18
+Great King <c25>Meng Huo</c>, let us show those men of the Central Plains what we can do.
+@6691.19
+They say the <c25>Shu</c> army has improved its equipment. We must meet it before it enters Guanzhong.
+@6691.20
+<c25>Wei</c> and we can never coexist. Know that without victory, <c25>Shu</c> has no future.
+@6691.21
+<c25>Bofu</c>, wait for me. The day will come when the banners of Sun Wu you raised fly over the Central Plains.
+@6692
+Our army has already taken the name <force0.ﾇ> and become a kingdom. We must fight in a way worthy of the name of <c25>Emperor</c>.
+@6692.1
+Our army has already taken the name <force0.ﾇ> and become a kingdom. We must fight in a way worthy of the name of <c25>Emperor</c>.
+@6692.2
+Half the realm is ours. Let us fight on until it is unified.
+@6692.3
+Half the realm is ours. Let's fight on until it is unified.
+@6692.4
+The real fight is just beginning. Keep watch on the front and push into the neighboring regions.
+@6692.5
+The real fight starts now. Keep an eye on the front and aim to push into the neighboring regions.
+@6692.6
+The war has only just begun. Let us conquer another province and widen our base.
+@6692.7
+The war has only just begun. Let's conquer another province and widen our base.
+@6692.8
+The war has only just begun. Let us first conquer a province and secure a base.
+@6692.9
+The war has only just begun. Let's first conquer a province and secure a base.
+@6692.10
+Our army has already taken the name <force0.ﾇ> and become a kingdom. All your vassals will toil without rest so as not to stain Your Majesty's name.
+@6692.12
+We have already taken the name <force0.ﾇ> and become a kingdom. Let all your vassals work tirelessly so as not to stain Your Majesty's name.
+@6692.14
+Half the realm is ours. Let us fight on to unify it.
+@6692.16
+Half the realm is ours. Let's fight on to unify it.
+@6692.17
+Half the realm is already ours. Let us fight on to unify it.
+@6692.20
+The real fight starts now. Watch the front and aim to push into the neighboring regions.
+@6692.24
+The war has only just begun. Let's take another province and widen our base.
+@6692.28
+The war has only just begun. Let's take a province first and secure a base.
+@6693
+<officer0.ﾚ>\ncannot take part in building.\nIs this all right?
+@6693.1
+<officer0.ﾚ> and <officer1.ﾚ>\ncannot take part in building.\nIs this all right?
+@6693.2
+<officer0.ﾚ>, <officer1.ﾚ> and <officer2.ﾚ>\ncannot take part in building.\nIs this all right?
+@6693.3
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ>\nand <officer3.ﾚ> cannot take part in building.\nIs this all right?
+@6694
+<officer0.ﾚ>\ncannot march.\nIs this all right?
+@6694.1
+<officer0.ﾚ> and <officer1.ﾚ>\ncannot march.\nIs this all right?
+@6694.2
+<officer0.ﾚ>, <officer1.ﾚ> and <officer2.ﾚ>\ncannot march.\nIs this all right?
+@6694.3
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ>\nand <officer3.ﾚ> cannot march.\nIs this all right?
+@6695
+End the Strategy Phase\nof the <force0.ﾇ> army.\nIs this all right?
+@6696
+There are no appointments available.
+@6697
+Make appointments and organize your force.
+@6698
+There are no facilities available.
+@6699
+Give orders to facilities and build up your strength.
+@6700
+Decide whether to accept the gift.
+@6701
+Decide how to answer the request.
+@6702
+Decide whether to accept the terms.
+@6703
+Decide how to answer the exchange.
+@6705
+Decide whether to surrender as demanded.
+@6706
+Enter a value.
+@6707
+Decide whether to release or execute.
+@6708
+Decide whether to accept the offer of service.
+@6709
+There are no personnel commands available.
+@6710
+Move officers and seek out new talent.
+@6711
+Decide your reply to the gift.
+@6712
+Decide your reply to the request for troops.
+@6713
+Decide your reply to the prisoner exchange.
+@6714
+Decide your reply to the ultimatum.
+@6715
+Decide whether to accept the terms offered.
+@6716
+No officer in the facility holds an item.
+@6717
+There are no ranks that can be changed.
+@6718
+Food has already been bought or sold.
+@6719
+Buy food.
+@6720
+There is no food.
+@6721
+Sell food.
+@6722
+Transport troops to a facility of your force.
+@6723
+No more food can be bought.
+@6724
+No more food can be sold.
+@6725
+If this is all right, press the <g F0BC> button again.
+@6726
+The orders have already been changed.
+@6727
+Change the destination of the transport.
+@6728
+Head for a facility of your force.
+@6729
+Change the attack target.
+@6730
+The unit is Routed.
+@6731
+The unit is Confused.
+@6732
+The unit is in Disarray.
+@6733
+The unit is Misled.
+@6734
+This will betray your pledge\nto the <force0.ﾇ> army.\nIs this all right?
+@6735
+If hostility with the <force0.ﾇ> army ends,\nyour units will retreat.\nIs this all right?
+@6736
+The policy of the <officer0.ﾚ> District\nwill be set to Delegate.\nIs this all right?
+@6737
+No more troops can be drafted.
+@6738
+Not enough TP.
+@6739
+There are no officers who can be trained.
+@6740
+Use TP to make officers grow.
+@6741
+Show detailed information.
+@6742
+There are no abilities that can be raised.
+@6743
+There are no tactics that can be learned.
+@6744
+<tactic0.a> cannot be learned.
+@6745
+There are no units that can be given orders.
+@6746
+There are no facilities that can be given orders.
+@6747
+Choose the unit to give orders to.
+@6748
+Not enough experience.
+@6749
+That city cannot be chosen.
+@6750
+That is unclaimed land.
+@6751
+That is your own force.
+@6752
+That force cannot be chosen.
+@6753
+Leadership cannot be raised.
+@6754
+War cannot be raised.
+@6755
+Intelligence cannot be raised.
+@6756
+Politics cannot be raised.
+@6757
+When you have an advisor, they may give you various advice. Advice appears on the overview map like the progress reports, so check it when needed.
+@6757.1
+With an advisor, you may get all kinds of advice. It appears on the overview map just like the progress reports, so check it as needed.
+@6757.2
+With an advisor, you may get all kinds of advice. It shows on the overview map like the progress reports, so do check it when you need to.
+@6757.3
+When you have an advisor, I may offer various advice. It appears on the overview map like the progress reports, so please check it when needed.
+@6757.4
+With an advisor, I may give you all kinds of advice. It shows on the overview map like the progress reports, so check it when you need to.
+@6757.5
+When you have an advisor, I may offer various counsel. It appears on the overview map like the progress reports, so do check it when needed, my lord.
+@6758
+Choose the facility to give orders to.
+@6759
+Choose a facility or unit.
+@6760
+Choose a goal or a waypoint.
+@6761
+This cannot be done in a Trial Story.
+@6519
+There is no gold.
+@6588
+There are no forces to target.
+@6590
+Choose the force.
+@6634
+Organize a unit.
+@6684.5
+Before we begin our strategy, let us review the state of our army. I, <officer0.ﾚ>, shall serve as your advisor.
+@6684.7
+Before we begin our strategy, let us review the state of our army.
+@6685.2
+We have joined the coalition against <officer2.ﾚ>. The coalition lasts one year.
+@6685.4
+We are part of the coalition against <officer2.ﾚ>. It lasts one year.
+@6685.5
+We have the honor of belonging to the coalition against <officer2.ﾚ>. The coalition lasts one year.
+@6686.2
+First, a coalition led by <officer2.ﾚ> has been formed to bring us down.
+@6686.4
+First, a coalition under <officer2.ﾚ> has formed to bring us down.
+@6686.5
+First, I must report that a coalition led by <officer2.ﾚ> has been formed to bring us down.
+@6687.6
+First, we are hostile with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.8
+First, we are at odds with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.10
+First, we are hostile with the <force0.ﾇ> army.
+@6687.12
+First, we are at odds with the <force0.ﾇ> army.
+@6687.14
+First, we are not especially hostile with any force.
+@6688.6
+Also, we are on friendly terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.8
+Also, we are on good terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.10
+Also, we are on friendly terms with the <force0.ﾇ> army.
+@6688.12
+Also, we are on good terms with the <force0.ﾇ> army.
+@6688.14
+Also, we are not especially friendly with any force.
+@6688.16
+Also, no force is especially friendly with us.
+@6689.3
+We must pay our officers a stipend in gold and feed our troops with food. Gold comes in every season, food in the fall. Let us take care never to run short.
+@6689.4
+Officers must be paid a stipend in gold, and troops must be fed. Gold comes in every season, food in the fall. See that we never run short.
+@6690.3
+At present our strength cannot even support the troops we have. We should secure a city soon.
+@6690.4
+At present our strength cannot even keep the troops we have. We had best secure a city soon.
+@6691.14
+The war in Hebei is over. <c25>Cao Cao</c> will soon march south. Let us keep our eyes open and be ready.
+@6692.11
+Our army has already taken the name <force0.ﾇ> and become a kingdom. All your vassals will toil without rest so as not to stain Your Majesty's name.
+@6692.15
+Half the realm is ours. Let us fight on to unify it.
+@6692.18
+The real fight is just beginning. Keep watch on the front and push into the neighboring regions.
+@6692.22
+The war has only just begun. Let us conquer another province and widen our base.
+@6692.26
+The war has only just begun. Let us first conquer a province and secure a base.
+@6704
+Decide whether to accept the terms.
+@6684.9
+Before we begin our strategy, let us review the state of our army.
+@6687.7
+First, we are hostile with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.11
+First, we are hostile with the <force0.ﾇ> army.
+@6687.15
+First, we are not especially hostile with any force.
+@6688.7
+Also, we are on friendly terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.11
+Also, we are on friendly terms with the <force0.ﾇ> army.
+@6688.15
+Also, we are not especially friendly with any force.
+@6689.5
+We must pay our officers a stipend in gold and feed our troops with food. Gold comes in every season, food in the fall. Let us take care never to run short.
+@6690.5
+At present our strength cannot even support the troops we have. We should secure a city soon.
+@6692.13
+Our army has already taken the name <force0.ﾇ> and become a kingdom. All your vassals will toil without rest so as not to stain Your Majesty's name.
+@6692.19
+The real fight is just beginning. Keep watch on the front and push into the neighboring regions.
+@6692.23
+The war has only just begun. Let us conquer another province and widen our base.
+@6692.27
+The war has only just begun. Let us first conquer a province and secure a base.
+@6687.9
+First, we are hostile with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6687.13
+First, we are hostile with the <force0.ﾇ> army.
+@6687.17
+First, we are not especially hostile with any force.
+@6688.9
+Also, we are on friendly terms with the <force0.ﾇ> army, the <force1.ﾇ> army and others.
+@6688.13
+Also, we are on friendly terms with the <force0.ﾇ> army.
+@6688.17
+Also, we are not especially friendly with any force.
+@6692.21
+The real fight is just beginning. Keep watch on the front and push into the neighboring regions.
+@6692.25
+The war has only just begun. Let us conquer another province and widen our base.
+@6692.29
+The war has only just begun. Let us first conquer a province and secure a base.
+@6763
+With odds like these, there is nothing I can do. I have no choice but to yield to the <force0.ﾇ> army.
+@6763.1
+They far outnumber us. This is no battle at all... It seems I must surrender.
+@6763.2
+To think I fell so far short... There is nothing left but to surrender.
+@6764
+Heaven's fortune has deserted me. It is bitter, but I will surrender with grace.
+@6764.1
+The <force0.ﾇ> army's might is real... It seems I must surrender.
+@6764.2
+This too must be the will of Heaven... It cannot be helped. I will yield to the <force0.ﾇ> army.
+@6765
+I cannot bear to sacrifice my soldiers for my own pride. I shall surrender.
+@6765.1
+Fighting on would only add to the dead... Surrender is unavoidable.
+@6765.2
+The few cannot stand against the many... Rather than sit and die, I will yield to the <force0.ﾇ> army.
+@6766
+I am no match for the <force0.ﾇ> army. Better to surrender early.
+@6766.1
+In troubled times the weak follow the strong. I will yield to the <force0.ﾇ> army.
+@6766.2
+Rather than die for nothing, I would do better to be taken into the <force0.ﾇ> army's service.
+@6767
+With odds like these, nothing can be done. I will yield to the <force0.ﾇ> army.
+@6767.1
+They far outnumber us. This is no battle at all... I suppose I must surrender.
+@6767.2
+To think I fell so far short... I have no choice but to surrender.
+@6768
+Heaven's fortune has deserted me. It galls me, but I must surrender like a man.
+@6768.1
+The <force0.ﾇ> army's might is real... I have no choice but to surrender.
+@6768.2
+So this is the will of Heaven... It cannot be helped. I yield to the <force0.ﾇ> army.
+@6769
+I will not sacrifice my men for the sake of my own pride. I shall surrender.
+@6769.1
+Fighting on would only add to the dead... Surrender it must be, then.
+@6769.2
+The few cannot stand against the many... Rather than sit and die, I yield to the <force0.ﾇ> army.
+@6770
+I am no match for the <force0.ﾇ> army. If I surrender, they will surely put me to good use.
+@6770.1
+In troubled times the weak follow the strong. I shall yield to the <force0.ﾇ> army.
+@6770.2
+Rather than die for nothing, better to be taken into the <force0.ﾇ> army's service.
+@6771
+<officer0.ﾚ> handed over <officer0.#E0> and surrendered to the <force0.ﾇ> army.
+@6772
+<officer1.ﾚ>, <officer0.ﾚ> has come to offer service.
+@6775
+<officer0.ﾚ> of the <force0.ﾇ> army has retired from service.
+@6777
+I am old enough to fight now. Leave the battles to me, <officer0.ﾚ>!
+@6777.1
+With me on your side, you have the strength of a hundred. I look forward to the battlefield.
+@6777.2
+I have waited for this day. When we go to war, let me lead the vanguard!
+@6778
+I have waited for the day we would fight together. I am itching for battle!
+@6778.1
+I will do my utmost to honor the <officer0.ﾛ> name. You can count on me!
+@6778.2
+Any enemy who stands in our army's way, I, <officer0.ﾚ>, will cut down without fail.
+@6779
+I will win you great merit without fail. Command me as you will.
+@6779.1
+I am finally old enough to serve. I will work hard so as not to fall behind the others.
+@6779.2
+I, <officer0.ﾚ>, will surely live up to your hopes!
+@6780
+At last the time has come to show what I can do. Leave everything to me.
+@6780.1
+I have waited for this day. You can rest easy with me at your side.
+@6780.2
+Now that I have joined, nothing can stand between our army and victory.
+@6781
+<officer0.ﾚ>, of the family of <officer2.ﾚ>, has come of age and joined <officer1.ﾚ>'s service.
+@6782
+Decide whether to accept or refuse the offer of service.
+@6784
+There is no place for me but the <force0.ﾇ> army. My life is in your hands.
+@6784.1
+Until this body crumbles, I will give my all for <officer1.ﾚ>.
+@6784.2
+<officer1.ﾚ>, you are the lord I have been seeking... I will serve you with my life.
+@6785
+Under <officer1.ﾚ>, I can use my talents to the full. I am honored to serve.
+@6785.1
+To pursue the realm alongside <officer1.ﾚ> is a joy beyond my hopes.
+@6785.2
+Thank you. From now on I will toil without rest as an officer of the <force0.ﾇ> army.
+@6786
+As an officer of the <force0.ﾇ> army, I promise to serve in a way worthy of its name.
+@6786.1
+I am deeply grateful. My talents are few, but I am honored to serve.
+@6786.2
+<officer1.ﾚ> is a lord well worth serving. Let us go forward together.
+@6787
+At last, my wish to serve is fulfilled. I am honored to join you.
+@6787.1
+I am deeply grateful. I will strive to meet your hopes.
+@6787.2
+I will repay this kindness with my service from now on.
+@6788
+I have waited for the day I could fight beside you. Let us go forward together.
+@6788.1
+If parent and child join forces, peace in this chaotic age will come all the sooner.
+@6788.2
+Let us show the realm what our family can do.
+@6789
+Parent and child fighting side by side... There is no greater joy. I will toil without rest.
+@6789.2
+Thank you. Let us show the realm what parent and child can do together.
+@6790
+If our clan joins forces, peace in this chaotic age will come all the sooner.
+@6790.1
+I have waited for the day we would fight together. I will serve with my life.
+@6790.2
+Let us show the realm the strength of our clan.
+@6791
+I have waited for the day I could fight beside you. Let us go together.
+@6791.1
+If parent and child join forces, peace in this chaotic age is all the nearer.
+@6791.2
+Let us show the realm what our family is made of.
+@6792.2
+Thank you. Let us show the realm what our family is made of.
+@6793
+If our clan joins forces, peace in this chaotic age is all the nearer.
+@6793.1
+I have waited for the day we would fight together. I will serve with my life.
+@6793.2
+Let us show the realm the might of our clan.
+@6794
+Right, from today I am going to work hard.
+@6794.1
+At last I will not have time on my hands anymore.
+@6794.2
+Now I can show the realm what I am made of.
+@6796
+I thought I was about to begin a new life...
+@6796.1
+I thought <officer1.ﾚ> was the only lord worth serving...
+@6796.2
+If <officer1.ﾚ> will not accept me, there is nothing to be done...
+@6796.3
+I, <officer0.ﾚ>, meant to serve you body and soul...
+@6797
+Refusing to take on <officer0.ﾚ>? You must have talent to spare.
+@6797.1
+How narrow-minded. You will regret this.
+@6797.2
+I have no use for a lord who cannot judge people. I will take my leave.
+@6798
+Refusing to take on <officer0.ﾚ>? It seems you have talent to spare.
+@6798.1
+How narrow-minded. You will live to regret it.
+@6798.2
+I have no use for a lord with no eye for men. I take my leave.
+@6799
+In times like these, talent is everything. Make light of people and you will pay for it.
+@6799.1
+It is a pity I cannot put my talents to use under <officer1.ﾚ>.
+@6799.2
+I see. A pity, but it cannot be helped. Perhaps another time.
+@6800
+In times like these, talent is everything. Make light of people and you will pay dearly.
+@6801
+I see. Then I will take my leave.
+@6801.1
+It was not meant to be. I will give it up. Farewell.
+@6801.2
+I see. Then I will look for another lord to serve.
+@6802
+I see. Then I shall take my leave.
+@6803
+What?! You say you no longer need my help...?
+@6803.1
+To think this day would come...
+@6803.2
+To ignore the duty owed to family... Keep this up and the people will turn from you...
+@6804
+No! I only wanted to repay all you have done for me...
+@6804.1
+Cast out by my own parent... How low I have fallen...
+@6804.2
+As your child, I meant to give my life for you...
+@6805
+In an age of chaos, if you cannot trust your own kin, whom will you trust...?
+@6805.1
+Oh, what will become of our house...?
+@6805.2
+I never thought you were that sort of person...
+@6806
+What?! You tell me you no longer need my help...?
+@6806.1
+To think such a day would come...
+@6807
+Why?! I only wished to repay all you have done for me...
+@6807.1
+Cast out by my own parent... How shameful...
+@6808.1
+Ah, what will become of our house...?
+@6808.2
+I never imagined you were such a man...
+@6809
+<officer0.ﾚ> has entered the service of the <force0.ﾇ> army.
+@6810
+<officer0.ﾚ>'s unit surrendered to the <force0.ﾇ> army.
+@6811
+<officer0.ﾚ> also surrendered to the <force0.ﾇ> army.
+@6812
+<place0.｣> surrendered to the <force0.ﾇ> army.
+@6813
+The request from <force1.ﾇ> to <force0.ﾇ> has expired.
+@6815
+You think a watch this feeble can hold me? Laughable!
+@6815.1
+You call this keeping me prisoner? To hold <officer0.ﾚ>, you would need a million soldiers!
+@6815.2
+I am getting bored of this place. I will break out on my own terms!
+@6816
+Guards like these... With my strength, breaking out will be easy!
+@6816.1
+Did you think defenses this weak would keep <officer0.ﾚ> quiet?
+@6816.2
+I, <officer0.ﾚ>, still have work to do. I am going home, like it or not!
+@6817
+There seems to be a gap in the watch... Now is my chance to escape.
+@6817.1
+At this level, I should get out without any trouble.
+@6817.2
+I know where the guards are posted. I will slip away tonight.
+@6818
+The enemy's watch looks lax right now. Time to be bold and escape.
+@6818.1
+Now is the chance to escape! My patience has paid off!
+@6818.2
+I do not want to stay here a moment longer. I will run while I can...
+@6819.1
+You call this keeping me prisoner? To hold <officer0.ﾚ>, you would need a million soldiers!
+@6819.2
+I am sick of this place. I am breaking out on my own terms!
+@6820
+Guards like these... With my strength, breaking out is child's play!
+@6820.1
+You thought defenses this weak would keep <officer0.ﾚ> quiet?!
+@6820.2
+I, <officer0.ﾚ>, still have work to do. I am going home, like it or not!
+@6821
+There seems to be a gap in the watch... Now is my chance to escape.
+@6821.1
+At this level, I can get out without any trouble.
+@6821.2
+I know where the guards are posted. I will escape tonight.
+@6822
+The enemy's watch looks lax right now. Time to be bold and escape.
+@6822.1
+Now is my chance to escape! My patience has paid off!
+@6822.2
+I have no wish to stay here any longer. I will escape while I can...
+@6824
+With the great <officer0.ﾚ> on your side, you have nothing to fear.
+@6824.1
+If I serve anyone, it is here. That is why I came.
+@6824.2
+I want to join the <force0.ﾇ> army.
+@6825
+I am <officer0.ﾚ>. I heard you were seeking talent, so I have come.
+@6825.1
+I beg of you. Please let me serve under <officer1.ﾚ>.
+@6825.2
+<officer1.ﾚ>, I humbly ask you to accept my service.
+@6825.3
+<officer1.ﾚ>, would you grant me even the lowest seat in the <force0.ﾇ> army?
+@6826.1
+I beg of you. Please allow me to serve under <officer1.ﾚ>.
+@6826.2
+<officer1.ﾚ>, I humbly ask that you accept my service.
+@6826.3
+<officer1.ﾚ>, would you not grant me even the lowest seat in the <force0.ﾇ> army?
+@6827
+I hear you seek talent. I have come to lend you my strength.
+@6827.1
+<officer1.ﾚ>, will you not give me the chance to work under you?
+@6827.2
+<officer1.ﾚ>, to you I would gladly swear allegiance.
+@6828
+I hear you seek talent. I have come to lend you my strength.
+@6828.1
+<officer1.ﾚ>, will you not give me the chance to serve under you?
+@6828.2
+<officer1.ﾚ>, to you I would gladly pledge my loyalty.
+@6829.1
+I beg of you, Mother. Please let me serve under you.
+@6829.2
+Mother, I humbly ask you to accept my service.
+@6829.3
+Mother, would you grant me even the lowest seat in the <force0.ﾇ> army?
+@6830.1
+I beg of you, Father. Please let me serve under you.
+@6830.2
+Father, I humbly ask you to accept my service.
+@6830.3
+Father, would you grant me even the lowest seat in the <force0.ﾇ> army?
+@6831.1
+I beg of you, Sister. Please let me serve under you.
+@6831.2
+Sister, I humbly ask you to accept my service.
+@6831.3
+Sister, would you grant me even the lowest seat in the <force0.ﾇ> army?
+@6832.1
+I beg of you, Brother. Please let me serve under you.
+@6832.2
+Brother, I humbly ask you to accept my service.
+@6832.3
+Brother, would you grant me even the lowest seat in the <force0.ﾇ> army?
+@6833
+I beg of you, <officer1.ﾚ>. Please put me to use under you.
+@6833.1
+<officer1.ﾚ>, please accept my service.
+@6833.2
+<officer1.ﾚ>, could you give me a place in the <force0.ﾇ> army, however low?
+@6834
+I beg of you, <officer1.ﾚ>. Put me to use under you, I pray.
+@6834.1
+<officer1.ﾚ>, I pray you accept my service.
+@6834.2
+<officer1.ﾚ>, I pray you give me a place in the <force0.ﾇ> army, however low.
+@6836
+I am glad you came. I have high hopes for your abilities.
+@6836.1
+I have been waiting eagerly for you to join me.
+@6836.2
+From now on, parent and child are always together. Now we have nothing to fear.
+@6837
+To refuse would go against filial duty. Mother, I welcome you.
+@6837.1
+With you on our side, Mother, our army will grow greatly in might.
+@6837.2
+Mother, I thank you from my heart for lending our army your strength.
+@6838
+To refuse would go against filial duty. Father, I welcome you.
+@6838.1
+With you on our side, Father, our army will grow greatly in might.
+@6838.2
+Father, I thank you from my heart for lending our army your strength.
+@6839
+A welcome offer. I have high hopes for you.
+@6839.1
+I have been waiting eagerly. I am glad to have you.
+@6839.2
+From now on we are always together. Now we have nothing to fear.
+@6840
+I am so glad you came. I have high hopes for your abilities.
+@6840.2
+From now on we are always together. Now we have nothing to fear.
+@6841
+I am delighted to gain such a reliable ally. I am counting on you.
+@6841.1
+Thank you for joining us. Our army looks all the mightier for it.
+@6841.2
+Become a pillar that supports our army from now on. I have high hopes for you.
+@6842
+Well done coming here. I expect great things of you.
+@6842.1
+I have been waiting eagerly for you to join me.
+@6842.2
+From now on, parent and child stand together. Now we fear nothing.
+@6843
+A welcome offer. I expect great things of you.
+@6843.1
+I have been waiting eagerly. Glad to have you.
+@6843.2
+From now on we stand together. Now we fear nothing.
+@6844.1
+Good. I have been waiting eagerly for you to join me.
+@6844.2
+From now on we stand together. Now we fear nothing.
+@6845
+I am glad to gain such a reliable ally. I am counting on you.
+@6845.1
+Well done joining us. Our army is all the mightier for it.
+@6845.2
+Be a pillar that holds up our army from now on. I expect great things of you.
+@6847
+Parent and child or not, I cannot show you favor. Go home.
+@6847.1
+Before the fate of the realm, family feelings count for nothing. Leave.
+@6847.2
+I am sorry, but as ruler I cannot count on your talents.
+@6848
+Parent and child or not, I cannot show you favor. Please leave.
+@6848.1
+I am sorry, but times have changed. Mother, please go home.
+@6848.2
+Our army has no place where your strength would serve, Mother. Please look elsewhere.
+@6849.1
+I am sorry, but times have changed. Father, please go home.
+@6849.2
+Our army has no place where your strength would serve, Father. Please look elsewhere.
+@6850
+Kin or not, I cannot show you favor. Please leave.
+@6850.1
+Before the fate of the realm, family ties do not matter. Please go home.
+@6850.2
+I am sorry, but as a ruler I have no choice but to refuse.
+@6851
+Kin or not, I cannot show you favor. Leave.
+@6851.1
+Before the fate of the realm, family feelings count for nothing. Go home.
+@6851.2
+I am sorry, but as a ruler I can only refuse.
+@6852
+I am afraid we have all the talent we need. I must decline your service.
+@6852.1
+Someone of your caliber is wasted on our army. Please look elsewhere.
+@6852.2
+Our army has no use for your abilities. Please leave.
+@6853
+Parent and child or not, I cannot show you favor. Go home.
+@6853.1
+Before the fate of the realm, family feelings count for nothing. Leave.
+@6853.2
+A pity, but as ruler I cannot count on your talents.
+@6854
+Parent and child or not, I cannot show you favor. I pray you leave.
+@6854.1
+I regret it, but times have changed. Mother, I pray you go home.
+@6854.2
+Our army has no place where your strength would serve, Mother. I pray you look elsewhere.
+@6855.1
+I regret it, but times have changed. Father, I pray you go home.
+@6855.2
+Our army has no place where your strength would serve, Father. I pray you look elsewhere.
+@6856
+Kin or not, I cannot show you favor. I pray you leave.
+@6856.1
+Before the fate of the realm, family ties surely do not matter. I pray you go home.
+@6856.2
+I regret it, but as a ruler I have no choice but to refuse.
+@6857
+Kin or not, I cannot show you favor. Leave.
+@6857.1
+Before the fate of the realm, family feelings count for nothing. Go home.
+@6857.2
+A pity, but as a ruler I can only refuse.
+@6858
+Unfortunately, we have all the talent we need. I refuse your service.
+@6858.1
+A man of your caliber is wasted on my forces. Try elsewhere.
+@6858.2
+My army has no use for your abilities. Leave.
+@6859
+<officer0.ﾚ>, <officer1.ﾚ> has come of age and is here to pay respects.
+@6860
+<officer0.ﾚ>, held prisoner in <place0.｢>, has escaped.
+@6861
+The <force0.ﾋ> District cannot pay salaries. Its officers are growing discontent.
+@6862
+<officer0.ﾚ>, an officer who studies in <place0.ｫ> can learn the <tactic0.6> tactic "<tactic0.a>". Study there until next season?
+@6863
+Choose an officer to send to study.
+@6864
+Stop studying in <place0.｢>. Are you sure?
+@6866
+Then I will go off to study. I leave things in your hands.
+@6866.1
+All of you, hold on until I return.
+@6867
+Then I will set off to study at once.
+@6867.1
+I will master <tactic0.a> without fail.
+@6868
+Then I will set off to study at once.
+@6868.1
+I will master <tactic0.a> without fail, you will see.
+@6868.2
+I will work my hardest to become a strength to our army.
+@6869
+Then I go off to study. I leave things in your hands.
+@6869.1
+All of you, hold on until I return from my studies.
+@6870
+Then I will set off to study at once.
+@6870.1
+I will come back with <tactic0.a> mastered.
+@6872
+Thank you all for your work while I was away. I have mastered <tactic0.a>.
+@6872.1
+I am back. When the chance comes, I will show you the <tactic0.a> I learned.
+@6872.2
+My studies went very well. I will not stop at <tactic0.a>, but aim higher still.
+@6873
+I am back. When the chance comes, I will show you the <tactic0.a> I learned.
+@6873.1
+My studies went very well. I will not stop at <tactic0.a>, but aim higher still.
+@6873.2
+I have mastered <tactic0.a>. I will put it to good use, you will see.
+@6874
+I have returned. When the chance comes, I will demonstrate the <tactic0.a> I learned.
+@6874.2
+I have mastered <tactic0.a>. I will surely put it to your service.
+@6875
+Thank you all for your work while I was away. I have mastered <tactic0.a>.
+@6875.1
+I am back. When the chance comes, I will show you the <tactic0.a> I learned.
+@6875.2
+My studies went well. I will not stop at <tactic0.a>, but reach higher still.
+@6876
+I am back. When the chance comes, I will show off the <tactic0.a> I learned.
+@6876.1
+My training went well. I will not stop at <tactic0.a>, but reach higher still.
+@6876.2
+I have mastered <tactic0.a>. I will put it to good use, you will see.
+@6877
+On an auspicious day in month <gD7> of <gD5>, the <force0.ﾇ> and <force1.ﾇ> armies merged.
+@6878
+Volunteers are flocking to the <force0.ﾇ> army.
+@6879
+The morale of the <force0.ﾇ> army is rising.
+@6880
+In <place0.｢>...
+@6882
+Will you fight alongside me to survive this age of chaos?
+@6882.1
+Shall we join hands to come out the victors of this chaotic age?
+@6883
+Let us fight together to survive this age of chaos.
+@6883.1
+Let us join hands to come out the victors of this chaotic age.
+@6885
+Will you not fight alongside me to survive this age of chaos?
+@6885.1
+Shall we not join hands to come out the victors of this chaotic age?
+@6886.1
+Let us join hands and come out the victors of this chaotic age.
+@6887
+Let us fight together and survive this age of chaos.
+@6887.1
+Let us join hands and be the victors of this chaotic age.
+@6889
+In truth, I was thinking the same. Let us show the realm what we can do.
+@6889.1
+That is just what I hoped for. I gladly accept.
+@6891.1
+That is a fine idea. Let us do it.
+@6892
+In truth, I was thinking the same. Let us show the realm our strength.
+@6894
+Truth be told, I was thinking the same. Let us show the realm our might.
+@6894.1
+A fine idea. Let us do it.
+@6895
+The <force0.ﾋ> District has run out of food.
+@6897
+<officer1.ﾚ>, I have been worried about you. Will you lend me your strength?
+@6897.1
+I am so glad to see you. Come, let us go together.
+@6897.2
+No one knows you better than I do. You will lend me your strength, won't you?
+@6898
+I am glad to see you in good health. Trust in me and lend me your strength.
+@6898.1
+I am still inexperienced, Mother, and need your strength. Will you not help me?
+@6898.2
+I have come this far thanks to your teaching, Mother. Please keep guiding me.
+@6899
+I am glad to see you in good health. Trust in me and lend me your strength, I beg you.
+@6899.1
+I am still inexperienced, Father, and need your strength. Will you not help me?
+@6899.2
+I have come this far thanks to your teaching, Father. Please keep guiding me.
+@6900
+<officer1.ﾚ>, I have been worried about you. Will you lend me your strength?
+@6900.1
+<officer1.ﾚ>, as a member of the same house, will you not help me?
+@6900.2
+<officer1.ﾚ>, you are of our house. Let us share in prosperity together.
+@6901
+Not even <c25>Taigong Wang</c> of old could match your wisdom. Please lend me your aid.
+@6901.1
+I, <officer0.ﾚ>, am in awe of your divine strategies. Please guide me.
+@6901.2
+Our army needs an advisor brimming with cunning plans like you. Will you help us?
+@6901.3
+Your godlike wisdom would flourish best in our army. Let us fight together.
+@6902
+Not even <c25>Li Guang</c> of old could match your valor. Please lend me your aid.
+@6902.1
+I, <officer0.ﾚ>, am in awe of your martial prowess. Will you lend me your aid?
+@6902.2
+Our army needs a hero who can stand against ten thousand, like you. Will you help us?
+@6902.3
+Your godlike might would flourish best in our army. Let us fight together.
+@6903
+Not even <c25>Sima Rangju</c> of old could match your generalship. Please lend me your aid.
+@6903.1
+I, <officer0.ﾚ>, am in awe of your talent as a general. Will you lend me your aid?
+@6903.2
+Our army needs a battle-hardened commander like you. Will you help us?
+@6903.3
+Your art of war, finer than Sunzi or Wu Qi, would flourish best in our army. Let us fight together.
+@6904
+Talking with you, <officer1.ﾚ>, I lose all track of time. Let us fight together.
+@6904.1
+To build a peaceful realm with you would be a joy beyond my hopes. Will you join me?
+@6904.2
+Our army truly needs your help. Will you not put your trust in me?
+@6904.3
+I hold your talents in high regard. Let us walk the same path.
+@6905
+<officer1.ﾚ>, why not put your talents to work under me?
+@6905.1
+<officer1.ﾚ>, your talents would flourish best in our army. I promise you a generous welcome.
+@6905.2
+<officer1.ﾚ>, would you lend your strength to me, <officer0.ﾚ>?
+@6905.3
+<officer1.ﾚ>, would you consider serving me, <officer0.ﾚ>?
+@6905.4
+<officer1.ﾚ>, would you be willing to aid me, <officer0.ﾚ>?
+@6906
+<officer1.ﾚ>, I have been worried about you. Will you not lend me your strength?
+@6906.1
+I am glad to see you. Come, let us go together.
+@6906.2
+No one knows you better than I. You will lend me your strength, will you not?
+@6907
+I am glad to see you in good health. Trust in me and lend me your strength, I pray.
+@6907.1
+I am still green, Mother, and need your strength. Will you not help me?
+@6907.2
+I have come this far thanks to your teaching, Mother. I pray you keep guiding me.
+@6908.1
+I am still green, Father, and need your strength. Will you not help me?
+@6908.2
+I have come this far thanks to your teaching, Father. I pray you keep guiding me.
+@6909
+<officer1.ﾚ>, will you fight alongside me?
+@6909.1
+If you and I team up, <officer1.ﾚ>, nothing can scare us. Will you join me?
+@6909.2
+<officer1.ﾚ>, lend me your strength.
+@6910
+<officer1.ﾚ>, I was worried about you. Will you not lend me your strength?
+@6910.1
+<officer1.ﾚ>, as a member of the same house, will you not aid me?
+@6910.2
+<officer1.ﾚ>, you are of our house. Let us share in prosperity together.
+@6911
+Not even <c25>Taigong Wang</c> of old could match your wisdom. I pray you lend me your aid.
+@6911.1
+I, <officer0.ﾚ>, am in awe of your divine strategies. I pray you guide me.
+@6911.2
+My army needs an advisor brimming with cunning plans like you. Will you help me?
+@6911.3
+Your godlike wisdom would flourish best in my army. Let us fight together.
+@6912
+Not even <c25>Li Guang</c> of old could match your peerless valor. I pray you lend me your aid.
+@6912.1
+I, <officer0.ﾚ>, am in awe of your martial prowess. Will you lend me your aid?
+@6912.2
+My army needs a hero who can stand against ten thousand, like you. Would you help me?
+@6912.3
+Your godlike might would flourish best in my army. Let us fight together.
+@6913
+Not even <c25>Sima Rangju</c> of old could match your generalship. I pray you lend me your aid.
+@6913.1
+I, <officer0.ﾚ>, am in awe of your talent as a general. Would you lend me your aid?
+@6913.2
+My army needs a battle-hardened commander like you. Will you not help me?
+@6913.3
+Your art of war, finer than Sunzi or Wu Qi, would flourish best in my army. Let us fight together.
+@6914
+Talking with you, <officer1.ﾚ>, I lose all track of time. Let us fight together.
+@6914.1
+To build a peaceful realm with you would be a joy beyond my hopes. Will you not join me?
+@6914.2
+My army truly needs your help. Will you not put your trust in me?
+@6914.3
+I hold your talents in high regard. Let us walk the same path.
+@6915
+<officer1.ﾚ>, why not put your talents to work under me?
+@6915.1
+<officer1.ﾚ>, your talents would flourish best in my army. I promise you a generous welcome.
+@6915.2
+<officer1.ﾚ>, will you not lend your strength to me, <officer0.ﾚ>?
+@6915.3
+<officer1.ﾚ>, have you no wish to serve me, <officer0.ﾚ>?
+@6915.4
+<officer1.ﾚ>, will you not aid me, <officer0.ﾚ>?
+@6916
+<officer1.ﾚ>, I have been so worried about you. Will you lend me your strength?
+@6919
+<officer1.ﾚ>, I have been worried about you. Will you not come with me?
+@6919.1
+<officer1.ﾚ>, as members of the same house, let us strive together.
+@6919.2
+<officer1.ﾚ>, you are of our house. Let us vie for glory under the same banner.
+@6920
+<officer1.ﾚ>, you and my lord are of the same house. Will you not come with me?
+@6920.1
+My lord has been worried about you. Please lend our army your aid.
+@6920.2
+<officer1.ﾚ>, you and my lord are of one house. Why not join hands?
+@6921
+Not even <c25>Taigong Wang</c> of old could match your wisdom. Please lend our army your aid.
+@6921.1
+I, <officer0.ﾚ>, am in awe of your divine strategies. Please guide our army.
+@6922
+Not even <c25>Li Guang</c> of old could match your valor. Please lend our army your aid.
+@6923
+Not even <c25>Sima Rangju</c> of old could match your generalship. Please lend our army your aid.
+@6924.1
+To build a peaceful realm with you would be a joy beyond my hopes. Let us walk together.
+@6924.3
+Our army holds your talents in high regard. Let us walk the same path.
+@6925
+<officer1.ﾚ>, why not put your talents to work in our army?
+@6925.1
+<officer1.ﾚ>, your talents would flourish best in our army. You will surely be treated well.
+@6925.2
+<officer1.ﾚ>, would you lend your strength to my lord?
+@6925.3
+<officer1.ﾚ>, would you consider serving my lord?
+@6925.4
+<officer1.ﾚ>, would you be willing to aid my lord, <officer2.ﾚ>?
+@6926
+<officer1.ﾚ>, I have been worried about you. Shall we not fight together?
+@6926.1
+I am glad to see you. Come, let us go together.
+@6926.2
+No one knows you better than I. Let us fight together.
+@6929
+<officer1.ﾚ>, will you fight alongside me for my lord?
+@6929.1
+If you and I team up, <officer1.ﾚ>, nothing can scare us. Will you help my lord?
+@6929.2
+<officer1.ﾚ>, lend our army your strength.
+@6930
+<officer1.ﾚ>, I was worried about you. Will you not come with me?
+@6930.1
+<officer1.ﾚ>, as members of the same house, let us strive together.
+@6930.2
+<officer1.ﾚ>, you are of our house. Let us vie for glory under the same banner.
+@6931
+<officer1.ﾚ>, you and my lord are of the same house. Will you not come with me?
+@6931.1
+My lord has been worried about you. I pray you lend our army your aid.
+@6931.2
+<officer1.ﾚ>, you and my lord are of one house. Why not join hands?
+@6932
+Not even <c25>Taigong Wang</c> of old could match your wisdom. I pray you lend our army your aid.
+@6932.1
+I, <officer0.ﾚ>, am in awe of your divine strategies. I pray you guide our army.
+@6932.2
+Our army needs an advisor brimming with cunning plans like you. Will you not help us?
+@6933
+Not even <c25>Li Guang</c> of old could match your valor. I pray you lend our army your aid.
+@6934
+Not even <c25>Sima Rangju</c> of old could match your generalship. I pray you lend our army your aid.
+@6934.1
+I, <officer0.ﾚ>, am in awe of your talent as a general. Will you not lend us your aid?
+@6934.2
+Our army needs a battle-hardened commander like you. Would you help us?
+@6935.1
+To build a peaceful realm with you would be a joy beyond my hopes. Let us walk together.
+@6935.2
+Our army truly needs your help. Will you not put your trust in me?
+@6935.3
+Our army holds your talents in high regard. Let us walk the same path.
+@6936
+<officer1.ﾚ>, why not put your talents to work in our army?
+@6936.1
+<officer1.ﾚ>, your talents would flourish best in our army. You will surely be treated well.
+@6936.2
+<officer1.ﾚ>, will you not lend your strength to my lord?
+@6936.3
+<officer1.ﾚ>, why not enter my lord's service?
+@6936.4
+<officer1.ﾚ>, will you not aid my lord, <officer2.ﾚ>?
+@6938
+...It is as if the clouds have parted to show a clear sky. I gladly become your vassal.
+@6938.1
+I have been waiting for this moment. I will gladly help.
+@6938.2
+<officer2.ﾚ> is the leader I would follow. I gladly take your side.
+@6939
+I have heard much of <officer2.ﾚ>. I will be glad to help.
+@6939.1
+Very well. I place my life in <officer2.ﾚ>'s hands.
+@6939.2
+<officer2.ﾚ> is a lord well worth serving. I will join your side.
+@6940
+Very well. From now on I am <officer2.ﾚ>'s officer.
+@6940.1
+Very well. My talents are few, but I will join your side.
+@6940.2
+Understood. I will toil without rest for <officer2.ﾚ>.
+@6941
+Just the offer I hoped for. Let us go together.
+@6941.1
+This must be fate. My life is in your hands.
+@6941.2
+Very well. If I can be of use, I will gladly serve.
+@6942
+To fight together... There is no greater joy. I will gladly help.
+@6942.1
+I too wanted to fight alongside you. I will gladly help.
+@6942.2
+I have waited for this. Let us show the realm what parent and child can do.
+@6943
+Parent and child fighting together... There is no greater joy. I will be glad to help.
+@6943.1
+I too wished to fight alongside you. I will gladly lend my help.
+@6943.2
+Very well. Let us show the realm what parent and child can do.
+@6944
+It is a great joy to fight beside my own flesh and blood. I will be glad to help.
+@6944.1
+I wanted to fight alongside you. I will gladly help.
+@6944.2
+Very well. Let us show the realm the strength of our clan.
+@6945.1
+How could I refuse? I will be glad to help.
+@6945.2
+I have been waiting for this moment. I will gladly lend my help.
+@6946
+It is a joy to fight beside my own flesh and blood. I will be glad to help.
+@6947
+To fight together... There is no greater joy. I will help.
+@6947.1
+I wanted to fight alongside you. I will gladly help.
+@6947.2
+I have waited for this. Let us show the realm what our family is made of.
+@6948.1
+I have waited for the day we could fight together. I will gladly lend my help.
+@6948.2
+Very well. Let us show the realm what our family is made of.
+@6949
+It is good to fight beside my own flesh and blood. I will help.
+@6949.1
+I have waited for the day we could fight together. I will gladly help.
+@6949.2
+Very well. Let us show the realm the might of our clan.
+@6950
+All right, I'm in. Let's do it together.
+@6950.1
+Good timing. I was just thinking I could never shine where I am now.
+@6950.2
+I have been waiting for this. I will show the realm what I can do.
+@6951
+Parent and child fighting together... There is no greater joy. I will be glad to help.
+@6951.1
+How could I refuse? I will help.
+@6951.2
+I have waited for this moment. I will gladly help.
+@6952
+It is a great joy to fight beside my own flesh and blood. I will be glad to help.
+@6954
+I thank you for your kindness, but I will not change my path. Perhaps another time.
+@6954.1
+Forgive me, but that I cannot do. I will accept only your good will.
+@6954.2
+Friendship alone cannot decide the fate of the realm. I must respectfully decline.
+@6955
+Someone like me could never meet your hopes. I decline.
+@6955.1
+There are many other wise men. You have no need to rely on the likes of me.
+@6955.2
+It is not a bad offer, but I cannot decide in haste. Please leave for today.
+@6956
+I do not seek service at present. Please leave.
+@6956.1
+I mean to keep traveling to see the realm a while longer. Please go home.
+@6956.2
+For reasons of my own, I cannot accept your offer. Please leave for today.
+@6957
+I have not the slightest wish to change lords. Please leave.
+@6957.1
+This joke goes too far. How could I betray my lord?
+@6957.2
+You want me to become a traitor? You think very little of me.
+@6957.3
+I do not wish to hear such talk. Please leave.
+@6957.4
+How insolent... Could you ever trust someone who changes lords so easily?
+@6958
+I have never even considered such a thing. I decline.
+@6958.1
+I have no wish to change lords. Please leave.
+@6958.2
+That I cannot do. Please go home.
+@6958.3
+I am in no mood for that just now. I must decline.
+@6959
+I thank you for your kindness, but I will not change my path. Another time, perhaps.
+@6959.1
+Forgive me, but that I cannot do. I will accept your good will alone.
+@6959.2
+Friendship alone cannot decide the fate of the realm. I decline.
+@6960
+The likes of me could never meet your hopes. I decline.
+@6960.1
+There are many other wise men. You need not rely on the likes of me.
+@6960.2
+Not a bad offer, but I cannot decide in haste. I pray you leave for today.
+@6961
+I do not seek service at present. I pray you leave.
+@6961.1
+I mean to keep traveling to see the realm a while longer. I pray you go home.
+@6961.2
+For reasons of my own, I cannot accept. I pray you leave for today.
+@6962
+I have not the slightest wish to change lords. I pray you leave.
+@6962.1
+This joke goes too far. How could I betray my lord?
+@6962.2
+You would have me turn my coat? Do not take me so lightly.
+@6962.3
+I will not listen to such talk. I pray you leave.
+@6962.4
+How insolent... Could you trust a man who changes lords so easily?
+@6963
+I have never even thought of such a thing. I refuse.
+@6963.1
+I have no wish to change lords. I pray you leave.
+@6963.2
+That I cannot agree to. I pray you go home.
+@6963.3
+I am in no mood for that now. I refuse.
+@6964
+I don't want to hear it. Get lost.
+@6964.1
+You think the great <officer0.ﾚ> would listen to that?
+@6964.2
+Ridiculous. Don't make me laugh.
+@6965
+Even if it is you who asks, I cannot agree. Go home.
+@6965.1
+Our bond is a private matter. Private matters have no place in affairs of state.
+@6965.2
+You hardly need my help now. Leave.
+@6966
+Even if you ask it, Mother, I cannot agree. Please go home.
+@6966.1
+Parent and child are a private matter. Private matters have no place in affairs of state.
+@6966.2
+You hardly need my strength now. Please leave.
+@6967
+Even if you ask it, Father, I cannot agree. Please go home.
+@6968
+Even if you ask it, <officer1.ﾚ>, I cannot agree. Please go home.
+@6968.1
+We may share the same blood, but our paths differ. Please leave.
+@6969
+Even at the request of my own clan, I cannot agree. Please go home.
+@6969.1
+Blood ties are a private matter. Private matters have no place in affairs of state.
+@6969.2
+I decline. Please tell your lord I am grateful for the thought.
+@6970
+Even if it is you who asks, I cannot agree. Go home.
+@6970.1
+Our bond is a private matter. Private matters have no place in affairs of state.
+@6970.2
+You hardly need my help now. Leave.
+@6971
+Even if you ask it, Mother, I cannot agree. I pray you go home.
+@6971.2
+You hardly need my strength now. I pray you leave.
+@6972
+Even if you ask it, Father, I cannot agree. I pray you go home.
+@6973
+Even if you ask it, <officer1.ﾚ>, I cannot agree. Go home.
+@6973.1
+We may share the same blood, but our paths differ. Leave.
+@6973.2
+I refuse. You hardly need my strength now.
+@6974
+Even at the request of my own clan, I cannot agree. I pray you go home.
+@6974.1
+Blood ties are a private matter. Private matters have no place in affairs of state.
+@6974.2
+I refuse. I pray you tell your lord I am grateful for the thought.
+@6975
+<officer0.ﾚ>, searching in <place0.｢>, found an officer named <officer1.ﾚ>.
+@6975.1
+<force0.ﾉ>, <officer0.ﾚ>, searching in <place0.｢>, found an officer named <officer1.ﾚ>.
+@6976
+<officer0.ﾚ> accepted the <force0.ﾇ> army's offer of service.
+@6977
+<officer0.ﾚ> refused the <force0.ﾇ> army's offer of service.
+@6978
+<officer0.ﾚ>, searching in <place0.｢>, found <item0.C>.
+@6979
+<officer0.ﾚ>, searching in <place0.｢>, found <num0> gold.
+@6981
+Hmm, I learned nothing in particular. It cannot be helped. Time to go back.
+@6981.1
+There seems to be no talent around here. I should be getting back.
+@6981.2
+Searching <place0.ｫ> any further is pointless. Let us call it a day here.
+@6982
+Searching <place0.ｫ> was a wasted trip, it seems. I will head back to <place1.ｬ>.
+@6982.1
+I found nothing in particular. I cannot stay away forever, so back to <place1.ｬ>.
+@6982.2
+Searching any longer will not bear fruit. I should be getting back.
+@6983
+Hmm, I learned nothing in particular. It cannot be helped. Let us pull back.
+@6983.1
+There seems to be no talent around here. Time to go back.
+@6983.2
+Searching <place0.ｫ> any further is pointless. Let us call it a day.
+@6984
+Searching <place0.ｫ> was a wasted trip, it seems. Back to <place1.ｬ>.
+@6984.1
+Nothing in particular found. I cannot stay away forever. Back to <place1.ｬ>, then.
+@6984.2
+Searching any longer will not bear fruit. I must get back.
+@6985
+<officer0.ﾚ>'s search of <place0.｢> found nothing.
+@6985.1
+<force0.ﾉ>, <officer0.ﾚ>'s search of <place0.｢> found nothing.
+@6986
+<officer0.ﾚ>, an envoy from <officer1.ﾚ> has arrived.
+@6988
+<officer1.ﾚ>, I have come today with a request.
+@6988.1
+I have come in person. Let us speak frankly today.
+@6988.2
+<officer1.ﾚ>, I have come today to discuss something with you.
+@6989
+<officer1.ﾚ>, I have come today with a request.
+@6989.2
+<officer1.ﾚ>, I have come today to discuss a matter with you.
+@6990
+<officer1.ﾚ>, I come today on behalf of my lord, <officer2.ﾚ>.
+@6990.1
+I am glad to meet you. I, <officer0.ﾚ>, servant of <officer2.ﾚ>, come as envoy.
+@6990.2
+<officer1.ﾚ>, I have come today to deliver the words of my lord, <officer2.ﾚ>.
+@6991
+<officer1.ﾚ>, I have come today with a request.
+@6991.1
+I have come in person. Let us speak openly today.
+@6991.2
+<officer1.ﾚ>, I have come today to discuss something.
+@6992
+<officer1.ﾚ>, I have come today with a request.
+@6992.1
+I have come in person. Today I wish to speak openly.
+@6992.2
+<officer1.ﾚ>, I have come today to discuss a matter with you.
+@6993
+<officer1.ﾚ>, I come today on behalf of my lord, <officer2.ﾚ>.
+@6993.1
+Good to meet you. I, <officer0.ﾚ>, servant of <officer2.ﾚ>, come as envoy.
+@6993.2
+<officer1.ﾚ>, I have come today to deliver the words of my lord, <officer2.ﾚ>.
+@6994
+<officer1.ﾚ>, I come today on behalf of my lord, <officer2.ﾚ>.
+@6994.1
+An honor to meet you. I, <officer0.ﾚ>, servant of <officer2.ﾚ>, come as envoy.
+@6994.2
+<officer1.ﾚ>, I have come today to convey the words of my lord, <officer2.ﾚ>.
+@6995
+I have come today with a request.
+@6995.1
+Today I wish to speak with you openly.
+@6995.2
+I have come today to discuss a matter.
+@6997
+There is no need to be so formal. Let me hear your business.
+@6997.1
+Let us skip the stiff greetings. Your business first.
+@6997.2
+That must make it hard to talk. Feel free to speak more easily.
+@6998
+There is no need to be so formal. Let me hear your business.
+@6998.1
+Spare me the stiff greetings. Tell me your business first.
+@6998.2
+That must make it hard to talk. Speak more freely.
+@6999
+What brings you here? A declaration of war?
+@6999.1
+What is it? I have no time to spare for you...
+@6999.2
+If you have business, be quick about it. Otherwise, kindly leave at once.
+@6808
+In an age of chaos, if you cannot trust your own kin, whom can you trust...?

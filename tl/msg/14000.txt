@@ -1,0 +1,920 @@
+@14010
+Gone again... What a mysterious old man.
+@14011
+Hyaah! We ride out!
+@14012
+Yeah!
+@14013
+<c25>Prime Minister</c>, the <c25>Meng Huo</c> army is on the move.
+@14014
+That fire will not last. Drive them back!
+@14015
+That last one was a fluke. This time we win!
+@14016
+Yeah! It's only the second time. We're doing fine!
+@14017
+<c25>Prime Minister</c>, just as you said, the <c25>Meng Huo</c> army has moved.
+@14018
+We will teach them a lesson once more!
+@14019
+Hyaah, out we go again! Who's afraid of <c25>Zhuge Liang</c>?
+@14020
+Yeah! It's only the third time. Doesn't feel like we lost.
+@14021
+<c25>Prime Minister</c>, the <c25>Meng Huo</c> army is moving again.
+@14022
+They never learn...
+@14023
+Hyaah, one more time! We just had bad luck before. We didn't lose!
+@14024
+Yeah! It's only the fourth time. We'll keep at it till we win!
+@14025
+<c25>Prime Minister</c>!
+@14026
+You will tell me the <c25>Meng Huo</c> army is on the move. I know without being told.
+@14027
+Out we go again! Follow me!
+@14028
+By the fifth time, we're getting a bit short of friends!
+@14029
+It's the usual <c25>Meng Huo</c> army. They're moving.
+@14030
+Such persistence...
+@14031
+Show them the pride of the <c25>Nanman</c>! Out once more!
+@14032
+That's six times. We're still going?
+@14033
+It pains me to say it, but the <c25>Meng Huo</c> army is moving.
+@14034
+I never thought they could be so slow to understand...
+@14035
+To blazes with it! We march!
+@14036
+That's the seventh time already. Can't we call it quits?
+@14037
+The <c25>Meng Huo</c> army again...
+@14038
+I am getting rather tired of this...
+@14039
+<c25>Meng Huo</c>, will you surrender?
+@14040
+Why should I surrender? I didn't lose!
+@14041
+Very well, I will set you free. Come at me again.
+@14043
+I don't accept that last battle. I'll fight on!
+@14044
+What a sore loser. I will face you any time.
+@14046
+I've got a trick up my sleeve. Let me fight.
+@14047
+Go, then. I look forward to it.
+@14049
+As if the great me would ever surrender!
+@14050
+Fight to your heart's content. I will not run.
+@14052
+Quit your blather and let me go already.
+@14053
+Brave words. Try it, if you can.
+@14055
+I can still fight.
+@14056
+Still eager? It cannot be helped. Do as you please.
+@14057
+Now, <c25>Meng Huo</c>, I will untie you. Come at me again with all you have.
+@14058
+Caught seven times and freed seven times... Unheard of! You have won my heart. I surrender.
+@14059
+I have been waiting for those words.
+@14060
+<c25>Prime Minister</c>, a <c25>Nanman</c> trap. The men are seeing visions and are terrified.
+@14061
+To think such sorcery exists...
+@14062
+Waaah!
+@14063
+Hahaha! Now you know my power!
+@14064
+<c25>Prime Minister Zhuge</c>, it has been a long time.
+@14065
+You are <c25>Hua Tuo</c>, the divine physician! I had heard you were dead.
+@14066
+You seem to be in trouble. Can you not see it? Your men have caught a plague.
+@14067
+A plague... So that is why they see visions.
+@14068
+Well, let me treat them.
+@14069
+Ah, your art is even greater than they say.
+@14070
+Th-they're moving as if nothing happened!
+@14071
+<c25>Nanman King</c>, this <c25>Prime Minister Zhuge</c> is a remarkable man.
+@14072
+If a man like you says so, it must be true.
+@14073
+Let us submit to <c25>Shu</c> and serve them.
+@14074
+Having won the heart of <c25>Meng Huo</c>, <c25>Zhuge Liang</c> set out for home. But before him stood a new enemy...
+@14075
+<c25>Prime Minister</c>, the <c25>Nanman</c> lands are pacified.
+@14076
+Yet I could not win <c25>Meng Huo</c>'s heart. That alone I regret.
+@14077
+His worries behind him, <c25>Zhuge Liang</c> readied his army for the northern campaign. A new war was about to begin.
+@14078
+As he pressed his campaign against Wei, one thing weighed on Liu Bei's mind: the fate of Emperor Xian, whom Cao Pi had reduced to Duke of Shan Yang. Since the abdication ceremony, the emperor had vanished. How could a man who longed to restore the Han abandon him? So reasoning, Liu Bei resolved to win the emperor back. Just then a spy sent into Wei reported that Emperor Xian had been seen near Chang An. With the emperor at their head, they would restore the Han dynasty. The whole army of Shu was roused.
+@14079
+Our goal is <c25>Chang An</c>. I will rescue <c25>Emperor Xian</c>, whatever it takes.
+@14080
+The restoration of the Han, the dream we have long held, is about to come true.
+@14081
+We cannot afford to lose. The future of the Han rests on us.
+@14082
+<c25>Prime Minister</c>, we have found another thing like this.
+@14083
+Why, this is the <c25>Faerie Stone</c>!
+@14084
+Mm-hm, mm-hm. So you found that one too.
+@14085
+H-he's back!
+@14086
+Mm-hm, mm-hm. At last it sees the light of day.
+@14088
+I am so glad you are safe... Please, take my seat. You, Your Majesty, are the true emperor of the Han.
+@14089
+What are you saying? You are a fine emperor yourself. I have already given up the throne.
+@14090
+But if things stay as they are, I will betray my own wish to restore the Han.
+@14091
+Only you, <c25>Liu Bei</c>, can defeat <c25>Wei</c> and restore the Han.
+@14092
+You think so highly of me...
+@14093
+Everyone, we march!
+@14095
+My lord, grave news. The <c25>Qiang</c> army has begun to move.
+@14096
+Curses! So <c25>Cao Pi</c> has called for reinforcements.
+@14097
+<c25>Liu Bei</c>, how can I ever thank you...
+@14098
+<c25>Cao Pi</c> still remains. Save your praise for the day I defeat him...
+@14099
+The restoration of the Han lies in your hands.
+@14100
+With <c25>Emperor Xian</c> at his side, <c25>Liu Bei</c> marched on under the banner of defeating <c25>Wei</c>. His foe: <c25>Cao Pi</c>, who called himself emperor.
+@14101
+<c25>Kongming</c>, has His Majesty still not been found?
+@14102
+No, my lord. I have sent scouts everywhere, but no one has seen him.
+@14103
+For <c25>Liu Bei</c>, who longed to restore the Han, the fate of <c25>Emperor Xian</c> was a constant worry. But time only slipped by in vain.
+@14104
+Back in Shu, Zhuge Liang received a letter from Meng Huo, King of the Nanman. With it came a letter Wu had sent to Meng Huo: now devoted to Zhuge Liang, Meng Huo reported that Wu had urged him to rise against Shu. Zhuge Liang thanked Meng Huo for his conduct, but suspected a Wei ploy to divide them. Yet an inquiry showed that Wu had indeed joined hands with Wei to destroy Shu. Zhuge Liang had always valued the alliance with Wu, but now he had no choice: he raised an army to punish Wu.
+@14105
+Foolish <c25>Sun Quan</c>. Even if he joins <c25>Wei</c> and topples <c25>Shu</c>, <c25>Wu</c> is sure to be destroyed in turn.
+@14106
+Why would <c25>Sun Quan</c> do such a thing?
+@14107
+Men are easily blinded by the gain before their eyes.
+@14108
+Mm-hm, mm-hm. <c25>Prime Minister</c>, do you remember me?
+@14109
+How could I ever forget you?
+@14110
+Very good. You have found all my treasures, so I shall give you a reward.
+@14111
+There!
+@14112
+All officers of the <c25>Liu Shan</c> army now have maximum tactic mastery.
+@14113
+All soldiers of the <c25>Liu Shan</c> army now have maximum morale.
+@14114
+Oh, amazing...
+@14115
+Mm-hm, mm-hm. The rest is up to your own strength.
+@14116
+Why, that is <c25>Hexmark</c>!
+@14117
+<c25>Hexmark</c>... the horse that went missing when the late emperor passed away...
+@14118
+To find the late emperor's beloved horse on the field of the decisive battle...
+@14119
+A good omen indeed.
+@14120
+It must be that the late emperor's spirit watches over us.
+@14121
+Hyaah! <c25>Prime Minister</c>, I've come to lend a hand!
+@14122
+Forward! We must help the <c25>Prime Minister</c>!
+@14123
+Yeah!
+@14124
+Ah, you came. Well done.
+@14125
+<c25>Lu Xun</c>, enemy reinforcements. How shall we fight?
+@14126
+Have no fear, my lord. Our own reinforcements have arrived.
+@14127
+Army of <c25>Wu</c>, we have come to your aid!
+@14128
+This is the moment we have waited for. All troops, attack!
+@14129
+Reinforcements from <c25>Wei</c>? A transparent ploy. Do not falter. Advance!
+@14130
+<c25>Prime Minister</c>, well done. My late father would be pleased.
+@14131
+Your Majesty, the fight has only begun. Our goal is to restore the Han.
+@14132
+So it is. With the <c25>Prime Minister</c> at my side, our great wish will soon be fulfilled.
+@14133
+Many enemies remain, and hard battles lie ahead. Your Majesty, please be ready for them.
+@14134
+Later, <c25>Zhuge Liang</c> wrote the "Memorial on Sending Out the Troops" and set out north, toward the dream of restoring the Han...
+@14136
+The enemy is many. But if we strike first, we have every chance of winning.
+@14137
+I will follow whatever you think best, <c25>Prime Minister</c>. I shall only watch.
+@14138
+The generals' stars are moving. Something unbelievable may happen.
+@14139
+Will some misfortune befall <c25>Shu</c>?
+@14140
+No, Your Majesty. It is a good omen.
+@14149
+Now is our only chance to crush <c25>Shu</c>. We march!
+@14150
+<c25>Zhuge Liang</c>, today we settle this once and for all!
+@14151
+<c25>Prime Minister</c>, the <c25>Wu</c> army has appeared.
+@14152
+Fools... Do they think they can beat me, <c25>Zhuge Liang</c>?
+@14153
+This is <c25>Long Zhong</c>, where I first met the late emperor... Hm?
+@14154
+What is that neighing?
+@14155
+<c25>Prime Minister</c>, look over there!
+@14156
+It cannot be... The late emperor!
+@14157
+<c25>Kongming</c>, do not falter!
+@14158
+We have come from the land of the dead to fight at your side!
+@14159
+Eeek! L-<c25>Liu Bei</c>!
+@14160
+Wh-wh-what? <c25>Guan Yu</c>!
+@14161
+Your Majesty, how I have missed you.
+@14163
+Do not worry. I will support Lord <c25>Liu Shan</c> and achieve Your Majesty's great ambition.
+@14164
+Later, when the realm belonged to <c25>Shu</c>, they say <c25>Zhuge Liang</c> enshrined <c25>Liu Bei</c> and the others as gods and honored them.
+@14165
+<c25>Prime Minister</c>, now both <c25>Wei</c> and <c25>Wu</c> have learned what we can do.
+@14166
+It is not over yet. Both states are now full of suspicion: we will drive them apart.
+@14167
+Just like the <c25>Prime Minister</c>. I will make the arrangements at once.
+@14168
+In time <c25>Wei</c> and <c25>Wu</c> turned on each other and wore each other down. The realm was nearly in <c25>Shu</c>'s hands.
+@14169
+After a desperate search, Emperor Xian was rescued safe and sound. In Cheng Du, Liu Bei and the emperor met again in tears: twenty years had passed since they parted at Xu Du. With the emperor at his side, Liu Bei marched on Xu Chang to destroy Wei in one stroke. Under the banner of restoring the Han, his soldiers advanced as one. Fearing them, Cao Pi sent envoys in every direction seeking new allies. One clan with long and deep ties to Wei answered his call. The curtain was about to rise on the decisive battle.
+@14170
+Let us make <c25>Cao Pi</c> pay for his arrogance.
+@14171
+In <c25>Xu Du</c>, I always believed that you would come to rescue me.
+@14172
+It is too early to be moved, Your Majesty.
+@14173
+So it is. I am counting on you, <c25>Liu Bei</c>.
+@14178
+All officers of the <c25>Liu Bei</c> army now have maximum tactic mastery.
+@14179
+All soldiers of the <c25>Liu Bei</c> army now have maximum morale.
+@14184
+<c25>Kongming</c>, who are those strange soldiers?
+@14185
+Most likely the <c25>Qiang</c> army. Not a foe to take lightly.
+@14186
+Brother...
+@14187
+<c25>Cao Zhi</c>! When did you come here?
+@14188
+The House of Cao is finished. I have come to bid you farewell.
+@14189
+Wh-what are you saying?!
+@14190
+Please, listen to this poem.
+@14191
+Th-that is "The Yellow Sparrow in the Field"!
+@14192
+Brother, I hope we meet again in the next life.
+@14193
+<c25>Cao Zhi</c>!
+@14194
+Aaah! It's no use! We're cursed!
+@14195
+Silence! Calm yourselves!
+@14196
+<c25>Liu Bei</c>, thanks to you, We are once more the emperor of the Han.
+@14197
+All the credit belongs to <c25>Zhuge Liang</c> and the others.
+@14198
+To behold Your Majesty again is my joy.
+@14199
+<c25>Liu Bei</c>, We thank you once again, from the bottom of Our heart.
+@14200
+As the hero who restored the Han, <c25>Liu Bei</c> was praised for ages to come, and in time was worshipped as a god.
+@14201
+There was a man whose valor was said to have no equal under heaven. His name was Lu Bu, his courtesy name Fengxian. He served Ding Yuan, Inspector of Jing Province, and went with him to the capital, where he yielded to the lure of Dong Zhuo, the man in power, and murdered Ding Yuan. Later, quarreling over the singer Diao Chan, he killed Dong Zhuo too. Driven out by Dong Zhuo's men Li Jue and Guo Si, he wandered until he seized Xu Province from Liu Bei. But Lu Bu grew isolated, and Cao Cao and Liu Bei invaded. For all his fighting, he was cornered in Xia Pi Castle.
+@14203
+Are the preparations for our escape complete?
+@14204
+General <c25>Zhang Liao</c>, please throw the enemy into confusion and draw them toward you.
+@14205
+Gladly. Starving shut up in this castle does not suit me.
+@14206
+Once we join up with <c25>Yuan Shao</c>, I will send help without fail. Hold out until then.
+@14207
+Lord <c25>Lu Bu</c>, we found something like this...
+@14208
+What is this? I have never seen the like...
+@14209
+It is a treasure called the <c25>Blue Vase</c>.
+@14210
+Well found. You have my praise.
+@14211
+Wh-who are you...? Where did you come from?
+@14212
+You have my praise, I say.
+@14213
+Oh, he vanished. What a creepy fellow...
+@14214
+Lord <c25>Lu Bu</c>, the <c25>Yuan Shao</c> army has appeared at <c25>Lin Zi</c>. The tide will turn.
+@14215
+Good! Now we can do it. Attack!
+@14216
+Lord <c25>Lu Bu</c>, that was a narrow escape.
+@14217
+Yes. I will not forget this humiliation. I will have my revenge.
+@14218
+Leave it to me. I have already thought of our next move.
+@14219
+I am counting on you, <c25>Chen Gong</c>.
+@14220
+Having escaped <c25>Xia Pi</c> safely, <c25>Lu Bu</c> found himself in a new war. It was a war between brothers.
+@14222
+Lord <c25>Lu Bu</c>, you are my only hope.
+@14223
+Leave it to me. There is no man in the House of Yuan who can beat me.
+@14224
+(Someday it will all be mine... Heh heh heh.)
+@14225
+Lord <c25>Lu Bu</c>, once again we have found something like this.
+@14226
+An odd pot. Is it worth anything?
+@14227
+This is the famed <c25>Gold Vase</c>.
+@14228
+So you found that one too. You have my praise.
+@14229
+You again! Who are you?!
+@14230
+You have my praise, I say.
+@14231
+H-he's fading away... I can't stand his kind.
+@14232
+<c25>Lu Bu</c>... I should never have helped him...
+@14234
+Was my strength... inferior to my father's...? Gah...
+@14235
+Forgive me, brother. It was for the House of Yuan...
+@14236
+<c25>Lu Bu</c> has beaten my brother for me! One enemy fewer. Now only <c25>Yuan Xi</c> remains!
+@14237
+So this is the might of <c25>Lu Bu</c>...
+@14238
+<c25>Yuan Shang</c>...
+@14239
+Brother, beware of <c25>Lu Bu</c>, or else the House of Yuan will...
+@14240
+<c25>Yuan Shang</c>... If only you had quietly left the house to me.
+@14241
+There. Now the House of Yuan belongs to you, Lord <c25>Yuan Xi</c>.
+@14242
+Ah, I am tired. Brothers fought, and so much blood was shed. I cannot think anymore.
+@14243
+The battle went just as we foresaw.
+@14244
+Yes. But what about <c25>Yuan Xi</c>?
+@14245
+I have a plan. Soon <c25>He Bei</c> will be yours, Lord <c25>Lu Bu</c>.
+@14246
+Once the House of Yuan was united, <c25>Chen Gong</c> secretly moved his troops. His target: <c25>Yuan Xi</c>, the last one left.
+@14248
+All our toil has paid off. I now have an army that can stand against <c25>Cao Cao</c>.
+@14249
+At the head of the finest army under heaven, Lord <c25>Lu Bu</c>, no one can match your splendor.
+@14250
+I will plant a fear in all who defied me that they will never shake off.
+@14251
+Lord <c25>Lu Bu</c>, we found this in the storehouse.
+@14252
+An odd-shaped pot...
+@14253
+This is the <c25>Dragon Vase</c>. A fine piece to have obtained.
+@14254
+You have my praise. So at last you found that one too.
+@14255
+Who are you?! Where did you come from?!
+@14256
+And here I am, saying you have my praise...
+@14257
+Wait, don't vanish! Fight me!
+@14258
+Enemy reinforcements have appeared at <c25>Gao Tang</c>. It is <c25>Xu Zhu</c>'s unit.
+@14259
+What are you scared of? Scatter them!
+@14260
+I grant you your might. But war is fought with the head.
+@14261
+Wh-what is this?! An illusion?!
+@14262
+Now there is no one left who can stop me.
+@14263
+We should march further south. Our goal: the realm.
+@14264
+Of course I intend to!
+@14265
+To stop <c25>Lu Bu</c>, who had beaten <c25>Cao Cao</c>, many enemies blocked his way. <c25>Lu Bu</c>'s attack began like an avalanche.
+@14266
+Having crushed Cao Cao, Lu Bu took his camp into his own army. He now had a mightier host than Cao Cao had ever led. Riding the momentum of his conquest of the north, Lu Bu crushed Liu Bei, whom he had long hated, and took Jing Province as well. Lu Bu's next target was Sun Quan, ruler of Jiang Dong. Sun Quan rejected Lu Bu's ultimatum. Each side committed its whole army, and a great decisive battle was about to begin. Beyond it lay the realm itself. Lu Bu was smiling.
+@14267
+With this battle, I will end it all.
+@14268
+Bad news. The <c25>Liu Bei</c> army that fled has reportedly joined <c25>Sun Quan</c>.
+@14269
+Do not panic. What can a few small fry do, even banded together?
+@14270
+You have survived this far. You have my praise.
+@14271
+You! You appear again?!
+@14272
+Calm yourself. As a reward for finding all my treasures, I shall lend you a little hand.
+@14273
+All officers of the <c25>Lu Bu</c> army now have maximum tactic mastery.
+@14274
+All soldiers of the <c25>Lu Bu</c> army now have maximum morale.
+@14275
+Astonishing. To think such a thing could happen...
+@14276
+You have gone quiet. Such a graceful manner. You have my praise.
+@14277
+Lord <c25>Zhou Yu</c>, leave this to me.
+@14278
+Show me what you can do.
+@14279
+Wh-what is this?! I-it's shaking!
+@14281
+<c25>Diao Chan</c>! Is it you, <c25>Diao Chan</c>? You were alive!
+@14283
+<c25>Diao Chan</c>! Say something. I want to hear your voice!
+@14284
+Lord <c25>Lu Bu</c>, get a hold of yourself.
+@14285
+<c25>Diao Chan</c>...
+@14286
+That is what happens when I fight!
+@14287
+Lord <c25>Lu Bu</c>, you are the hero worthy to rule the realm.
+@14288
+Heh. I will make this whole land mine!
+@14289
+And so <c25>Lu Bu</c> fought across the land. It is said his valor in battle was like that of a god.
+@14290
+There was a man so splendid in bearing that he was called "the Splendid." His name was Ma Chao, his courtesy name Mengqi. He descended from Ma Yuan, the famed general who helped restore the Later Han. At seventeen he rode out with his father Ma Teng against Li Jue and Guo Si, slew the enemy general Wang Fang and took Li Meng alive. Later, when Ma Teng was invited to Xu Du by Cao Cao, Ma Chao fearing a plot urged him to march on Xu Du instead. But Ma Teng ignored his son's warning, left him in Xi Liang and set out.
+@14291
+In Xi Liang, Ma Chao shook with fury. His handsome face, which had earned him the name "Splendid Ma Chao" for his warlike bearing, now burned red. This was no ordinary anger: his father Ma Teng, gone to Xu Du, had been executed by Cao Cao, and his two younger brothers with him. The plot to assassinate Cao Cao that Ma Teng and his allies had been planning was discovered before it could be carried out. Ma Chao at once resolved to strike Cao Cao, and Han Sui, Ma Teng's sworn ally, joined him. Turned into a demon of vengeance, Ma Chao marched straight for Tian Shui.
+@14292
+Was Father trapped by <c25>Cao Cao</c>?
+@14293
+I hear <c25>Cao Cao</c> showed a weakness on purpose to lure our lord to him.
+@14294
+<c25>Cao Cao</c> has always been a cunning man. We too must be on our guard.
+@14295
+Wait for me, <c25>Cao Cao</c>. I will put my sword to your throat.
+@14296
+My lord, we found something like this.
+@14297
+Why, this is the <c25>Wine Cup</c>! A fine thing to have.
+@14298
+Mm-hm, mm-hm. Well found, that <c25>Wine Cup</c>.
+@14299
+You! Where did you come from?!
+@14300
+Mm-hm, mm-hm.
+@14301
+H-he vanished... Who was that?
+@14302
+<c25>Ma Dai</c> has returned.
+@14303
+<c25>Ma Dai</c>! Weren't you killed along with Father?
+@14304
+I disguised myself as a traveling merchant and finally got away.
+@14305
+I am so glad... so glad you are alive!
+@14306
+Rejoice, my lord. The <c25>Qiang</c> army has taken the field.
+@14307
+Good, this is enough. Crush the enemy!
+@14308
+It is over... I have no choice left. I must surrender to <c25>Cao Cao</c>.
+@14309
+My lord, terrible news! Lord <c25>Han Sui</c> has surrendered to the <c25>Cao Cao</c> army.
+@14310
+What? I cannot believe it. We swore to avenge my father together.
+@14311
+Lord <c25>Han Sui</c> is now our enemy. Of that there is no doubt.
+@14312
+Have you forgotten the wrong done to my father, your sworn brother?!
+@14313
+Now we have struck back at <c25>Cao Cao</c>.
+@14314
+Not yet. My grudge, no, my father's grudge is not yet avenged.
+@14315
+<c25>Cao Cao</c> means to stop at nothing to defeat us.
+@14316
+Is he scheming some foul trick again?
+@14317
+Our neighbors are acting suspiciously.
+@14318
+<c25>Ma Chao</c> readied his troops to press on against <c25>Cao Cao</c>. But <c25>Cao Cao</c> was not about to allow it.
+@14319
+Ma Chao made Tian Shui his base and planned his next battle. Meanwhile Cao Cao, beaten by Ma Chao at the Wei River, set his eye on Zhang Lu of Han Zhong. Zhang Lu had long wished to expand his lands, and Cao Cao goaded him into attacking Tian Shui. It was Liu Bei, sworn ally of Ma Chao's father Ma Teng, who warned Ma Chao of the move, offering to join him against Cao Cao. Seeing his chance, Ma Chao resolved to strike first and invade Han Zhong. By taking Han Zhong, he would press Cao Cao even harder.
+@14320
+<c25>Zhang Lu</c>, what grudge do you hold against me that you would attack me? You fell for <c25>Cao Cao</c>'s smooth talk.
+@14321
+And you, what are you plotting under the pretext of revenge?!
+@14322
+If that is how you want it, I will show no mercy!
+@14323
+My lord, we found this in the storehouse.
+@14324
+This is... the famed <c25>Lacquered Kettle</c>!
+@14325
+Mm-hm, mm-hm. Another fine kettle found.
+@14326
+Who are you?! Hmm, a suspicious one...
+@14328
+He vanished... He cannot be of this world...
+@14329
+Lord <c25>Yang Song</c>, I have long admired your talents.
+@14330
+What are you saying? Do you think such flattery will make me change sides?
+@14331
+So you see through everything, Lord <c25>Yang Song</c>. Then how about this?
+@14332
+Oh, this is most welcome. I will gladly accept this gold.
+@14333
+<c25>Yang Song</c> handed <c25>Mt. Ding Jun</c> over to <c25>Ma Chao</c>?! The traitor! I will not forgive him!
+@14334
+Lord <c25>Liu Bei</c>, let me thank you. Without you, I would have been in danger too.
+@14335
+Your father, Lord <c25>Ma Teng</c>, and I swore together to restore the Han. I only did what was right.
+@14336
+To repay your kindness, I will surely defeat <c25>Cao Cao</c>.
+@14337
+<c25>Ma Chao</c>'s march began. He at once sent scouts to learn what the <c25>Cao Cao</c> army was doing.
+@14339
+To think I must fight Lord <c25>Han Sui</c>...
+@14340
+<c25>Han Sui</c> is the man who betrayed our army. Why do you hesitate?
+@14341
+But he may have fallen into <c25>Cao Cao</c>'s trap.
+@14342
+Do not trouble yourself, my lord. He serves <c25>Cao Cao</c> now. We must strike him.
+@14343
+My lord, once again something like this has turned up.
+@14344
+What... these are the <c25>Awards of Valor</c>!
+@14345
+Mm-hm, mm-hm. At last you found the <c25>Awards of Valor</c> too.
+@14346
+It's him!
+@14348
+Hey, you! Are you making fun of us?!
+@14349
+Lord <c25>Han Sui</c>!
+@14350
+<c25>Ma Chao</c>...
+@14351
+Lord <c25>Han Sui</c>, please,\ncome back to us.
+@14352
+That I cannot do.\nI am now a general of Lord <c25>Cao Cao</c>.
+@14353
+You are as good as they say, <c25>Ma Chao</c>...
+@14354
+Lord <c25>Han Sui</c>...
+@14355
+Now I have a fine gift to bring\nLord <c25>Ma Teng</c> in the next world...
+@14357
+=
+@14361
+Lord <c25>Han Sui</c> was a true man.
+@14362
+He turned against us, but he was a fine man.
+@14363
+At last, we leap at <c25>Cao Cao</c>'s throat.
+@14364
+My arm is itching for it.
+@14365
+Fear <c25>Ma Chao</c>: gripped by this thought, <c25>Cao Cao</c> was gathering his whole army.
+@14366
+At last Ma Chao took Chang An and closed in on Cao Cao's throat. Daunted by his momentum, Cao Cao avoided a decisive battle at Xu Du and gathered his whole army at Luo Yang, meaning to take command himself. Toward it came an army led by Ma Chao, who carried in his heart his father Ma Teng's wish to restore the Han. To defeat Cao Cao was not only to avenge his father but to make that dream come true. As he rode to the battlefield, Ma Chao's eyes seemed to gaze far into the distance.
+@14367
+That brat from <c25>Xi Liang</c>... I never thought he would get this far...
+@14368
+Lord <c25>Cao Cao</c>, a group of strange-looking people wishes to see you.
+@14369
+What... Ah, so they have come.
+@14370
+Mm-hm, mm-hm. <c25>Ma Chao</c>, you have him cornered at last.
+@14371
+You! You show yourself again?!
+@14372
+As a reward for finding all my treasures, I shall lend you a hand.
+@14373
+All officers of the <c25>Ma Chao</c> army now have maximum tactic mastery.
+@14374
+All soldiers of the <c25>Ma Chao</c> army now have maximum morale.
+@14375
+Whoa, I am grateful. Who are you, sir?
+@14376
+Mm-hm, mm-hm. Never mind that. Go and fight to your heart's content.
+@14377
+<c25>Prime Minister</c>, sorry to keep you waiting. My elite troops will join the fight.
+@14378
+<c25>Prime Minister</c>, the <c25>Wo</c> army has taken the field.
+@14379
+They made it in time. Right, I will show that <c25>Ma Chao</c> what's what!
+@14380
+What is that army? I have never seen men dressed like that.
+@14381
+Our scouts say it is the army of <c25>Wo</c>, an island country to the east.
+@14382
+<c25>Wo</c>? I know no such country. Never mind, scatter them!
+@14383
+Terrible news! The men are terrified at the sight of that strange army.
+@14384
+<c25>Cao Cao</c>!\nI will have your head!
+@14385
+Hands off the <c25>Prime Minister</c>!\nI will be your opponent!
+@14388
+Now you see that brute strength\nalone cannot win.
+@14389
+N-not yet...
+@14390
+Heal your wounds\nand come back another day.
+@14396
+My lord, Lord <c25>Ma Teng</c>'s grave is here.
+@14397
+F-Father...
+@14398
+They say someone moved by Lord <c25>Ma Teng</c>'s loyalty buried him in secret.
+@14399
+Father, I have avenged you. From now on I will help the emperor and raise up the Han.
+@14400
+A gust of wind stirred <c25>Ma Chao</c>'s hair. In that moment, <c25>Ma Chao</c> could not help but feel he truly heard the joyful voices of his father and brothers.
+@14000
+Having put down Yong Kai's rebellion, Zhuge Liang felt keenly that the Nanman had to be pacified. Then Lu Kai of Yong Chang came to see him. Zhuge Liang asked Lu Kai for a secret plan to pacify the Nanman. Lu Kai brought out a map and said he hoped it would be of use. On it the lay of the Nanman lands was drawn in every detail. With this map, named the "Map of Nanman," in his hands, Zhuge Liang resolved to lead the army himself. His going to war lifted the spirits of the Shu army. A new battle had begun.
+@14001
+In this war, I believe it is not enough simply to defeat the <c25>Nanman</c>.
+@14002
+Oh? Something beyond victory?
+@14003
+In war, they say, winning hearts is the best plan and taking castles the worst.
+@14004
+A war that makes the <c25>Nanman</c> submit from the heart... I was thinking the same.
+@14005
+<c25>Prime Minister</c>, we found another one of these.
+@14006
+Why, is this not the <c25>Faerie Stone</c>?
+@14007
+Mm-hm, mm-hm. You found that one too.
+@14008
+H-he has appeared again!
+@14009
+Mm-hm, mm-hm. At last it sees the light of day.
+@14402
+Jul 193 - Dec 193
+@14403
+Hold Chen Liu, destroy the Tao Qian army
+@14404
+Apr 194 - Sep 194
+@14405
+Hold Xiao Pei, destroy the Yuan Shu army
+@14407
+Defend Pu Yang to the end,
+@14408
+or destroy the Lu Bu army
+@14409
+The Lu Bu army takes Pu Yang
+@14410
+Oct 198 - Mar 199
+@14411
+Destroy the Lu Bu army, hold Pu Yang and Chen Liu
+@14412
+May 197 - Oct 197
+@14413
+Hold Wan and Xu Chang
+@14414
+Sep 200 - May 201
+@14415
+Hold Ping Yuan, Nan Pi and Bei Hai
+@14417
+Hold Ye and Pu Yang
+@14418
+Jan 200 - Sep 200
+@14419
+Hold Xin Ye, Jiang Xia and Xu Chang
+@14420
+Oct 208 - Mar 209
+@14421
+Hold Xiang Yang and Chai Sang
+@14422
+or Guan Yu lets Cao Cao go after his army is routed
+@14423
+May 209 - Oct 209
+@14424
+Hold Shou Chun and Mo Ling,
+@14425
+and hold or destroy He Fei Fort
+@14426
+Apr 209 - Sep 209
+@14427
+Hold Jiang Ling and Chai Sang
+@14428
+May 214 - Oct 214
+@14430
+Jul 219 - Dec 219
+@14431
+Hold Jiang Xia and Lu Jiang
+@14432
+Jan 220 - Sep 220
+@14433
+Hold Xu Chang and Jiang Xia
+@14434
+May 221 - Jan 222
+@14435
+Hold Xin Ye, Gui Yang and Chai Sang
+@14436
+Jan 222 - Sep 222
+@14437
+Hold Zi Tong, Yong An and Jiang Ling,
+@14438
+and hold or destroy Yi Ling Fort
+@14439
+Apr 222 - Sep 222
+@14440
+Defend Zi Tong to the end,
+@14441
+or hold Jiang Ling
+@14442
+The Sun Quan army takes Zi Tong
+@14443
+Oct 223 - Mar 224
+@14444
+Hold Jian Ning and Yong Chang Fort
+@14445
+May 223 - Oct 223
+@14446
+Hold Tian Shui and Han Zhong
+@14447
+Apr 224 - Sep 224
+@14448
+Hold Nanman, Cheng Du and Jian Ning,
+@14449
+or wipe out Meng Huo's unit 7 times
+@14450
+Apr 225 - Sep 225
+@14451
+Hold Chang An, Han Zhong and Tian Shui
+@14452
+Oct 226 - Jun 227
+@14453
+Hold Jiang Ling and Yong An
+@14454
+Jan 226 - Sep 226
+@14455
+Hold Xiang Yang, Jiang Ling and Yong An
+@14456
+Jul 226 - Mar 227
+@14457
+Hold Chang An, destroy the Cao Pi army
+@14459
+Hold Xia Pi; Lu Bu's unit reaches Bei Hai
+@14460
+Jan 202 - Jun 202
+@14461
+Hold Ye, Nan Pi and Ping Yuan
+@14462
+Apr 207 - Sep 207
+@14463
+Hold Pu Yang, Guan Du and Ye
+@14464
+Jan 219 - Sep 219
+@14465
+Hold Jian Ye and Shou Chun
+@14466
+Jul 211 - Dec 211
+@14467
+Hold Tian Shui and Xi Ping
+@14468
+Jan 213 - Jun 213
+@14469
+Hold Han Zhong and Tian Shui
+@14470
+Apr 215 - Sep 215
+@14471
+Hold Chang An, Han Zhong, Xi Cheng, Tian Shui, An Ding
+@14472
+Jan 217 - Sep 217
+@14473
+Hold Chang An, destroy the Cao Cao army
+@14474
+We have captured the enemy general <c25>Guan Yu</c>.
+@14475
+General Guan, it is an honor beyond words to behold you.
+@14476
+I am a beaten general now. Spare me the courtesies. Cut off my head, quickly!
+@14477
+A hero such as you... I cannot bear to kill you. Serve me, and...
+@14478
+Silence! I swore with Imperial Uncle Liu to restore the Han. Would I surrender to the likes of you?!
+@14479
+A pity... But since it has come to this, I must have you put to death.
+@14480
+Brother... <c25>Zhang Fei</c>... farewell.
+@14481
+<c25>Cao Ang</c>, eldest son of <c25>Cao Cao</c>, has died.
+@14482
+<c25>Mi Fang</c>, Guan Yu's betrayer, has died.
+@14483
+<c25>Fu Shiren</c>, Guan Yu's betrayer, has died.
+@14484
+<c25>Cao Zhi</c>, younger brother of <c25>Cao Pi</c>, has died.
+@14485
+My lord, that is <c25>Zhang Fei</c>!
+@14486
+<c25>Sun Quan</c>, I, <c25>Zhang Fei</c>, am coming for your head!
+@14487
+How rude! Brother, let me fight that man!
+@14488
+Brother! Let me fight that man, <c25>Zhang Fei</c>!
+@14489
+So that is <c25>Sun Shangxiang</c>, <c25>Sun Quan</c>'s sister. Father, I will deal with that nuisance.
+@14490
+Ho, ho, ho. Too bad. Train harder and come again.
+@14491
+Your destiny has not run out. Rise once more.
+@14492
+Mm-hm, mm-hm. It seems your training falls short. We shall meet again.
+@14493
+It seems you grew overconfident. Look hard at yourself and face them once more.
+@14494
+Mm-hm, mm-hm. Your father is not yet avenged. You must fight once more.
+@14495
+?! My plot will not work! Why?
+@14496
+<c25>Lu Xun</c>, your plots will not work on me.
+@14497
+Ugh, <c25>Zhuge Liang</c>'s doing! This is bad... I must strike <c25>Zhuge Liang</c> first...
+@14498
+You failed to clear the stage.
+@14499
+You destroyed the <c25>Tao Qian</c> army.
+@14358
+=
+@14359
+=
+@14360
+=
+@14386
+=
+@14387
+=
+@14391
+=
+@14392
+=
+@14393
+=
+@14394
+=
+@14395
+=

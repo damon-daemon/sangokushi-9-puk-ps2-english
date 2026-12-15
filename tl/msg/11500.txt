@@ -1,0 +1,1876 @@
+@11500
+Stopped a raid on <place0.ｬ> by <officer0.ﾚ>.
+@11501
+Stopped <officer0.ﾚ> from razing <place0.ｬ>.
+@11502
+<officer0.ﾚ>'s unit saw through <force0.ﾇ>'s ruse.
+@11503
+<officer0.ﾚ>'s unit stopped <force0.ﾇ>'s disruption.
+@11504
+<officer0.ﾚ>'s unit keeps attacking as ordered.
+@11506
+<officer0.ﾚ>'s unit attacks <officer1.ﾚ>'s unit.
+@11507
+<officer0.ﾚ>'s unit attacks <place0.ｬ>.
+@11508
+<officer0.ﾚ>'s unit avoids battle against orders.
+@11509
+<officer0.ﾚ>'s unit avoids battle as ordered.
+@11510
+<officer0.ﾚ>'s unit gives chase as ordered.
+@11511
+<officer0.ﾚ>'s unit gives chase against orders.
+@11512
+<officer0.ﾚ>'s unit stops the chase as ordered.
+@11513
+<officer0.ﾚ>'s unit ignores orders and refuses to attack.
+@11514
+<officer0.ﾚ>'s unit ignores orders and keeps attacking.
+@11516
+<force0.ﾇ> has been destroyed.
+@11517
+<force0.ﾇ> declared war on <force1.ﾇ>.
+@11518
+<force0.ﾇ> disbanded the coalition against <officer0.ﾚ>.
+@11519
+<force0.ﾇ> left the coalition against <officer0.ﾚ>.
+@11520
+The coalition against <force0.ﾉ> has disbanded.
+@11521
+With <force1.ﾇ>'s help, the coalition beat <force0.ﾉ>.
+@11522
+Betrayed by <force1.ﾇ>, anti-<force0.ﾉ> allies split.
+@11523
+The coalition against <force0.ﾉ> expelled <force1.ﾇ>.
+@11525
+<place0.ｬ> fell to <force0.ﾇ>.
+@11526
+<place0.ｬ> now belongs to <force0.ﾇ>.
+@11527
+<officer0.ﾚ>'s unit took <place0.ｬ>.
+@11529
+<force0.ﾇ> got <force1.ﾇ>'s prized <item0.C>.
+@11530
+<force0.ﾇ> took <place0.ｬ> from <force1.ﾇ>.
+@11531
+<place0.ｬ> defected to <force0.ﾇ>.
+@11533
+<officer0.ﾚ>'s unit defected to <force0.ﾇ>.
+@11535
+<officer0.ﾚ> was captured by <force0.ﾇ>.
+@11536
+<officer0.ﾚ> lost a duel to <officer1.ﾚ>.
+@11537
+Captured <officer0.ﾚ>!
+@11538
+<officer0.ﾚ> won a duel against <officer1.ﾚ>.
+@11540
+<officer0.ﾚ>'s and <officer1.ﾚ>'s units are fighting.
+@11541
+<officer0.ﾚ>'s unit and <place0.ｬ> are now engaged.
+@11542
+<place0.ｬ> morale fell to <num0> (-<num1>).
+@11543
+<place0.､>'s <place0.ｬ> is gone.
+@11544
+<officer0.ﾚ> was reportedly employed by <force0.ﾇ>.
+@11545
+<force1.ﾇ>'s <officer0.ﾚ> joined <force0.ﾇ>.
+@11546
+<officer0.ﾚ>'s unit is reportedly retreating, misled.
+@11547
+<officer0.ﾚ>'s <item0.C> was reportedly seized.
+@11548
+The prisoner <officer0.ﾚ> was reportedly freed by someone.
+@11549
+<force0.ﾇ>'s gold was reportedly seized by someone.
+@11550
+<officer0.ﾚ> reportedly grew suspicious of <force0.ﾇ>.
+@11552
+Someone is reportedly razing <place0.ｬ>.
+@11553
+<place0.ｬ> durability fell to <num0>.
+@11554
+<officer0.ﾚ>'s loyalty to <officer1.ﾚ> reportedly wavered.
+@11555
+<officer0.ﾚ> reportedly grew distrustful of <force0.ﾇ>.
+@11556
+<force0.ﾇ>'s <officer0.ﾚ> unit reportedly inspired.
+@11557
+<unit0.z> morale rose to <num0>.
+@11558
+<unit0.z> morale fell to <num0>.
+@11559
+<force0.ﾇ>'s <officer0.ﾚ> unit reportedly rescued.
+@11560
+<officer0.ﾚ>'s unit grew to <num0> troops.
+@11561
+<officer0.ﾚ> reportedly came too late to the rescue.
+@11562
+<force0.ﾇ>'s <officer0.ﾚ> unit reportedly disrupted.
+@11563
+Prisoner <officer0.ﾚ> reportedly freed by <officer1.ﾚ>.
+@11564
+<officer0.ﾚ> used <tactic0.a> on <unit1.z>.
+@11565
+<tactic0.a> on <unit1.z> by <officer0.ﾚ>!
+@11566
+<unit0.z> of <force0.ﾇ> used <tactic0.a>.
+@11567
+<officer0.ﾚ> joined in the <tactic0.a>.
+@11568
+<officer0.ﾚ> blocked it!
+@11569
+<officer0.ﾚ> duels <force0.ﾇ>'s <officer1.ﾚ>.
+@11570
+<unit0.z> is confused.
+@11571
+<officer0.ﾚ>'s unit won over <num0> troops of <unit0.z>!
+@11572
+<num0> of <unit0.z> reportedly joined <officer0.ﾚ>.
+@11573
+<num0> wounded recovered in <officer0.ﾚ>'s unit.
+@11574
+<force0.ﾇ> food fell to <num0> (-<num1>).
+@11575
+<officer0.ﾚ>'s loyalty fell to <num0>.
+@11576
+<force0.ﾇ> reorganized its districts.
+@11577
+<officer0.ﾚ> succeeded <officer1.ﾚ>.
+@11578
+<unit0.z> was wiped out.
+@11579
+<unit0.z> of <force0.ﾇ> was reportedly wiped out.
+@11580
+Took in the wounded of <unit0.z>.
+@11581
+Obtained <num0> gold and <num1> food from <force0.ﾇ>.
+@11582
+<officer0.ﾚ> reportedly learned <tactic0.a>.
+@11583
+<place0.ｬ> is confused.
+@11584
+<officer0.ﾚ>'s unit reportedly came to its senses.
+@11585
+<place0.ｬ> reportedly came to its senses.
+@11586
+<officer0.ﾚ>'s unit returned to <place0.ｬ>.
+@11586.1
+<officer0.ﾚ>'s unit moved into <place0.ｬ>.
+@11587
+<officer0.ﾚ>'s unit is no longer elated.
+@11588
+<officer0.ﾚ>'s unit is in disarray!
+@11589
+<unit0.z> is elated.
+@11590
+<force0.ﾇ> troops near <place0.｢> lost the will to fight.
+@11591
+<place0.ｬ> morale fell.
+@11592
+<officer0.ﾚ> reportedly won their trust.
+@11593
+<place0.ｬ> durability fell to <num0> (-<num1>).
+@11594
+<officer0.ﾚ> reportedly brought back <num0> gold.
+@11595
+<officer0.ﾚ> reportedly brought back <num0> food.
+@11596
+<officer0.ﾚ> reportedly brought back <item0.C>.
+@11597
+<force0.ﾇ> returned to <place0.｢>.
+@11598
+Took in the wounded of <place0.ｬ>.
+@11599
+Troops are reportedly deserting from low morale.
+@11600
+<officer0.ﾚ> completed the transport to <place0.｢>.
+@11601
+<unit0.z> morale rose.
+@11602
+<officer0.ﾚ>'s unit begins to retreat.
+@11603
+<force0.ﾇ>-<force1.ﾇ> relations improved.
+@11604
+<force0.ﾇ>-<force1.ﾇ> relations worsened.
+@11605
+<unit0.z> was reportedly routed.
+@11606
+<unit0.z> lost <num0>!
+@11607
+<unit0.z> commander changed to <officer0.ﾚ>.
+@11608
+<officer0.ﾚ> appointed Viceroy.
+@11609
+<officer0.ﾚ> retreated.
+@11609.1
+<officer0.ﾚ> and others retreated.
+@11610
+<officer0.ﾚ>'s unit changed its retreat destination.
+@11611
+<force0.ﾇ> lost its credit.
+@11612
+Discontent reportedly erupts among <force0.ﾇ>'s retainers.
+@11613
+<officer0.ﾚ>'s unit marches straight on to <place0.ｬ>.
+@11614
+<officer0.ﾚ> of <unit0.z> used <tactic0.a>.
+@11615
+<officer0.ﾚ> met with <officer1.ﾚ>.
+@11615.1
+<officer0.ﾚ> visited <officer1.ﾚ>.
+@11616
+<officer0.ﾚ> met <officer1.ﾚ> in secret.
+@11617
+The wounded of <unit0.z> surrendered to <force0.ﾇ>.
+@11618
+The wounded of <place0.ｬ> surrendered to <force0.ﾇ>.
+@11619
+Gold <num0> and food <num1> fell into <force0.ﾇ>'s hands!
+@11620
+<officer0.ﾚ> duels <force0.ﾇ>'s <officer1.ﾚ>.
+@11621
+<officer0.ﾚ> exploits <unit0.z>: <tactic0.a>!
+@11622
+<unit0.z> left an opening; <officer0.ﾚ>: <tactic0.a>!
+@11623
+<force0.ﾇ> grew in prestige.
+@11624
+Its goal achieved, the coalition against <force0.ﾉ> disbanded.
+@11625
+Rift between <force1.ﾇ> and anti-<force0.ﾉ> allies.
+@11626
+<place0.ｬ> surrendered to <force0.ﾇ>.
+@11627
+<officer0.ﾚ> sniped <officer1.ﾚ>: <str0>!
+@11628
+<officer0.ﾚ> returned with troops.
+@11629
+This is the Action Phase.
+@11630
+As time passes, officers act on their orders.
+@11631
+The results are shown here as reports.
+@11632
+These progress reports are kept for 10 days.
+@11633
+In the Strategy Phase, press <g F0B8><g F0B9> -> "Overview Map"
+@11634
+to review them at your leisure.
+@11635
+Unit commander changed to <officer0.ﾚ>.
+@11636
+Reports say <force0.ﾇ> is marching on <place0.｣>.
+@11638
+Reports say <force0.ﾇ> is building up troops in <place0.｣>.
+@11639
+Reports say <force0.ﾇ>'s <place0.｣> is thinly held.
+@11640
+<force0.ﾇ> is running a food deficit.
+@11641
+<force0.ﾇ> is running a gold deficit.
+@11642
+Reports say <officer0.ﾚ> is in <place0.｢>.
+@11644
+Reports say there is a talent in <place0.｢>.
+@11646
+Reports say there is a talent near <place0.｢>.
+@11647
+Reports say <item0.C> is in <place0.｢>.
+@11647.1
+Reports say <item0.C> is in <place0.｢>.
+@11649
+Reports say there is a rare treasure in <place0.｢>.
+@11651
+Reports say there is a rare treasure near <place0.｢>.
+@11652
+An ill omen hangs over <officer0.ﾚ> of <unit0.z>.
+@11655
+<force0.ﾇ> <force1.ﾎ> District: food deficit.
+@11656
+<force0.ﾇ> <force1.ﾎ> District: gold deficit.
+@11657
+Watch your diplomatic relations with <force0.ﾇ>.
+@11660
+<place0.ｫ> commander <officer0.ﾚ> is reportedly unhappy.
+@11661
+<officer0.ﾚ> and <officer1.ﾚ> reportedly get along well.
+@11663
+Reports say there are unused TP.
+@11664
+<officer0.ﾚ> fell in a duel!
+@11665
+<officer0.ﾚ> was sniped and fell!
+@11666
+<officer0.ﾚ> fell in the melee!
+@11667
+<unit0.z> reached the waypoint.
+@11669
+It's over! Men, fall back, fall back!
+@11669.1
+If you think you've won, you're sorely mistaken!
+@11669.2
+Curses, retreat! We'll settle this another day!
+@11670
+We've fought enough for today. Pull back!
+@11670.1
+I wanted to run wild a bit longer, but it's time to go.
+@11670.2
+Sound the retreat. We pull back for now!
+@11671
+More fighting only means more losses. It can't be helped, let us withdraw.
+@11671.1
+With no gains in sight, retreat is the wise course.
+@11671.2
+It is time. Let us withdraw swiftly.
+@11672
+I can't die yet. I'm pulling back.
+@11672.1
+At this rate, nine lives wouldn't be enough.
+@11672.2
+Fighting any longer would be reckless.
+@11673
+It's over! Men, fall back, fall back!
+@11673.1
+If you think you've won, you're dead wrong!
+@11673.2
+Curses, retreat! We'll settle this another day!
+@11674
+We've fought enough. Pull back!
+@11674.1
+I wanted to run wild a bit longer, but it's time.
+@11674.2
+Sound the retreat! We pull back for now!
+@11675
+More fighting only means more losses. It cannot be helped, we withdraw.
+@11675.1
+With no gains in sight, retreat would be the wise course.
+@11675.2
+It is time. We shall withdraw swiftly.
+@11676
+I cannot die yet. I am pulling back.
+@11676.1
+At this rate, nine lives would not be enough.
+@11676.2
+Fighting any longer is madness.
+@11678
+<item0.C> is gone! Where did it go?
+@11678.1
+Is anyone there? <item0.C> is gone!
+@11678.2
+<item0.C> was stolen?! Curse you, thief!
+@11679
+<item0.C> is gone?! How shameful to let thieves slip in.
+@11679.1
+To think that I would lose <item0.C>!
+@11679.2
+<item0.C> was stolen?! I won't forget this disgrace.
+@11680
+H-has anyone seen my <item0.C>?
+@11680.1
+<item0.C> is gone? Oh, how dreadful...
+@11680.2
+M-my <item0.C>... I can't find it...
+@11681
+<item0.C> is gone! Where did it go?
+@11681.1
+Is anyone there? <item0.C> is gone!
+@11682
+<item0.C> is gone, you say?! How shameful to let thieves slip in.
+@11682.2
+<item0.C> was stolen?! I shall not forget this disgrace.
+@11683
+H-has anyone seen my <item0.C>?
+@11683.1
+<item0.C> is gone? What is this...
+@11684
+<item0.C> is missing! Where did you put it?
+@11684.1
+Is anyone there? <item0.C> is missing!
+@11685
+<item0.C> is missing?! How shameful to let thieves slip in.
+@11686
+To have <item0.C> stolen... The worst blunder of my life.
+@11686.1
+Ugh, how shameful to let the enemy steal <item0.C>.
+@11686.2
+<item0.C> stolen? Blast, I let my guard down.
+@11687.1
+<item0.C> is missing? Oh, how dreadful...
+@11687.2
+M-my <item0.C>... It's nowhere to be found...
+@11688
+<item0.C> is missing! Where did you put it?
+@11688.1
+Is anyone there? <item0.C> is missing!
+@11689
+<item0.C> is missing, you say?! How shameful to let thieves slip in.
+@11690.2
+<item0.C> stolen? Blast, I was careless.
+@11691.1
+<item0.C> is missing? What is this...
+@11693
+The prisoner escaped?! What were the guards doing?
+@11693.1
+The prisoner is gone! What happened to the watch?
+@11693.2
+The enemy took our prisoner?! Curses, when?
+@11694
+The prisoner escaped, you say?! How pathetic!
+@11694.1
+To think that I would let a prisoner escape!
+@11694.2
+The prisoner was rescued?! Ugh, I won't forget this disgrace.
+@11695
+The prisoner escaped? The lax watch must be corrected.
+@11695.1
+How shameful to lose a prisoner we worked so hard to take.
+@11695.2
+The prisoner is gone? Giving chase now would be useless.
+@11696
+To slip past my watch and rescue the prisoner...
+@11696.1
+Oh, how dreadful... The prisoner escaped...
+@11696.2
+The prisoner escaped? This must be the enemy's doing...
+@11697
+The prisoner escaped, you say?! What were the guards doing?
+@11697.1
+The prisoner is gone! What happened to the watch?
+@11697.2
+The enemy took our prisoner, you say?! Curses, when?
+@11698
+The prisoner escaped, you say?! How pathetic!
+@11698.2
+The prisoner was rescued, you say?! Ugh, I shall not forget this disgrace.
+@11699
+The prisoner escaped, you say? The lax watch must be corrected.
+@11699.2
+The prisoner is nowhere to be seen? Giving chase now would be futile.
+@11700
+To slip past my watch and rescue the prisoner...
+@11700.1
+Wh-what is this... The prisoner escaped...
+@11700.2
+The prisoner escaped? The enemy's doing, no doubt...
+@11702
+Our gold was stolen?! What were the guards doing?
+@11702.1
+Gold is missing! What happened to the watch?
+@11702.2
+The enemy stole our gold?! Curses, when?
+@11703
+The treasury was ransacked? Curse their petty tricks!
+@11703.1
+Our war funds are dwindling. Did the enemy steal them?
+@11703.2
+Our gold was stolen?! Curse them, acting like common thieves!
+@11704
+Gold is missing? They must have slipped in last night.
+@11704.1
+The treasury key was stolen? Have the losses checked at once.
+@11704.2
+Our war funds were stolen? The lax watch must be corrected.
+@11705
+Our war funds are dwindling? Wh-what have they done...
+@11705.1
+The treasury lock was broken? Could our gold have been stolen...
+@11705.2
+To slip past my watch and steal our gold...
+@11706
+Our gold was stolen, you say?! What were the guards doing?
+@11706.1
+Gold is missing! What happened to the watch?
+@11706.2
+The enemy stole our gold, you say?! Curses, when?
+@11707
+The treasury was ransacked, you say? Curse their petty tricks!
+@11707.1
+Our war funds are dwindling. Did the enemy steal them?
+@11707.2
+Our gold was stolen, you say?! Curse them, acting like common thieves!
+@11708
+Gold is missing, you say? They must have slipped in last night.
+@11708.1
+The treasury key was stolen, you say? Have the losses checked at once.
+@11708.2
+Our war funds were stolen, you say? The lax watch must be corrected.
+@11709
+Our war funds are dwindling? Wh-what have they done...
+@11709.1
+The treasury lock was broken? Could our gold have been stolen...
+@11709.2
+To slip past my watch and steal our gold...
+@11711
+A fire?! Put it out, quickly!
+@11711.1
+The storehouse is burning?! What were the lookouts doing?
+@11711.2
+A fire in the granary?! Stop dawdling and put it out!
+@11712
+This was no accident. An enemy plot!
+@11712.1
+Arson?! Curse them, acting like night raiders!
+@11712.2
+Don't panic! Back to your posts and put out the fire!
+@11713
+Letting the enemy slip in was my blunder. Have the fire put out at once.
+@11713.1
+This was no accident. Everyone, fight the fire!
+@11713.2
+That the enemy could set a fire under my watch... Is there a secret way in?
+@11714
+Oh, how dreadful... And I made sure all fires were tended...
+@11714.1
+A-a fire? Could this be the enemy's doing...
+@11714.2
+Wh-what is this... The barracks are burning...
+@11715
+A fire, you say?! Put it out, now!
+@11715.1
+The storehouse is burning?! What were the lookouts doing?
+@11715.2
+A fire in the granary?! Quit dawdling and put it out!
+@11716
+This was no accident. An enemy plot!
+@11716.1
+Arson, you say?! Curse them, acting like night raiders!
+@11717
+Letting the enemy slip in was my blunder. Have the fire put out at once.
+@11717.1
+This was no accident. Have everyone fight the fire!
+@11717.2
+That the enemy could set a fire under my watch... Is there a secret way in?
+@11718
+Wh-what is this... And I made sure all fires were tended...
+@11718.1
+A-a fire, you say? The enemy's doing, no doubt...
+@11720
+Ugh, what are you doing?! Let go, let go of me!
+@11720.1
+Ugh! I won't forget this disgrace!
+@11720.2
+D-damn you!
+@11721
+Boil me or burn me, do as you please.
+@11721.1
+For one such as I to be caught... A blunder.
+@11721.2
+Struggling now would only prolong my shame.
+@11722
+A defeated general has nothing to say.
+@11722.1
+Now I can only leave my fate to Heaven.
+@11722.2
+I am prepared. I will say no more.
+@11723
+Th-this must be some mistake...
+@11723.1
+P-please, I beg you, spare my life...
+@11723.2
+I should have fled sooner...
+@11723.3
+I-I don't want to die here...
+@11723.4
+S-spare my life...
+@11724.1
+Ugh! I shall not forget this disgrace!
+@11725
+Boil me or burn me, do as you like.
+@11725.1
+For one such as I to be caught... A blunder.
+@11725.2
+Struggling now would only prolong my shame.
+@11726
+A defeated general has nothing to say.
+@11726.1
+Now I can only leave my fate to Heaven.
+@11726.2
+I am ready. There is nothing more to say.
+@11727
+Th-this must be some mistake...
+@11727.1
+P-please, spare my life...
+@11727.2
+I should have run sooner...
+@11728
+To think we would meet like this...
+@11728.1
+Is this some prank of Heaven...
+@11728.2
+It has come to this. So be it...
+@11730
+Curses, how pathetic! Fleeing in the face of the enemy!
+@11730.1
+We can't win like this! I'll let you off for now!
+@11730.2
+Curse you, <officer1.ﾚ>! I'm only running this once!
+@11731
+<officer1.ﾚ>'s unit is strong. Men, avoid battle for now!
+@11731.1
+Ugh! We're no match for <officer1.ﾚ>'s unit as we are!
+@11731.2
+This is no place to throw our lives away! Men, shake them off!
+@11732
+We are sure to lose ground like this. Avoid battles you cannot win.
+@11732.1
+The enemy is stronger than expected. We must change our plans.
+@11732.2
+We are hopelessly outnumbered. Everyone, avoid battle for now.
+@11733
+Eek! <officer1.ﾚ>'s unit! A-all troops, avoid battle!
+@11733.1
+Wh-what, <officer1.ﾚ>'s unit... Everyone, avoid battle at all costs!
+@11733.2
+Fighting <officer1.ﾚ>'s unit would cost us more lives than we have.
+@11734
+Curses, how pathetic! Fleeing in the face of the enemy!
+@11734.1
+We can't win like this! I'll let you off for now!
+@11734.2
+Curse you, <officer1.ﾚ>! We only run this once!
+@11735
+<officer1.ﾚ>'s unit is strong. Men, avoid battle for now!
+@11735.1
+Ugh! Are we no match for <officer1.ﾚ>'s unit as we are?!
+@11735.2
+This is no place to throw our lives away! Men, shake them off!
+@11736
+We are sure to lose ground like this. Avoid battles you cannot win.
+@11736.1
+The enemy is stronger than expected. A change of plans is in order.
+@11736.2
+We are hopelessly outnumbered. Everyone, avoid battle for now.
+@11737
+Gah! <officer1.ﾚ>'s unit! A-all troops, avoid battle!
+@11737.1
+Wh-what, <officer1.ﾚ>'s unit... Everyone, avoid battle at all costs!
+@11737.2
+Fighting <officer1.ﾚ>'s unit would cost us more lives than we have...
+@11739
+Turn around! Our enemy is <officer1.ﾚ>'s unit!
+@11739.1
+If we don't fight here, <officer0.ﾚ>'s unit will be shamed!
+@11739.2
+Change of plans! Strike down <officer1.ﾚ>'s unit!
+@11740
+My call on the spot! Men, hit <officer1.ﾚ>'s unit!
+@11740.1
+We can beat <officer1.ﾚ>'s unit now! Men, follow me!
+@11740.2
+While we're at it, my unit will take down <officer1.ﾚ>'s!
+@11741
+<officer1.ﾚ>'s unit is in trouble. We must not miss this chance.
+@11741.1
+Adapting is the mark of a true general. Let us strike <officer1.ﾚ>'s unit first.
+@11741.2
+Let us lay the groundwork. We will defeat <officer1.ﾚ>'s unit.
+@11742
+<officer1.ﾚ>'s unit is small... We should be able to win.
+@11742.1
+We are unlikely to lose to <officer1.ﾚ>'s unit as it is now.
+@11742.2
+With this strength we can beat <officer1.ﾚ>'s unit at little cost...
+@11743
+Turn around! Our enemy is <officer1.ﾚ>'s unit!
+@11743.1
+If we don't fight here, <officer0.ﾚ>'s unit will be shamed!
+@11743.2
+Change of plans! Strike down <officer1.ﾚ>'s unit!
+@11744
+My call on the spot! Men, hit <officer1.ﾚ>'s unit!
+@11744.1
+We can beat <officer1.ﾚ>'s unit now! Men, follow me!
+@11744.2
+While we're at it, my unit will take down <officer1.ﾚ>'s!
+@11745
+<officer1.ﾚ>'s unit is in trouble. We cannot miss this chance.
+@11745.1
+Adapting is the mark of a true general. We strike <officer1.ﾚ>'s unit first.
+@11745.2
+Time to lay the groundwork. We will defeat <officer1.ﾚ>'s unit.
+@11746
+<officer1.ﾚ>'s unit is small... We can win this.
+@11746.1
+We won't lose to <officer1.ﾚ>'s unit as it is now.
+@11746.2
+With this strength we can beat <officer1.ﾚ>'s unit at little cost...
+@11748
+Tch! We can't fight with troops this sluggish!
+@11748.1
+The troops are worn out! Men, pull back!
+@11748.2
+Fall back, fall back! We'll pull ourselves together!
+@11749
+The troops are at their limit. Men, we retreat!
+@11749.1
+Morale won't last any longer. All troops, secure a way out!
+@11749.2
+Men, summon your last strength! We'll cut our way out!
+@11750
+No battle can be fought with broken spirits. All troops, retreat calmly.
+@11750.1
+We must not misjudge when to withdraw. Let us fall back and regroup.
+@11750.2
+As I feared, morale has dropped. All troops, withdraw as planned.
+@11751
+With morale this low, we can't possibly keep fighting.
+@11751.1
+The soldiers are at their limit? We'd better pull back quickly...
+@11751.2
+Retreating here is part of the plan. There's no need to die in vain.
+@11752
+Tch! We can't fight with troops this sluggish!
+@11752.1
+The troops are worn out! Men, we pull back!
+@11752.2
+Fall back, fall back! We'll pull ourselves together!
+@11753
+The troops are at their limit. Men, we retreat!
+@11753.1
+Morale cannot last any longer. All troops, secure a way out!
+@11753.2
+Men, summon your last strength! We cut our way out!
+@11754
+No battle can be fought with broken spirits. All troops, retreat calmly.
+@11754.1
+We must not misjudge when to withdraw. We fall back and regroup.
+@11754.2
+So morale has dropped after all. All troops, withdraw as planned.
+@11755
+With morale this low, we cannot keep fighting.
+@11755.1
+The soldiers are at their limit? We must pull back at once...
+@11755.2
+Retreating here is part of the plan. There is no need to die in vain.
+@11757
+Curses, we're short of troops! Fall back!
+@11757.1
+Fall back, fall back! We'll be wiped out at this rate!
+@11757.2
+Too few troops! We pull back!
+@11758
+Men, don't throw your lives away! We retreat!
+@11758.1
+No more pointless deaths! All troops, pull back!
+@11758.2
+Leave the rear guard to me! All troops, retreat meanwhile!
+@11759
+Without enough troops it cannot be helped. Knowing when to retreat is the art of war.
+@11759.1
+We cannot let ourselves be wiped out. Let us go back and gather more troops.
+@11759.2
+There are too many of them. Everyone, retreat at once.
+@11760
+Th-this will wipe us out... Fall back, fall back!
+@11760.1
+A-all troops, retreat! We must stay alive first.
+@11760.2
+With so few troops we will lose... It is time to withdraw.
+@11761
+Curses! Not enough troops! Fall back!
+@11761.1
+Fall back, fall back! We'll be wiped out at this rate!
+@11761.2
+Too few troops! We pull back!
+@11762
+Men, don't throw your lives away! We retreat!
+@11762.1
+No more pointless deaths! All troops, pull back!
+@11762.2
+Leave the rear guard to me! All troops, retreat meanwhile!
+@11763
+Without enough troops it can't be helped. Knowing when to retreat is the art of war.
+@11763.1
+We cannot be wiped out. We go back and gather more troops.
+@11763.2
+There are too many of them. Everyone, retreat at once.
+@11764
+Th-this will wipe us out... Fall back, fall back!
+@11764.1
+A-all troops, retreat! We must stay alive first.
+@11764.2
+With so few troops we will lose... It is time to withdraw.
+@11766
+Curse you, <officer1.ﾚ>! Think you can get away?!
+@11766.1
+Running away, you coward! After <officer1.ﾚ>'s unit!
+@11766.2
+You won't escape! Men, after them, after them!
+@11767
+This is the moment! Men, chase <officer1.ﾚ>'s unit!
+@11767.1
+No general would let this chance slip. All troops, strike <officer1.ﾚ>'s unit!
+@11767.2
+We can't let the big fish get away. Pursue them!
+@11768
+Nothing ventured, nothing gained. All troops, pursue <officer1.ﾚ>'s unit.
+@11768.1
+Letting the big fish go would be folly. Wipe out <officer1.ﾚ>'s unit at once.
+@11768.2
+Strike the enemy while you can. Pursuing <officer1.ﾚ>'s unit comes first.
+@11769
+Let us pursue <officer1.ﾚ>'s unit. Victory is certain now.
+@11769.1
+Sometimes one must be bold... Let us try chasing <officer1.ﾚ>'s unit.
+@11769.2
+The enemy is fleeing in disorder. It should be safe to pursue.
+@11770
+Curse you, <officer1.ﾚ>! Thought you could get away?!
+@11770.2
+You won't escape! Men, after them, after them!
+@11771
+This is the moment! Men, chase <officer1.ﾚ>'s unit!
+@11771.2
+We cannot let the big fish get away. Pursue them!
+@11772
+Nothing ventured, nothing gained. All troops, pursue <officer1.ﾚ>'s unit.
+@11772.1
+Letting the big fish go would be folly. We wipe out <officer1.ﾚ>'s unit at once.
+@11772.2
+Strike the enemy while you can. Pursuing <officer1.ﾚ>'s unit comes first.
+@11773
+Pursue <officer1.ﾚ>'s unit. Victory is certain now.
+@11773.1
+Sometimes one must be bold... Let's try chasing <officer1.ﾚ>'s unit.
+@11773.2
+The enemy is fleeing in disorder. It should be safe to pursue.
+@11775
+We have no chance of winning. Retreating now is best.
+@11775.1
+We cannot push it with this strength. We will fall back and take stock.
+@11775.2
+We cannot waste our troops. Let us gather strength and try again.
+@11776
+I won't be the enemy's prey. Sound the retreat.
+@11776.1
+Marching any farther would be reckless... Let us pull back quickly.
+@11776.2
+We cannot push it with this strength. Retreat is the sensible choice.
+@11777
+We have no chance of winning. Retreating now is best.
+@11777.1
+We cannot push it with this strength. We fall back and take stock.
+@11777.2
+I will not waste troops. We regroup and try again.
+@11778
+I won't be the enemy's prey. Sound the retreat.
+@11778.1
+Marching any farther would be reckless... We pull back at once.
+@11778.2
+We cannot push it with this strength. Retreat is the sensible choice.
+@11780
+I haven't had my fill yet! Hit <officer1.ﾚ>'s unit next!
+@11780.1
+While we're at it! Crush <officer1.ﾚ>'s unit too!
+@11780.2
+Retreat in front of the enemy? Never! We strike <officer1.ﾚ>'s unit!
+@11781
+We hit <officer1.ﾚ>'s unit now! Glory will make up for going ahead alone.
+@11781.1
+We must not miss this chance. Strike <officer1.ﾚ>'s unit now!
+@11781.2
+<officer1.ﾚ>'s unit is right ahead. My unit charges on!
+@11782
+I haven't had my fill yet! Hit <officer1.ﾚ>'s unit next!
+@11782.1
+While we're at it! We crush <officer1.ﾚ>'s unit too!
+@11782.2
+Retreat in front of the enemy? Never! We strike <officer1.ﾚ>'s unit!
+@11783
+We hit <officer1.ﾚ>'s unit now! Glory will make up for going ahead alone.
+@11783.2
+<officer1.ﾚ>'s unit is right ahead. My unit charges on!
+@11785
+I haven't had my fill yet! On to <place0.ｬ>!
+@11785.1
+While we're at it! Crush <place0.ｬ> too!
+@11785.2
+Retreat in front of the enemy? Never! <place0.ｬ> is next!
+@11786
+We take <place0.ｬ> now! Glory will make up for going ahead alone.
+@11786.1
+We must not miss this chance. On to <place0.ｬ>!
+@11786.2
+<place0.ｬ> is right ahead. My unit charges on!
+@11787
+I haven't had my fill yet! On to <place0.ｬ>!
+@11787.1
+While we're at it! Crush <place0.ｬ> too!
+@11787.2
+Retreat in front of the enemy? Never! <place0.ｬ> is next!
+@11788
+We take <place0.ｬ>! Glory will make up for going ahead alone.
+@11788.1
+We must not miss this chance. On to <place0.ｬ>!
+@11788.2
+<place0.ｬ> is right ahead. My unit charges on!
+@11790
+Right, we head for <place0.ｬ>.
+@11790.1
+No point staying here. Withdraw to <place0.ｬ>!
+@11790.2
+We can't fight without an enemy. Back to <place0.ｬ>!
+@11791
+No need to rush for glory. Back to <place0.ｬ>!
+@11791.1
+For now, returning to <place0.ｬ> is the wise move.
+@11791.2
+Glory will have to wait. Head for <place0.ｬ>!
+@11792
+No enemies nearby. Let us return quickly.
+@11792.1
+With no enemy here, there is no reason to linger. Let us return and plan our next move.
+@11792.2
+There is no need to rush for glory. Let us withdraw to <place0.ｬ>.
+@11793
+If there's no enemy, it's best to withdraw.
+@11793.1
+There's no reason to linger. Let's withdraw.
+@11793.2
+There's no reason to stay here any longer.
+@11794
+Right, we head for <place0.ｬ>.
+@11794.1
+No point staying here. Withdraw to <place0.ｬ>!
+@11794.2
+We can't fight without an enemy. Back to <place0.ｬ>!
+@11795
+No need to rush for glory. Back to <place0.ｬ>!
+@11795.1
+For now, returning to <place0.ｬ> is the wise move.
+@11795.2
+Glory will have to wait. We head for <place0.ｬ>!
+@11796
+No enemies nearby. We return at once.
+@11796.1
+With no enemy here, there is no reason to linger. We return and plan our next move.
+@11796.2
+There is no need to rush for glory. We withdraw to <place0.ｬ>.
+@11797
+If there's no enemy, best to withdraw.
+@11797.1
+No reason to linger. We withdraw.
+@11797.2
+There is no reason to stay here any longer.
+@11799
+Turn around! We march on <place0.ｬ>!
+@11799.1
+Trouble can wait! Head for <place0.ｬ>!
+@11799.2
+First, we go to <place0.ｬ>!
+@11800
+For now, going to <place0.ｬ> is best.
+@11800.1
+Signal a change of course. We go to <place0.ｬ> for now!
+@11800.2
+Glory will have to wait. Head for <place0.ｬ>!
+@11801
+As newcomers we must pay our respects. Let us go to <place0.ｬ>.
+@11801.1
+Settling in comes first. Head for <place0.ｬ>.
+@11801.2
+Glory can be won any time. We go to <place0.ｬ> first.
+@11802
+I need a moment to breathe... Head for <place0.ｬ>.
+@11802.1
+There's no reason to linger. Let's go to <place0.ｬ>.
+@11802.2
+Head for <place0.ｬ>. We'll settle in there first.
+@11803
+Turn around! We march on <place0.ｬ>!
+@11803.1
+Trouble can wait! Head for <place0.ｬ>!
+@11803.2
+First, we go to <place0.ｬ>!
+@11804
+For now, going to <place0.ｬ> is best.
+@11804.1
+Signal a change of course. We go to <place0.ｬ> for now!
+@11805
+As newcomers we must pay our respects. We go to <place0.ｬ>.
+@11805.1
+Settling in comes first. All troops, head for <place0.ｬ>.
+@11805.2
+Glory can be won any time. We go to <place0.ｬ> first.
+@11806
+We need a moment to breathe... All troops, head for <place0.ｬ>.
+@11806.1
+No reason to linger. We go to <place0.ｬ>.
+@11806.2
+Head for <place0.ｬ> for now. We settle in there first.
+@11808
+Men, we retreat!
+@11808.1
+Men, pull back!
+@11808.2
+We retreat!
+@11809
+We fall back for now!
+@11809.1
+It has come to this. We withdraw at once.
+@11809.2
+Men, we're withdrawing!
+@11810
+There is no reason to linger. All troops, withdraw at once.
+@11810.1
+Prepare to return at once.
+@11810.2
+We must not waste our strength. All we can do now is withdraw.
+@11811
+Well then, let's retreat quickly.
+@11811.1
+Let's withdraw before we take needless losses.
+@11811.2
+All troops, we're pulling back.
+@11812
+Men, we retreat!
+@11812.1
+Men, pull back!
+@11812.2
+We retreat!
+@11813
+We fall back for now!
+@11813.1
+It has come to this. We withdraw at once.
+@11813.2
+Men, we're withdrawing!
+@11814
+There is no reason to linger. All troops, withdraw at once.
+@11814.1
+Prepare to return at once.
+@11814.2
+We must not waste our strength. All we can do now is withdraw.
+@11815
+Well then, let's retreat quickly.
+@11815.1
+We withdraw before we take needless losses.
+@11815.2
+All troops, pull back.
+@11817
+Things have changed! We head for <place1.ｫ>!
+@11817.1
+Halt, halt! We're going to <place1.ｫ> instead!
+@11817.2
+Forget <place0.ｫ>! Head for <place1.ｫ>!
+@11818
+It seems things have changed. We head for <place1.ｫ>!
+@11818.1
+New destination. All troops, turn toward <place1.ｫ>!
+@11818.2
+No <place0.ｫ> after all. We head for <place1.ｫ>!
+@11819
+We must see how things stand. Let us enter <place1.ｬ>.
+@11819.1
+There is no need to march on <place0.ｫ>. Let us make for <place1.ｬ>.
+@11819.2
+We must discuss how to respond. Let us head for <place1.ｬ>.
+@11820
+Had I known, I'd have gone to <place1.ｫ> from the start.
+@11820.1
+How dreadful... We have no choice but to go to <place1.ｫ>.
+@11820.2
+Now we have no choice but to head for <place1.ｬ>.
+@11821
+Things have changed! We head for <place1.ｫ>!
+@11821.1
+Halt, halt! We're going to <place1.ｫ> instead!
+@11821.2
+Forget <place0.ｫ>! Head for <place1.ｫ>!
+@11822
+It seems things have changed. We head for <place1.ｫ> for now!
+@11822.1
+New destination. All troops, turn toward <place1.ｫ>!
+@11822.2
+No <place0.ｫ> after all, then. Head for <place1.ｫ>!
+@11823
+We must see how things stand. We shall enter <place1.ｬ>.
+@11823.1
+There is no need to march on <place0.ｫ>. We make for <place1.ｬ>.
+@11823.2
+We must discuss how to respond. We shall head for <place1.ｬ>.
+@11824
+Had I known, I would have gone to <place1.ｫ> from the start.
+@11824.1
+What is this... We have no choice but to go to <place1.ｫ>.
+@11824.2
+Now we have no choice but to head for <place1.ｬ>.
+@11826
+Back, back! Construction is called off!
+@11826.1
+Construction is called off! Fall back, fall back!
+@11827
+Building <place0.?> is called off! All troops, back to <place1.ｫ>!
+@11827.1
+It seems things have changed. We withdraw to <place1.ｫ>!
+@11828
+Construction at <place0.ｫ> is called off. Gather the materials, we return.
+@11828.1
+We are calling off building <place0.?>. Let us go back for now.
+@11829
+Construction is called off. Let's withdraw before it gets messy.
+@11829.1
+If we can't build, all we can do is fall back...
+@11830
+Back, back! Construction is called off!
+@11830.1
+Construction is called off! Fall back, fall back!
+@11831
+Building <place0.?> is called off! All troops, back to <place1.ｫ>!
+@11831.1
+It seems things have changed. We withdraw to <place1.ｫ>!
+@11832
+Construction at <place0.ｫ> is called off. Gather the materials, we return.
+@11832.1
+I am calling off building <place0.?>. We go back for now.
+@11833
+Construction is called off. We withdraw before it gets messy.
+@11833.1
+If we cannot build, all we can do is fall back...
+@11835
+The transport is called off! Men, fall back, fall back!
+@11835.1
+Halt, halt! We turn back for now!
+@11836
+The transport is no longer needed. On to <place1.ｬ>!
+@11836.1
+The transport is called off! All troops, head for <place1.ｬ>!
+@11837
+The transport to <place0.ｫ> is no longer needed. We will start pulling back.
+@11837.1
+The transport is called off. We return to <place1.ｬ> at once.
+@11838
+The transport isn't needed anymore... Let's just pull back.
+@11838.1
+So the transport is off... Let's fall back and settle down.
+@11839
+The transport is called off! Men, fall back, fall back!
+@11839.1
+Halt, halt! We turn back for now!
+@11840
+The transport is no longer needed. On to <place1.ｬ>!
+@11840.1
+The transport is called off! All troops, head for <place1.ｬ>!
+@11841
+The transport to <place0.ｫ> is no longer needed. Begin pulling back.
+@11841.1
+The transport is called off. Return to <place1.ｬ> at once.
+@11842
+The transport isn't needed anymore... Let's just pull back.
+@11842.1
+So the transport is off... We fall back and settle down.
+@11844
+Halt, halt! We retreat to <place1.ｫ> instead!
+@11844.1
+Things have changed! Men, head for <place1.ｫ>!
+@11844.2
+We retreat to <place1.ｫ> instead! Don't dawdle!
+@11845
+Change of retreat route. All troops, turn toward <place1.ｫ>!
+@11845.1
+We cannot reach <place0.ｫ> like this. All troops, head for <place1.ｫ>!
+@11845.2
+If <place0.ｫ> is out, we'll have to go to <place1.ｫ>.
+@11846
+It seems the situation has changed. Let us head for <place1.ｫ>.
+@11846.1
+We need to confirm the reports. Let us go to <place1.ｫ>.
+@11846.2
+All troops, halt. We will retreat to <place1.ｫ> instead.
+@11847
+It can't be helped... Let's fall back to <place1.ｫ>.
+@11847.1
+Marching on is pointless... Let's head for <place1.ｫ>.
+@11847.2
+If only we had gone to <place1.ｫ> from the start...
+@11848
+Halt, halt! We retreat to <place1.ｫ> instead!
+@11848.1
+Things have changed! Men, head for <place1.ｫ>!
+@11848.2
+We retreat to <place1.ｫ> instead! Don't dawdle!
+@11849
+Change of retreat route. We now make for <place1.ｫ>!
+@11849.2
+If <place0.ｫ> is out, we must go to <place1.ｫ>.
+@11850
+It seems the situation has changed. We shall head for <place1.ｫ>.
+@11850.1
+We need to confirm the reports. We shall go to <place1.ｫ>.
+@11850.2
+All troops, halt. We retreat to <place1.ｫ> instead.
+@11851
+It can't be helped. Fall back to <place1.ｫ>, then...
+@11851.1
+Marching on is pointless... We head for <place1.ｫ>.
+@11851.2
+If only we had gone to <place1.ｫ> from the start...
+@11853
+Yes! It's finished!
+@11853.1
+Quite a fine piece of work!
+@11853.2
+Yes! <place0.?> is finished!
+@11854
+That finishes it. Well done, men!
+@11854.1
+This will do nicely. Good work, men!
+@11854.2
+Good, work like this leaves nothing to be desired.
+@11855
+<place0.?> is now complete. The battle should turn in our favor.
+@11855.1
+It is finally complete. Now, how best to use it.
+@11855.2
+Built this well, it will serve its purpose.
+@11856
+It's finally done. It was worth all the trouble.
+@11856.1
+I hope this becomes a stronghold that protects our army...
+@11856.2
+It's complete. I'd say it's flawless work.
+@11857
+Yes! It's finished!
+@11857.1
+Quite a fine piece of work!
+@11857.2
+Yes! <place0.?> is finished!
+@11858
+That finishes it. Well done, men!
+@11858.1
+This will do. Good work, men!
+@11858.2
+Good, no one could fault work like this.
+@11859
+<place0.?> is now complete. The battle should turn our way.
+@11859.1
+It is finally complete. Now, how best to use it.
+@11859.2
+Built this well, it will serve its purpose.
+@11860
+It is finally done. It was worth the trouble.
+@11860.1
+I hope this becomes a stronghold that protects our army...
+@11860.2
+It is complete. Flawless work, I would say.
+@11862
+A revolt in <place0.ｫ>? Curses, at a time like this!
+@11862.1
+Ordered to retreat? What bad timing!
+@11862.2
+<place0.ｫ> is about to fall? This is bad!
+@11863
+That's the retreat signal. Withdraw, and watch for pursuers!
+@11863.1
+The enemy is behind us?! It can't be helped, fall back!
+@11863.2
+Signs of a revolt?! We'll have to fall back for now.
+@11864
+A revolt in <place0.ｫ>? It cannot be helped, let us withdraw.
+@11864.1
+The enemy is ten times our number? We must fall back for now.
+@11864.2
+Our allies in the rear were crushed? Best to return at once.
+@11865
+A revolt in <place0.ｫ>? Wh-what is happening...
+@11865.1
+Our allies in the rear were crushed?! Th-this is a disaster.
+@11865.2
+Unrest in <place0.ｫ>? W-we must hurry back...
+@11866
+A revolt in <place0.ｫ>? Curses, at a time like this!
+@11866.1
+Ordered to retreat? What bad timing!
+@11866.2
+<place0.ｫ> is about to fall? This is bad!
+@11867
+That's the retreat signal. Withdraw, and watch for pursuers!
+@11867.1
+The enemy is behind us?! It cannot be helped, fall back!
+@11867.2
+Signs of a revolt?! We have to fall back for now.
+@11868
+A revolt in <place0.ｫ>? It cannot be helped, we withdraw.
+@11868.1
+The enemy is ten times our number? We must fall back for now.
+@11868.2
+Our allies in the rear were crushed? Best to return at once.
+@11869
+A revolt in <place0.ｫ>? Wh-what is this...
+@11869.1
+Our allies in the rear were crushed?! Th-this is a disaster.
+@11869.2
+Unrest in <place0.ｫ>? W-we must hurry back...
+@11871
+What are you doing? Don't break formation!
+@11871.1
+Hey, don't move on your own! Stay at your posts!
+@11871.2
+Who told you to change formation? Don't move on your own!
+@11872
+An order to change formation? Who gave that?!
+@11872.1
+Ugh, the formation is falling apart. An enemy plot!
+@11872.2
+Restore the formation! We'll be wiped out like this.
+@11873
+Soldiers leaving their posts? Enemy spies must be at work.
+@11873.1
+The enemy broke our formation. Regroup at once.
+@11873.2
+To break my formation... The enemy is quite good.
+@11874
+Wh-what is going on?! The soldiers are leaving their posts...
+@11874.1
+Th-the formation is falling apart. We can't fight like this.
+@11874.2
+Wh-what is this?! The formation is falling apart...
+@11875.1
+Hey, don't move on your own! Stay at your posts!
+@11875.2
+Who told you to change formation? Don't move on your own!
+@11876
+An order to change formation? Who gave that?!
+@11876.2
+Restore the formation! We'll be wiped out like this.
+@11877
+Soldiers leaving their posts? Enemy spies must be at work.
+@11877.1
+The enemy broke our formation. Regroup at once.
+@11877.2
+To break my formation... The enemy is not bad at all.
+@11878
+Wh-what is going on?! The soldiers are leaving their posts...
+@11878.1
+Th-the formation is falling apart. We cannot fight like this.
+@11878.2
+Wh-what is this?! The formation is falling apart...
+@11880
+Hey, don't run! I said don't run!
+@11880.1
+Curses, you fools! Taken in by idle talk!
+@11880.2
+Curses, don't run! Can't you see it's a ploy?
+@11881
+How dreadful. I've lost the soldiers' trust.
+@11881.1
+Once soldiers scatter, getting them back is near impossible.
+@11881.2
+How shameful. This is due to my own lack of virtue.
+@11882
+Oh n-no... The soldiers are deserting...
+@11882.1
+Grr... The soldiers have deserted...
+@11882.2
+Th-they got me... The soldiers have lost heart...
+@11883
+Hey, don't run! I told you not to run!
+@11883.1
+Curses, you idiots! Taken in by idle talk!
+@11883.2
+Curses, don't run! Can't you see it's a ploy?!
+@11884
+What is this... Have I lost the soldiers' trust?
+@11884.1
+Once soldiers scatter, getting them back is near impossible.
+@11884.2
+How shameful. This comes of my own lack of virtue.
+@11885.1
+Grr... The soldiers have deserted...
+@11885.2
+Th-they got me... The soldiers have lost heart...
+@11887
+This is bad! We can't fight like this!
+@11887.1
+Oh no! It's <tactic0.a>!
+@11887.2
+Curse you! Making a fool of me!
+@11888
+Falling for a trick like this shames our army!
+@11888.1
+You've done it now! The troops are terrified.
+@11888.2
+How dreadful! To lose heart at a time like this!
+@11889
+Wh-what is this fog?! I can't see ahead...
+@11889.1
+R-rocks from the sky! Eeek!
+@11889.2
+A s-sudden gale! I can't open my eyes...
+@11890
+Blast! We cannot fight like this!
+@11890.1
+Oh no! <tactic0.a>!
+@11890.2
+Curse you! Making a fool of me!
+@11891
+Falling for a trick like this shames our army!
+@11891.1
+You've done it now! The troops are terrified.
+@11891.2
+What is this! To have our spirits crushed like this!
+@11892
+Wh-what is this fog?! I cannot see ahead...
+@11892.1
+R-rocks from the sky! Aaagh!
+@11892.2
+A s-sudden gale! I cannot open my eyes...
+@11894
+This is bad! The troops are running away!
+@11894.2
+Curse you! Such petty tricks!
+@11895
+They got us! We can't fight like this.
+@11895.1
+Ugh, with them this frightened, I can't restore order.
+@11895.2
+How dreadful! Unable to fight at a time like this!
+@11896
+I never expected the troops to be this shaken.
+@11896.1
+Fear, once planted, is near impossible to wipe away.
+@11896.2
+I can't stop this panic. I underestimated <tactic0.a>.
+@11897
+Bl-black shadows swarming in the sky...
+@11897.1
+Wh-what is that?! A huge eye in the sky...
+@11897.2
+A f-figure in the sky! That is no human...
+@11898
+Blast! The troops are running away!
+@11899
+They got us! We cannot fight like this.
+@11899.1
+Ugh, with them this frightened, I cannot restore order.
+@11899.2
+What is this! Unable to fight at a time like this!
+@11900
+I never expected the troops to be this shaken.
+@11900.1
+Fear, once planted, is near impossible to wipe away.
+@11900.2
+I cannot stop this panic. I underestimated <tactic0.a>.
+@11901.1
+Wh-what is that?! A huge eye in the sky...
+@11901.2
+A f-figure in the sky... That is no human...
+@11903
+This is bad! There's no avoiding this!
+@11903.2
+Aah! They got us!
+@11904
+Oh no! We can't avoid this.
+@11904.1
+How dreadful! All because we took this road.
+@11904.2
+Ugh, to lose precious troops in a place like this!
+@11905
+Gorges and <tactic0.a> go together. How shameful not to notice.
+@11905.1
+Neglecting to watch for <tactic0.a>... Was I too carried away?
+@11905.2
+To lose so many troops here... How pathetic.
+@11906
+Eek... Rocks are falling...!
+@11906.1
+Kyaa! W-we'll be crushed...
+@11906.2
+M-my soldiers are buried...
+@11907
+Blast! There is no avoiding this!
+@11907.2
+Gwah! I was careless!
+@11908
+Oh no! We cannot avoid this.
+@11908.1
+What is this! All because we took this road.
+@11909.1
+Neglecting to watch for <tactic0.a>... I was too carried away.
+@11910.1
+Argh! W-we'll be crushed...
+@11912
+This is bad! The ships won't hold!
+@11913
+Ugh, to think they'd set a trap in a place like this!
+@11913.1
+Oh no, <tactic0.a>! So that's what the enemy was after.
+@11913.2
+For one such as I... What a blunder!
+@11914
+Well, for me of all people, they've scored one on me.
+@11914.1
+For me of all people... I underestimated the enemy.
+@11914.2
+For one such as I to have my ships wrecked like this...
+@11915
+Eek... The ship is sinking...!
+@11915.1
+Blub, blub! Someone pull me out!
+@11915.2
+M-my fleet is sinking...
+@11916
+Blast! The ships will not hold!
+@11917.1
+Oh no, <tactic0.a>! So that's what the enemy was after.
+@11918
+Well, for me of all people, they scored one on me.
+@11918.1
+For me of all people... It seems I underestimated the enemy.
+@11919.1
+Blub, blub! Someone pull me out!
+@11919.2
+M-my fleet is sinking...
+@11921
+This is bad! The fire is too strong!
+@11921.1
+Oh no! A fire attack!
+@11922.1
+How dreadful! All because we entered the forest.
+@11923
+I thought I smelled smoke. A fire attack, as I suspected.
+@11923.1
+The fire is so strong... They must have laid fish oil.
+@11923.2
+For one such as I to be caught in a fire attack... Disgraceful.
+@11924
+Cough, cough, cough! I can't see through the smoke...!
+@11924.1
+Eeek! The fire is all around me...!
+@11924.2
+Kyaa! My clothes are on fire...!
+@11925
+Blast! The fire is too strong!
+@11925.1
+Oh no! A fire attack!
+@11926.1
+What is this! All because we entered the forest.
+@11927
+I thought I smelled smoke. A fire attack, as I suspected.
+@11927.1
+The fire is so strong... They must have laid fish oil.
+@11928
+Cough, cough, cough! I cannot see through the smoke...!
+@11928.2
+Hot, hot, hot! My clothes are on fire...!
+@11930
+A pit trap? How cowardly!
+@11930.1
+Oh no! A pit trap!
+@11931
+Oh no! They tricked us good.
+@11931.1
+A pit trap here? You'll pay for this!
+@11931.2
+Ugh, so this is what the enemy was after!
+@11932
+A blunder, for me of all people. To fall for such a trick.
+@11932.1
+For me of all people... Was I a bit too carried away?
+@11932.2
+For one such as I... How disgraceful.
+@11933
+Wh-when did they set this trap...
+@11933.1
+Eek! S-someone help me...!
+@11933.2
+Ow, ow, ow... I fell into a pit trap...
+@11934.1
+Oh no! A pit trap!
+@11935
+Oh no! They tricked us good.
+@11935.1
+A pit trap here? You will pay for this!
+@11935.2
+Ugh, so this is what the enemy was after!
+@11936
+A blunder, for me of all people. To fall for such a trick.
+@11936.1
+For me of all people... Was I a bit too carried away?
+@11937.1
+Whoa! S-someone help me...!
+@11937.2
+Ow, ow, ow... To fall into a pit trap...
+@11939
+Curse you! Making a fool of me!
+@11939.1
+Grrr! Don't get cocky!
+@11939.2
+Curse you! You'll pay for this!
+@11940
+They got me! This comes of my own lack of virtue.
+@11940.1
+Ugh, to lose the soldiers' trust... How shameful!
+@11940.2
+Ugh, I failed to win my men's hearts.
+@11941
+How dreadful. The soldiers' morale is wilting.
+@11941.1
+They got us. A clever move, given the situation.
+@11941.2
+Using this move here... How hateful of them.
+@11942
+Oh n-no... The soldiers are losing heart.
+@11942.1
+Grr... Such cowardly tricks...
+@11942.2
+Th-they got me... This is bad.
+@11943
+Curse you! Making a fool of me!
+@11943.1
+Grrr! Don't get cocky!
+@11943.2
+Curse you! You will pay for this!
+@11944
+They got me! This comes of my own lack of virtue.
+@11945
+What is this... The soldiers' morale is wilting.
+@11945.1
+They got us. A clever move, given the situation.
+@11945.2
+Using this move here... How hateful of them.
+@11946
+Oh n-no... The soldiers are losing heart.
+@11946.1
+Grr... Such cowardly tricks...
+@11946.2
+Th-they got me... This is bad.
+@11948
+Curses, is this any time to fall for <tactic0.a>?!
+@11948.1
+Curse you! Such petty tricks!
+@11948.2
+Plots are for cowards! Can't you fight fair?
+@11949
+They got us. To fall for a trick like this!
+@11949.1
+To be thrown off by something this small... How pathetic!
+@11949.2
+For one such as I... What a blunder!
+@11950
+The unit won't obey. An enemy plot, no doubt.
+@11950.1
+Falling for such a plot... Was I too carried away?
+@11950.2
+They got us. I still have much to learn.
+@11951
+Wh-what is wrong? The soldiers won't obey...
+@11951.1
+Oh n-no... They'll beat us like this.
+@11952.2
+Plots are for cowards! Can't you fight fair?!
+@11953
+They got us. To fall for a trick like this!
+@11953.2
+For one such as I... I was careless!
+@11954
+I cannot control the unit. An enemy plot, no doubt.
+@11954.1
+Falling for such a plot... Was I too carried away?
+@11954.2
+They got us. I still have much to learn.
+@11955
+Wh-what is wrong? The soldiers will not obey...
+@11955.1
+Oh n-no... They will beat us like this.
+@11957
+Good, free the prisoners while we're at it!
+@11957.1
+There are prisoners! Rescue them!
+@11957.2
+A prisoner cage! Smash it!
+@11958
+That's a prisoner cage over there. Good, set them free!
+@11958.1
+That's a prisoner cart. Good, smash it!
+@11958.2
+The enemy left the prisoner cart. Now's our chance!
+@11959
+So the prisoners were here after all. Let us free them while we can.
+@11959.1
+A prisoner cage in a place like this... Heaven must be guiding us.
+@11959.2
+Let us free the prisoners too. I can just see the enemy general's face.
+@11960
+That's a prisoner cage... Let's rescue them while we can.
+@11960.1
+The prisoners are lightly guarded... We could rescue them now.
+@11960.2
+That's a prisoner cage... Let's send men to help them.
+@11961.1
+There are prisoners! Rescue them!
+@11961.2
+A prisoner cage! Smash it!
+@11962
+Is that a prisoner cage over there? Good, set them free!
+@11962.1
+That's a prisoner cart. Good, smash it!
+@11962.2
+The enemy left the prisoner cart. Now's our chance!
+@11963
+So the prisoners were here after all. We free them while we can.
+@11963.1
+A prisoner cage in a place like this... Heaven must be guiding us.
+@11963.2
+We free the prisoners too. I can just see the enemy general's face.
+@11964
+That's a prisoner cage... Shall we rescue them while we can?
+@11964.1
+The prisoners are lightly guarded... We can rescue them now.
+@11964.2
+That's a prisoner cage... I will send men to help them.
+@11966
+With morale like this, we can't possibly win!
+@11966.1
+What a disgrace! Turning tail and running!
+@11966.2
+Morale is far too low! We're getting out of here!
+@11967
+Change of plans! All troops, focus on retreat!
+@11967.1
+Don't mistake recklessness for courage! We go back and restore morale.
+@11967.2
+I'm responsible for my soldiers' lives. With no morale, we fall back!
+@11968
+We cannot fight while gasping for breath. Retreat is unavoidable.
+@11968.1
+Weary soldiers do not hear orders. Let us end this reckless battle.
+@11968.2
+Forced to retreat here... It seems I misjudged.
+@11969
+R-run, run! Fighting with this morale is madness.
+@11969.1
+Forget the orders. If we die, it's all for nothing.
+@11969.2
+I refuse to die in a reckless battle. We must survive, whatever it takes...
+@11970
+With morale like this, we cannot possibly win!
+@11970.1
+What a disgrace! Turning tail and running!
+@11970.2
+Morale is far too low! We're getting out of here!
+@11971
+Change of plans! All troops, focus on retreat!
+@11971.1
+Don't mistake recklessness for courage! We go back and restore morale.
+@11971.2
+I am responsible for my soldiers' lives. With no morale, we fall back!
+@11972
+Gasping for breath, we cannot fight. Retreat is unavoidable.
+@11972.1
+Weary soldiers do not hear their general. We end this reckless battle.
+@11972.2
+Forced to retreat here... It seems I misjudged.
+@11973
+R-run, run! Fighting with this morale is madness.
+@11973.1
+Forget the orders. If we die, it is all for nothing.
+@11973.2
+I refuse to die in a reckless battle. We must survive, whatever it takes...
+@11975
+With so few troops, we can't possibly win!
+@11975.1
+There's no turning this around! Fall back to <place0.ｬ>!
+@11975.2
+Too few troops! We're getting out of here!
+@11976
+Stop the attack! My unit retreats now!
+@11976.1
+We can't win with these numbers! Men, withdraw at once!
+@11976.2
+Fall back for now! We'll be wiped out like this!
+@11977
+When things change, so must our plans. Focus only on withdrawing now.
+@11977.1
+They pushed us back more than expected. We have no choice but to fall back.
+@11977.2
+Let us avoid reckless battles. We fall back now and prepare for another day.
+@11978
+...It was reckless after all. Everyone, fall back, fall back!
+@11978.1
+Th-this is not what I was told... A-all troops, withdraw!
+@11978.2
+I won't die for a foolish plan. Everyone, retreat.
+@11979
+With so few troops, we cannot possibly win!
+@11979.1
+There is no turning this around! Fall back to <place0.ｬ>!
+@11979.2
+Too few troops! We're getting out of here!
+@11980
+Stop the attack! My unit retreats now!
+@11980.1
+We cannot win with these numbers! Men, withdraw at once!
+@11980.2
+Fall back for now! We'll be wiped out like this.
+@11981.1
+They pushed us back more than expected. We have no choice but to fall back.
+@11981.2
+Reckless battles are best avoided. We fall back now and prepare for another day.
+@11982
+...It was reckless after all. Everyone, fall back, fall back!
+@11982.1
+Th-this is not what I was told... A-all troops, withdraw!
+@11982.2
+I will not die for a foolish plan. Everyone, retreat.
+@11984
+Consider it a gift! Hit <officer1.ﾚ>'s unit!
+@11984.1
+All at once! Scatter <officer1.ﾚ>'s unit!
+@11985
+All troops, strike <officer1.ﾚ>'s unit! Let's show them our strength!
+@11985.1
+Men, keep moving! We strike <officer1.ﾚ>'s unit now!
+@11986
+Taking <officer1.ﾚ>'s unit as a gift might be amusing. All troops, ready for battle.
+@11986.1
+Simply moving on would be dull. Let us attack <officer1.ﾚ>'s unit.
+@11987
+We can still fight now... Let us take on <officer1.ﾚ>'s unit.
+@11987.1
+We can handle <officer1.ﾚ>'s unit. Let us engage them.
+@11988
+Consider it a gift! Hit <officer1.ﾚ>'s unit!
+@11988.1
+All at once! Scatter <officer1.ﾚ>'s unit!
+@11989
+All troops, strike <officer1.ﾚ>'s unit! Let's show them our strength!
+@11989.1
+Men, keep moving! We strike <officer1.ﾚ>'s unit now!
+@11990
+Taking <officer1.ﾚ>'s unit as a gift might be amusing. All troops, ready for battle.
+@11990.1
+Simply moving on would be dull. We shall attack <officer1.ﾚ>'s unit.
+@11991
+We can still fight now... We shall take on <officer1.ﾚ>'s unit.
+@11991.1
+We can handle <officer1.ﾚ>'s unit. We engage them.
+@11993
+Consider it a gift! Hit <place0.ｬ>!
+@11993.1
+All at once! Crush <place0.ｬ>!
+@11994
+All troops, make for <place0.ｬ>! Let's show them our strength!
+@11994.1
+Men, keep moving! We attack <place0.ｬ> in one push!
+@11995
+Taking <place0.ｬ> as a gift might be amusing. All troops, ready for battle.
+@11995.1
+Simply moving on would be dull. Let us attack <place0.ｬ>.
+@11996
+We can still fight now... Let us take on <place0.ｬ>.
+@11996.1
+We can manage an attack on <place0.ｬ>. Let us engage.
+@11997
+Consider it a gift! Hit <place0.ｬ>!
+@11997.1
+All at once! Crush <place0.ｬ>!
+@11998
+All troops, make for <place0.ｬ>! Let's show them our strength!
+@11998.1
+Men, keep moving! We attack <place0.ｬ> now!
+@11999
+Taking <place0.ｬ> as a gift might be amusing. All troops, ready for battle.
+@11999.1
+Simply moving on would be dull. We shall attack <place0.ｬ>.

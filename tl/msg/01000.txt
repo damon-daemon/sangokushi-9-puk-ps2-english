@@ -1,0 +1,816 @@
+@1224
+Strike
+@1227
+Assault
+@1230
+Melee
+@1233
+Sortie
+@1236
+Charge
+@1239
+Onslaught
+@1242
+Mounted
+@1245
+Running
+@1248
+Flying
+@1251
+Volley
+@1254
+Barrage
+@1257
+Arrowstorm
+@1260
+Ramship
+@1263
+Arrowship
+@1266
+Warship
+@1269
+Tower
+@1272
+Ram
+@1275
+Catapult
+@1278
+Elephants
+@1281
+Construct
+@1284
+Golems
+@1287
+Dismantle
+@1290
+Shield
+@1293
+Confuse
+@1296
+Trap
+@1299
+Cajole
+@1302
+Illusion
+@1305
+Taunt
+@1308
+Rally
+@1311
+Heal
+@1314
+Magic
+@1317
+Arrowrain
+@1320
+Arrowgale
+@1323
+Boarding
+@1326
+Storm Boarding
+@1329
+Pit
+@1332
+Fire
+@1335
+Whirlpool
+@1338
+Rockslide
+@1341
+Rockfall
+@1344
+Platform
+@1398
+Red Hare
+@1400
+Hexmark
+@1402
+Storm
+@1404
+Shadow
+@1406
+Bloodstar
+@1408
+Wheeled Chair
+@1410
+Seven Star Blade
+@1412
+Sword of the Heavens
+@1414
+Sword of Light
+@1416
+Crescent Halberd
+@1418
+Blue Dragon
+@1420
+Viper Blade
+@1422
+Serpent Spear
+@1424
+Swords of Fate
+@1426
+Ancestral Sword
+@1428
+War Trident
+@1430
+Twin Crescent
+@1432
+Great Axe
+@1434
+Steel Flail
+@1436
+Thorned Mace
+@1438
+Shooting Star
+@1440
+Scimitar Spear
+@1442
+Claw Mace
+@1444
+Chain Ball
+@1446
+Flying Swords
+@1448
+Throwing Blade
+@1450
+Hand Spear
+@1452
+Sleeve Darts
+@1454
+Bow of Yang Youji
+@1456
+Bow of Li Guang
+@1458
+Art of War
+@1460
+The 24 War Manuals
+@1462
+Scrolls of Taigong
+@1464
+Three Strategies
+@1466
+Rules of Sima
+@1468
+Wu Zi
+@1470
+Sun Bin Strategies
+@1472
+Tactics of Wei
+@1474
+Wei Liao Zi
+@1476
+Mo Zi
+@1478
+Meng De
+@1480
+Guan Zi
+@1482
+Yan Zi Annals
+@1484
+Scrolls of Lord Shang
+@1486
+Han Fei Zi
+@1488
+Hidden Scrolls of Zhou
+@1490
+Treatise on Agriculture
+@1492
+Chun Qiu Annals
+@1494
+The Grand Histories
+@1496
+History of the Han
+@1498
+Warring States
+@1000
+Volley
+@1001
+Barrage
+@1002
+Arrowstorm
+@1003
+Ramship
+@1004
+Arrowship
+@1005
+Warship
+@1006
+Tower
+@1007
+Ram
+@1008
+Catapult
+@1009
+Elephants
+@1010
+Construct
+@1011
+Golems
+@1012
+Dismantle
+@1013
+Shield
+@1014
+Confuse
+@1015
+Trap
+@1016
+Cajole
+@1017
+Illusion
+@1018
+Taunt
+@1019
+Rally
+@1020
+Heal
+@1021
+Magic
+@1022
+Arrowrain
+@1023
+Arrowgale
+@1024
+Boarding
+@1025
+Storm Board
+@1026
+Pit
+@1027
+Fire
+@1028
+Whirlpool
+@1029
+Rockslide
+@1030
+Rockfall
+@1031
+Platform
+@1032
+<empty>
+@1033
+Direction
+@1034
+Tactics
+@1035
+Trait
+@1036
+District
+@1037
+Force
+@1038
+Force
+@1039
+Kingdom
+@1040
+District
+@1041
+Kingdom
+@1042
+Kingdom
+@1043
+Ruler Officer ID
+@1044
+Ruler Face ID
+@1045
+Ruler
+@1046
+Advisor
+@1047
+Credit
+@1048
+Repute
+@1049
+Title
+@1050
+Title
+@1051
+Gold
+@1052
+Gold Balance
+@1053
+Food
+@1054
+Food Balance
+@1055
+Gold
+@1056
+Gold Balance
+@1057
+Food
+@1058
+Food Balance
+@1059
+POP
+@1060
+Draft Pool
+@1061
+Troops
+@1062
+Wounded
+@1063
+POP
+@1064
+Draft Pool
+@1065
+Troops
+@1066
+Wounded
+@1067
+Strike
+@1068
+Assault
+@1069
+Melee
+@1070
+Sortie
+@1071
+Charge
+@1072
+Onslaught
+@1073
+Mounted
+@1074
+Running
+@1075
+Flying
+@1076
+Volley
+@1077
+Barrage
+@1078
+Arrowstorm
+@1079
+Ramship
+@1080
+Arrowship
+@1081
+Warship
+@1082
+Tower
+@1083
+Ram
+@1084
+Catapult
+@1085
+Elephants
+@1086
+Construct
+@1087
+Golems
+@1088
+Dismantle
+@1089
+Shield
+@1090
+Confuse
+@1091
+Trap
+@1092
+Cajole
+@1093
+Illusion
+@1094
+Taunt
+@1095
+Rally
+@1096
+Heal
+@1097
+Magic
+@1098
+Arrowrain
+@1099
+Arrowgale
+@1100
+Boarding
+@1101
+Storm Board
+@1102
+Pit
+@1103
+Fire
+@1104
+Whirlpool
+@1105
+Rockslide
+@1106
+Rockfall
+@1107
+Platform
+@1108
+Tactics
+@1109
+Coalition Flag
+@1110
+Coalition Leader Flag
+@1111
+Coalition Target Flag
+@1112
+Coalition
+@1113
+Target
+@1114
+Policy
+@1115
+Target
+@1116
+Force 0 Relations
+@1117
+Force 1 Relations
+@1118
+Force 2 Relations
+@1119
+Force 3 Relations
+@1120
+Force 4 Relations
+@1121
+Force 5 Relations
+@1122
+Force 6 Relations
+@1123
+Force 7 Relations
+@1124
+Force 8 Relations
+@1125
+Force 9 Relations
+@1126
+Force 10 Relations
+@1127
+Force 11 Relations
+@1128
+Force 12 Relations
+@1129
+Force 13 Relations
+@1130
+Force 14 Relations
+@1131
+Force 15 Relations
+@1132
+Force 16 Relations
+@1133
+Force 17 Relations
+@1134
+Force 18 Relations
+@1135
+Force 19 Relations
+@1136
+Force 20 Relations
+@1137
+Force 21 Relations
+@1138
+Force 22 Relations
+@1139
+Force 23 Relations
+@1140
+Force 24 Relations
+@1141
+Force 25 Relations
+@1142
+Force 26 Relations
+@1143
+Force 27 Relations
+@1144
+Force 28 Relations
+@1145
+Force 29 Relations
+@1146
+Force 30 Relations
+@1147
+Force 31 Relations
+@1148
+Force 32 Relations
+@1149
+Force 33 Relations
+@1150
+Force 34 Relations
+@1151
+Force 35 Relations
+@1152
+Force 36 Relations
+@1153
+Force 37 Relations
+@1154
+Force 38 Relations
+@1155
+Force 39 Relations
+@1156
+Force 40 Relations
+@1157
+Force 41 Relations
+@1158
+Force 42 Relations
+@1159
+Force 43 Relations
+@1160
+Force 44 Relations
+@1161
+Force 45 Relations
+@1162
+Force 46 Relations
+@1163
+Force 47 Relations
+@1164
+Force 48 Relations
+@1165
+Force 49 Relations
+@1166
+Relations
+@1167
+Requester
+@1168
+Enemy
+@1169
+Terms
+@1170
+Period
+@1171
+Period
+@1172
+District
+@1173
+City
+@1174
+Serving
+@1175
+Prisoner
+@1176
+City
+@1177
+Serving
+@1178
+Prisoner
+@1179
+Flag ID
+@1180
+Capital City ID
+@1181
+Capital
+@1182
+Emperor Check
+@1183
+Player Check
+@1184
+ETA
+@1185
+Colored Kingdom
+@1186
+Colored Title
+@1187
+Colored Ruler
+@1188
+Colored Capital
+@1189
+Colored District
+@1190
+<empty>
+@1191
+<empty>
+@1192
+Colored Viceroy
+@1193
+Unit
+@1194
+ETA
+@1195
+Gold
+@1196
+Gold
+@1197
+Expense
+@1198
+Expense
+@1199
+Income
+@1200
+Income
+@1201
+Projected
+@1202
+Projected
+@1203
+Food
+@1204
+Food
+@1205
+Expense
+@1206
+Expense
+@1207
+Income
+@1208
+Income
+@1209
+Projected
+@1210
+Projected
+@1211
+Imperial Guard
+@1212
+Relations
+@1213
+Officer
+@1214
+Officer
+@1215
+Supply
+@1216
+Supply
+@1217
+Supply
+@1218
+Supply
+@1219
+Rank
+@1220
+Strength
+@1221
+Type
+@1222
+Target
+@1223
+TP
+@1347
+Tactics
+@1348
+Tactics
+@1349
+<empty>
+@1350
+Class
+@1351
+Class
+@1352
+Mastery
+@1353
+Policy
+@1354
+Policy
+@1355
+Power
+@1356
+Plains
+@1357
+Forest
+@1358
+Barren
+@1359
+Swamp
+@1360
+Water
+@1361
+Rest
+@1362
+Cost
+@1363
+Vs. Facilities
+@1364
+Troop Type
+@1365
+Cross
+@1366
+Lure
+@1367
+Wedge
+@1368
+Mallet
+@1369
+Wing
+@1370
+Sniper
+@1371
+Quick
+@1372
+Guard
+@1373
+Tower
+@1374
+Ram
+@1375
+Catapult
+@1376
+Elephants
+@1377
+Main Camp
+@1378
+Build
+@1379
+Transport
+@1380
+Wo
+@1381
+Wuwan
+@1382
+Qiang
+@1383
+Shanyue
+@1384
+Nanman
+@1385
+Ship
+@1386
+Ramship
+@1387
+Arrowship
+@1388
+Warship
+@1389
+Main Ship
+@1390
+Transport
+@1391
+Argosy
+@1392
+Disarray
+@1393
+Info
+@1394
+Colored Tactic
+@1395
+Land
+@1396
+Water
+@1397
+TP
+@1226
+A powerful infantry attack.
+@1229
+Infantry attack stronger than Strike.
+@1232
+The mightiest infantry tactic.
+@1235
+A powerful cavalry attack.
+@1238
+Cavalry attack stronger than Sortie.
+@1241
+The mightiest cavalry tactic.
+@1244
+A powerful mounted ranged attack.
+@1247
+Ranged attack stronger than Mounted.
+@1250
+The mightiest horsebow tactic.
+@1253
+A powerful crossbow ranged attack.
+@1256
+Ranged attack stronger than Volley.
+@1259
+The mightiest crossbow tactic.
+@1262
+Allows forming Ramship units.
+@1265
+Allows forming Arrowship units.
+@1268
+Allows forming Warship units.
+@1271
+Allows forming Tower units.
+@1274
+Allows forming Ram units.
+@1277
+Allows forming Catapult units.
+@1280
+Allows forming Elephant units.
+@1283
+Lowers the cost of building.
+@1286
+Allows building Golems.
+@1289
+Immune to traps.
+@1292
+Immune to status ailments.
+@1295
+Throws the enemy into confusion.
+@1298
+Attacks with traps suited to terrain.
+@1301
+Wins enemy soldiers to your side.
+@1304
+Damages and confuses several enemies.
+@1307
+Lowers enemy morale.
+@1310
+Raises allied morale.
+@1313
+Heals wounded in several allied units.
+@1316
+Damages several enemies, lowers morale.
+@1319
+A powerful naval ranged attack.
+@1322
+Naval volley stronger than Arrowrain.
+@1325
+A powerful naval boarding attack.
+@1328
+Naval attack stronger than Boarding.
+@1331
+Digs pit traps to attack the enemy.
+@1334
+Sets the forest ablaze to attack.
+@1337
+Lays water traps to attack ships.
+@1340
+Drops rocks from cliffs onto the enemy.
+@1343
+Drops rocks from a facility.
+@1346
+Extends the range of a facility.

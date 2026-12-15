@@ -1,0 +1,634 @@
+@136
+You
+@138
+Ji
+@140
+Bing
+@142
+Qing
+@144
+Yan
+@146
+Xu
+@148
+Yu
+@150
+Si Li
+@152
+Yong
+@154
+Liang
+@156
+Yang
+@158
+Jing
+@160
+Yi
+@162
+Jiao
+@164
+Tribes
+@166
+Dai Fang
+@168
+Le Lang
+@170
+Wan Du
+@172
+Chang Li
+@174
+An Ping
+@176
+Liu Cheng
+@178
+Yi Jing
+@180
+Yu Yang
+@182
+Dai Xian
+@184
+Zhuo Xian
+@186
+He Jian
+@188
+Le Ling
+@190
+Jie Qiao
+@192
+Qing He
+@194
+An De
+@196
+Dun Qiu
+@198
+Gao Tang
+@200
+Ju Lu
+@202
+Chang Shan
+@204
+Bai Ma
+@206
+Yan Men
+@208
+Tai Yuan
+@210
+Xiang Yuan
+@212
+Xi He
+@214
+Hu Gate
+@216
+Chang Zi
+@218
+Dong Lai
+@220
+Ji Mo
+@222
+Lin Zi
+@224
+Dong Wu
+@226
+Dong E
+@228
+Dong Ping
+@230
+Tai Shan
+@232
+Ding Tao
+@234
+Ren Cheng
+@236
+Guang Ling
+@238
+Lang Xie
+@240
+Huai Yin
+@242
+Peng Cheng
+@244
+Zhong Mou
+@246
+Ying Chuan
+@248
+Qiao Xian
+@250
+Song Xian
+@252
+Yang An
+@254
+Chao Ge
+@256
+He Nei
+@258
+Ping Yang
+@260
+He Dong
+@262
+Guan Du
+@264
+Hu Lao Gate
+@266
+Meng Jin
+@268
+Hong Nong
+@270
+He Nan
+@272
+Lin Jin
+@274
+Tong Gate
+@276
+Shang Xian
+@278
+Wu Gate
+@280
+Mei
+@282
+Zi Wu Valley
+@284
+Chen Cang
+@286
+Wu Zhang Plains
+@288
+Jie Ting
+@290
+Duan Gu
+@292
+Long Xi
+@294
+Di Dao
+@296
+Jin Cheng
+@298
+Ling Ju
+@300
+Zhang Ye
+@302
+Jiu Quan
+@304
+He Fei
+@306
+Wu Jiang
+@308
+Shi Ting
+@310
+Xin Yang
+@312
+Fu Ling
+@314
+Dan Yang
+@316
+Qu E
+@318
+Zhang An
+@320
+Shi Xin
+@322
+Jian An
+@324
+Jiu Jiang
+@326
+Wu Chang
+@328
+Po Yang
+@330
+Nan Chang
+@332
+Gao Chang
+@334
+Lu Kou
+@336
+Rang Xian
+@338
+Bo Wang
+@340
+Hu Yang
+@342
+Long Zhong
+@344
+Han Jin
+@346
+Xin Cheng
+@348
+Mai Cheng
+@350
+Hua Rong
+@352
+Wu Lin
+@354
+Yi Du
+@356
+Yi Ling
+@358
+Jiang Jin
+@360
+Gong An
+@362
+An Liu
+@364
+Xia Kou
+@366
+Mi Luo
+@368
+Heng Yang
+@370
+Wei Xing
+@372
+Shang Yong
+@374
+An Yang
+@376
+Wu Xian
+@378
+Yang Ping Gate
+@380
+Mt. Ding Jun
+@382
+Wu Du
+@384
+Da Zhong
+@386
+Yin Ping
+@388
+Bai Shui
+@390
+Jia Meng Gate
+@392
+Jian Ge
+@394
+Han Shou
+@396
+Ba Xi
+@398
+Han Chang
+@400
+Jiang You
+@402
+Guang Rou
+@404
+Mian Zhu
+@406
+Du An
+@408
+Fu Shui Gate
+@410
+E Mei
+@412
+Guang Han
+@414
+Lin Jiang
+@416
+Jiang Yang
+@418
+Shu Shi
+@420
+Ju Lan
+@422
+Wan Wen
+@424
+Tai Deng
+@426
+Yong Chang
+@428
+Nan Hai
+@430
+Cang Wu
+@432
+He Pu
+@434
+Mo Lu
+@436
+Mt. Niao Shu
+@438
+Nan Cheng
+@0
+Yellow Turban Rebellion
+@1
+The prelude to the Three Kingdoms: the Yellow Turban Rebellion. The game begins with the Peach Garden Oath, where Liu Bei, Guan Yu and Zhang Fei swore to die on the same day. You can choose Zhang Jiao, who led the uprising, or He Jin, who must crush it. Zhang Jiao lacks able officers, but the Zhang brothers wield powerful tactics and his army far outnumbers He Jin's. He Jin himself has little talent and few troops: make good use of rare talents such as the three brothers, Cao Cao and Sun Jian.
+@2
+Coalition Against Dong Zhuo
+@3
+The lords of the realm rise in arms against Dong Zhuo, who holds the court in his grip: the Coalition Against Dong Zhuo. Here Cao Cao, Liu Bei, Sun Jian, Yuan Shao and others appear as forces, and the age of rival warlords begins. Dong Zhuo has the mighty Lu Bu at his side and an army no one can match, and his front line is the impregnable stronghold of Hu Lao Gate. One against one, no coalition lord is a match for him. The south, with many empty cities, is easier than the crowded north.
+@4
+Lu Bu Seizes Yan Province
+@5
+Lu Bu, who slew Dong Zhuo, has taken Yan Province from Cao Cao and made himself independent. Cao Cao has just absorbed the Yellow Turbans of Qing Province and is rich in troops and officers. Liu Bei came to the aid of Tao Qian against Cao Cao and now holds Xiao Pei. Luo Yang, burned by Dong Zhuo, and Xu Province, ravaged by Cao Cao, lie in ruins. In the north, Yuan Shao and Gongsun Zan are at odds. In the south, Sun Jian fell attacking Liu Biao, and his heir Sun Ce sets out with his sworn brother Zhou Yu to conquer Jiang Dong.
+@6
+Battle of Guan Du
+@7
+On the eve of the Battle of Guan Du, where Cao Cao and Yuan Shao fight for the north. Cao Cao, who has Emperor Xian under his protection, has defeated Lu Bu and Yuan Shu and rules the fertile Central Plain with the capital Xu Chang. He is surrounded by enemies but has outstanding officers. Yuan Shao has crushed Gongsun Zan and holds the north. He has more troops than Cao Cao, and his twin pillars Yan Liang and Wen Chou are still alive. Liu Bei has left Cao Cao and stands alone in Xu Province, and Sun Ce, the "Little Conqueror" who has subdued Jiang Dong, eyes Cao Cao's rear.
+@8
+Three Visits and Chi Bi
+@9
+The year before the Battle of Chi Bi, where Wu's great general Zhou Yu shattered Cao Cao's ambitions. Cao Cao has beaten Yuan Shao at Guan Du; the house of Yuan has fallen, and the Yuan Shang brothers have fled to Gongsun Kang. Liu Bei, sheltered by Liu Biao, holds Xin Ye. With Xu Shu as his advisor he has often stopped Cao Cao's push south, but he has not yet met the great sage Zhuge Liang. In Jiang Dong, Sun Ce has died suddenly and Sun Quan has succeeded him. Besides Sun Ce's old retainers Zhou Yu and Cheng Pu, able men such as Lu Su and Lu Meng gather under him.
+@10
+Ma Chao's Revenge
+@11
+Just before the Battle of the Wei River, where Cao Cao drove back Ma Chao. Sun Quan repelled Cao Cao at Chi Bi and took Jiang Ling, but when his mainstay Zhou Yu died of illness, he handed Jing Province to Liu Bei. Liu Bei married Sun Quan's sister Sun Shangxiang, rules southern Jing, and with the "Sleeping Dragon" Zhuge Liang and the "Fledgling Phoenix" Pang Tong has become a great power. Cao Cao gave up the south and had Ma Teng, a threat at his back, murdered, but Ma Chao struck back and took Chang An. Ma Chao's ranks are thin and a hard fight is certain, but he holds Chang An and is building up his troops.
+@12
+King of Han Zhong
+@13
+Liu Bei has become King of Han Zhong and has just ordered Guan Yu to take Xiang Yang. He has won Yi Province from Liu Zhang and taken Han Zhong from Cao Cao. With the Five Tiger Generals Guan Yu, Zhang Fei, Zhao Yun, Huang Zhong and Ma Chao, he is at his peak. Cao Cao sends Yu Jin and Pang De against Guan Yu's march north. Sun Quan, who also covets Jing, breaks the friendship with Liu Bei that has lasted since Chi Bi and draws close to Cao Cao. His army is led by Lu Meng, with Lu Xun, the hidden hero of the Jing campaign, at his side.
+@14
+Southern Campaign
+@15
+Zhuge Liang marches south to put down the revolt of the Nanman king Meng Huo. Cao Cao's heir Cao Pi has founded Wei, and the Han is no more. Liu Bei founded Shu, but Guan Yu was defeated and Jing Province lost. Beaten again at Yi Ling trying to retake it, Liu Bei died and left everything to Zhuge Liang. Sun Quan, with Lu Xun, who routed Liu Bei at Yi Ling, as his mainstay, holds Jing south of Jiang Ling. In the south, seeing Shu weakened, Meng Huo has risen in Yun Nan. His army lacks clever officers, but many of them have unique tactics.
+@16
+Fifth Northern Campaign
+@17
+Having presented the "Memorial on Sending Out the Troops", Zhuge Liang fights campaign after campaign against Wei. This is the fifth: the Battle of the Wu Zhang Plains. The emperor of Wei is Cao Pi's son Cao Rui, who leads the war against Wu in person. Against Shu stands Zhuge Liang's great rival, Sima Yi. Shu has subdued the Nanman, but in strength and officers it is far behind Wei. Keep the friendship with Sun Quan and mass your forces toward Chang An. Sun Quan has founded Wu, and Lu Xun is still the pillar of his army.
+@18
+Fall of Shu
+@19
+Shu is on the verge of collapse. In Wei the Sima clan has seized power, and on Sima Zhao's orders Zhong Hui and Deng Ai mass on the Shu front to invade. Shu's ranks are badly depleted: its army is led by Jiang Wei, but few can fight at his side. In history Sun Xiu, emperor of Wu, sent the reinforcements Jiang Wei asked for, but they came too late. Once Wei swallows Shu, Wu has no strength left to resist. All three kingdoms are short of officers: concentrating your forces and striking early are the key.
+@20
+Sun Jian's Restoration
+@21
+Sun Jian, a member of the Coalition Against Dong Zhuo, has taken Luo Yang from Dong Zhuo and stays there. According to the official history, the capture of Luo Yang was Sun Jian's victory alone; the other lords avoided battle or were beaten. Sun Jian has moved from Chang Sha to Luo Yang and built up his troops, so he can take on Dong Zhuo, which is hard from the usual start at Chang Sha. But other forces rule all around him, so the difficulty is high.
+@22
+White Horse General
+@23
+The lords who joined the Coalition Against Dong Zhuo soon split apart and fought each other. According to the official history, the great powers of the time were Gongsun Zan, Yuan Shao, Yuan Shu and Dong Zhuo; Cao Cao was merely a general under Yuan Shao, and Sun Jian one under Yuan Shu. Gongsun Zan, famed as the "White Horse General", is a great power ruling from Ji Province to Xu Province, with Liu Bei, Guan Yu, Zhang Fei and Zhao Yun among his men.
+@24
+Emperor Lu Bu
+@25
+What if Yuan Shu, who proclaimed himself emperor, died of illness right after allying with Lu Bu, and Lu Bu took the throne? Besides Xu Province, Lu Bu rules Yuan Shu's old lands Shou Chun and Lu Jiang. Yuan Shu's officers have joined him, doubling his ranks. Cao Cao, Yuan Shao and Sun Ce around him are all strong, but compared with history, when he held only Xu, he has the strength to fight. Forces of equal power stand against each other from the Central Plain to Jiang Dong: a tense situation.
+@26
+Loyal Servants of Han
+@27
+Emperor Xian, suffering under Cao Cao's tyranny, entrusts Dong Cheng with a secret decree to overthrow him. Liu Bei and Ma Teng, who seek to restore the Han, join the plot. In history it was discovered and failed; here it is assumed to have half succeeded. Liu Bei has escaped Xu Chang with the emperor and joined Ma Teng to rule west of Luo Yang. For Cao Cao, a foe as great as Yuan Shao in the north and Sun Ce in the south has appeared. As Liu Bei never went to Xu Province, Yuan Shu has not been destroyed, and Zhang Xiu still holds Wan.
+@28
+Yuan Shao Rules the North
+@29
+What if Yuan Shao had won the Battle of Guan Du? He has invaded Xu Chang and Luo Yang and taken Emperor Xian under his protection. The change in territory has widened the gap in troops between Yuan Shao and Cao Cao, but Cao Cao has lost none of his officers: Yuan Shao's troops against Cao Cao's talent, more clearly than ever. Liu Bei has escaped to Ru Nan and joined up with Guan Yu, Zhang Fei and Zhao Yun. With the war in the north changed, Sun Ce was never assassinated, and the Little Conqueror of Jiang Dong lives on. Zhang Xiu is independent again in Wan.
+@30
+Zhou Yu Splits the Realm
+@31
+Zhuge Liang's plan to divide the realm in three is famous, but Zhou Yu had a plan to split it in two. In the Romance Zhuge Liang saw through it; here it is assumed to have succeeded. Zhou Yu led an expedition himself, defeated Liu Zhang and took Yi Province. He is on good terms with Ma Teng, and both are ready to fight Cao Cao. Because Zhou Yu saw Liu Bei as an enemy, Sun Shangxiang never married him. Liu Bei is a thorn in Zhou Yu's side, to be dealt with before the decisive battle with Cao Cao.
+@32
+House of Cao Divided
+@33
+After Cao Cao's death, a struggle over the throne broke out in Wei before Cao Pi took his place. Here the struggle has escalated, and Cao Zhang, Cao Zhi and Cao Xiong have each set up on their own. Cao Zhang, a hero of the campaign against the Wuwan, rules Ji Province and the north; Cao Zhi, Marquis of Lin Zi, rules east of Yan Province. Guan Yu died before Cao Cao, so Liu Bei has still lost Jing, and Lu Meng, mainstay of Sun Quan's army, is dead too. Cao Pi, Cao Zhang, Cao Zhi, Liu Bei and Sun Quan are evenly matched, and any of them could unite the land.
+@34
+Turmoil in Shu
+@35
+Attacked by Zhong Hui and Deng Ai of Wei, Shu falls. In history Zhong Hui arrested Deng Ai and plotted a revolt with Jiang Wei of Shu, but soon failed and died. Here Zhong Hui has taken control of the expedition and the old Shu army and made himself independent. Deng Ai has also escaped and stands alone. Jiang Wei aids Zhong Hui in order to bring back Liu Shan and revive Shu. Liu Shan lives on as a free officer, so Jiang Wei's scheme may yet come true.
+@36
+Super Three Kingdoms
+@37
+A scenario based on "Super Three Kingdoms" (edited and translated by Imato Eiichi). Liu Bei, in Xin Ye, receives Jing Province from the ailing Liu Biao. Cao Cao marches south, is beaten by Sun Quan, then turns west and conquers Han Zhong. Ma Teng is murdered by Cao Cao, and Ma Chao, sworn to revenge, joins hands with Liu Bei. The Five Tiger Generals and the three advisors Zhuge Liang, Pang Tong and Xu Shu all serve Liu Bei, and Jiang Wei and Zhuge Zhan are there from the start. Meng Huo appears too. With no limits on birth years or lifespans, it is pure fiction.
+@38
+Gathering of Heroes
+@39
+A completely fictional setting: rulers are placed across the land regardless of historical period, and every historical officer is gathered at once. To bring together forces that never met, such as Zhang Jiao and Meng Huo, birth years and lifespans are ignored.
+@40
+Introduction
+@41
+A scenario for beginners to the series, and well worth one play for veterans too. It covers what you need to know to enjoy the game: the goal, the victory conditions, the buildings on the map, the difference between the Strategy Phase and the Action Phase, and how to read the information screens. There are also parts where you play yourself to try out the controls and functions.
+@42
+Xin Ye: Domestic Affairs
+@43
+A scenario focused on domestic affairs. It teaches how to find and gain officers and how to build up your realm. Recommended if you do not know how to run your realm or it never seems to prosper. "Employ" to gain retainers, "Patrol" and "Cultivate / Commerce" to strengthen your realm, "Search" to find hidden talent and items... all orders you cannot do without on the road to unification. The basics of government are here.
+@44
+Xin Ye: Preparations
+@45
+A scenario that teaches the groundwork to lay before marching out. Play it before you go to war in the game. Four orders can be tried: "Draft" and "Drill" to hire and train soldiers, "Repair" to fortify cities against a siege, and "Gift" to reduce hostile forces. Understand them and use them well, and your chances of victory rise. War begins long before the fighting.
+@46
+Xin Ye: Marching
+@47
+How to send out units, set their targets, and fight: a scenario that teaches all about war. Command units yourself to drive off the enemy and hold your facilities. If you capture an enemy officer, you can also learn "Execute" and "Dismiss" for prisoners. The units of Lu Kuang and Cao Ren are strong, but listen to your advisor's advice and the explanations and you will surely beat them. Win and learn the knack of war.
+@48
+Xin Ye: The Siege
+@49
+Shows how to win big with few losses. Check it if you have trouble winning battles. "Build" makes a base on the way, and "Raze" lowers the durability of an enemy city: if both succeed, you can take a city at little cost. At the end of the scenario you can also try a siege with siege weapons. Lower the durability with "Raze", then attack with siege weapons: an effective method in real play too.
+@50
+Battle for Xia Pi
+@51
+Defeat Lu Bu, holed up in Xia Pi, as Cao Cao. Make good use of your ally Liu Bei and your able retainers to corner Lu Bu. Defeat him within the six-month time limit to clear the scenario. Unlike the other tutorials, nothing is shown to you step by step. Use the techniques you have learned so far and your own wits to capture Lu Bu. Clear this scenario and you get a reward!
+@52
+Battle for Nan Yang
+@53
+After Dong Zhuo's death, Cao Cao hunted down his remnants one after another. The last was Zhang Xiu, entrenched in Wan. In history, with the brilliant Jia Xu as his advisor, Zhang Xiu held off Cao Cao's attacks for years. You play Zhang Xiu and aim to defeat Cao Cao. In the Romance his army used every kind of scheme, from exploiting Cao Cao's affair with Zhang Xiu's aunt Lady Zou to guessing where the enemy would strike and laying traps there. To get through this crisis you will need tricks like these.
+@54
+War of Succession
+@55
+The Battle of Guan Du, where Cao Cao and Yuan Shao staked the realm. The beaten Yuan Shao fell ill in despair, and his third son Yuan Shang became heir. But the eldest, Yuan Tan, objected, and the Yuan army split between them. Cao Cao left Cao Hong on the Yuan front and attacked Liu Biao in the south himself. Here Yuan Shang, Yuan Tan and Cao Hong fight for the north. You play Yuan Shang or Yuan Tan and aim to defeat the other heir. How you deal with the third force, Cao Hong, is the key.
+@56
+Chi Bi Ablaze
+@57
+Relive the Battle of Chi Bi, the greatest showdown of the Three Kingdoms. You play Sun Quan and, together with Liu Bei, aim to defeat Cao Cao. Even with Liu Bei you cannot close the gap with Cao Cao's army: expect a hard fight. Use the Yangtze and draw him into the naval battles Sun Quan's army excels at. Remove Cai Mao and the few others under Cao Cao skilled in naval tactics, and victory is assured. How will you get through the great battle where, in the Romance, "the hidden poison" and "the self-inflicted injury" and a hundred other schemes were used?
+@58
+Seven Captures
+@59
+On his southern campaign, Zhuge Liang won Meng Huo's heart with his plan of "seven captures, seven releases". To keep the Nanman lands, he could not simply crush them by force. You play Shu and must capture Meng Huo seven times without destroying him. Beware: each time you release him, his ranks grow. His officers know strong tactics, but their low intelligence is their weakness. Avoid head-on clashes and challenge them with plots.
+@60
+Conquest of Wu
+@61
+Relive the conquest of Wu that ended the Three Kingdoms era. You play Jin. The main battlefield is the Yangtze, where naval tactics show their power. Wu has many officers with naval tactics but few able men. Emperor Sun Hao's tyranny has exhausted the realm, and it barely keeps its troops. Jin's able generals such as Du Yu and Wang Jun have learned naval tactics to take Wu and are fully prepared. Your strength is enough: the real fight is against time.
+@62
+Yuan Shao, Coalition Leader
+@63
+The Coalition Against Dong Zhuo, formed to bring down the tyrant. You play Yuan Shao, its leader, and lead the lords against Dong Zhuo's army. Cao Cao, the three brothers of Liu Bei and Sun Jian are on your side: you can fight Dong Zhuo as an equal. As in the Romance, you can even face Lu Bu head-on and break through Hu Lao Gate. In history the lords split after freeing Luo Yang; keep them together to the end, and Dong Zhuo's fall is no dream.
+@64
+Enter Zhao Yun
+@65
+Zhao Yun, courtesy name Zilong, always first in popularity polls, is the hero this time. After his lord Gongsun Zan was destroyed by Yuan Shao, Zhao Yun came to Ru Nan in search of Liu Bei. It is just before the Battle of Guan Du, where Cao Cao and Yuan Shao fight for the Central Plain. Liu Bei, chased by Cao Cao, has left Yuan Shao and nobody knows where he is. Leading Zhou Cang and other former Yellow Turban generals, Zhao Yun stands alone in Ru Nan and bides his time. Will he find Liu Bei again and fight for the realm?
+@66
+Wei Yan's Ambition
+@67
+After Zhuge Liang died in camp at the Wu Zhang Plains, the Shu army retreated under Yang Yi. Wei Yan, proud to be the backbone of the army, resents that Yang Yi and not he was given command. The two never got along; even in the official history Zhuge Liang laments it. As Zhuge Liang feared, Wei Yan obstructs Yang Yi's plans and they will not work together. You play Wei Yan. Ma Dai is your only retainer and you are badly outmatched. Can his own prowess and pride carry him through?
+@68
+Down with the Sima
+@69
+After his fierce battles with Zhuge Liang, Sima Yi gradually took real power in Wei, and finally seized the government in a coup. Officers who hated his tyranny rose in revolt one after another and united against the Sima clan. You play Zhuge Dan, gather the rebels, and aim to topple the Sima. Your base Shou Chun was the front line against Wu, so the core of the Wei army is here and your troops are plentiful. In history there were others who rose against the Sima too...
+@70
+Heroes of the Central Plain
+@71
+A fully fictional scenario that gathers every historical officer in the Central Plain. Rulers are placed regardless of period and the real map of powers. There are no limits on birth years or lifespans. With the strongest forces crowded into the narrow Central Plain, a breathless struggle is sure to follow. Unlike the other challenge scenarios, there is no short time limit.
+@72
+Vengeance for a Father
+@73
+Cao Cao, gathering talent in Yan Province, receives grim news. His father Cao Song, on his way to Yan, has been killed in Xu Province by Tao Qian's men. Bent on revenge, Cao Cao marches on Xu with a great army under the banner "Repay the wrong, wash away the grudge". Tao Qian pleads that it was his subordinates' crime and begs him to withdraw, but Cao Cao's fury will not stop. Terrified of the oncoming army, Tao Qian asks the lords for help, but they fear Cao Cao's might and not one of them will move. Just then...
+@74
+Against the False Emperor
+@75
+Cao Cao has defeated Tao Qian, avenged his father and taken Xu Province. But someone has struck while he was away: Lu Bu, who betrayed Dong Zhuo and has risen as a warlord. Pu Yang is lost, and Cao Cao wants to strike back at once, but he cannot leave Xu while Tao Qian's remnants remain. He reluctantly makes a pact with Lu Bu. Then startling news arrives: Yuan Shu of Huai Nan has claimed the imperial title. To show his own authority, Cao Cao resolves to crush him.
+@76
+Defense of Pu Yang
+@77
+"Lu Bu marches on Pu Yang." The news stuns Cao Cao. Lu Bu is out to make his name as a warlord: he must not be given a home base. "The attack on Xu is a private matter; the attack on Lu Bu is a public war." With those words, Cao Cao offers peace to Tao Qian with a heavy heart. Tao Qian has no objection, and their war is over. To defend Pu Yang, Cao Cao is looking for a new mighty warrior. Rumor has it that a man of fearsome strength is hiding in the wilds...
+@78
+Campaign Against Lu Bu
+@79
+Facing Lu Bu's army, Cao Cao has a hard fight. Lu Bu's might is even greater than rumor said, and Chen Gong, who guides him, is a brilliant tactician. But Cao Cao's army, rich in officers, slowly regains its momentum, and Liu Bei's army, driven from its lands by Lu Bu, joins it. Faced with heroes like Guan Yu and Zhang Fei, even Lu Bu is cornered. Seeing the tide turn, he shuts himself up in Xia Pi Castle, and Cao Cao's army heads for Xia Pi to fight the final battle.
+@80
+Campaign Against Zhang Xiu
+@81
+Cao Cao has secured his position, yet one man still troubles him: Zhang Xiu of Wan. With the wits of his advisor Jia Xu, Zhang Xiu has steadily grown in power. At last Cao Cao leads a great army against him. But on Jia Xu's advice, Zhang Xiu surrenders without a fight. Delighted, Cao Cao enters Wan, holds a feast, and has the women of Zhang Xiu's family gathered to dance for him. Late in the night, as the feast goes on, warhorses suddenly neigh...
+@82
+Final Battle for the North
+@83
+A new enemy faces Cao Cao, riding high after defeating Lu Bu: Yuan Shao, who has crushed Gongsun Zan and taken the north. Cao Cao's childhood friend, he too is a warlord with his eyes on the realm. To seize the initiative, Cao Cao plans to take Nan Pi, Yuan Shao's northern base, and leads a fleet toward Le Ling near Nan Pi. Yuan Shao has seen the move and is massing a great army at Le Ling. The decisive clash of the two heroes draws closer by the moment.
+@84
+Battle of Guan Du
+@85
+The spirits of Yuan Shao of Ji Province and his army are high: after a fierce struggle they have beaten You Province's famed general Gongsun Zan. With the north subdued, Yuan Shao's next target is Cao Cao, said to be closest to ruling the realm. Just then Liu Bei, driven out by Cao Cao, comes to Yuan Shao for protection. Yuan Shao pardons Guan Yu and welcomes Liu Bei's army. With it, his ranks are a match for Cao Cao's. His confidence grows, and at last he resolves to crush Cao Cao.
+@86
+Final Battle at Xu Chang
+@87
+Having lost his great general Dian Wei fighting Zhang Xiu at Wan, Cao Cao is lost in grief. As the days pass, his hatred of Zhang Xiu only grows, and he cannot attend to affairs of state. Then a scout from the south reports: Liu Biao of Jing Province is marching on Xu Du. At the sudden appearance of this foe, the look in Cao Cao's eyes changes. He readies his defenses at once and glares toward the enemy. Here is Cao Cao as he truly is: a warrior of a chaotic age.
+@88
+Battle of Chi Bi
+@89
+In Jiang Dong, land of the young ruler Sun Quan, a great debate rages: fight, or make peace? The enemy is Cao Cao, who holds the north and marches with a vast army. Sun Quan's retainers split into those for war and those against, and argue fiercely. The debate seems endless until Sun Quan's advisor Zhou Yu and Liu Bei's advisor Zhuge Liang end it. Persuaded by their case for the advantage of the land, Sun Quan resolves to march out and meet Cao Cao's great army.
+@90
+Battle of He Fei
+@91
+To his men in Jiang Dong, flushed with victory at Chi Bi, Sun Quan issues a call to arms: ride this momentum and attack Cao Cao. No one can stop him now; Sun Quan has entered the race for the realm. Cao Cao's beaten army has built a fortress at He Fei, across the river from Jian Ye, to meet him. Its commander is Zhang Liao, also famed as a wise general. Take He Fei as the first step north: Sun Quan entrusts everything to the mighty Taishi Ci, who has volunteered.
+@92
+Invasion of Jiang Ling
+@93
+Sun Quan has won at Chi Bi, but one thing worries him: Liu Bei's army is still stationed in Nan Jun of Jing Province, once Cao Cao's. If they won, Nan Jun would be Sun Quan's: that was the promise Liu Bei made before the battle. But every time Sun Quan asks Liu Bei to hand over Nan Jun, the answer is put off. Out of patience, Sun Quan finally decides to march. On his orders, his army heads for Jiang Ling, the cornerstone of the Yangtze.
+@94
+Invasion of Xiang Yang
+@95
+Sun Quan, who took up his father's and brother's cause and has fought battle after battle, receives an unexpected blessing: his sister Sun Shangxiang, who fell for Liu Bei on the battlefield, marries him. Liu Bei has turned from enemy into a trusted ally. With his footing secure, Sun Quan turns his eyes north. His target is Cao Cao, and beyond him lies the realm. He leads his army to Xiang Yang, held by Cao Cao. Meanwhile, a letter has come for Sun Shangxiang, now Liu Bei's wife...
+@96
+Battle of Jiang Xia
+@97
+Sun Quan covets Jing Province, but one thorn stands in his way: Liu Bei's mighty general Guan Yu, who governs Jing on Liu Bei's orders. While Guan Yu is there, Jing cannot be his. But is there anyone who can defeat Guan Yu, as wise as he is brave? Then the Viceroy Lu Meng recommends a young man: Lu Xun, who volunteers to defeat Guan Yu himself. Seeing the gleam of genius in his clear eyes, Sun Quan entrusts him with the army bound for Jiang Xia in Jing Province.
+@98
+Vengeance on the House of Cao
+@99
+The loss of his beloved sister Sun Shangxiang plunges Sun Quan into deep grief. Even more grief-stricken is her husband Liu Bei. The officers and men of both camps blame themselves for failing to protect her. Then Sun Quan makes a decision: march on Xu Du, capital of Wei, to avenge her. Hearing this, the men of both camps take heart. Far from shrinking before the mighty foe, they compete to lead the vanguard of this war of mourning. The strongest army is about to be born.
+@100
+Battle of Chi Bi II
+@101
+The realm stands divided three ways between Sun, Cao and Liu. Strangely, Zhuge Liang's "plan to divide the realm in three" has come true. Now word comes that Wei, the strongest of them, has begun to move south to crush Wu. Chi Bi all over again? Sun Quan's army is in uproar. Zhou Yu, Lu Su and the other heroes at the heart of Chi Bi are gone. Facing Cao Cao's great army is Lu Xun, now the pillar of Wu. Against an overwhelming foe, can Sun Quan win once more?
+@102
+Battle of Yi Ling
+@103
+Burning with rage over Guan Yu's death, Liu Bei orders his whole army to invade Wu. Sun Quan sees the move coming and prepares to meet it. Just then two generals of Shu, Fan Jiang and Zhang Da, come to surrender. They claim to have killed Zhang Fei. Some advise sending their heads to Liu Bei to make peace before he grows angrier still. But Sun Quan flatly refuses. War with Liu Bei can no longer be avoided. The decisive battle draws near.
+@105
+Liu Bei is in deep sorrow. He has lost both his beloved sworn brothers, Guan Yu and Zhang Fei, who swore with him in the Peach Garden to die together. To lay their souls to rest, he declares war on Wu. His advisor Zhuge Liang and his general Zhao Yun try desperately to stop him: restoring the Han is Shu's duty, and a war on Wu is a private matter; better make peace with Wu and face Wei. But Liu Bei, burning with rage, will not listen. He leads his army himself and marches on Wu.
+@106
+Quelling the Yi Revolt
+@107
+The death of their ruler Liu Bei casts dark clouds over the future of Shu. But there is no time to mourn. His heir Liu Shan is supported by Zhuge Liang and the other retainers. Thanks to Zhuge Liang's good government, Shu seems to have settled at last, when sudden news arrives: Yong Kai, Prefect of Jian Ning, has rebelled and is marching on Yong Chang. Calming the startled Liu Shan, Zhuge Liang orders the whole army to put down the revolt.
+@108
+Battle of Tian Shui
+@109
+Liu Bei has won his war of mourning, but his heart is still heavy, so deep is the wound of losing Guan Yu and Zhang Fei. Seeing him spend his days in gloom, Zhuge Liang can bear it no longer and admonishes him: was it not the Han restoration Liu Bei sought with Guan Yu and the others? To idle away the days without striking Wei betrays the dream they shared. These words awaken Liu Bei. He at once forms an army to strike Wei and marches on the stronghold of Tian Shui.
+@110
+Pacifying the Nanman
+@111
+Having put down Yong Kai's revolt, Zhuge Liang feels keenly that the Nanman must be pacified. Lu Kai of Yong Chang comes to him, and Zhuge Liang asks him for a secret plan to subdue them. Lu Kai takes out a map and offers it for his use. It shows the land of the Nanman in every detail. With this map, called the "Guide to Pacifying the Man", in hand, Zhuge Liang decides to lead the army himself. His going out lifts the spirits of the Shu army. A new war begins.
+@112
+Invasion of Chang An
+@113
+As he presses on against Wei, Liu Bei has one worry: Emperor Xian, reduced by Cao Pi to Duke of Shan Yang. Since the abdication ceremony, no one has known where he is. Liu Bei, who seeks to restore the Han, cannot abandon him. He resolves to rescue the emperor. Then a spy sent into Wei reports that Emperor Xian has been seen near Chang An. "We will take in the emperor and restore the Han dynasty." The whole army of Shu is in uproar.
+@114
+Battle of Yi Ling II
+@115
+Back in Shu, Zhuge Liang receives a letter from the Nanman king Meng Huo. With it is a letter that Wu sent to Meng Huo. Meng Huo, now devoted to Zhuge Liang, reports that Wu has asked him to rebel against Shu. Zhuge Liang thanks him for this, but suspects a scheme by Wei to drive them apart. Yet inquiries reveal that Wu has joined Wei to strike Shu. Zhuge Liang had valued the alliance with Wu, but he has no choice but to raise an army against it.
+@116
+Final Battle at Xiang Yang
+@117
+Liu Bei is gone, and Shu is in the age of Liu Shan. Zhuge Liang, aiding the young emperor, carries on Liu Bei's wishes with good government, and Shu steadily grows stronger. Alarmed, Cao Pi of Wei joins Sun Quan of Wu to strike Shu. For Sun Quan too the rise of Shu is a threat. At last both camps gather in Jing Province and begin their campaign. Zhuge Liang sees it first, strikes first and sends his army to Xiang Yang in Jing. The battle for the fate of Shu begins.
+@118
+Restoring the Han
+@119
+After a desperate search, Emperor Xian is rescued safe and sound. In Cheng Du, Liu Bei and the emperor meet again in tears; twenty years have passed since they parted in Xu Du. With the emperor at his side, Liu Bei marches to destroy Wei in one blow. Under the banner of the Han restoration, his men march as one. Fearing them, Cao Pi sends envoys in all directions for reinforcements. A clan long bound closely to Wei answers his call. The curtain rises on the final battle.
+@120
+Escape from Xia Pi
+@121
+Cornered by the allied armies of Cao Cao and Liu Bei, Lu Bu decides to hold out in Xia Pi Castle. He means to drag out the fight and strike at the openings it is sure to create. But the allies' siege is tight and shows no gap. Then a secret envoy arrives from Yuan Shao of Ji Province. Wary of Cao Cao's growing power, Yuan Shao wants to fight alongside Lu Bu. Lu Bu resolves to flee to Yuan Shao and stake everything on a comeback, and has Chen Gong devise an escape plan.
+@122
+Struggle for Ye
+@123
+Lu Bu has settled with Yuan Shao in Ji Province and is preparing to strike back. But just as he is about to march, Yuan Shao dies suddenly. Who will succeed him? His eldest son Yuan Tan and his youngest Yuan Shang, his favorite, both claim the title. As the house of Yuan is about to split, Chen Gong moves: he means to make the Yuan power Lu Bu's. He picks the neglected second son Yuan Xi: with Lu Bu's backing he would inherit. Yuan Xi accepts. Three brothers now glare at one another.
+@124
+Revenge at Guan Du
+@125
+Lu Bu destroys Yuan Tan and Yuan Shang, then turns his spear on Yuan Xi, supposedly his ally. Yuan Xi, who trusted Lu Bu completely, has no time to resist and soon follows his brothers. Lu Bu declares himself heir to the house of Yuan. The Yuan retainers, sick of the brothers' bloody feud, flock to him. His next target is his sworn enemy Cao Cao, who is also secretly eyeing the Yuan lands to extend his power north. Lu Bu marches to a battle for mastery of the north.
+@126
+Final Battle at Jian Ye
+@127
+Lu Bu has crushed Cao Cao and taken his camp into his own army. He now has a mightier host than Cao Cao ever had. Riding the momentum of conquering the north, he crushes Liu Bei, the object of his many grudges, and takes Jing Province too. Next he sets his sights on Sun Quan, ruler of Jiang Dong. Sun Quan rejects his call to surrender. A great battle with both armies at full strength is about to begin. Beyond this battle lies the realm. Lu Bu smiles.
+@128
+Battle of the Wei River
+@129
+Ma Chao of Xi Liang trembles with rage. His handsome face, which earned him the name "Splendid Ma Chao" for his bearing as a warrior, is flushed red. This is no ordinary anger: his father Ma Teng, who had gone to Xu Du, has been executed by Cao Cao, and his two younger brothers with him. The plot to assassinate Cao Cao that Ma Teng and his allies hatched was found out. Ma Chao at once resolves to crush Cao Cao, and Ma Teng's old ally Han Sui joins him. Become a demon of vengeance, Ma Chao heads straight for Tian Shui.
+@130
+Conquest of Han Zhong
+@131
+Ma Chao is planning his next war from his base at Tian Shui. Meanwhile Cao Cao, beaten by Ma Chao at the Wei River, turns to Zhang Lu of Han Zhong, long eager to expand his lands, and incites him to attack Tian Shui. It is Liu Bei, ally of Ma Chao's father Ma Teng, who warns Ma Chao and offers to fight Cao Cao together. Seeing his chance, Ma Chao decides to strike first and invade Han Zhong. Taking Han Zhong will put even more pressure on Cao Cao.
+@132
+Expedition to Chang An
+@133
+Having taken Han Zhong, Ma Chao rides his momentum and conquers Xi Cheng and An Ding too. At last he begins the real campaign against Wei. His next target is the old capital Chang An, the key to Wei's west. As Ma Chao eagerly prepares to march, a spy sent into Wei returns to his camp; Ma Chao had sent him to look into the new Prefect of Chang An. On hearing the Prefect's name, Ma Chao's face takes on an indescribable look. It is Han Sui, who fought beside him at Tian Shui.
+@134
+Final Battle at Luo Yang
+@135
+Ma Chao has finally taken Chang An and is at Cao Cao's throat. Fearing his momentum, Cao Cao avoids a decisive battle at Xu Du and gathers his whole army at Luo Yang, meaning to command it himself. Toward it marches an army: Ma Chao, carrying in his heart his father Ma Teng's wish to restore the Han. Defeating Cao Cao is not only to avenge his father but also to make that dream come true. As he heads for the battlefield, Ma Chao's face seems to gaze far away.
+@440
+None
+@442
+None
+@444
+None
+@446
+None
+@448
+None
+@450
+None
+@452
+None
+@454
+None
+@456
+None
+@458
+None
+@460
+None
+@462
+None
+@464
+None
+@466
+None
+@468
+None
+@470
+None
+@472
+None
+@474
+None
+@476
+None
+@478
+None
+@480
+None
+@482
+None
+@484
+None
+@486
+None
+@488
+None
+@490
+None
+@492
+None
+@494
+None
+@496
+None
+@498
+None

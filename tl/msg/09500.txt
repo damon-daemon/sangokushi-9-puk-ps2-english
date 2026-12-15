@@ -1,0 +1,960 @@
+@9898
+March
+@9902
+Delegate (Command)
+@9905
+Delegation
+@9907
+District Policy
+@9909
+Advisor
+@9911
+Award
+@9913
+Confiscate
+@9915
+Rank
+@9918
+Execute
+@9920
+Dismiss
+@9922
+Draft
+@9925
+Move
+@9927
+Search
+@9929
+Employ
+@9931
+Mislead
+@9934
+Rumor
+@9937
+Request
+@9940
+Exchange
+@9943
+Enter Number
+@9945
+Prisoners
+@9948
+Service
+@9950
+Select Scenario
+@9952
+Select Force
+@9954
+Create New Force
+@9956
+Settings
+@9959
+Load
+@9961
+Register New Officer
+@9964
+Create Officer
+@9968
+Movies
+@9970
+BGM
+@9973
+Affinity
+@9975
+Item
+@9977
+Pit
+@9979
+Duel
+@9981
+Officer (Status)
+@9983
+District Policy
+@9985
+Rockslide
+@9987
+Scaling Ladder
+@9989
+Parent
+@9992
+Routed
+@9994
+Face
+@9996
+Settings
+@9998
+Ties
+@9500
+There are no officers that can be chosen.
+@9501
+Change the gender.
+@9502
+Select a target.
+@9503
+Nothing is selected.
+@9504
+Close the list.
+@9505
+Not enough food.
+@9506
+The garrison has not been changed.
+@9507
+Showing the list of court titles.
+@9508
+Open the glossary.
+@9509
+Open the game manual.
+@9510
+Open the version information.
+@9511
+Open troubleshooting.
+@9512
+This face is already in use.
+@9513
+Over 100 custom officer files: delete some to 100 or fewer to show all.
+@9514
+No new force has been created.
+@9515
+Complete the purchase.
+@9516
+Complete the sale.
+@9517
+No parent has been chosen.
+@9518
+A parent has been set.
+@9519
+No officer with good affinity has been chosen.
+@9520
+Set the Leadership value.
+@9521
+Set the War value.
+@9522
+Set the Intelligence value.
+@9523
+Set the Politics value.
+@9524
+A downloaded scenario.
+@9525
+Report progress in detail.
+@9526
+Report progress briefly.
+@9527
+Do not report progress.
+@9528
+Showing the progress reports.
+@9529
+Check the progress reports.
+@9530
+There are no ranks to grant.
+@9531
+Fill the vacant ranks.
+@9532
+Appoint to higher ranks without changing the order of precedence.
+@9533
+Remove everyone from their current ranks.
+@9534
+There are no officers in this city.
+@9535
+Select where to save.
+@9536
+Attack with falling rocks.
+@9537
+Strike back at attacks on the facility.
+@9538
+Widens the attack range of the defenders.
+@9539
+No tactics learned.
+@9540
+Choose a ship.
+@9541
+Select a ship.
+@9542
+The name contains characters that cannot be used.
+@9543
+The reading contains full-width characters.
+@9544
+Return to the title screen accepted.
+@9545
+Force selection accepted.
+@9546
+Change the birth years of all custom officers at once.
+@9547
+Select the officer whose birth year will be the base.
+@9548
+Select a city with serving officers.
+@9549
+Not enough gold (the officer needs Construct).
+@9550
+The Ruler District has no cities left.
+@9551
+Toggle the boundary lines.
+@9552
+Check the ranks the force can appoint.
+@9553
+Check the tactics the force can use.
+@9554
+Check the formations the force can use.
+@9555
+Check the ships the force can use.
+@9556
+Showing the ranks that can be appointed.
+@9557
+Showing the tactics that can be used.
+@9558
+Showing the formations that can be used.
+@9559
+Showing the ships that can be used.
+@9560
+Toggle the force map.
+@9561
+Toggle the unit display.
+@9562
+Toggle the facility display.
+@9563
+Attack any enemy that comes into sight.
+@9564
+Go for the enemy target above all else.
+@9565
+Retreat when the commander judges it best.
+@9566
+Keep to the orders until the goal changes.
+@9567
+Pursue the target when it retreats.
+@9568
+Do not pursue the target when it retreats.
+@9569
+Once the target is gone, head for nearby enemies.
+@9570
+Once the target is gone, retreat to the home facility.
+@9571
+Advance once the set number of days has passed.
+@9572
+Decide how much the stats rise.
+@9573
+Choose the tactics to learn.
+@9574
+Select what to train.
+@9575
+Carry out the training.
+@9576
+A scenario where you must reach a goal within a time limit.
+@9577
+Enjoy the BGM, movies and items.
+@9578
+If this is all right, press <g F0BC>.
+@9579
+Create a new force.
+@9580
+Delete a new force.
+@9582
+Select the city that will be the capital.
+@9583
+Select the force to delete.
+@9585
+Turn vibration on.
+@9586
+Turn vibration off.
+@9587
+Show the area boundaries on the map.
+@9588
+Hide the area boundaries on the map.
+@9589
+Show the radar map.
+@9590
+Hide the radar map.
+@9591
+Adjust the position of the screen.
+@9594
+Change the birth years of several custom officers at once.
+@9595
+Save the custom officer data.
+@9596
+Enter the name and courtesy name (alias).
+@9597
+Switch the gender.
+@9598
+Choose a face.
+@9599
+Set the creed and personality.
+@9600
+Set the stats.
+@9601
+Cancel creation.
+@9602
+Set the year of birth (the officer appears at age 15).
+@9603
+Set a parent and officers with good affinity.
+@9604
+Set the tactics to learn.
+@9605
+Enter kanji.
+@9606
+Enter hiragana.
+@9607
+Enter katakana.
+@9608
+Enter letters and numbers.
+@9609
+Enter symbols.
+@9610
+Enter special kanji.
+@9612
+Confirm these settings.
+@9613
+Cancel the changes to the settings.
+@9614
+Select the officer whose birth year you want to change.
+@9615
+No items have been obtained.
+@9616
+View the items you have obtained.
+@9617
+Always able to retreat.
+@9618
+Raises War.
+@9619
+Raises Leadership.
+@9620
+Raises Politics.
+@9622
+Raises Intelligence.
+@9624
+Teaches the tactic "Dismantle".
+@9625
+Teaches the tactic "Heal".
+@9626
+Teaches the tactic "Illusion" or "Magic".
+@9627
+Raises Repute when owned by the ruler.
+@9628
+Raises no stats. An item for giving as a gift.
+@9630
+Raises the experience or mastery gained.
+@9631
+Install or uninstall the game.
+@9632
+The "PlayStation BB Unit" is not connected.
+@9633
+Install the game data.
+@9634
+Already installed.
+@9635
+Uninstall the game data.
+@9636
+The game data is not installed.
+@9637
+Decide your reply.
+@9638
+Decide the deployment and tactics.
+@9639
+Change the placement.
+@9640
+Confirm the deployment.
+@9641
+Cancel the deployment.
+@9642
+Choose the officer to move.
+@9643
+Choose where to place them.
+@9644
+The placement has not been changed.
+@9645
+Confirm the placement.
+@9646
+Cancel the placement.
+@9647
+Choose the officer whose tactics you will change.
+@9648
+The tactics have not been changed.
+@9649
+Confirm the tactics.
+@9650
+Cancel the tactic changes.
+@9651
+Decide the gift.
+@9652
+There are no cities that can carry it out.
+@9653
+Decide whether to allow Patrol.
+@9654
+Decide whether to allow Commerce.
+@9655
+Decide whether to allow Cultivate.
+@9656
+Decide whether to allow Repair.
+@9657
+Select the domestic commands to allow.
+@9658
+Confirm the domestic commands to allow.
+@9659
+Cancel the domestic selection.
+@9660
+Employ this officer.
+@9661
+Return without employing.
+@9662
+Check the scenario's clear conditions.
+@9663
+Choose stereo or mono for the BGM.
+@9664
+Turn sound effects ON or OFF.
+@9665
+Turn vibration ON or OFF.
+@9666
+Turn the radar map ON or OFF.
+@9668
+Edit a new force you created.
+@9670
+Select the new force to edit.
+@9671
+Change the ruler.
+@9672
+Change the capital.
+@9673
+The settings have not been changed.
+@9674
+Finish editing.
+@9675
+Some officers have very different birth years.
+@9676
+No higher value can be set.
+@9677
+Decide the stat values.
+@9678
+Confirm how much each stat rises.
+@9679
+Cancel the stat settings.
+@9680
+Not enough training points.
+@9681
+Enter a name (surname and given name required).
+@9682
+Finish entering.
+@9683
+Cancel the entry.
+@9684
+Clear the parent setting.
+@9685
+No parent has been set.
+@9686
+Clear the affinity setting.
+@9687
+No affinity has been set.
+@9688
+Showing the scenario's clear conditions.
+@9689
+Decide the placement.
+@9691
+No more new forces can be created.
+@9693
+Set the officer's creed.
+@9694
+Set the officer's personality.
+@9696
+An introduction to our other products.
+@9697
+This officer is set as a parent and will be deleted.\nAre you sure?
+@9698
+This officer is set for affinity and will be deleted.\nAre you sure?
+@9699
+Check the full map and the progress reports.
+@9700
+Not available in Challenge Scenarios.
+@9701
+Settings cannot be changed in Challenge Scenarios.
+@9702
+This officer's settings cannot be changed.
+@9703
+There are no custom officers that can be changed.
+@9704
+There are no custom officers or capitals that can be changed.
+@9705
+There is no other custom officer that can be changed.
+@9706
+There is no other city that can be changed.
+@9707
+Set a parent.
+@9708
+Quit the game and return to the title screen.
+@9709
+Watch what becomes of <officer0.ﾚ>.
+@9710
+Watch what becomes of all forces.
+@9711
+Not available in the Game Show version.
+@9712
+Game Show version: Tutorial and Challenge Scenarios only. Start there.
+@9713
+Showing the full map and the progress reports.
+@9714
+Show the tactic and duel animations.
+@9715
+Do not show the tactic and duel animations.
+@9716
+Set the BGM volume.
+@9717
+Set the sound effect volume.
+@9718
+Finish the settings.
+@9719
+Change the sound settings.
+@9720
+Decide your reply.
+@9721
+Select as many as allowed, from the top of the list down.
+@9722
+Cancel everything you have selected.
+@9723
+Confirm this choice.
+@9725
+The maximum number is already selected.
+@9726
+Agree on condition that prisoners are returned.
+@9727
+Agree on condition that gold is paid.
+@9728
+Agree on condition that an item is handed over.
+@9729
+Agree without conditions.
+@9730
+Make the cursor move slower.
+@9731
+Make the cursor move at normal speed.
+@9732
+Make the cursor move faster.
+@9733
+Choose the enemy facility.
+@9734
+Showing facility info.
+@9735
+The game data is damaged.
+@9736
+Cancel editing.
+@9737
+Edit the officer data.
+@9738
+The name cannot be edited.
+@9739
+Edit stat data.
+@9740
+Change the Leadership value.
+@9741
+Change the War value.
+@9742
+Change the Intelligence value.
+@9743
+Change the Politics value.
+@9744
+Edit personal data.
+@9745
+Change the Honor value.
+@9746
+Change the Ambition value.
+@9747
+Change the affinity.
+@9748
+Change the lifespan.
+@9749
+Change the loyalty.
+@9750
+Change the personality.
+@9751
+Edit tactics data.
+@9752
+Change the mastery of Foot Tactics.
+@9753
+Change the mastery of Horse Tactics.
+@9754
+Change the mastery of Horsebow Tactics.
+@9755
+Change the mastery of Bow Tactics.
+@9756
+Change the mastery of Navy Tactics.
+@9757
+Change the mastery of Siege Tactics.
+@9758
+Change the mastery of Protect Tactics.
+@9759
+Change the mastery of Scheme Tactics.
+@9760
+Change the mastery of Ploy Tactics.
+@9761
+Make Foot Tactics the specialty.
+@9762
+Make Horse Tactics the specialty.
+@9763
+Make Horsebow Tactics the specialty.
+@9764
+Make Bow Tactics the specialty.
+@9765
+Make Navy Tactics the specialty.
+@9766
+Make Siege Tactics the specialty.
+@9767
+Make Protect Tactics the specialty.
+@9768
+Make Scheme Tactics the specialty.
+@9769
+Make Ploy Tactics the specialty.
+@9770
+Restore the officer data from before editing.
+@9771
+The officer data has not been changed.
+@9772
+Make Foot Tactics the specialty or change their mastery.
+@9773
+Make Horse Tactics the specialty or change their mastery.
+@9774
+Make Horsebow Tactics the specialty or change their mastery.
+@9775
+Make Bow Tactics the specialty or change their mastery.
+@9776
+Make Navy Tactics the specialty or change their mastery.
+@9777
+Make Siege Tactics the specialty or change their mastery.
+@9778
+Make Protect Tactics the specialty or change their mastery.
+@9779
+Make Scheme Tactics the specialty or change their mastery.
+@9780
+Make Ploy Tactics the specialty or change their mastery.
+@9781
+Select the officer to edit.
+@9782
+Restore all officer data to its original state.
+@9784
+Update the officer data.
+@9785
+Edit the city data.
+@9786
+Change the civilians.
+@9787
+Change the draft pool.
+@9788
+Change the number of troops.
+@9789
+Change the Trust value.
+@9790
+Change the Revenue value.
+@9791
+Change the Harvest value.
+@9792
+Change the Durability value.
+@9793
+There are no troops.
+@9794
+Change the Morale value.
+@9795
+Change the maximum Revenue.
+@9796
+Change the maximum Harvest.
+@9797
+Change the maximum Durability.
+@9798
+Change the city's tactic.
+@9799
+Change the city's trait.
+@9800
+Set the city's tactic to none.
+@9801
+Set the city's trait to none.
+@9802
+Restore the city data from before editing.
+@9803
+The city data has not been changed.
+@9804
+Select the city to edit.
+@9805
+Update the city data.
+@9806
+Edit the facility data.
+@9807
+Restore the facility data from before editing.
+@9808
+The facility data has not been changed.
+@9809
+Select the facility to edit.
+@9810
+Update the facility data.
+@9811
+Edit the obstruction data.
+@9812
+Restore the obstruction data from before editing.
+@9813
+The obstruction data has not been changed.
+@9814
+Select the obstruction to edit.
+@9815
+Update the obstruction data.
+@9816
+Edit this district's gold and food.
+@9817
+Change the gold.
+@9818
+Change the food.
+@9819
+There are no districts.
+@9820
+Restore the district data from before editing.
+@9821
+The district data has not been changed.
+@9822
+Select the force whose district you will edit.
+@9823
+Update the district data.
+@9824
+Set the expert rules.
+@9825
+Show the tactics of other forces' units.
+@9826
+Hide the tactics of other forces' units.
+@9827
+Show the orders of other forces' units.
+@9828
+Hide the orders of other forces' units.
+@9829
+Officers defeated in battle may die.
+@9830
+Officers never die in battle.
+@9831
+Soldier promotion events may occur.
+@9832
+Soldier promotion events do not occur.
+@9833
+Force merging events may occur.
+@9834
+Force merging events do not occur.
+@9835
+The edit functions can be used during the game.
+@9836
+The edit functions cannot be used during the game.
+@9837
+Set the computer's strength, such as domestic values and offense.
+@9838
+Raise the starting gold of computer forces.
+@9839
+Raise the starting food of computer forces.
+@9840
+Raise the starting domestic values of computer forces.
+@9841
+Increase the troops in the cities of computer forces.
+@9842
+Raise the offense of computer forces.
+@9843
+Raise the morale of computer forces' facilities.
+@9844
+Switch the progress reports to "Details".
+@9845
+Switch the progress reports to "Brief".
+@9846
+Return to stage selection.
+@9847
+Apply the edited officer data.
+@9848
+Do not apply the edited officer data.
+@9849
+Edit officer data.
+@9850
+Edit district data.
+@9851
+Edit city data.
+@9852
+Edit facility data.
+@9853
+Edit obstruction data.
+@9854
+Edit each kind of data.
+@9856
+Select a story.
+@9857
+Select a stage.
+@9858
+There are no obstructions.
+@9859
+An original story played by clearing stages.
+@9860
+Change the contents of the officer data.
+@9861
+Start a Challenge Scenario or a Trial Story.
+@9862
+Create original officers and items.
+@9863
+Create your very own original items.
+@9864
+This officer belongs to no force.
+@9865
+No more items can be created.
+@9866
+Create a new item.
+@9867
+No items have been registered.
+@9868
+Edit a custom item.
+@9870
+Delete a custom item.
+@9871
+Save the custom item data.
+@9872
+Enter a name.
+@9873
+Set the type.
+@9874
+Choose a picture.
+@9875
+Set the officer who owns it or the area where it is hidden.
+@9877
+Set how much Loyalty rises.
+@9878
+It has no stat-raising effect.
+@9879
+Set how much the stats rise.
+@9880
+Set every field.
+@9881
+Enter a name (name and reading required).
+@9882
+Enter the name and reading.
+@9883
+Choose a picture.
+@9884
+Set how much Leadership rises.
+@9885
+Set how much War rises.
+@9886
+Set how much Intelligence rises.
+@9887
+Set how much Politics rises.
+@9888
+Select the location.
+@9889
+Select the officer who owns it.
+@9890
+Select the area where it is hidden.
+@9891
+Select the item to edit.
+@9892
+Select the item to delete.
+@9893
+Choose items with <g F0BC> and press OK (multiple allowed).
+@9894
+Custom items appear in the game.
+@9895
+Custom items do not appear in the game.
+@9896
+Clear the tactic settings of the custom items.
+@9897
+Two chapters have been added to the Trial Stories:\nValor (Lu Bu) and\nPiety (Ma Chao).
+@9899
+Prepare for war. Possible when the facility's status is not "Confused".\n\n<c9>[Officers]</c>\nChoose up to 5 officers. The <c16>ruler</c>, or else the officer with the highest <c16>Command</c>, becomes <c16>commander</c>.\n<c9>[Formation]</c>\nChoose the <c16>formation</c>. A <c16>siege</c> formation needs an officer in the unit who has learned that tactic.
+@9900
+<c9>[Tactics]</c>\nOpens the <c16>tactics</c> setup screen. See the help of that screen.\n<c9>[Position]</c>\nOpens the position screen. See the help of that screen.\n<c9>[Troops]</c>\nSet the number of <c16>troops</c>. The maximum depends on the <c16>commander</c>'s <c16>court title</c> and <c16>rank</c>.
+@9901
+<c9>[Ship]</c>\nChoose the <c16>ship</c> used on water. Any ship other than the basic "<c16>Ship</c>" needs an officer in the unit who has learned that <c16>tactic</c>. The <c16>formation</c> and the ship decide the <c16>gold</c> needed.\n<c9>[Effect]</c>\nThe unit sets out.\n<g F0CE>Gold, <c16>facility</c> <c16>troops</c>
+@9903
+Form a <c16>district</c> and entrust it with governing <c16>facilities</c>.\n\n<c9>[Delegation]</c>\nChoose to form a new district, reorganize one or disband one.\n<c9>[City]</c>\nChoose the <c16>cities</c> the district governs. One viceroy can be given several cities. Once the cities are set, the <c16>viceroy</c> is chosen automatically.\n<c9>[District Policy]</c>\nChoose the district's policy.
+@9904
+<c9>[Gold]</c>\nSet the <c16>gold</c> of the delegated <c16>district</c>.\n<c9>[Food]</c>\nSet the <c16>food</c> of the delegated district. Gold and food can be adjusted on this screen at any time.\n\n<c9>[Effect]</c>\nYour force's districts change.
+@9906
+Decide what to delegate.\n\n<c9>[New]</c>\nCreate a new <c16>district</c>: choose the <c16>cities</c> it governs, its <c16>viceroy</c> and its <c16>district policy</c>.\n<c9>[Change]</c>\nChange the orders of an existing district.\n<c9>[Release]</c>\nDisband a district.\n\n<c9>[Effect]</c>\nDistricts are formed or disbanded.
+@9908
+Choose the district's policy.\n\n<c9>[Delegate]</c>\nLeave all running and strategy of the district to the viceroy.\n<c9>[Develop]</c>\nNo marches: the district focuses on domestic affairs.\n<c9>[Conquer]</c>\nKeep attacking a force (the enemy force) until it falls.\n<c9>[Seize]</c>\nCapture a specific facility.
+@9910
+Appoint an <c16>advisor</c>.\n\n<c9>[Target Officer]</c>\nChoose the officer to appoint. Choosing an officer with lower <c16>Intelligence</c> than the current advisor lowers the current advisor's <c16>Loyalty</c>.\n\n<c9>[Effect]</c>\n<g F0CE>Loyalty of the current advisor\n(if the new advisor is less suited)
+@9912
+Give an <c16>item</c> to an officer.\n\n<c9>[Item]</c>\nChoose the item to give.\n<c9>[Target Officer]</c>\nChoose the officer who receives it.\n\n<c9>[Effect]</c>\n<g F0CD><c16>Loyalty</c> and <c16>stats</c> of the receiving officer
+@9914
+Take <c16>items</c> from prisoners or from your own officers.\n\n<c9>[Item]</c>\nChoose the item to take.\n\n<c9>[Effect]</c>\n<g F0CE>Your officer who loses the item: <c16>Loyalty</c>, <c16>stats</c>\n<g F0CE>Prisoner who loses the item: opinion of your force
+@9916
+Grant a <c16>rank</c> to an officer. The higher the rank, the higher the <c16>stipend</c> and <c16>Loyalty</c>. Military ranks raise <c16>Command</c>; civil ranks raise <c16>Intelligence</c> and <c16>Politics</c>.\n\n<c9>[Promote All]</c>\nMove officers who already hold a rank up to higher ranks.\n<c9>[Fill Vacancies]</c>\nRanks are given automatically: officers with high Leadership get military ranks, those with high Intelligence and Politics civil ranks.
+@9917
+<c9>[Appoint One by One]</c>\nChoose officers and grant each one a <c16>rank</c>.\n<c9>[Dismiss All]</c>\nLeave every rank vacant.\n\n<c9>[Effect]</c>\n<g F0CD>Promoted officers: <c16>stats</c>, <c16>Command</c>, <c16>Loyalty</c>\n<g F0CE>Demoted officers: stats, Command, Loyalty
+@9919
+Execute a <c16>prisoner</c>.\n\n<c9>[Target Officer]</c>\nChoose the officer to execute. Executed officers no longer appear in the game.\n\n<c9>[Effect]</c>\nYou gain the officer's <c16>items</c>\n<g F0CE>Opinion that the officer's <c16>relatives</c> hold of the executing force
+@9921
+Dismiss one of your officers or release a <c16>prisoner</c>.\n\n<c9>[Target Officer]</c>\nChoose the officer to dismiss.\n\n<c9>[Effect]</c>\n<g F0CD>Released officer: opinion of your force, training points (prisoner released)\n<g F0CE>Dismissed officer: opinion of your force (officer dismissed)
+@9923
+Add <c16>troops</c> to a <c16>city</c>. Not possible while the city's <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Officers]</c>\nChoose up to 5 officers. The higher their <c16>Leadership</c>, the more men they gather at once.\n<c9>[Troops]</c>\nAdd troops. Every 10 troops cost 1 gold. Not possible when the city's <c16>draft pool</c> or <c16>gold</c> is 0.
+@9924
+<c9>[Effect]</c>\n<g F0CD><c16>Troops</c>\n<g F0CD><c16>Leadership experience</c> of the officers\n<g F0CE><c16>Gold</c>, <c16>draft pool</c>
+@9926
+Move officers from one <c16>facility</c> to another. Not possible while the facility's <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Facility]</c>\nThe farther it is, the longer the move takes.\n<c9>[Officers]</c>\nChoose the officers to move.\n\n<c9>[Effect]</c>\n<g F0CD>Officers in the target facility\n<g F0CE>Officers in the facility they leave
+@9928
+Search for <c16>undiscovered</c> officers and <c16>items</c>. <c16>Events</c> may also occur. Not possible while the <c16>facility</c>'s status is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Area]</c>\nChoose the area to search.\n<c9>[Officers]</c>\nChoose any number of officers. High <c16>Politics</c> makes success more likely.\n<c9>[Effect on Success]</c>\n<g F0CD>Officers, items, <c16>gold</c>\n<g F0CD>Politics <c16>experience</c> of the officers
+@9930
+Bring officers of other <c16>forces</c>, <c16>prisoners</c> or <c16>free</c> officers into your service. Not possible while the <c16>facility</c>'s status is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Officer]</c>\nChoose the officer to employ.\n<c9>[Officers]</c>\nChoose the officer to send. High <c16>Politics</c> makes success more likely.\n<c9>[Effect on Success]</c>\n<g F0CD>Officers\n<g F0CD>Politics <c16>experience</c> of the officer
+@9932
+Spread false reports to an enemy <c16>unit</c> to make it withdraw. Not possible while the <c16>facility</c>'s status is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Unit]</c>\nChoose the unit to mislead. The time this takes depends on the distance between the facility and the unit.\n<c9>[Officers]</c>\nChoose the officer. High <c16>Intelligence</c> makes success more likely.
+@9933
+<c9>[Effect]</c>\nThe enemy unit returns home (on success)\n<g F0CD><c16>Intelligence experience</c> of the officer\n<g F0CE><c16>Relations</c> with the unit's force (on failure)
+@9935
+Lower the <c16>relations</c> between two forces. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Force]</c>\nChoose the force to feed false reports.\n<c9>[Enemy Force]</c>\nChoose the force whose relations with the target force you want to sour (the one cast as the villain).\n<c9>[Officers]</c>\nChoose the officer. High <c16>Intelligence</c> makes success more likely.
+@9936
+<c9>[Effect]</c>\n<g F0CD><c16>Intelligence experience</c> of the officer\n<g F0CE><c16>Relations</c> between the target and enemy forces (on success)\n<g F0CE>Relations with the target force (on failure)
+@9938
+Ask another force for reinforcements. The higher your <c16>relations</c> with that force, the more likely it agrees. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Force]</c>\nChoose the force to ask.\n<c9>[Enemy Facility]</c>\nChoose the facility you want to take.\n<c9>[Officers]</c>\nChoose the officer to send as <c16>envoy</c>.
+@9939
+<c9>[Effect]</c>\nThe target force attacks the enemy <c16>facility</c>\n<g F0CD><c16>Relations</c> with the target force (on success)\n<g F0CD><c16>Politics experience</c> of the officer\n<g F0CE><c16>Gold</c>, <c16>items</c>, <c16>prisoners</c>\n(on success)\n<g F0CE>Relations with the target force (on failure)
+@9941
+Negotiate for the return of <c16>your officers held captive</c> by another force. The higher your <c16>relations</c> with that force, the more likely it agrees. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Prisoner]</c>\nChoose the officer you want back. The higher the captive's <c16>stats</c>, the more the other side demands in return.
+@9942
+<c9>[Officers]</c>\nChoose the officer to send as <c16>envoy</c>. High <c16>Politics</c> makes success more likely.\n\n<c9>[Effect]</c>\nThe <c16>prisoner</c> comes back (on success)\n<g F0CD><c16>Relations</c> with the target force (on success)\n<g F0CD>Politics <c16>experience</c> of the officer\n<g F0CE><c16>Gold</c>, <c16>items</c> (on success)\n<g F0CE>Relations with the target force (on failure)
+@9944
+Enter a number. Choose a digit with Left / Right on the directional buttons and its value with Up / Down.\n\n<c9>[Min]</c>\nPress <g F0B0> to enter the lowest value allowed.\n<c9>[Max]</c>\nPress <g F0B2> to enter the highest value allowed.
+@9946
+Decide the fate of a captured <c16>ruler</c>.\n\n<c9>[Release]</c>\nRelease the ruler.\n<c9>[Execute]</c>\nExecute the ruler.
+@9947
+<c9>[Effect]</c>\n<g F0CD>Opinion of the <c16>ruler</c>'s force (release)\n<g F0CE>Opinion of the ruler's <c16>relatives</c> (execution)
+@9949
+Decide on a <c16>free</c> officer who offers to serve.\n\n<c9>[Accept]</c>\nAccept the officer into <c16>service</c>.\n<c9>[Refuse]</c>\nTurn the officer's service down.\n\n<c9>[Effect]</c>\n<g F0CD>Officers (accept)
+@9951
+Choose the <c16>scenario</c> to play. There are 10 normal scenarios and 5 what-if scenarios. Once you choose one, the next screen shows its outline.\n\n<c9>[Normal Scenarios]</c>\nScenarios based on history.\n<c9>[What-If Scenarios]</c>\nScenarios original to "Romance of the Three Kingdoms IX".
+@9953
+Choose the <c16>ruler</c> to play.\n\n<c9>[Select Force]</c>\nChoose the ruler you will control.\n<c9>[Create New Force]</c>\nCreate a <c16>new force</c> of <c16>custom officers</c>.\n<c9>[Place Officers]</c>\n<c16>Place</c> custom officers in <c16>cities</c>.\n<c9>[Unplace]</c>\nCancel the placement of custom officers.\n<c9>[Officers in Play]</c>\nChoose the custom officers who will <c16>appear</c>.
+@9955
+Create a <c16>new force</c> in an empty <c16>city</c> with a <c16>custom officer</c> as <c16>ruler</c>.\n\n<c9>[Create New Force]</c>\nFirst choose the custom officer who will rule from the list, then the city the force governs. Up to 8 new forces can be created.\n<c9>[Change]</c>\nChange the ruler or capital of a new force.\n<c9>[Delete]</c>\nDelete a new force.
+@9957
+Change the game <c16>settings</c>.\n\n<c9>[Difficulty]</c>\nChoose the game's <c16>difficulty</c>.\n<c9>[Mode]</c>\nIn "Fictional" mode, officers' <c16>personality</c>, <c16>affinity</c>, life span and more are random.\n<c9>[Message Speed]</c>\nChoose how long <c16>messages</c> stay on screen.\n<c9>[Tactics Display]</c>\nTurn On / Off the close-up animation shown when a duel or an attack <c16>tactic</c> is triggered.
+@9958
+<c9>[Vibration]</c>\nTurn the vibration function On / Off.\n<c9>[Sound Settings]</c>\nOpens the sound settings screen.\n<c9>[Adjust Screen]</c>\nSet the screen colors and display area.
+@9960
+Load saved data and continue playing. Up to 4 saves can be kept.\n\n<c9>[Save Data Buttons]</c>\nPress one to load that save.
+@9962
+Create <c16>custom officers</c>, load officer data and more.\n\n<c9>[Create]</c>\nMake your own original officers. Up to 100 can be registered.\n<c9>[Edit]</c>\nChange the <c16>stats</c> and other details of custom officers.\n<c9>[Delete]</c>\nDelete custom officers.
+@9963
+<c9>[Load RTK VIII Data]</c>\nLoad custom officer data from "<c10>Romance of the Three Kingdoms VIII</c>" or "<c10>RTK VIII with Power Up Kit</c>". Needs the memory card (8MB)(for PlayStation 2) holding that data.\n<c9>[Shift Birth Years]</c>\nShift the <c16>birth years</c> of all custom officers at once to the era of the scenario you want to play.\n<c9>[Save]</c>\nSave all changes to the memory card (8MB)(for PlayStation 2).
+@9965
+Create a <c16>custom officer</c>.\n\n<c9>[Name]</c>\nSet the <c16>surname, given name and courtesy name</c>.\n<c9>[Gender]</c>\nChoose the <c16>gender</c>. The officer's lines change with gender.\n<c9>[Face]</c>\nChoose a <c16>face</c> from the list.
+@9966
+<c9>[Birth Year]</c>\nSet the year of birth. The <c16>birth year</c> decides which scenarios the officer can appear in.\n<c9>[Nature]</c>\nSet the officer's <c16>personality</c>.\n<c9>[Ties]</c>\nSet the officer's <c16>parent</c> and an officer of good <c16>affinity</c> (both may be left blank).
+@9967
+<c9>[Stats]</c>\nSet the <c16>stats</c>.\n<c9>[Tactics]</c>\nSet the <c16>tactics</c>. The officer can learn as many as the tactic points allow.
+@9969
+Watch <c16>event</c> movies you have already seen in the game.\n\n<c9>[Movie Titles]</c>\nThe movie plays.
+@9971
+Listen to the music played in the game. There are 23 tracks in all.\n\n<c9>[BGM Titles]</c>\nPress one to play the track.
+@9974
+A value for an officer's <c10>personal relations</c>. It cannot be seen in the game, but every officer has one. Affinity values <c10>follow history</c> (officers who served Shu get on well with Liu Bei, for example); in Fictional mode they are random.\n\nOfficers whose affinity is close to the ruler's are <c10>easier to employ</c> and <c10>slower to lose Loyalty</c>. Officers close in affinity also <c10>chain tactics more easily</c>.
+@9976
+Things that <c10>raise stats or teach tactics</c> just by being held: horses, weapons, books and more.\n\nCapture an officer who holds one and "<c10>Confiscate</c>" it or "<c10>Execute</c>" the officer. "<c10>Search</c>" can find items too. Either way, the item goes to the ruler. "<c10>Award</c>" an item to an officer and Loyalty rises sharply. You can also "<c10>Confiscate</c>" from your own officers, but Loyalty falls sharply.
+@9978
+Drop an enemy unit into a pit.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Trap</c>" (Scheme Tactics) in the unit\n2. Approach an enemy unit on <c10>earth or grass</c>\n\n<c9>[Effect on Success]</c>\n<g F0CD>Scheme Tactics mastery, INT experience\n<g F0CE>Enemy unit's troops\n(+ Confused)
+@9980
+A one-on-one fight between officers. In combat, an officer in a unit's <c10>front row</c> challenges one in the enemy unit's <c10>front row</c> (<c10>only front-row officers can duel</c>).\n\nThe loser is wounded and may be captured on the spot.\n\n<c9>[Effect]</c>\n<g F0CD>Morale (win)\n<g F0CD>Officer's War experience (win or lose)\n<g F0CE>Morale, loser's <c10>Health</c> (loss)
+@9982
+The <c10>lowest</c> status in a force. These officers follow the ruler, viceroy and commander. Newly employed officers start with this status.
+@9984
+The policy of a delegated district: Delegate, Develop, Conquer or Seize.\n\n<c10>Delegate</c>: left to the viceroy\n<c10>Develop</c>: secure gold and food\n<c10>Conquer</c>: make war on the enemy force\n<c10>Seize</c>: make war on the enemy facility
+@9986
+Drop rocks on an enemy unit.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Trap</c>" (Scheme Tactics) in the unit\n2. Approach an enemy unit <c10>next to rocky hills</c>\n\n<c9>[Effect on Success]</c>\n<g F0CD>Scheme Tactics mastery, INT experience\n<g F0CE>Enemy unit's troops\n(+ Confused)
+@9988
+A siege formation. It can be formed when an officer with the "<c10>Scaling Ladder</c>" tactic is in the unit. It lowers the defense of a facility's troops and attacks them directly. Its own defense is low, so it is best to avoid fighting enemy units. It can only see ahead of the unit.
+@9990
+The officer set as another officer's parent. The bond is stronger than with relatives.\n\nOnce a child is <c10>15 or older</c>, the child serves the force the parent serves.\n\nIf a parent is executed, the child turns hostile to the executing force.
+@9993
+A unit becomes routed when its <c10>morale is too low</c> or when it is <c10>far outmatched</c> by the enemy unit it is fighting.\n\nA routed unit's <c10>stats drop sharply</c> and its terrified soldiers <c10>run away</c>.\n\nIt comes back to its senses over time. The "<c10>Inspire</c>" plot and the "<c10>Heal</c>" tactic also restore it.
+@9995
+When registering a new officer, you can choose any face: there are <c10>70</c> male faces and <c10>30</c> female faces. Two registered officers cannot share the same face.
+@9997
+Game settings. Only on the start menu:\n- <c10>Difficulty</c> (Beginner / Expert)\n- <c10>Mode</c> (Historical / Fictional)\nOnly during the game:\n- <c10>Boundaries, Radar Map</c> (On / Off)\n- <c10>Cursor Speed</c> (3 levels)\nIn both:\n- <c10>Message Speed</c> (3 levels)\n- <c10>Speaker Type</c> (Stereo / Mono)\n- <c10>BGM, Sound Effects</c> (volume)\n- <c10>Tactics Display, Vibration</c> (On / Off)
+@9999
+Your standing with other forces. From the best relations down: Trusted, Amicable, Neutral, Uneasy, Hostile.

@@ -1,0 +1,888 @@
+@5501
+Colonel
+@5503
+Colonel
+@5505
+Colonel
+@5507
+None
+@5606
+Wei
+@5608
+Shu
+@5610
+Wu
+@5612
+Cheng
+@5614
+Wo
+@5616
+Wuwan
+@5618
+Qiang
+@5620
+Shanyue
+@5622
+Nanman
+@5624
+Yellow Turbans
+@5626
+Yan
+@5628
+Zhao
+@5630
+Qi
+@5632
+Song
+@5634
+Chu
+@5636
+Liang
+@5638
+Yue
+@5640
+Qin
+@5642
+Han
+@5644
+Jin
+@5654
+Cross
+@5657
+Lure
+@5660
+Wedge
+@5663
+Mallet
+@5666
+Wing
+@5669
+Sniper
+@5672
+Quick
+@5675
+Guard
+@5678
+Tower
+@5681
+Ram
+@5684
+Catapult
+@5687
+Elephant
+@5690
+Main Camp
+@5693
+Build
+@5696
+Transport
+@5699
+Wo
+@5702
+Wuwan
+@5705
+Qiang
+@5708
+Shanyue
+@5711
+Nanman
+@5714
+Ship
+@5717
+Ramship
+@5720
+Arrowship
+@5723
+Warship
+@5726
+Main Ship
+@5729
+Transport
+@5732
+Argosy
+@5735
+Disarray
+@5759
+Le Lang E
+@5760
+Le Lang W
+@5761
+Wan Du E
+@5762
+Wan Du SE
+@5763
+Wan Du Mid
+@5764
+Wan Du SW
+@5765
+Wan Du W
+@5766
+Chang Li E
+@5767
+Chang Li W
+@5768
+Chang Li S
+@5769
+Liu Cheng
+@5770
+Yi Jing
+@5771
+Yu Yang SE
+@5772
+Yu Yang Mid
+@5773
+Yu Yang NW
+@5774
+Dai Xian N
+@5775
+Dai Xian S
+@5776
+Zhuo Xian E
+@5777
+Zhuo Xian W
+@5778
+Zhuo Xian S
+@5779
+Zhuo Xian S
+@5780
+He Jian N
+@5781
+He Jian N
+@5782
+He Jian S
+@5783
+He Jian W
+@5784
+Jie Qiao E
+@5785
+Jie Qiao E
+@5786
+Jie Qiao W
+@5787
+Jie Qiao W
+@5788
+Qing He E
+@5789
+Qing He W
+@5790
+Dun Qiu E
+@5791
+Dun Qiu Mid
+@5792
+Dun Qiu Mid
+@5793
+Dun Qiu W
+@5794
+Ju Lu N
+@5795
+Ju Lu N
+@5796
+Ju Lu S
+@5797
+Chang Shan N
+@5798
+Chang Shan N
+@5799
+Chang Shan S
+@5800
+Yan Men N
+@5801
+Yan Men N
+@5802
+Yan Men S
+@5803
+Yan Men S
+@5804
+Yan Men NW
+@5805
+Tai Yuan N
+@5806
+Tai Yuan S
+@5807
+Xiang Yuan
+@5808
+Xi He N
+@5809
+Xi He S
+@5810
+Chang Zi N
+@5811
+Chang Zi W
+@5812
+Ji Mo
+@5813
+Dong Ping
+@5814
+Tai Shan W
+@5815
+Tai Shan S
+@5816
+Ding Tao
+@5817
+Ren Cheng E
+@5818
+Ren Cheng W
+@5819
+Lang Xie Mid
+@5820
+Lang Xie SE
+@5821
+Huai Yin N
+@5822
+Huai Yin N
+@5823
+Huai Yin S
+@5824
+Peng Cheng NE
+@5825
+Peng Cheng NE
+@5826
+Peng Cheng NW
+@5827
+Peng Cheng Mid
+@5828
+Peng Cheng S
+@5829
+Peng Cheng S
+@5830
+Zhong Mou E
+@5831
+Zhong Mou W
+@5832
+Zhong Mou W
+@5833
+Ying Chuan E
+@5834
+Ying Chuan W
+@5835
+Qiao Xian W
+@5836
+Qiao Xian Mid
+@5837
+Qiao Xian E
+@5838
+Song Xian
+@5839
+Song Xian
+@5840
+Yang An
+@5841
+Chao Ge
+@5842
+Chao Ge
+@5843
+Hong Nong E
+@5844
+Hong Nong W
+@5845
+He Nan E
+@5846
+He Nan E
+@5847
+He Nan W
+@5848
+Lin Jin
+@5849
+Shang Xian
+@5850
+Mei N
+@5851
+Mei N
+@5852
+Mei S
+@5853
+Mei S
+@5854
+Zi Wu Valley
+@5855
+Zi Wu Valley
+@5856
+Chen Cang
+@5857
+Chen Cang
+@5858
+Wu Zhang Plains
+@5859
+Jie Ting
+@5860
+Duan Gu
+@5861
+Long Xi E
+@5862
+Long Xi E
+@5863
+Long Xi W
+@5864
+Di Dao E
+@5865
+Di Dao W
+@5866
+Jin Cheng W
+@5867
+Jin Cheng Mid
+@5868
+Jin Cheng E
+@5869
+Ling Ju N
+@5870
+Ling Ju Mid
+@5871
+Ling Ju S
+@5872
+Ling Ju E
+@5873
+Zhang Ye
+@5874
+Zhang Ye
+@5875
+Jiu Quan
+@5876
+He Fei
+@5877
+Shi Ting N
+@5878
+Shi Ting S
+@5879
+Shi Ting S
+@5880
+Shi Ting E
+@5881
+Dan Yang NE
+@5882
+Dan Yang SE
+@5883
+Dan Yang W
+@5884
+Shi Xin NE
+@5885
+Shi Xin N
+@5886
+Shi Xin S
+@5887
+Shi Xin W
+@5888
+Jian An E
+@5889
+Jian An SE
+@5890
+Jian An Mid
+@5891
+Jian An N
+@5892
+Jian An S
+@5893
+Jian An NW
+@5894
+Wu Chang N
+@5895
+Wu Chang S
+@5896
+Nan Chang E
+@5897
+Nan Chang W
+@5898
+Nan Chang SW
+@5899
+Gao Chang N
+@5900
+Gao Chang NW
+@5901
+Gao Chang E
+@5902
+Gao Chang SE
+@5903
+Gao Chang S
+@5904
+Gao Chang W
+@5905
+Rang Xian N
+@5906
+Rang Xian W
+@5907
+Rang Xian E
+@5908
+Bo Wang NW
+@5909
+Bo Wang NW
+@5910
+Bo Wang E
+@5911
+Bo Wang Mid
+@5912
+Bo Wang W
+@5913
+Bo Wang S
+@5914
+Xin Cheng N
+@5915
+Xin Cheng Mid
+@5916
+Xin Cheng SE
+@5917
+Mai Cheng NW
+@5918
+Mai Cheng NE
+@5919
+Mai Cheng W
+@5920
+Mai Cheng S
+@5921
+Hua Rong W
+@5922
+Hua Rong E
+@5923
+Hua Rong Mid
+@5924
+Hua Rong S
+@5925
+Yi Du N
+@5926
+Yi Du SE
+@5927
+Yi Du S
+@5928
+Yi Du S
+@5929
+Yi Ling NE
+@5930
+Yi Ling SE
+@5931
+Yi Ling Mid
+@5932
+Yi Ling S
+@5933
+Yi Ling W
+@5934
+An Liu E
+@5935
+An Liu W
+@5936
+Mi Luo
+@5937
+Heng Yang N
+@5938
+Heng Yang Mid
+@5939
+Heng Yang S
+@5940
+Wei Xing
+@5941
+Mt. Ding Jun N
+@5942
+Mt. Ding Jun S
+@5943
+Mt. Ding Jun S
+@5944
+Wu Du N
+@5945
+Wu Du S
+@5946
+Da Zhong
+@5947
+Yin Ping W
+@5948
+Yin Ping W
+@5949
+Yin Ping S
+@5950
+Bai Shui E
+@5951
+Bai Shui E
+@5952
+Bai Shui W
+@5953
+Han Shou E
+@5954
+Han Shou E
+@5955
+Han Shou W
+@5956
+Ba Xi N
+@5957
+Ba Xi S
+@5958
+Ba Xi E
+@5959
+Han Chang N
+@5960
+Han Chang N
+@5961
+Han Chang S
+@5962
+Jiang You N
+@5963
+Jiang You N
+@5964
+Jiang You E
+@5965
+Jiang You W
+@5966
+Guang Rou NE
+@5967
+Guang Rou NE
+@5968
+Guang Rou SW
+@5969
+Guang Rou SW
+@5970
+Mian Zhu
+@5971
+Mian Zhu
+@5972
+Du An N
+@5973
+Du An E
+@5974
+Du An W
+@5975
+Du An W
+@5976
+E Mei N
+@5977
+E Mei E
+@5978
+E Mei E
+@5979
+E Mei W
+@5980
+Guang Han E
+@5981
+Guang Han E
+@5982
+Guang Han N
+@5983
+Guang Han S
+@5984
+Lin Jiang N
+@5985
+Lin Jiang N
+@5986
+Lin Jiang Mid
+@5987
+Lin Jiang S
+@5988
+Jiang Yang E
+@5989
+Jiang Yang S
+@5990
+Jiang Yang S
+@5991
+Shu Shi
+@5992
+Ju Lan N
+@5993
+Ju Lan NW
+@5994
+Ju Lan NW
+@5995
+Ju Lan S
+@5996
+Wan Wen N
+@5997
+Wan Wen NE
+@5998
+Wan Wen Mid
+@5999
+Wan Wen S
+@5509
+Rank
+@5510
+Rank
+@5511
+<empty>
+@5512
+Required Title ID
+@5513
+Command
+@5514
+Stipend
+@5515
+Stats
+@5516
+Increase
+@5517
+Info
+@5518
+Officer
+@5519
+LDR
+@5520
+WAR
+@5521
+INT
+@5522
+POL
+@5523
+Loyalty Up
+@5524
+Target
+@5525
+Force
+@5526
+Troops
+@5527
+Wounded
+@5528
+Status
+@5529
+Morale
+@5530
+District
+@5531
+CMDR
+@5532
+Serving
+@5533
+Prisoner
+@5534
+Unit
+@5535
+Unit
+@5536
+Unit
+@5537
+Troops
+@5538
+Wounded
+@5539
+Total Troops
+@5540
+Status
+@5541
+Status Counter
+@5542
+Ploy Counter
+@5543
+Morale
+@5544
+Orders
+@5545
+Orders
+@5546
+Goal X
+@5547
+Goal Y
+@5548
+Goal Map Object ID
+@5549
+Goal
+@5550
+Base
+@5551
+Base
+@5552
+Location
+@5553
+Terrain
+@5554
+Serving
+@5555
+Prisoner
+@5556
+District
+@5557
+Force
+@5558
+Force
+@5559
+District
+@5560
+CMDR
+@5561
+CMDR
+@5562
+Power
+@5563
+CMDR LDR
+@5564
+Best INT
+@5565
+Troop Type
+@5566
+Ship
+@5567
+Formation
+@5568
+Enemy Near
+@5569
+Own Retreat
+@5570
+Pursuit
+@5571
+Next Orders
+@5572
+Policy
+@5573
+Rank
+@5574
+Command
+@5575
+ETA
+@5576
+Colored Force
+@5577
+Colored District
+@5578
+Colored Facility
+@5579
+Colored Commander
+@5580
+Construct
+@5581
+Fort
+@5582
+Golems
+@5583
+<empty>
+@5584
+Unit
+@5585
+Vs. Units
+@5586
+Vs. Garrison
+@5587
+Vs. Walls
+@5588
+Defense
+@5589
+Mobility
+@5590
+Vs. Units
+@5591
+Vs. Garrison
+@5592
+Vs. Walls
+@5593
+Defense
+@5594
+Mobility
+@5595
+Change Orders
+@5596
+Unit
+@5597
+Goal 2
+@5598
+Engaged 1
+@5599
+Engaged 2
+@5600
+Marching
+@5601
+Advice
+@5602
+Retreat
+@5603
+Not Engaged
+@5604
+March
+@5605
+Merit
+@5646
+Kingdom ID
+@5647
+Kingdom
+@5648
+<empty>
+@5649
+Kin ID
+@5650
+Province 1 ID
+@5651
+Province 2 ID
+@5652
+Info
+@5653
+Force
+@5744
+Defense
+@5745
+Mobility
+@5746
+Position 1
+@5747
+Position 2
+@5748
+Position 3
+@5749
+Position 4
+@5750
+Position 5
+@5751
+Sight Radius
+@5752
+Sight Angle
+@5753
+Cost
+@5754
+Effect
+@5755
+Info
+@5756
+Effect
+@5757
+Ship
+@5758
+Tactics
+@5656
+Fast-strike formation favoring foot tactics.
+@5659
+Intercept formation for foot tactics and capturing officers.
+@5662
+Very mobile formation, useful in many situations.
+@5665
+All-out attack formation for horse tactics and duels.
+@5668
+Siege formation favoring bow tactics.
+@5671
+Siege formation that snipes to cut the commander's LDR.
+@5674
+The most mobile formation, for marches and ambushes.
+@5677
+Formation that limits losses, for defense and long battles.
+@5680
+Siege formation that is strong against garrisons.
+@5683
+Siege formation with the greatest power against walls.
+@5686
+Siege formation with powerful long-range rock attacks.
+@5689
+Siege formation that is also strong against units.
+@5692
+Formation used for anything but attacking.
+@5695
+Formation for building only.
+@5698
+Formation for transport only.
+@5701
+Formation used only by the Wo army.
+@5704
+Formation used only by the Wuwan army.
+@5707
+Formation used only by the Qiang army.
+@5710
+Formation used only by the Shanyue army.
+@5713
+Formation used only by the Nanman army.
+@5716
+A ship with excellent mobility.
+@5719
+An aggressive ship that excels at direct attacks.
+@5722
+A large ship that excels at ranged attacks.
+@5725
+The strongest large ship, well balanced.
+@5728
+Naval formation used for anything but attacking.
+@5731
+Naval formation for transport only.
+@5734
+Naval formation of the foreign peoples.
+@5737
+A broken formation. Takes more damage.
+@5741
+Vs. Units
+@5742
+Vs. Garrison
+@5743
+Vs. Walls

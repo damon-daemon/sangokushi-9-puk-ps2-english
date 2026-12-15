@@ -1,0 +1,24 @@
+@16000
+There is a promising soldier named <c25><str0></c>. I wish to train this one.
+@16001
+Trained well, this one should become a fine talent with a bright future.
+@16002
+Trained well, this one should become an excellent talent with a bright future.
+@16003
+This is how I see this one's abilities.
+@16004
+As far as I can see, this one's abilities are like this.
+@16005
+As far as I can see, these are this one's abilities.
+@16006
+In tactics this one has already reached mastery. Truly reassuring.
+@16007
+Already a master of tactics, this one can be counted on in battle right away.
+@16008
+Already a master of tactics, this one can be put to use in battle right away.
+@16009
+Please introduce a master, so that <c25><str0></c> can become a true officer.
+@16010
+Now, let me think about the best way to bring out <c25><str0></c>'s full abilities.
+@16011
+Now, let us think about the best way to bring out <c25><str0></c>'s full abilities.

@@ -1,0 +1,984 @@
+@10000
+Court Title
+@10002
+Mounted Archery
+@10004
+Fiend
+@10006
+Horse
+@10008
+Horse Tactics
+@10010
+Storm Boarding
+@10012
+Shield
+@10014
+Boarding
+@10016
+Honor
+@10018
+Gold
+@10020
+Gold Expense
+@10022
+Advisor
+@10024
+Ruler
+@10026
+District
+@10028
+Relatives
+@10030
+Hostile
+@10032
+Health
+@10034
+Repeating Crossbow
+@10036
+Illusion
+@10038
+Amicable
+@10040
+Sound Effects
+@10042
+Structure
+@10044
+In Battle
+@10046
+Bold
+@10048
+Kingdom
+@10050
+Imperial Guard
+@10052
+Rally (Tactic)
+@10054
+Confused
+@10057
+Max Durability
+@10058
+Free
+@10060
+Barrier
+@10062
+Service
+@10064
+Morale
+@10066
+Next Orders
+@10068
+Envoy
+@10070
+Facility
+@10072
+Seize
+@10074
+Scenario
+@10076
+Dead
+@10078
+Rank
+@10080
+Platform (Facility Tactic)
+@10082
+Province
+@10084
+Revenue
+@10086
+Harvest
+@10088
+Mastery
+@10090
+Defensive
+@10092
+Fort
+@10094
+Ram
+@10096
+Status
+@10098
+Merchant
+@10100
+Location
+@10102
+Base
+@10104
+Camp
+@10106
+Cajole
+@10108
+Population
+@10110
+New Force
+@10112
+Careful
+@10114
+Repute
+@10116
+Rapport
+@10118
+Trusted
+@10120
+Personality
+@10122
+Politics
+@10124
+Volley
+@10126
+Birth Year
+@10128
+Gender
+@10130
+Names
+@10132
+Tower
+@10134
+Force
+@10136
+Conquer
+@10138
+Gate
+@10140
+Golems
+@10142
+Construct
+@10144
+Ship
+@10146
+Running Archery
+@10148
+Elephants
+@10150
+Sniping
+@10153
+Durability
+@10155
+Target
+@10157
+Commander
+@10159
+Player
+@10161
+Loyalty
+@10163
+Neutral
+@10165
+Impulsive
+@10167
+Heal
+@10169
+Intelligence
+@10171
+Normal
+@10173
+Scouting
+@10175
+Iron Cavalry
+@10177
+Warship
+@10179
+Rattan Armor
+@10181
+East and West
+@10183
+Friendly Fire
+@10185
+Appears
+@10187
+Catapult
+@10189
+Leadership
+@10191
+Troops Led
+@10193
+Custom Officer
+@10195
+City
+@10197
+Obstacle
+@10199
+Onslaught
+@10201
+Charge
+@10203
+Viceroy
+@10205
+Bow
+@10207
+Bow Tactics
+@10209
+Outpost
+@10211
+Barricade
+@10214
+Difficulty
+@10216
+North and South
+@10218
+Age
+@10220
+Stats
+@10223
+Position
+@10225
+Barbarians
+@10227
+BGM
+@10229
+Food
+@10231
+Food Expense
+@10233
+Fire Trap
+@10235
+Officer Data
+@10237
+Wounded
+@10239
+Unit
+@10241
+War
+@10243
+Uneasy
+@10245
+Strike
+@10247
+Assault
+@10249
+Draft Pool
+@10251
+Troops
+@10253
+Tactics
+@10255
+Stipend
+@10257
+Foot
+@10259
+Foot Tactics
+@10261
+Prisoner
+@10264
+Whirlpool
+@10266
+Port
+@10268
+Undiscovered
+@10270
+Status
+@10272
+Messages
+@10274
+Ramship
+@10277
+Arrowgale
+@10279
+Compound
+@10281
+Arrowrain
+@10283
+Ambition
+@10285
+Relations
+@10287
+Horsebow
+@10289
+Magic
+@10292
+Rockfall (Facility Tactic)
+@10294
+Calm
+@10296
+Biography
+@10298
+Coalition
+@10300
+Barrage
+@10302
+Arrowship
+@10305
+Dismantle
+@10307
+Build
+@10310
+Patrol
+@10312
+Commerce
+@10314
+Cultivate
+@10316
+Drill
+@10318
+Call
+@10320
+Disrupt
+@10323
+Inspire
+@10326
+Rescue
+@10329
+Alienate
+@10332
+Raze
+@10335
+Raid
+@10338
+Gift
+@10341
+Ultimatum
+@10344
+Reward
+@10346
+Gift: Reply
+@10348
+Request: Reply
+@10351
+Request: Decision
+@10353
+Exchange: Reply
+@10356
+Exchange: Decision
+@10358
+Ultimatum: Reply
+@10360
+Set Policy
+@10365
+Set Policy
+@10367
+Main Menu
+@10371
+Confirm Start
+@10373
+Square
+@10375
+Circle
+@10377
+Hook
+@10379
+Quick
+@10381
+Wedge
+@10383
+Mallet
+@10385
+Cross
+@10387
+Lure
+@10389
+Wing
+@10391
+Sniper
+@10393
+Defense (Formation)
+@10395
+Disarray
+@10397
+Front
+@10399
+Middle
+@10401
+Rear
+@10403
+Taunt
+@10405
+Elated
+@10407
+Promoted
+@10409
+Demoted
+@10411
+Arrival
+@10413
+Trust
+@10415
+Enemy Near
+@10417
+Own Retreat
+@10419
+Pursuit
+@10421
+Develop
+@10423
+Snare Tactics
+@10425
+Ploy Tactics
+@10427
+Navy Tactics
+@10429
+Protect Tactics
+@10431
+Siege Tactics
+@10433
+Events
+@10435
+Offensive Power
+@10436
+(No entry yet)
+@10437
+Sight
+@10439
+Defense (Unit)
+@10441
+Obstruction
+@10443
+Formation
+@10445
+Tactic Traits
+@10447
+Destructive Power
+@10448
+(No entry yet)
+@10449
+List
+@10451
+Tutorial
+@10453
+Select Face
+@10455
+Repair
+@10457
+Buy
+@10459
+Sell
+@10461
+Transport
+@10463
+Departure
+@10465
+Foreign Tribes
+@10467
+Mobility
+@10469
+Vs. Units
+@10471
+Vs. Garrison
+@10473
+Vs. Walls
+@10475
+Scheme Tactics
+@10477
+Ship (Unit)
+@10479
+Combo
+@10481
+Draft Pool Growth
+@10483
+Han Emperor
+@10485
+Melee
+@10487
+Sortie
+@10489
+Flying Archery
+@10491
+Arrowstorm
+@10493
+Guard
+@10495
+Gold Income
+@10497
+Food Income
+@10499
+Serving
+@10174
+A tactic that widens the sight range. If a unit has an officer with the tactic "<c10>Scouting</c>", its sight range grows, and it can even check enemy information that normally cannot be seen.
+@10176
+The strongest Horse tactic. An officer who chooses this tactic counts as Horse.\n\n<c9>[Tactic Effect]</c>\nPerforms the strongest cavalry attack.\nMay free prisoners held by enemy units.\nIts weakness: vulnerable to pit traps.
+@10178
+A large ship, the <c10>strongest</c> on the water. It can be formed when the unit has an officer who has learned the tactic "<c10>Warship</c>". It fights steadily against other ships and ports.\n\nIn combat, the tactics "<c10>Arrowgale</c>" and "<c10>Storm Boarding</c>" may trigger automatically (whatever tactic was chosen on marching out).
+@10180
+A Foot tactic. An officer who sets this tactic counts as Foot.\n\n<c9>[Tactic Effect]</c>\nMore likely to trigger in forests and marshes.\nIts weakness: vulnerable to fire.
+@10182
+On screen, east is to the lower right and west to the upper left.
+@10184
+Makes the soldiers of an enemy unit fight each other.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Friendly Fire</c>" (Ploy tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Ploy Tactics mastery\n<g F0CE>Enemy unit's troops (+ Confused)
+@10186
+Brings custom officers into the game. Custom officers not used in "<c10>Create New Force</c>" or "<c10>Place Officers</c>" exist in the game as undiscovered officers. Officers under 15 appear when they turn <c10>15</c>.\n\nUnder "<c10>Officers in Play</c>" on the force selection screen, you can pick officers who "<c10>Do Not Appear</c>". The officers you pick will not appear in the game.
+@10188
+A siege formation. It can be formed when the unit has an officer who has learned the tactic "<c10>Catapult</c>". When a unit takes or destroys a facility or obstacle with its catapults, officers in the unit may learn "<c10>Catapult</c>".\n\n<c9>[Strengths]</c>\n<c10>Wide attack range</c>\nPowerful in sieges and field battles alike\n<c9>[Weaknesses]</c>\nLow defense
+@10190
+The ability to lead units. When an officer with high Leadership is commander, the facility or unit has <c10>higher offense</c>.\n\nLeadership may rise when an officer carries out "<c10>Build</c>" or destroys an enemy unit.
+@10192
+The number of troops an officer can lead. It grows as the officer's rank rises.
+@10194
+A fictional officer whose name, stats, tactics and more you set freely. Up to <c10>100</c> can be registered.
+@10196
+The base of a force. There are 49 cities on the continent. The more cities you rule, the more gold and food you earn. Cities cannot be made with "<c10>Build</c>".\n\nThe game is over when the player loses every city in their charge.
+@10198
+An obstacle that stops enemy units. It is <c10>sturdier than a barrier</c> and takes longer to break. It also takes more time and money to build.
+@10200
+The <c10>strongest Horse tactic</c>. May free prisoners held by enemy units.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Onslaught</c>" (Horse tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Horse Tactics mastery, War experience\n<g F0CE>Enemy unit's troops
+@10202
+A cavalry attack stronger than "<c10>Sortie</c>". May free prisoners held by enemy units.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Charge</c>" (Horse tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Horse Tactics mastery, War experience\n<g F0CE>Enemy unit's troops
+@10204
+The <c10>district leader</c> who governs a delegated district, second in standing only to the ruler. Chosen automatically by rank when you "<c10>Delegate</c>".\n\nThe order of priority is:\n1. Most <c10>troops led</c>\n2. Highest <c10>military rank</c>\n3. Highest <c10>Leadership</c>
+@10206
+Soldiers who attack with bows. An officer with Volley, Barrage, Repeating Crossbow, Arrowrain or Arrowgale as a tactic counts as Bow. They can attack at range, and platforms and towers extend that range with their height.
+@10208
+Tactics for ranged attacks that <c10>also trigger against facilities</c>. Weaker than other classes, but indispensable in sieges. There are three: "<c10>Volley</c>", "<c10>Barrage</c>" and "<c10>Arrowstorm</c>". Defenders holding out in a "<c10>Gate</c>", "<c10>Fort</c>", "<c10>Outpost</c>" or "<c10>Compound</c>" may fire them from the facility automatically.\n\nAfter one triggers, "<c10>Sniping</c>" may follow and wound an enemy officer.
+@10210
+A facility <c10>sturdier than a camp or compound</c>. It may trigger the tactic "<c10>Volley</c>". Units inside recover wounded troops every turn. It can be made with "<c10>Build</c>".
+@10212
+The <c10>sturdiest</c> obstacle. Packed earth piled high blocks the enemy's advance. It should hold them for at least a month. In return, it takes much more time and money to build.
+@10215
+The difficulty of the game: Beginner or Expert.\n<c10>Beginner</c>: recommended for first-time players. The force in the player's charge starts with more gold.\n<c10>Expert</c>: other forces become stronger.
+@10217
+On screen, south is to the lower left and north to the upper right.
+@10219
+The officer's age. Officers appear in the game at <c10>15</c> and reach the end of their lifespan between their mid-30s and their 90s. Lifespan differs from officer to officer.\n\nWhen creating a custom officer you can set the birth year, and adjust the age to fit the start year of the main scenarios (officers appear in the game only up to age <c10>90</c>).
+@10221
+There are four: <c10>Leadership, War, Intelligence and Politics</c>. Each tops out at <c10>100</c> (not counting bonuses from ranks and items).\n\nEach stat also has a set maximum. With "<c10>Train</c>" you spend training points to raise stats up to that maximum.
+@10224
+"<c10>Place Officers</c>" on the start menu lets custom officers appear in any city you like. If the city is ruled by a force, you can also choose <c10>whether they serve that force</c>. If not, they appear as free officers.\n\nUse it as well when you create a <c10>new force</c> and want to give it officers. Officers not placed with "<c10>Place Officers</c>" become undiscovered officers (unless set to "<c10>Not Appearing</c>").
+@10226
+A Foot tactic. An officer who chooses this tactic counts as Foot.\n\n<c9>[Tactic Effect]</c>\nMore likely to trigger in forests and marshes.\nIts weakness: easily confused.
+@10228
+The music played during the game. In Settings you can choose <c10>stereo or mono</c> and adjust the volume. You can listen to it with "<c10>Listen to BGM</c>" on the setup screen.
+@10230
+The district's provisions, shown at the top left of the screen. Troops consume it <c10>every day</c> according to their number. When food runs out, morale drops and the soldiers eventually desert.\nRaising a city's <c10>Population</c> and <c10>Harvest</c> increases food income.
+@10232
+The food needed until the next income (<c10>July each year</c>). If the food expense exceeds the food you hold, it means food will run out before the income.\n\nWith no food, morale drops and soldiers gradually desert. "<c10>Buy</c>" food to avoid a shortfall.
+@10234
+Lures an enemy unit into a fire trap.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Trap</c>" (Scheme tactic) in the unit\n2. Approach an enemy unit in a forest\n\n<c9>[Effect on Success]</c>\n<g F0CD>Scheme Tactics mastery, Intelligence experience\n<g F0CE>Enemy unit's troops (+ Confused)
+@10236
+The data of custom officers. Saved as one file with "<c10>Export Data</c>", it can be exchanged with other players.
+@10238
+When attacked or hit by a tactic, the damage is shown as a number. About <c10>half of those troops die</c> and the other <c10>half become wounded</c> (about 80 percent are wounded in the "<c10>Guard</c>" formation).\n\nWounded troops <c10>recover inside a facility</c> and can fight again. The tactic "<c10>Heal</c>" lets them recover while in the field.
+@10240
+Carries out war, building and transport. Forming one takes at least one officer and troops.
+@10242
+The officer's War. The higher it is, the <c10>stronger the tactics</c> and the <c10>better the odds in a duel</c>. It may rise when the officer triggers an attack tactic or wins a duel.
+@10244
+A measure of relations with another force. The two are <c10>on bad terms</c>, and war could break out at any time.\n\nPlotting against or fighting a neutral force makes relations Uneasy. With strong forces such as foreign peoples, send a "<c10>Gift</c>" at once to mend relations.
+@10246
+A strong infantry attack. May free prisoners held by enemy units.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Strike</c>" (Foot tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Foot Tactics mastery, War experience\n<g F0CE>Enemy unit's troops
+@10248
+An infantry attack stronger than "<c10>Strike</c>". May free prisoners held by enemy units.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Assault</c>" (Foot tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Foot Tactics mastery, War experience\n<g F0CE>Enemy unit's troops
+@10250
+The <c10>part of the population that can be drafted</c>. However large the population or rich the treasury, you cannot draft when the draft pool is 0.\n\nThe draft pool grows every season (<c10>January, April, July, October</c>) according to <c10>Trust</c>. To get many soldiers, keep Trust high as well as the population.
+@10252
+The number of troops in a unit or facility. It affects the unit's strength. A unit whose troops fall to 0 is destroyed.
+@10254
+Abilities that officers have. There are nine classes: <c10>Foot, Horse, Horsebow, Bow, Siege, Navy, Protect, Scheme and Ploy</c>.\n\nRaising the mastery of a class may teach the officer new tactics of that class.
+@10256
+The officer's pay. Gold is paid to subordinates <c10>every third of a month</c> (Early, Mid, Late). The higher an officer's rank, the more gold is paid. If the stipend cannot be paid, loyalty drops.
+@10258
+Soldiers who make normal attacks. Every officer without a Horse or Bow tactic set counts as Foot.
+@10260
+Common attack tactics. They <c10>do not trigger against facilities</c>, so they suit intercepting. There are three: "<c10>Strike</c>", "<c10>Assault</c>" and "<c10>Melee</c>".\n\nFoot Tactics mastery rises when the officer carries out "<c10>Drill</c>" or anyone in the same unit triggers a Foot tactic.
+@10262
+An officer captured when their unit was destroyed or the facility they defended fell.\n\nPrisoners can be dealt with in three ways:\n1. "<c10>Employ</c>" them as subordinates\n2. "<c10>Execute</c>" them\n3. Release them with "<c10>Dismiss</c>" (they return to their former force)\n\nYou can also "<c10>Confiscate</c>" their items, but then they are harder to "<c10>Employ</c>".
+@10452
+Learn how the game works by actually playing it. If this is your first time playing "Romance of the Three Kingdoms IX", we recommend choosing "Introduction". Press the <g F0BC> button to see what each scenario teaches.
+@10454
+Choose a <c16>face</c>.\nYou can pick any of 100 faces, male and female. However, the same face cannot be used for more than one officer.
+@10456
+Raises the <c16>Durability</c> of a <c16>facility</c>. Not possible while the facility's <c16>status</c> is "<c16>Engaged</c>" or "<c16>Confused</c>".\n\n <c9>[Officers]</c>\nChoose up to 5 officers. The higher their <c16>Leadership</c>, the greater the effect.\n\n <c9>[Effect]</c>\n<g F0CD>Durability\n<g F0CD>Officers' <c16>Protect</c> and <c16>Siege</c> Mastery\n<g F0CD>Officers' LDR <c16>Exp</c>\n<g F0CE><c16>Gold</c> (officers x 50)
+@10458
+Buys <c16>food</c>. Possible when a <c16>merchant</c> is in the <c16>city</c>, but not while the city's <c16>status</c> is "<c16>Engaged</c>" or "<c16>Confused</c>".\n\n <c9>[Officers]</c>\nChoose up to 5 officers. The higher their <c16>Politics</c>, the more food you can buy.\n\n <c9>[Effect]</c>\n<g F0CD>Food\n<g F0CD>Officers' POL <c16>Exp</c>\n<g F0CE><c16>Gold</c>
+@10460
+Sells <c16>food</c>. Possible when a <c16>merchant</c> is in the <c16>city</c>, but not while the city's <c16>status</c> is "<c16>Engaged</c>" or "<c16>Confused</c>".\n\n <c9>[Officers]</c>\nChoose up to 5 officers. The higher their <c16>Politics</c>, the more food you can sell.\n\n <c9>[Effect]</c>\n<g F0CD><c16>Gold</c>\n<g F0CD>Officers' POL <c16>Exp</c>\n<g F0CE>Food
+@10462
+Transports <c16>troops</c> to a <c16>facility</c> of your force. When the transport is done, the officers return to the facility they came from.\n\n <c9>[Officers]</c>\nChoose the officers to carry it out.\n <c9>[Troops]</c>\nSet the number of troops to transport.\n\n <c9>[Effect]</c>\n<g F0CD>Troops of the target facility\n<g F0CD>Officers' <c16>LDR Exp</c> (on arrival)\n<g F0CE>Troops of the facility of origin
+@10464
+One of the policies chosen when marching: the <c10>moment the unit sets out</c>.\n\n It can be set from "<c10>0</c>" to "<c10>9</c>". With "<c10>0</c>" the unit advances the moment the Action Phase begins; with "<c10>9</c>" it advances 9 days after the Action Phase begins.\n\n To fight near one of your own cities, delay the departure on purpose and draw the enemy in.
+@10466
+Peoples who belong to no force: the <c10>Wuwan, Qiang, Shanyue and Nanman</c>. Each leads units of its own kind, and their strength is considerable.\n\n You can finish the game <c10>without conquering the tribes' cities</c>.
+@10468
+The movement power of a formation. The higher it is, the farther a unit moves in one Action Phase.\n\n <c10>Transport</c> units are the fastest, followed by "<c10>Quick</c>".
+@10470
+A formation's attack power "<c10>against units</c>". The higher it is, the more damage it deals to enemy units in <c10>field battles</c>. The value differs by formation.\n\n On land "<c10>Elephants</c>" has the highest value, on water "<c10>Ramship</c>" and "<c10>Warship</c>". Of the field formations, "<c10>Cross</c>" and "<c10>Mallet</c>" are high: good for a quick decision when you face several units.
+@10472
+A formation's attack power "<c10>against garrisons</c>". The higher it is, the more damage it deals to the soldiers defending a facility. The value differs by formation.\n\n On land "<c10>Tower</c>" has the highest value, on water "<c10>Arrowship</c>". Both are essential when attacking facilities.
+@10474
+A formation's attack power "<c10>against structures</c>". The higher it is, the more damage it deals to cities, Compounds, Barriers and other structures. The value differs by formation.\n\n On land "<c10>Ram</c>" has the highest value, on water "<c10>Ramship</c>". Against facilities with low Durability (and many troops), attack with these formations and aim to bring Durability down to 0.
+@10476
+Tactics that inflict status ailments on enemy units: "<c10>Confuse</c>", "<c10>Trap</c>", "<c10>Cajole</c>" and "<c10>Illusion</c>". When one succeeds and the enemy unit suffers a status ailment, attack tactics (<c10>Foot, Horse, Horsebow and Bow</c>) may follow in a combo.\n\n Scheme Mastery rises when the officer carries out a plot, or when someone in the same unit triggers a Scheme tactic.
+@10478
+Used when a unit <c10>crosses a river or the sea</c>. There are the <c10>Ship, Ramship, Arrowship and Warship</c>.\n\n Ships are chosen on the march screen. To choose a Ramship, Arrowship or Warship, the unit needs an officer who <c10>has learned</c> that tactic. If you choose nothing, the unit uses a Ship.
+@10480
+A chain attack of tactics: after one officer triggers a tactic, another officer follows with his own, dealing heavy damage to the enemy.\n\n A combo may occur when one of the conditions below is met. Each combo earns training points.\n\n 1. Officers in the unit have <c10>the same tactic</c>: a combo occurs at a fixed chance.\n 2. A Scheme tactic <c10>puts the enemy into a bad status</c>: a combo occurs at a fixed chance.
+@10482
+The number of people <c10>added to the draft pool in January, April, July and October</c>. It grows as Trust rises.
+@10484
+Depending on the scenario, the Han Emperor resides in <c10>Xu Chang, Luo Yang or Chang An</c>. By <c10>conquering that city</c> you can take the Emperor under your protection.\n\n The Emperor's residence is shown by the imperial mark on the city.
+@10486
+The <c10>strongest Foot tactic</c>. It may free prisoners held by the enemy unit.\n\n <c9>[How to Trigger]</c>\n1. Put an officer with the tactic "<c10>Melee</c>" (Foot tactic) in the unit.\n2. Approach an enemy unit.\n\n <c9>[Effect on Success]</c>\n<g F0CD>Foot Mastery, WAR Exp\n<g F0CE>Enemy unit's troops
+@10488
+A powerful cavalry attack. It may free prisoners held by the enemy unit.\n\n <c9>[How to Trigger]</c>\n1. Put an officer with the tactic "<c10>Sortie</c>" (Horse tactic) in the unit.\n2. Approach an enemy unit.\n\n <c9>[Effect on Success]</c>\n<g F0CD>Horse Mastery, WAR Exp\n<g F0CE>Enemy unit's troops
+@10490
+The <c10>strongest Horsebow tactic</c>. It may also <c10>snipe</c> an enemy officer.\n\n <c9>[How to Trigger]</c>\n1. Put an officer with the tactic "<c10>Flying</c>" (Horsebow tactic) in the unit.\n2. Approach an enemy unit (ranged attack possible).\n\n <c9>[Effect on Success]</c>\n<g F0CD>Horsebow Mastery, WAR Exp\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's health (when sniped)
+@10492
+The <c10>strongest Bow tactic</c>. It may also <c10>snipe</c> an enemy officer.\n\n <c9>[How to Trigger]</c>\n1. Put an officer with the tactic "<c10>Arrowstorm</c>" (Bow tactic) in the unit.\n2. Approach an enemy unit (ranged attack possible).\n\n <c9>[Effect on Success]</c>\n<g F0CD>Bow Mastery, WAR Exp\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's health (when sniped)
+@10494
+A formation suited to defense. Its soldiers <c10>rarely die</c> (about 80% become wounded instead) and it rarely suffers status ailments, so it is made for long battles.\n\n <c9>[Strengths]</c>\nHigh defense\nRarely suffers status ailments\nSoldiers rarely die\n <c9>[Weaknesses]</c>\nLow attack power\nNo one in the front rank
+@10496
+A city's gold income. It shows how much gold will come in at the next income (every <c10>January, April, July and October</c>).\n\n A city's gold income rises when "<c10>Commerce</c>" raises its <c10>Revenue</c> or when its <c10>population</c> grows. A force's gold income rises as it rules more cities.
+@10498
+A city's food income: how much food comes in over <c10>one year</c>. It rises when "<c10>Cultivate</c>" raises the <c10>Harvest</c> or when the population grows.
+@10265
+Sweeps an enemy unit away with a raging torrent.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Trap</c>" (Scheme tactic) in the unit\n2. Approach an enemy unit on the water\n\n<c9>[Effect on Success]</c>\n<g F0CD>Scheme Tactics mastery, Intelligence experience\n<g F0CE>Enemy unit's troops (+ Confused)
+@10267
+A key point on the water. Rivers can be crossed <c10>only by way of a port</c>. Units inside recover a few wounded troops every turn. Ports cannot be made with "<c10>Build</c>".
+@10269
+Many <c10>personnel</c> and <c10>items</c> lie hidden on the continent; this is called undiscovered. Your advisor may tell you where people or items are. Carry out "<c10>Search</c>" to find them.
+@10271
+The officer's standing: <c10>Ruler, Viceroy, Advisor, Officer, Free or Prisoner</c>.
+@10273
+In Settings you can adjust how long a message stays before the next one. The message display time is <c10>Short</c>, <c10>Normal</c> or <c10>Pause</c>. With Pause, messages do not advance until you press a button.
+@10275
+A small ship <c10>suited to direct attack</c>. It can be formed when the unit has an officer who has learned the tactic "<c10>Ramship</c>". It is devastating in battles on the water and at lowering a port's <c10>Durability</c>. Its defense, however, is low.\n\nIn combat it may trigger the tactic "<c10>Boarding</c>" automatically (whatever tactic was chosen on marching out).
+@10278
+A tactic that triggers when the ship is an "<c10>Arrowship</c>" or "<c10>Warship</c>". On the water, each <c10>ship's own</c> tactic triggers automatically besides the one chosen.\n\n<c9>[How to Trigger]</c>\n1. March out with an "<c10>Arrowship</c>" or "<c10>Warship</c>"\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Navy Tactics mastery, War experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's health (on sniping)
+@10280
+A building that gives defenders the edge. Its <c10>platform</c> extends their range, and it may trigger the tactic "<c10>Barrage</c>". Units inside recover a few wounded troops every turn. It can be made with "<c10>Build</c>".
+@10282
+A tactic that triggers when the ship is a "<c10>Ship</c>". On the water, each <c10>ship's own</c> tactic triggers automatically besides the one chosen.\n\n<c9>[How to Trigger]</c>\n1. March out with a "<c10>Ship</c>"\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Navy Tactics mastery, War experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's health (on sniping)
+@10284
+How ambitious an officer is. It cannot be seen during the game, but every officer has one.\n\nOfficers with high ambition may rebel and break away from their force, or raise their own banner in an unclaimed city.
+@10286
+How friendly you are with another force. The nearer to "<c10>Trusted</c>", the better the relations and the easier diplomacy succeeds. The nearer to "<c10>Hostile</c>", the worse the relations and the likelier war becomes.\n\nRelations can be raised with a "<c10>Gift</c>" and the like.\n\n<c9>[Good]                 [Bad]</c>\n<c10>Trusted</c> > Amicable > Neutral > Uneasy > <c10>Hostile</c>
+@10288
+A Horse tactic. An officer who chooses this tactic counts as Horse, but can also attack at range.\n\n<c9>[Tactic Effect]</c>\nPerforms the strongest mounted archery attack.\nMay also snipe enemy officers.\nIts weakness: easily confused.
+@10290
+Casts a spell on <c10>several</c> enemy units nearby, <c10>sharply lowering</c> their soldiers' <c10>morale</c> and driving them to flee.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Magic</c>" (Ploy tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Ploy Tactics mastery, Intelligence experience\n<g F0CE>Enemy units' troops, morale
+@10293
+A facility trait: rocks are dropped from the top of the facility. Defenders of a <c10>fort</c> and some <c10>cities and gates</c> use it to <c10>deal damage over a wide area</c>. The rocks roll from high ground toward low ground.
+@10295
+One of the four personalities (Impulsive, Bold, Calm, Careful). Officers of this kind act <c10>with calm composure</c>.\n\nThey follow orders but tend to avoid some danger.
+@10297
+The officer's life story, based on history (<c10>the Romance of the Three Kingdoms</c>). For custom officers it is written automatically from the personality, aspirations and other choices made at registration.
+@10299
+Forces band together in a coalition to bring down a huge force.\n\nWhen the conditions are met, a <c10>coalition event</c> takes place. Becoming the coalition leader raises Repute. Relations among the member forces also improve.\n\nIn lists the leader is marked <c10>◎</c>, members <c10>○</c> and the target force <c10>×</c>.
+@10301
+A Bow attack stronger than "<c10>Volley</c>". May also <c10>snipe</c> enemy officers.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Barrage</c>" (Bow tactic) in the unit\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Bow Tactics mastery, War experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's health (on sniping)
+@10303
+A large ship <c10>suited to archery</c>. It can be formed when the unit has an officer who has learned the tactic "<c10>Arrowship</c>". Strong in offense and defense, it is at its most powerful against the defenders of ports and the like.\n\nIn combat it may trigger the tactic "<c10>Arrowgale</c>" automatically (whatever tactic was chosen on marching out).
+@10306
+A tactic that <c10>sees through traps and avoids their damage</c>. It works when the unit includes an officer who has chosen the tactic "<c10>Dismantle</c>".\n\nWhen your unit triggers a "<c10>Trap</c>" or falls into one, officers in the unit may learn "<c10>Dismantle</c>".
+@10308
+Builds <c16>facilities</c> and <c16>obstructions</c>.\n\n<c9>[Officers]</c>\nChoose the officers (up to 5).\n<c9>[Structure]</c>\nChoose the facility or obstruction to build. Obstructions are listed by the direction they face, and the direction also changes where they can be built. "<c16>Golems</c>" needs an officer in the unit who has learned the tactic "Golems".\n<c9>[Troops]</c>\nSet the number of <c16>troops</c> in the unit.
+@10309
+Each officer in the unit with the tactic "<c16>Construct</c>" lowers the building cost.\n\n<c9>[Effect]</c>\n<g F0CD>Officers' <c16>Protect Tactics</c> <c16>mastery</c>\n<g F0CD>Officers' <c16>Leadership experience</c>\n<g F0CE><c16>Gold</c>, <c16>facility</c> <c16>troops</c>
+@10311
+Raises a <c16>city</c>'s <c16>Trust</c>. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Officers]</c>\nChoose the officers (up to 5). The higher their <c16>Intelligence</c>, the greater the effect.\n\n<c9>[Effect]</c>\n<g F0CD>Trust\n<g F0CD>Officers' Intelligence <c16>experience</c>\n<g F0CE><c16>Gold</c> (officers x 50)
+@10313
+Raises a <c16>city</c>'s <c16>Revenue</c>. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Officers]</c>\nChoose the officers (up to 5). The higher their <c16>Politics</c>, the greater the effect.\n\n<c9>[Effect]</c>\n<g F0CD>Revenue\n<g F0CD>Officers' Politics <c16>experience</c>\n<g F0CE><c16>Gold</c> (officers x 50)
+@10315
+Raises a <c16>city</c>'s <c16>Harvest</c>. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Officers]</c>\nChoose the officers (up to 5). The higher their <c16>Politics</c>, the greater the effect.\n\n<c9>[Effect]</c>\n<g F0CD>Harvest\n<g F0CD>Officers' Politics <c16>experience</c>\n<g F0CE><c16>Gold</c> (officers x 50)
+@10317
+Raises the <c16>morale</c> of the troops in a facility. Not possible while the facility's <c16>status</c> is "In Battle" or "Confused".\n\n<c9>[Officers]</c>\nChoose the officers (up to 5). The higher their <c16>War</c>, the greater the effect.\n\n<c9>[Effect]</c>\n<g F0CD>Morale\n<g F0CD>Officers' <c16>Foot</c>, <c16>Horse</c>, <c16>Horsebow</c>, <c16>Bow</c> and <c16>Navy</c> <c16>mastery</c>\n<g F0CD>Officers' War <c16>experience</c>
+@10319
+Gathers officers in the <c16>city</c> or facility that gives the order. Officers of delegated districts can be called too.\n\n<c9>[Officers]</c>\nChoose the officers to call. With 5 or more, switch the information with the <g F0BF> button.\n\n<c9>[Effect]</c>\n<g F0CD>Officers in the facility
+@10321
+Shakes the formation of another force's <c16>unit</c>, putting it in <c16>Disarray</c>. Not possible while the <c16>facility</c>'s status is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Unit]</c>\nChoose the unit to disarray. It fails if the target unit has an officer with the <c16>tactic</c> "<c16>Shield</c>".\n<c9>[Officers]</c>\nChoose the officers. High <c16>Intelligence</c> makes success likelier.
+@10322
+<c9>[Effect]</c>\nTarget <c16>unit</c> put in <c16>Disarray</c> (on success)\n<g F0CD>Officers' <c16>Intelligence experience</c>\n<g F0CE><c16>Relations</c> with the target unit's force (on failure)
+@10324
+Raises the <c16>morale</c> of a friendly <c16>unit</c>, cures its <c16>status</c> problems and makes it <c16>Elated</c>. But morale plunges when Elated wears off, so think carefully about when to order it.\n\n<c9>[Target Unit]</c>\nChoose the unit whose morale to raise.\n<c9>[Officers]</c>\nChoose the officers. High <c16>Intelligence</c> or the <c16>tactic</c> "<c16>Rally</c>" makes success likelier.
+@10325
+<c9>[Effect]</c>\n<g F0CD>Target unit's <c16>morale</c> (on success)\n<g F0CD>Officers' <c16>Intelligence experience</c>\n<g F0CE>Target unit's morale (on failure)
+@10327
+Sends 3000 <c16>troops</c> to a friendly <c16>unit</c>. The <c16>facility</c> needs at least 3000 troops. Not possible while the facility's <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Unit]</c>\nChoose the unit to rescue.\n<c9>[Officers]</c>\nChoose the officers. High <c16>Leadership</c> makes success likelier.
+@10328
+<c9>[Effect]</c>\n<g F0CD>Target unit's <c16>troops</c> (on success)\n<g F0CD>Officers' <c16>Leadership experience</c>\n<g F0CE>Troops lost on the way (on failure)
+@10330
+Spreads false information among another force's officers, lowering their <c16>loyalty</c> to their ruler. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Officer]</c>\nChoose the officer whose loyalty to lower. <c16>Rulers</c> and officers of <c16>forces</c> in a <c16>coalition</c> or request with you cannot be chosen.\n<c9>[Officers]</c>\nChoose the officers. High <c16>Intelligence</c> makes success likelier.
+@10331
+<c9>[Effect]</c>\n<g F0CD>Officers' <c16>Intelligence experience</c>\n<g F0CE>Target officer's <c16>loyalty</c> (on success)\n<g F0CE><c16>Relations</c> with the target officer's <c16>force</c> (on failure)
+@10333
+Lowers the <c16>Durability</c> of another force's <c16>facility</c>, and may burn its <c16>food</c>. Not possible while the ordering facility's <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Facility]</c>\nChoose the facility to burn. Facilities of forces in a <c16>coalition</c> or request with you cannot be chosen.\n<c9>[Officers]</c>\nChoose the officers. High <c16>War</c> makes success likelier.
+@10334
+<c9>[Effect]</c>\n<g F0CD>Officers' <c16>War experience</c>\n<g F0CE>Target <c16>facility</c>'s <c16>Durability</c>, target district's <c16>food</c> (on success)\n<g F0CE><c16>Relations</c> with the facility's owner <c16>force</c>, officers' <c16>health</c> (on failure)
+@10336
+Steals <c16>gold</c>, <c16>prisoners</c> and <c16>items</c> from another force's <c16>facility</c>. Not possible while the ordering facility's <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Facility]</c>\nChoose the facility to raid. Facilities far from the officers' own, or of forces in a <c16>coalition</c> or request with you, cannot be chosen.\n<c9>[Officers]</c>\nChoose the officers. High <c16>War</c> makes success likelier.
+@10337
+<c9>[Effect]</c>\n<c16>Prisoner</c> officers return\n<g F0CD>Your force's <c16>gold</c>, <c16>items</c> (on success)\n<g F0CD>Officers' <c16>War experience</c>\n<g F0CE>Target facility's gold, items, prisoners (on success)\n<g F0CE><c16>Relations</c> with the facility's owner <c16>force</c>, officers' <c16>health</c> (on failure)
+@10339
+Sends a gift to another <c16>force</c> to improve relations. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Force]</c>\nChoose the force to receive the gift.\n<c9>[Officers]</c>\nChoose the officer to send as <c16>envoy</c>. High <c16>Politics</c> makes success likelier.\n<c9>[Gift Contents]</c>\nChoose what to send: <c16>gold</c>, <c16>food</c> or <c16>items</c>.
+@10340
+<c9>[Effect]</c>\n<g F0CD><c16>Relations</c> with the target <c16>force</c> (on success)\n<g F0CD>Officers' <c16>Politics experience</c>\n<g F0CE><c16>Gold</c>, <c16>food</c>, <c16>items</c> (on success)\n<g F0CE>Relations with the target force (on failure)
+@10342
+Sends another <c16>force</c> an ultimatum. On success, all the land the surrendering force rules passes to you. High <c16>Repute</c> makes success likelier. Not possible while the <c16>facility</c>'s <c16>status</c> is "<c16>In Battle</c>" or "<c16>Confused</c>".\n\n<c9>[Target Force]</c>\nChoose the force to call on to surrender. If a single player's force accepts an ultimatum, the game ends.
+@10343
+<c9>[Officers]</c>\nChoose the officer to send as <c16>envoy</c>. High <c16>Politics</c> makes success likelier.\n\n<c9>[Effect]</c>\n<g F0CD><c16>Facilities</c> ruled, officers (on success)\n<g F0CD>Training points (on success)\n<g F0CD><c16>Gold</c>, <c16>food</c>, <c16>items</c> (on success)\n<g F0CD>Officers' Politics <c16>experience</c>\n<g F0CE><c16>Relations</c> with the target force (on failure)
+@10345
+Gives an officer 100 <c16>gold</c>. Officers with <c16>loyalty</c> under 100 can receive it.\n\n<c9>[Target Officer]</c>\nChoose the officers to reward.\n\n<c9>[Effect]</c>\n<g F0CD>Target officers' loyalty\n<g F0CE>Gold (target officers x 100)
+@10347
+Decide whether to accept a gift.\n\n<c9>[Accept]</c>\nTake the gift.\n<c9>[Refuse]</c>\nTurn it down.\n\n<c9>[Effect]</c>\n<g F0CD><c16>Gold</c>, <c16>food</c> or <c16>items</c>, <c16>relations</c> with the sending <c16>force</c> (on accepting)\n<g F0CE>Relations with the sending force (on refusing)
+@10349
+Answer a request with terms of your own.\n\n<c9>[Reply]</c>\n<c9>[Prisoners]</c>\nDemand the return of <c16>prisoner</c> officers. Only possible when the requesting force holds officers of yours.\n<c9>[Gold]</c>\nDemand <c16>gold</c>.\n<c9>[Item]</c>\nDemand an <c16>item</c>.
+@10350
+<c9>[Unconditional]</c>\nAgree without conditions.\n<c9>[Refuse]</c>\nRefuse the request.\n\n<c9>[Effect]</c>\n<g F0CE>Relations with the requesting force (on refusing)
+@10352
+Reply to the terms the other force has set.\n\n<c9>[Accept]</c>\nAccept the terms and conclude the request.\n<c9>[Refuse]</c>\nGive up the request.\n\n<c9>[Effect]</c>\n<g F0CD><c16>Relations</c> with that force (on accepting)\n<g F0CE>What the terms named (on accepting)\n<g F0CE>Relations with that force (on refusing)
+@10354
+Answer a demand for prisoners with terms of your own.\n\n<c9>[Reply]</c>\n<c9>[Prisoners]</c>\nDemand an exchange of <c16>prisoner</c> officers. Only possible when the requesting force holds officers of yours.\n<c9>[Gold]</c>\nDemand <c16>gold</c>.\n<c9>[Item]</c>\nDemand an <c16>item</c>.
+@10355
+<c9>[Unconditional]</c>\nReturn the prisoners without conditions. Repute rises.\n<c9>[Refuse]</c>\nRefuse to return them.\n\n<c9>[Effect]</c>\n<g F0CD>Training points (on release)\n<g F0CE><c16>Relations</c> with the requesting force (on refusing)
+@10357
+Reply to the terms the other force has set.\n\n<c9>[Accept]</c>\nAccept the terms and conclude the return.\n<c9>[Refuse]</c>\nGive up the return.\n\n<c9>[Effect]</c>\n<c16>Prisoner</c> officers return\n<g F0CD><c16>Relations</c> with that force (on accepting)\n<g F0CE>What the terms named (on accepting)\n<g F0CE>Relations with that force (on refusing)
+@10359
+Decide whether to accept an ultimatum. A <c16>force</c> that accepts it is destroyed.\n\n<c9>[Accept]</c>\nAccept the ultimatum. If a single player is playing, the game ends.\n<c9>[Refuse]</c>\nTurn the ultimatum down.\n\n<c9>[Effect]</c>\n<g F0CE><c16>Relations</c> with the force that sent it (on refusing)
+@10361
+Choose the policy of the marching <c16>unit</c>.\n\n<c9>[Enemy Near]</c>\nSets what the unit does when an enemy other than its target approaches.\nWith "Attack":\nit attacks that enemy before the target.\nWith "Ignore":\nit ignores the enemy and heads for the target.
+@10362
+<c9>[Own Retreat]</c>\nSets whether the unit's <c16>commander</c> may retreat on his own judgment.\nWith "Allow":\nthe unit may retreat by itself.\nWith "Forbid":\nit keeps carrying out its orders until ordered to retreat.\n<c9>[Pursuit]</c>\nSets whether to pursue a retreating target.
+@10363
+With "Allow":\nthe unit gives chase.\nWith "Forbid":\nonce the target retreats, the order counts as done and the unit returns.\n<c9>[Next Orders]</c>\nSets what to do once the order is done.\nWith "Attack":\nthe unit heads for a new target as the situation allows.\nWith "Retreat":\nit returns to where it marched from.
+@10364
+<c9>[Departure]</c>\nSets when the unit marches out. Choose 0 to 9 days later; with 0, it marches out as soon as the Action Phase begins.
+@10366
+Choose the policy of the marching <c16>unit</c>.\n\n<c9>[Own Retreat]</c>\nSets whether the unit's <c16>commander</c> may retreat on his own judgment.\nWith "Allow":\nthe unit may retreat by itself.\nWith "Forbid":\nit keeps carrying out its orders until ordered to retreat.
+@10368
+The entrance to "Romance of the Three Kingdoms IX". Choose any menu you like.\n\n<c9>[Start a New Game]</c>\nPress here to begin a new game. You move on to <c16>scenario</c> selection.\n<c9>[Load Saved Data]</c>\nContinue a game. Only available when save data exists.
+@10369
+<c9>[Start the Tutorial]</c>\nLearn how the game works by actually playing. Recommended for first-time players of "Romance of the Three Kingdoms IX".\n<c9>[Start a Challenge Scenario]</c>\nShort scenarios based on historical battles, limited in area and time. Recommended for a quick game.\n<c9>[Register a New Officer]</c>\nCreate original officers of your own.
+@10370
+<c9>[View the Gallery]</c>\nWatch the movies and listen to the <c16>BGM</c> of the game. You can also view the list of items you have obtained.\n<c9>["PlayStation BB Unit"]</c>\nIf you own a "PlayStation BB Unit", you can install or uninstall the game.
+@10372
+A last check before the game begins. Make sure the <c16>scenario</c>, chosen <c16>force</c>, difficulty and mode are all correct. They cannot be changed once the game starts.
+@10374
+A formation that excels in defense. Morale drops slowly and defense is high. Its sight range lies only in front of the unit, so it risks being hit from behind. Its offense is also low.
+@10376
+A formation that shows its strength in defense. Morale drops slowly and defense is high. Its sight range is wide too, so approaching enemies will hardly be missed. Its flaw is low mobility and offense.
+@10378
+A formation built for mobility. With fair offense and defense as well, it can handle any battle. Its sight range covers the front and sides.
+@10380
+A formation for moving and for surprise attacks. To move troops alone, use "<c10>Transport</c>"; to move officers alone, "<c10>Move</c>" or "<c10>Call</c>"; and to move <c10>both troops and officers</c>, this "<c10>Quick</c>" formation is handy.\n\n<c9>[Strengths]</c>\nThe <c10>highest</c> mobility of all formations\n<c9>[Weaknesses]</c>\nNothing but mobility; unfit for battle
+@10382
+A <c10>well-balanced</c> formation useful in many situations. March out with the same tactic throughout and aim for heavy damage through combos.\n\n<c9>[Strengths]</c>\nHorse and Horsebow tactics trigger easily\n<c10>Combos happen easily</c>\nHigh mobility\n<c9>[Weaknesses]</c>\nAn attack formation, yet only one officer fits in the front row
+@10384
+The best formation for field battles. <c10>Three</c> officers fit in the front row, and <c10>duels happen more often</c>.\n\n<c9>[Strengths]</c>\nHorse tactics trigger easily\nEasy to challenge to duels\nPowerful against units\n<c9>[Weaknesses]</c>\nWeak against facilities\nLow defense
+@10386
+A formation <c10>suited to field battles</c>. Good for intercepting several units at once.\n\n<c9>[Strengths]</c>\n<c10>Foot tactics</c> trigger easily\nHigh offense against units\n<c9>[Weaknesses]</c>\nSomewhat low defense
+@10388
+A formation without weak points. It works even better when your unit has more troops than the enemy unit.\n\n<c9>[Strengths]</c>\n<c10>Foot tactics</c> trigger easily\n<c10>Enemy officers are easy to capture</c>\nSteady offense\n<c9>[Weaknesses]</c>\nMany officers stand in the rear row, so tactics trigger a little less often
+@10390
+A formation <c10>suited to sieges</c>. It also holds up in field battles, so it is ideal when you cannot tell whether the enemy will come out of the city.\n\n<c9>[Strengths]</c>\n<c10>Bow tactics</c> trigger easily\nPowerful against enemy defenders\n<c9>[Weaknesses]</c>\nSomewhat low mobility
+@10392
+A formation for both field battles and sieges.\n\n<c10>Sniping happens often</c> and may wound officers of enemy units. Wound the enemy commander and his unit's offense plunges, which can turn the tide.\n\n<c9>[Strengths]</c>\n<c10>Bow and Horsebow tactics</c> trigger easily\n<c10>Enemy officers are easy to snipe</c>\n<c9>[Weaknesses]</c>\nSomewhat low mobility
+@10394
+A formation for defending units. Units defending a facility always take this formation. Offense and defense are average, but defense rises with Durability.
+@10396
+A unit without a formation. Its offense and defense are the <c10>lowest</c> of all formations, and <c10>its tactics do not trigger</c>.\n\nA unit hit by the tactic "<c10>Cajole</c>" or the plot "<c10>Disrupt</c>" falls into Disarray. It recovers with time or with the plots "<c10>Inspire</c>" and "<c10>Rescue</c>".
+@10398
+The front row of a formation. <c10>Tactics trigger easily</c> here, and officers can challenge to a <c10>duel</c>. When challenged to a duel, they <c10>always accept</c>.\n\nHowever, they are easy targets for enemy <c10>sniping</c> and may fail to escape when the unit is destroyed.
+@10400
+The row between the front and rear rows of a formation. Tactics trigger here <c10>next most easily after the front row</c>. Officers here are not challenged to duels, but they can be <c10>sniped</c>.
+@10402
+The last row of a formation. <c10>No sniping and no duels</c> reach it. A safe row, easy to escape from when the unit is destroyed. Tactics seldom trigger here.
+@10404
+Insults an enemy unit and <c10>lowers its morale</c>.\n\n<c9>[How to Trigger]</c>\n1. Put an officer whose tactic is "<c10>Taunt</c>" (Ploy tactic) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Ploy Tactics mastery, Intelligence experience\n<g F0CE>Enemy unit's <c10>morale</c>
+@10406
+A unit whose <c10>morale is raised for a while</c>. Its <c10>offense rises and its tactics trigger more easily</c>.\n\nA successful "<c10>Inspire</c>" plot makes a unit Elated. Elated lasts about 10 days, but when it ends, morale plunges.\n\nUse it when you want a quick decisive battle or a sudden reversal.
+@10408
+Raises a subordinate's rank. The <c10>troops led, stipend and loyalty</c> of the officer increase.
+@10410
+Lowers a subordinate's rank. The troops led and stipend of the officer decrease, and <c10>loyalty drops</c>.\n\nIf you give a rank already held to another officer, the previous holder is left with "<c10>No Rank</c>" and loses loyalty.
+@10412
+The number of days to reach the destination. The <c10>farther the destination</c>, the more days it takes.
+@10414
+How <c10>close the people feel</c> to a city. When Trust is high, people hear of it and move in every season (<c10>January, April, July, October</c>). A larger population raises income and the draft pool.\n\nWhen Trust is low, people may move away. Raise Trust with "<c10>Patrol</c>".\n\nWhile a city is under attack, Trust drops a little every day.
+@10416
+One of the policies chosen when marching out: what the unit does when an enemy other than its target approaches.\n\nThere are "<c10>Attack</c>" and "<c10>Ignore</c>". With "<c10>Attack</c>", the unit attacks nearby enemies before its target. With "<c10>Ignore</c>", it ignores them and heads for the target. The commander's personality may change this behavior, however.
+@10418
+One of the policies chosen when marching out: leaves the <c10>decision to retreat</c>, when losing for instance, to the unit's commander.\n\nThere are "<c10>Allow</c>" and "<c10>Forbid</c>". With "<c10>Allow</c>", the commander decides. With "<c10>Forbid</c>", the unit keeps carrying out its orders until ordered to retreat. The commander's personality may change this behavior, however.
+@10420
+One of the policies chosen when marching out: when the target starts to retreat, the unit <c10>chases and attacks it</c>.\n\nThere are "<c10>Allow</c>" and "<c10>Forbid</c>". With "<c10>Allow</c>", the unit gives chase. With "<c10>Forbid</c>", once the target retreats, the order counts as done and the unit returns. The commander's personality may change this behavior, however.
+@10422
+One of the delegation policies: the district avoids war and puts its effort into domestic affairs.\n\nIt stores up gold and food, so it suits cities with no hostile forces nearby. When the district has gold and food to spare, change its "<c10>Delegation</c>" on the delegation screen and move the gold and food to the ruler's district.
+@10424
+Tactics that set traps and sorcery on the enemy. There are six: Pit, Fire Trap, Whirlpool, Rockslide, Illusion and Magic.
+@10426
+Tactics that deceive the enemy and heal your own side. There are four: "<c10>Taunt</c>", "<c10>Rally</c>", "<c10>Heal</c>" and "<c10>Magic</c>".\n\nPloy Tactics mastery rises when the officer carries out a plot or anyone in the same unit triggers a Ploy tactic.
+@10428
+Tactics for forming ships. There are three: "<c10>Ramship</c>", "<c10>Arrowship</c>" and "<c10>Warship</c>". Put an officer who has learned "<c10>Ramship</c>", "<c10>Arrowship</c>" or "<c10>Warship</c>" in a unit and it can form that ship.\n\nOn the water, each <c10>ship's own tactic</c> triggers automatically besides the one chosen on marching out. The officer who triggers it gains Navy mastery and may learn tactics.
+@10430
+Tactics that work when building or when hit by tactics. There are four: "<c10>Construct</c>", "<c10>Golems</c>", "<c10>Dismantle</c>" and "<c10>Shield</c>".\n\nProtect Tactics mastery rises by carrying out "<c10>Repair</c>" or "<c10>Build</c>".
+@10432
+Tactics for sieges. There are four: "<c10>Tower</c>", "<c10>Ram</c>", "<c10>Catapult</c>" and "<c10>Elephants</c>".\n\nPut officers who <c10>have learned these tactics</c> in a unit and it can take the matching formation.\n\nSiege Tactics mastery rises in sieges or by carrying out "<c10>Repair</c>". When a siege formation takes a facility, officers in the unit may also learn that formation.
+@10434
+May happen when you "<c10>Search</c>" certain areas or meet conditions and circumstances drawn from <c10>the Romance of the Three Kingdoms</c>.\n\nYou may receive items or have stats rise. Depending on the outcome, you may also earn training points.
+@10438
+The sight range of a formation. A wide range lets the unit <c10>spot enemy units early</c> and attack. A narrow one may <c10>let enemies slip by</c>. A formation with no sight behind it may also be hit from behind. Check it on the march screen.
+@10440
+The defense of a formation. A high value keeps the damage from enemy attacks to a minimum. The value differs by formation.\n\nAbove all, "<c10>Guard</c>" boasts the highest defense. Its soldiers are also hard to kill, making "<c10>Guard</c>" the best formation for holding the enemy back when intercepting.
+@10442
+Structures that block the advance of enemy units, holding them back and lowering their morale. There are <c10>Barrier, Obstacle, Barricade and Golems</c>. Golems can only be made with "<c10>Build</c>" when the unit has an officer who has learned that tactic.
+@10444
+The arrangement every unit must choose when marching out. There are <c10>12</c> in all. The formation changes the unit's offense, defense and more.\n\nTo choose a siege formation ("<c10>Tower</c>", "<c10>Ram</c>", "<c10>Catapult</c>", "<c10>Elephants</c>"), the unit needs an officer who has learned that tactic.
+@10446
+Tactic classes that can be learned with "<c10>Study</c>"; only some cities offer them.\nFoot Tactics: <c10>Nan Pi</c>\nHorse Tactics: <c10>Wu Wei</c>\nHorsebow Tactics: <c10>Xiang Ping</c>\nBow Tactics: <c10>Jian Ning</c>\nNavy Tactics: <c10>Hui Ji</c>\nSiege Tactics: <c10>Xi Cheng</c>\nProtect Tactics: <c10>Ru Nan</c>\nScheme Tactics: <c10>Bei Hai</c>\nPloy Tactics: <c10>An Ding</c>
+@10450
+Used to choose from a list. For a <c10>single choice</c>, put the cursor on the item you want and press the <g F0BC> button; the screen then closes. For a <c10>multiple choice</c>, pick as many as you want with the <g F0BC> button, then press the confirm button.\n\nMove between headings with left and right on the directional buttons; press the <g F0B6> button to sort the contents by that heading, from high to low or low to high.
+@10001
+A title a ruler receives from the emperor or claims for themselves.\n\n<c10>Taking every city in a province</c> brings the title "<c10>Lt. Governor</c>"; after that, higher court titles follow <c10>as Repute rises</c>.\n\nA higher court title raises the ruler's own Command and the number of ranks that can be granted to officers.
+@10003
+A powerful bow attack from horseback. It may also <c10>snipe</c> enemy officers.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Mounted</c>" (Horsebow Tactics) in the unit\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Horsebow Tactics mastery, WAR experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's Health (when sniped)
+@10005
+A Foot tactic. An officer given this tactic counts as foot.\n\n<c9>[Tactic Effect]</c>\nA powerful foot attack.\nIts weakness: the unit is easily confused.
+@10007
+Soldiers who fight on horseback, suited to attacks on flat ground. Officers given Sortie, Charge, Onslaught, Mounted, Running or Iron Cavalry count as horse. Officers given Mounted, Running or Horsebow can also make ranged attacks.
+@10009
+The tactics with the <c10>strongest</c> attack on flat ground: the unit charges the enemy on horseback. They <c10>do not work against facilities</c>, so they are best for intercepting. There are 3 kinds: "<c10>Sortie</c>", "<c10>Charge</c>" and "<c10>Onslaught</c>".\n\nHorse Tactics mastery rises with "<c10>Drill</c>" or when anyone in the same unit triggers a Horse tactic.
+@10011
+The tactic triggered when attacking with a "<c10>Warship</c>". On water, each <c10>ship's own tactic</c> triggers automatically, apart from the tactics chosen when marching.\n\n<c9>[How to Trigger]</c>\n1. March with "<c10>Warship</c>" as the ship\n2. Approach an enemy unit by ship\n\n<c9>[Effect on Success]</c>\n<g F0CD>Navy Tactics mastery, WAR experience\n<g F0CE>Enemy unit's troops
+@10013
+A Protect tactic. It works when an officer with the "<c10>Shield</c>" tactic is in the unit. It keeps your unit from suffering status ailments (<c10>Disarray, Confused, Misled</c>).
+@10015
+The tactic triggered when attacking with a "<c10>Ramship</c>". On water, each <c10>ship's own tactic</c> triggers automatically, apart from the tactics chosen when marching.\n\n<c9>[How to Trigger]</c>\n1. March with "<c10>Ramship</c>" as the ship\n2. Approach an enemy unit by ship\n\n<c9>[Effect on Success]</c>\n<g F0CD>Navy Tactics mastery, WAR experience\n<g F0CE>Enemy unit's troops
+@10017
+An officer's sense of duty. It cannot be seen in the game, but every officer has it.\n\nOfficers with a strong sense of honor rarely betray; those with little are more likely to defect or rebel.
+@10019
+War funds, managed by each district. <c10>Every 10 days</c>, gold is spent automatically on the officers' <c10>stipends</c>. It is also needed to hire soldiers, make structures, conduct diplomacy and much more.\n\nIncome comes each season (<c10>months 1, 4, 7 and 10</c>).\n\nRaising a city's <c10>population</c> and <c10>revenue</c> raises its gold income too.
+@10021
+The <c10>total stipends</c> due before the next income (<c10>months 1, 4, 7 and 10</c>). If it exceeds your gold, your gold hits 0 before the income comes. Gold is needed for more than stipends, so always keep more in reserve than the expense.\n\nAt 0 gold, <c10>stipends go unpaid and Loyalty falls</c>. Avoid a deficit by selling food with "<c10>Sell</c>" or getting gold with "<c10>Search</c>" or "<c10>Raid</c>".
+@10023
+The person who assists the ruler. Appointing one needs <c10>70 or more</c> Intelligence.\n\nThe advisor shows where undiscovered officers and items are, and advises on the chances of plots, employment and diplomacy.\n\n<c10>The higher the Intelligence, the more accurate the advice</c>, and the more precisely the advisor points out where undiscovered officers and the like are.
+@10025
+The status the player controls. The ruler leads the force.\n\nIf the <c10>ruler dies</c>, you can choose an heir and keep playing.\n\nThe game is over if the ruler dies with no officers serving, or if your only city <c10>falls or surrenders</c>.
+@10027
+A military group headed by a <c10>viceroy</c>, formed with "<c10>Delegate</c>".\n\nA district manages its own gold and food and governs its cities by its district policy. It can be given several cities. Handy from the middle of the game on, once you hold many cities.
+@10029
+Officers of the same family. If an officer is executed, the relatives take a very poor view of the executing force (ruler).
+@10031
+A measure of relations with another force. The <c10>worst</c> diplomatic state: war could break out at any moment.\n\nIt comes from <c10>repeated plots or fighting</c>. Relations are hard to mend; making friends again takes a large "<c10>Gift</c>" of goods. Think well before using plots or "<c10>March</c>" against strong forces such as foreign tribes, so as not to sour relations with them.
+@10033
+An officer's state of health. It worsens when the officer <c10>loses a duel or is sniped</c>, or fails a "<c10>Raze</c>" or "<c10>Raid</c>" plot.\n\nThere are three states: Good, Injured and Badly Injured; injuries lower the officer's stats.\n\nHealth recovers over time. The "<c10>Heal</c>" tactic and events can also cure it.
+@10035
+The strongest Bow tactic. An officer given it counts as bow and can make ranged attacks.\n\n<c9>[Tactic Effect]</c>\nThe strongest bow attack. It may also snipe enemy officers.\nIts weakness: it is costly.
+@10037
+Bewilders several enemy units nearby, making their soldiers <c10>flee and fall into confusion</c>.\n\n[How to Trigger]\n1. Put an officer with "<c10>Illusion</c>" (Scheme Tactics) in the unit\n2. Approach an enemy unit\n\n[Effect on Success]\n<g F0CD>Scheme Tactics mastery, INT experience\n<g F0CE>Enemy units' troops\n(+ Confused)
+@10039
+A measure of relations with another force: the two are on <c10>friendly</c> terms.\n\nDeclaring war on a force in this state costs Repute and lowers your officers' Loyalty.
+@10041
+Battle cries of units, the sound of a trap going off and so on. Their volume can be set in Settings.
+@10043
+The general term for facilities and obstacles. Structures made with "<c10>Build</c>" vanish when their durability reaches 0. The structures are:\n\n<c9>[Can be repaired, not built]</c>\nCity, Port, Gate\n\n<c9>[Can be repaired and built]</c>\nCamp, Outpost, Compound, Fort, Barrier, Obstacle, Barricade, Golems
+@10045
+Units, or a facility and a unit, fighting in <c10>direct combat</c>. Ranged attacks do not count.\n\nWhile in battle, a facility can only be given orders such as "<c10>Military</c>", "<c10>Appoint</c>" and "<c10>Train</c>".
+@10047
+One of the 4 personalities (Impulsive, Bold, Calm, Careful): <c10>brave yet level-headed</c>.\n\nBold officers mostly obey orders, but at times act <c10>aggressively</c>.
+@10049
+The name of a state, such as Wei, Wu or Shu. A ruler who becomes <c10>Emperor</c> can pick the kingdom name from a list of candidates.
+@10051
+Units directly under the emperor, formed automatically when you become emperor or protect the emperor. The <c10>unit color</c> changes.\n\nTheir attack and other values are the same as those of normal units.
+@10053
+Raises the <c10>morale</c> of allied units.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Rally</c>" (Ploy Tactics) in the unit\n2. Triggers when morale falls below 80\n\n<c9>[Effect on Success]</c>\n<g F0CD>Morale of allied units\n<g F0CD>Ploy Tactics mastery, INT experience
+@10055
+Soldiers are lost and out of control. The unit may take no orders and its attack drops sharply.\n\n<c9>[Tactic "Confuse"]</c>\nConfuses enemy units and facilities.\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Confuse</c>" (Scheme Tactics) in the unit\n2. Approach enemy units or facilities\n<c9>[Effect on Success]</c>\nEnemy units and facilities are confused\n<g F0CD>Scheme Tactics mastery, INT experience
+@10059
+"<c10>Search</c>" can turn up officers who belong to no force. If "<c10>Employ</c>" succeeds, they join you; if it fails or you "<c10>Cancel</c>", they become free officers.\n\nFree officers in your own areas or in the areas of empty cities can be employed any number of times.
+@10061
+A structure that stops enemy units getting through. Its durability is low, but it is quick to "<c10>Build</c>". <c10>Ideal for holding enemy units up</c>.
+@10063
+<c10>An officer belonging to a force</c>. With "<c10>Employ</c>", prisoners and free officers join the force as your officers. Children of serving officers offer their service on their own at <c10>15</c>.\n\n"<c10>Service</c>" in the info panel shows how many years the officer has served the force.
+@10065
+The soldiers' will to fight. The morale of drafted soldiers depends on Repute and can be raised with "<c10>Drill</c>".\n\nMorale <c10>affects attack</c>: the higher it is, the stronger the attack. Morale falls every day on campaign (except within home-ground range).\n\nAt 0 morale a unit is wiped out, and a facility's soldiers scatter.
+@10067
+One of the policies chosen when marching: what officers and units do <c10>after completing their orders</c> or <c10>when their target is gone</c>.\n\nThe choices are "<c10>Attack</c>" and "<c10>Retreat</c>". With "<c10>Attack</c>", the unit heads for a new target as the situation allows. With "<c10>Retreat</c>", it returns to where it marched from. Depending on the commander's personality, it may not act as told.
+@10069
+An officer sent to another force for diplomacy. High <c10>Politics</c> raises the success rate of negotiations.
+@10071
+A structure where officers and soldiers are stationed. Inside, wounded soldiers recover every 10 days; the rate differs by facility.\n\nThere are <c10>City, Port, Gate</c> (cannot be built or demolished) and <c10>Camp, Outpost, Compound, Fort</c> (can be built and demolished).
+@10073
+One of the district policies. Following it, the viceroy attacks the enemy facility or destroys it with plots.
+@10075
+The period setting of the game. There are 10 <c10>normal</c> scenarios and 5 <c10>"if"</c> scenarios; choose any one to play.
+@10077
+Officers die when they <c10>reach the end of their life span</c>, or when they are captured and put to death with "<c10>Execute</c>". They can also be killed in battle. Dead officers no longer appear in the game.\n\nLife span differs by officer. In Fictional mode it is set at random.
+@10079
+An officer's rank. There are <c10>civil</c> and <c10>military</c> ranks. An appointment raises <c10>Intelligence</c> and <c10>Politics</c> for civil ranks, and the <c10>number of troops the officer can command</c> for military ranks. Loyalty rises with both.\n\nThe higher the ruler's court title, the higher the ranks that can be granted.\n\n<c9>[Effect]</c>\n<g F0CD>Officer's stats, Command, Loyalty
+@10081
+A <c10>trait</c> of <c10>compounds</c> and some <c10>cities and gates</c>. Their <c10>attack range is wider</c>, so they can hit distant places that enemy attacks cannot reach.
+@10083
+The land is divided into <c10>14</c> provinces (not counting the lands of foreign tribes). Conquer a province and you are named <c10>Lt. Governor</c>. Becoming Lt. Governor is the first step towards court titles, so start by taking every city in a province.
+@10085
+A value for how much gold a city brings in. "<c10>Commerce</c>" raises it. A city with high revenue can <c10>yield plenty of gold</c> even with a small population.\n\nWhile a city is under attack, it drops a little every day.
+@10087
+A value for how much food a city brings in. "<c10>Cultivate</c>" raises it. A city with a high harvest can <c10>yield plenty of food</c> even with a small population.\n\nWhile a city is under attack, it drops a little every day.
+@10089
+A value for how skilled an officer is in tactics. As with tactics, there are <c10>9 classes</c> (<c10>Foot, Horse, Horsebow, Bow, Navy, Siege, Protect, Scheme, Ploy</c>).\n\nWhen a tactic triggers, <c10>the mastery of the other officers in the unit rises too</c>. When an officer's mastery of a class reaches the value set for a tactic, the officer may learn it. Plots, "<c10>Drill</c>", "<c10>Repair</c>", "<c10>Build</c>" and more also raise it.
+@10091
+One of the district policies. Following it, the viceroy strengthens the defenses of the facilities, and also carries out plots, building and repairs.
+@10093
+The <c10>sturdiest</c> facility that can be made with "<c10>Build</c>". With a unit inside, wounded soldiers recover every turn.\n\nIts garrison can use <c10>Rockfall</c>, and may trigger the "<c10>Volley</c>" tactic.
+@10095
+A siege formation. It can be formed when an officer who has learned the "<c10>Ram</c>" tactic is in the unit. When a Ram takes or destroys a facility or obstacle, officers in the same unit may learn "Ram".\n\n<c9>[Strengths]</c>\n<c10>Greatly lowers the durability</c> of facilities and obstacles\n<c9>[Weaknesses]</c>\nLow defense\nLow mobility
+@10097
+The state of a unit or facility. There are 7 states: "<c10>Normal</c>", "<c10>In Battle</c>", "<c10>Confused</c>", "<c10>Disarray</c>", "<c10>Routed</c>", "<c10>Misled</c>" and "<c10>Elated</c>".
+@10099
+A trader who buys and sells gold and food. "<c10>Buy</c>" and "<c10>Sell</c>" are possible only when a merchant is in the city.\n\nWhen a merchant is present, the info screen shows it. Some cities always have one (listed as "<c10>Resident</c>"; a <c10>coin mark</c> shows on the city).
+@10101
+Where the officer is now. On campaign, the unit name is shown. When the officer is away on "<c10>Personnel</c>", "<c10>Diplomacy</c>" or similar business, it shows "<c10>Moving</c>".
+@10103
+The facility the officer belongs to. It stays the same while the officer is on campaign or away on "<c10>Personnel</c>", "<c10>Diplomacy</c>" or similar business.
+@10105
+A simple facility. It triggers no tactics, but it <c10>takes little time to build</c>, so it is ideal as a relay base. With a unit inside, wounded soldiers recover a little every 10 days. Made with "<c10>Build</c>".
+@10107
+Lures enemy soldiers <c10>over to your side</c>. It may also <c10>break the enemy formation</c>.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Cajole</c>" (Scheme Tactics) in the unit\n2. Approach an enemy unit\n\n<c9>[Effect on Success]</c>\n<g F0CD>Your unit's troops\n<g F0CD>Scheme Tactics mastery, INT experience\n<g F0CE>Enemy unit's troops (<c10>+ Disarray</c>)
+@10109
+A city's population. <c10>The larger it is</c>, the more gold and food it yields. Population rises or falls each season depending on Trust. <c10>The higher the Trust</c>, the more people move in.\n\nSoldiers are not counted. Population drops by the number of soldiers gathered with "<c10>Draft</c>".
+@10111
+A force of custom officers. It can be placed in an empty city. "<c10>Place Officers</c>" can also give it officers to serve under it.
+@10113
+One of the 4 personalities (Impulsive, Bold, Calm, Careful): <c10>cautious</c>.\n\nCareful officers always take the safe path and keep losses to a minimum, but they may even break orders to retreat.
+@10115
+The ruler's standing among the people. The higher it is, the higher the morale of units. "<c10>Employ</c>" and diplomacy also succeed more easily.\n\nRepute rises as you <c10>raise Trust</c> in cities and as <c10>population grows</c>. Conquering a province brings the court title "<c10>Lt. Governor</c>", but higher titles need more Repute.
+@10117
+How close an officer feels to a force. Officers with high rapport feel drawn to your force and are easier to employ or persuade. For your own officers, it equals Loyalty.
+@10119
+A measure of relations with another force: the <c10>friendliest state</c>, which makes diplomacy easy.\n\nDeclaring war in this state makes Repute and your officers' Loyalty fall sharply.
+@10121
+An officer's character. It mainly affects how units act. There are 4: Impulsive, Bold, Calm and Careful.\n<c10>Impulsive</c>: fearless and daring\n<c10>Bold</c>: brave yet level-headed\n<c10>Calm</c>: adapts to the situation\n<c10>Careful</c>: leaves nothing to chance
+@10123
+An officer's political skill. The higher it is, the more effective "<c10>Commerce</c>", "<c10>Cultivate</c>" and the like become. Diplomacy, "<c10>Search</c>" and "<c10>Employ</c>" also succeed more easily. Succeeding at diplomacy, Search or Employ may raise Politics.
+@10125
+A powerful bow attack. It may also <c10>snipe</c> enemy officers.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Volley</c>" (Bow Tactics) in the unit\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Bow Tactics mastery, WAR experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's Health (when sniped)
+@10127
+The year of birth. Officers appear in the game from age <c10>15</c>.
+@10129
+When creating a custom officer, you can choose the gender. The default is male.\nWith "<c10>Male</c>", the officer speaks male lines in the game. With "<c10>Female</c>", the lines become female ones.
+@10131
+The officer's name. The courtesy name may be left blank.
+@10133
+A siege formation. It can be formed when an officer who has learned the "<c10>Tower</c>" tactic is in the unit. When a "<c10>Tower</c>" takes a facility, officers in the same unit may learn "<c10>Tower</c>".\n\n<c9>[Strengths]</c>\n<c10>Devastating against facility garrisons</c>\n<c9>[Weaknesses]</c>\nLow defense\nLow mobility
+@10135
+A warlord group led by a ruler that governs one or more cities.\n\nA force is destroyed if its ruler dies with no officers left, or if the ruler surrenders. Conquering every force except the foreign tribes unifies China.
+@10137
+One of the district policies. The viceroy often wages war and uses plots against the enemy force.
+@10139
+The <c10>sturdiest</c> facility. A gate's garrison may trigger the "<c10>Arrowstorm</c>" tactic. With a unit inside, wounded soldiers recover every turn. Gates cannot be built.
+@10141
+Stone dummy soldiers that hold up the enemy advance for a long time. <c10>They may damage and confuse units that try to break them</c>. A building unit with an officer who has learned the "<c10>Golems</c>" tactic can "<c10>Build</c>" them. Officers may learn the "<c10>Golems</c>" tactic when building or destroying Golems.
+@10143
+A tactic that <c10>lowers building costs</c>. For each officer in a building unit who has learned "<c10>Construct</c>", the building cost goes down.\n\nOfficers may learn "<c10>Construct</c>" when they "<c10>Build</c>" structures.
+@10145
+A ship anyone can use. Its <c10>high mobility</c> makes it handy for crossing rivers quickly.\n\nIn combat it may trigger "<c10>Arrowrain</c>" automatically (whatever tactics were chosen when marching). Its attack is average.
+@10147
+A bow attack stronger than "<c10>Mounted</c>". It may also <c10>snipe</c> enemy officers.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Running</c>" (Horsebow Tactics) in the unit\n2. Approach an enemy unit (ranged attack possible)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Horsebow Tactics mastery, WAR experience\n<g F0CE>Enemy unit's troops\n<g F0CE>Enemy officer's Health (when sniped)
+@10149
+The formation with the <c10>strongest</c> attack. It can be formed when an officer who has learned the "<c10>Elephants</c>" tactic is in the unit. When Elephants take or destroy a facility or obstacle, officers in the same unit may learn "<c10>Elephants</c>".\n\n<c9>[Strengths]</c>\n<c10>Powerful at destroying facilities and obstacles</c>\n<c10>Strong attack against units too</c>\n<c9>[Weaknesses]</c>\n<c10>Weak against Foot Tactics</c>
+@10151
+Shoots at an officer in the enemy unit's <c10>front</c> or <c10>middle</c> row. It may follow a Bow or Horsebow tactic. <c10>High Bow Tactics mastery</c> makes sniping more likely.\n\n<c9>[Effect]</c>\n<g F0CE><c10>Health</c> of the sniped officer
+@10154
+The strength of a structure. <c10>At 0, facilities and obstacles vanish</c>. <c10>Cities, gates and ports</c> do not vanish but pass to another force.\n\nDurability also affects the strength of the garrison: the higher a facility's durability, the stronger its soldiers. "<c10>Repair</c>" raises it.
+@10156
+The force, facility, unit or officer at which an attack, a plot, diplomacy and the like is aimed.
+@10158
+The leader of a facility or unit, chosen automatically in this order:\n1. Ruler or viceroy first\n2. Most <c10>troops led</c>\n3. Highest <c10>military rank</c>\n4. Highest <c10>Leadership</c>\nA commander with high Leadership makes the unit stronger. The commander's personality also changes how the unit acts.\n<c9>[Example]</c>\nWith an Impulsive commander, the unit tends to be aggressive.
+@10160
+Choose the force the player will control.
+@10162
+An officer's devotion to the force served. The higher it is, the <c10>less likely the officer is to betray or accept offers from other forces</c>.\n\nIt rises naturally with a stipend fitting the rank. Giving gold with "<c10>Reward</c>" or an item with "<c10>Award</c>" raises it.\n\nConfiscating items or paying too small a stipend lowers it. Another force's "<c10>Alienate</c>" plot can also lower it.
+@10164
+A measure of relations with another force: <c10>ordinary terms</c>, neither friendly nor hostile.\n\nDeclaring war in this state does not lower Repute.
+@10166
+One of the 4 personalities (Impulsive, Bold, Calm, Careful): <c10>fearless and daring</c>.\n\nImpulsive officers face anything they judge to be an enemy without fear. As a result, they often act on their own.
+@10168
+<c10>Heals the wounded soldiers</c> of several allied units. It also cures <c10>status ailments</c> and <c10>officers' health</c>.\n\n<c9>[How to Trigger]</c>\n1. Put an officer with "<c10>Heal</c>" (Ploy Tactics) in the unit\n2. Approach an allied unit with wounded soldiers (your own unit alone is enough)\n\n<c9>[Effect on Success]</c>\n<g F0CD>Troops of allied units\n<g F0CD>Ploy Tactics mastery, INT experience
+@10170
+A value for an officer's <c10>wisdom</c>. The higher it is, the more likely plots succeed, and the more often Scheme and Ploy tactics work. Succeeding at a plot or triggering a Scheme or Ploy tactic may raise Intelligence.\n\nAn advisor needs <c10>70 or more</c> Intelligence. The higher it is, the more accurate the advice.
+@10172
+The <c10>normal state</c> of facilities and units. In this state they can be given orders freely.\n\nFighting (<c10>In Battle</c>) or a change of state (<c10>Confused, Disarray, Routed, Misled, Elated</c>) ends the normal state.

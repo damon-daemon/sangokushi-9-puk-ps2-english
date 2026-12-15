@@ -1,0 +1,2470 @@
+@6000
+Wan Wen W
+@6001
+Tai Deng N
+@6002
+Tai Deng N
+@6003
+Tai Deng SE
+@6004
+Tai Deng SE
+@6005
+Tai Deng SW
+@6006
+Yong Chang E
+@6007
+Yong Chang E
+@6008
+Yong Chang N
+@6009
+Nan Hai NE
+@6010
+Nan Hai E
+@6011
+Nan Hai Mid
+@6012
+Nan Hai W
+@6013
+Nan Hai SW
+@6014
+Cang Wu E
+@6015
+Cang Wu Mid
+@6016
+Cang Wu W
+@6017
+Cang Wu SW
+@6018
+He Pu SE
+@6019
+He Pu S
+@6020
+He Pu N
+@6021
+He Pu N
+@6022
+Mt. Niao Shu E
+@6023
+Mt. Niao Shu W
+@6024
+Nan Cheng N
+@6025
+Nan Cheng W
+@6026
+Nan Cheng S
+@6027
+Build
+@6028
+Build
+@6029
+<empty>
+@6030
+ETA
+@6031
+Province
+@6032
+City
+@6412
+Then let us all join our strength and make the defenses of <place0.ｬ> as solid as iron.
+@6412.1
+If we all work together, the repairs of <place0.ｬ> should go smoothly.
+@6412.2
+With this team on the rounds, the repairs should proceed nicely.
+@6413
+With this team on the job, we can achieve more than ever before.
+@6413.1
+We all know each other's strengths and weaknesses. Each of us will repair what suits us best.
+@6413.2
+Together we will do the work of far more people than we are.
+@6414
+Then let us all join our strength and make the defenses of <place0.ｬ> as solid as iron.
+@6414.1
+If we all work together, the repairs of <place0.ｬ> will go smoothly.
+@6414.2
+With this team on the rounds, the repairs will proceed nicely.
+@6415
+With this team on the job, we can achieve more than ever.
+@6415.1
+We know each other's strengths. Each in the right place at the right time, we will make the repairs fly.
+@6415.2
+Together we will do the work of far more men than we are.
+@6416
+Then we shall all join our strength and make the defenses of <place0.ｬ> as solid as iron.
+@6416.1
+We know each other's strengths and weaknesses. Each shall work on the repairs best suited to him.
+@6416.2
+Together we shall do the work of far more men than we are, and you shall see it.
+@6417
+<officer1.ﾚ>, <officer2.ﾚ>, I have gathered the master builders. Give us any orders you wish.
+@6417.1
+<officer1.ﾚ> and <officer2.ﾚ> have come! We must pull together and work hard too!
+@6417.2
+As expected, when <officer1.ﾚ> and <officer2.ﾚ> team up, the work goes like never before.
+@6419
+Then let us all join our strength and prepare for the next battle.
+@6419.1
+Let us oversee them together and turn the troops of <place0.ｬ> into peerless elites.
+@6419.2
+Trained by this team, any soldier will become a full-fledged elite.
+@6420
+Together we will turn the troops of <place0.ｬ> into elites.
+@6420.1
+We understand each other well. We will hold drills as hard as real battle.
+@6420.2
+Let us all breathe as one and train so we can march to war at any time.
+@6421
+Then let us all join our strength and prepare for the next battle.
+@6421.1
+Let us oversee them together and turn the troops of <place0.ｬ> into peerless elites.
+@6421.2
+Trained by this team, any soldier will become a full-fledged elite.
+@6422
+Together we will turn the troops of <place0.ｬ> into elites.
+@6422.1
+We understand each other well. We will hold drills as hard as real battle.
+@6422.2
+Let us all breathe as one and train so we can march to war at any time.
+@6423
+Together we shall turn the troops of <place0.ｬ> into elites, and you shall see it.
+@6423.1
+We understand each other well. We shall hold drills as hard as real battle, and you shall see it.
+@6424
+With <officer1.ﾚ> and <officer2.ﾚ> drilling us, we'll move in perfect step!
+@6424.1
+Look, everyone! <officer1.ﾚ> and <officer2.ﾚ> move as one!
+@6424.2
+That's <officer1.ﾚ> and <officer2.ﾚ> for you. The whole unit moves as one!
+@6426
+I shall now patrol <place0.ｫ>. Follow me, everyone.
+@6426.1
+Then let us all work together and look in on the lives of the people.
+@6426.2
+With this team on the job, the patrol is sure to go well.
+@6427
+With this team, patrolling our lands is a pleasure.
+@6427.1
+If we patrol together, the people of <place0.ｫ> will surely be content.
+@6427.2
+If we take on the task as one, we can cover far more ground.
+@6428
+I shall now patrol <place0.ｫ>. Follow me, all of you.
+@6428.1
+Then let us all work together and look in on the lives of the people.
+@6428.2
+With this team on the job, the patrol is sure to go well.
+@6429
+With this team, patrolling our lands is a pleasure.
+@6429.1
+If we patrol together, the people of <place0.ｫ> will be content.
+@6429.2
+If we take on the task as one, we will cover far more ground.
+@6430
+With this team, patrolling our lands is a true pleasure.
+@6430.1
+We patrol all together. The people of <place0.ｫ> will surely be content.
+@6430.2
+If we take on the task as one, we shall cover far more ground.
+@6431
+Grandpa says <officer1.ﾚ> and <officer2.ﾚ> work perfectly together!
+@6431.1
+Look, look, Mom! <officer1.ﾚ> and <officer2.ﾚ> are together again today!
+@6431.2
+With <officer1.ﾚ> and <officer2.ﾚ> together, we've got nothing to fear!
+@6433
+All troops, turn about! Our unit's transport destination is now <place0.ｬ>!
+@6433.1
+The destination has changed! We are heading for <place0.ｬ>!
+@6433.2
+Close ranks! We are going to <place0.ｬ> now!
+@6434
+Understood. Let us change our destination to <place0.ｬ>.
+@6434.1
+Very well. Our unit will now head for <place0.ｬ>.
+@6434.2
+Leave it to me. We will turn back at once and head for <place0.ｬ>.
+@6435
+All troops, turn about! Our unit's transport destination is now <place0.ｬ>!
+@6435.1
+The destination has changed! We head for <place0.ｬ>!
+@6435.2
+Close ranks! We march for <place0.ｬ> now!
+@6436
+Understood. We will change our destination to <place0.ｬ>.
+@6436.1
+Very well. Our unit will now head for <place0.ｬ>.
+@6436.2
+Leave it to me. We will turn back at once and head for <place0.ｬ>.
+@6437
+Understood. Our destination is changed to <place0.ｬ>.
+@6437.1
+Yes, sir! Our unit will now head for <place0.ｬ>.
+@6437.2
+Leave it to me. We shall turn back at once and proceed to <place0.ｬ>.
+@6439
+Form ranks! Our unit's target is now <unit0.z>!
+@6439.1
+Our unit will now attack <unit0.z>. Follow me!
+@6439.2
+The target has changed! Advance on <unit0.z>!
+@6440
+Then let us move to attack <unit0.z> at once.
+@6440.1
+We have orders to change targets. Everyone, we now attack <unit0.z>!
+@6440.2
+We have orders to attack <unit0.z>. All troops, advance in good order!
+@6441
+Form ranks! Our unit's target is now <unit0.z>!
+@6441.1
+Our unit will now attack <unit0.z>. Follow me!
+@6441.2
+The target has changed! Advance on <unit0.z>!
+@6442
+Then let us move to attack <unit0.z> at once.
+@6442.1
+Orders to change targets. Men, we now attack <unit0.z>!
+@6442.2
+Our orders are to attack <unit0.z>. All troops, advance in good order!
+@6443
+Then we shall move to attack <unit0.z> at once.
+@6443.1
+Yes, sir! Changing our target to <unit0.z>.
+@6443.2
+Understood. We shall move to attack <unit0.z> at once.
+@6445
+Our unit will now head for <place0.ｬ>. Do not fall behind!
+@6445.1
+We are changing our objective. All troops, head for <place0.ｬ>.
+@6445.2
+Turn the army around. Our objective is now <place0.ｬ>.
+@6446
+Understood. Our unit will now head for <place0.ｬ>.
+@6446.1
+Very well. Let us march for <place0.ｬ> without delay.
+@6446.2
+Our unit's destination has changed to <place0.ｬ>! All troops, turn about!
+@6447
+Our unit will now head for <place0.ｬ>. Do not fall behind!
+@6447.1
+We are changing our objective. All troops, head for <place0.ｬ>!
+@6447.2
+Turn the army around. Our objective is now <place0.ｬ>.
+@6448
+Understood. Our unit will now head for <place0.ｬ>.
+@6448.1
+Very well. We will march for <place0.ｬ> without delay.
+@6448.2
+Our unit's destination has changed to <place0.ｬ>! All troops, turn about!
+@6449
+Understood. Our unit will now head for <place0.ｬ>.
+@6449.1
+Yes, sir! We shall march for <place0.ｬ> without delay.
+@6449.2
+Understood. I shall send all troops to <place0.ｬ> at once.
+@6451
+Everyone, close ranks! We fall back to <place0.ｬ>, ready for any enemy attack!
+@6451.1
+All troops, withdraw toward <place0.ｬ>! Make haste!
+@6451.2
+Everyone, we fall back for now! We will regroup at <place0.ｬ>.
+@6452
+Understood. Our unit will now fall back to <place0.ｬ>.
+@6452.1
+Then let us turn the army back to <place0.ｬ> at once.
+@6452.2
+Very well. I will order all troops to withdraw to <place0.ｬ>.
+@6453
+Men, close ranks! We fall back to <place0.ｬ>, ready for any enemy attack!
+@6453.1
+All troops, withdraw toward <place0.ｬ>! Make haste!
+@6453.2
+Men, we fall back for now! We regroup at <place0.ｬ>.
+@6454
+Understood. Our unit will now fall back to <place0.ｬ>.
+@6454.1
+Then we will turn the army back to <place0.ｬ> at once.
+@6454.2
+Very well. I will order all troops to withdraw to <place0.ｬ>.
+@6455
+Understood. Our unit shall now fall back to <place0.ｬ>.
+@6455.1
+Then we shall turn the army back to <place0.ｬ> at once.
+@6455.2
+Yes, sir! I shall order a withdrawal to <place0.ｬ> at once.
+@6456
+The <force0.ﾇ> army has dismissed <officer0.ﾚ>.
+@6456.1
+The <force0.ﾇ> army has dismissed <officer0.ﾚ> and <officer1.ﾚ>.
+@6456.2
+The <force0.ﾇ> army has dismissed <officer0.ﾚ>, <officer1.ﾚ> and <officer2.ﾚ>.
+@6456.3
+The <force0.ﾇ> army has dismissed <officer0.ﾚ>, <officer1.ﾚ> and <num1> others.
+@6457
+<officer0.ﾚ>, the <force0.ﾇ> army has released <officer1.ﾚ>.
+@6457.1
+<officer0.ﾚ>, the <force0.ﾇ> army has released <officer1.ﾚ> and <officer2.ﾚ>.
+@6457.2
+<officer0.ﾚ>, the <force0.ﾇ> army has released <officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ>.
+@6457.3
+<officer0.ﾚ>, the <force0.ﾇ> army has released <officer1.ﾚ>, <officer2.ﾚ> and <num1> others.
+@6458
+<officer0.ﾚ>'s loyalty is now <num2> (+<num3>).
+@6458.1
+The loyalty of <officer0.ﾚ> and <num1> others has risen.
+@6459
+We aim to topple <force1.ﾇ>. Our request pact with <force0.ﾇ> is void!
+@6460
+Working with you, I feel like a fish that has found water.
+@6460.1
+Touring the town together like this reminds me of our days under <c25>Master Shuijing</c>.
+@6460.2
+Now, we will inspect every last corner. <c25>Jiang Wei</c>, do not fall behind!
+@6460.3
+<c25>Sun Qian</c>, bring wine! A patrol is done with a drink in hand. That's the rule!
+@6460.4
+<c25>Pang Tong</c>, bring wine! A patrol is done with a drink in hand. That's the rule, see!
+@6460.5
+Holding the home front is where we civil officials prove ourselves. <c25>Fei Yi</c>, let us do our best.
+@6460.6
+<c25>Xun Yu</c>, let me see what you can do! Show me this talent fit to serve a king.
+@6460.7
+A patrol... Not really my sort of thing, but I'll get it done somehow.
+@6460.8
+<c25>Lu Meng</c>, you have made great strides since I last saw you.
+@6460.9
+The sun must be hard on you, <c25>Cheng Pu</c>. I am young. I will do your share of the work too.
+@6460.10
+<c25>Han Dang</c>, just take your time and watch. I am young, so I will do the work.
+@6460.11
+One day you will be a pillar of our army. Let me teach you the knack of patrolling.
+@6461
+That's the spirit. Now, let us finish the work quickly.
+@6461.1
+Back then we often talked about the future, didn't we?
+@6461.2
+There is no such rule! Now, <c25>Zhang Fei</c>, let us patrol properly.
+@6461.3
+As expected of you, <c25>Zhang Fei</c>! You can hold your drink. Come, we'll drink as we go.
+@6461.4
+Please wait! You work too hard, Lord <c25>Kongming</c>. Leave the chores to me.
+@6461.5
+I know. Let us do our very best, so we do not fall behind the officers at the front.
+@6461.6
+Being watched so closely makes me nervous...
+@6461.7
+<c25>Guo Jia</c>! This is no pleasure outing. Fix your clothes before we set out.
+@6461.8
+A man can grow in three days. I still mean to climb much higher.
+@6461.9
+What are you saying, <c25>Zhou Yu</c>? I, <c25>Cheng Pu</c>, can still outdo you.
+@6461.10
+Insolent pup! I, <c25>Han Dang</c>, am not that old yet!
+@6461.11
+Yes. I will engrave your way of working on my heart, <c25>Lu Meng</c>.
+@6462
+The air of the market brings back memories... of the days I sold straw mats.
+@6462.1
+I may not look it, but trade is my strong suit. I will not lose to you.
+@6462.2
+<c25>Kongming</c>! Leave the market to me! Time for <c25>Zhang Fei</c> the butcher to shine!
+@6462.3
+<c25>Kongming</c>, give me any order. I will carry it out with my life.
+@6462.4
+<c25>Chen Qun</c>, I always trouble you over war funds. Today I will help you.
+@6462.5
+<c25>Cao Hong</c>, commerce is ours! Don't pinch coins. Let's do the job right.
+@6462.6
+My lord, anyone can see the right one is correct. Put the right one first!
+@6463
+Brother, reminiscing is all well and good, but it is time we returned to the city.
+@6463.1
+Indeed. You do look as if you would bring merchants good fortune, <c25>Guan Yu</c>...
+@6463.2
+Ah, you may go to the market, but please leave your butcher's knife behind... It's dangerous in many ways.
+@6463.3
+I appreciate the thought... but <c25>Zhao Yun</c>, you need only risk your life on the battlefield.
+@6463.4
+Oh, how kind of you! I was racking my brains over how to raise war funds.
+@6463.5
+Hmm... While I'm at it, I could make friends with the merchant bosses...
+@6463.6
+What are you saying, <c25>Zhang Zhao</c>? It is the left, without a doubt! The left matters more!
+@6464
+To till the fields with great ambition in one's heart... That is not so bad either.
+@6464.1
+Wine is the ruin of nations. To spur the people's farming, perhaps I should ban wine...
+@6464.2
+Hmm, where to begin? Steadily tour the farmland... Or perhaps develop new farm tools...
+@6464.3
+<c25>Xu Zhu</c>, come along! For once, let us tour the farmland together.
+@6464.4
+<c25>Lu Su</c>, bear with me. Once the treasury is full, I will repay your granary twice over.
+@6465
+Brother, farming is all well and good, but do not bury your ambition along with the seeds.
+@6465.1
+If it ruins nations, will you ban love between men and women too? Give up this wine ban.
+@6465.2
+What's troubling you? Worry is a sure sign of too little wine. Come, a drink before work!
+@6465.3
+My lord! My old farmer's blood is stirring. I'll go lend them a hand.
+@6465.4
+What are you saying? The price of that granary can only be paid with the realm itself.
+@6466
+As long as I, <c25>Guan Yu</c>, stand here, our defenses must be ironclad. Take the repairs to heart!
+@6466.1
+We must live up to everyone's hopes. From now on, this land shall have ironclad defenses.
+@6466.2
+Offer my beloved horse to Heaven! With firm resolve, we will build ironclad defenses!
+@6466.3
+<c25>Zhou Tai</c>, with you at my side, I need not worry about the repairs.
+@6466.4
+<c25>Xu Sheng</c>! Shoring up defenses is for those who lack courage. I will not help.
+@6467
+It's for Lord <c25>Guan Yu</c>! No one will outwork me!
+@6467.1
+It is for Lord <c25>Guan Yu</c>. I must finish this task, whatever else I drop!
+@6467.2
+A fine resolve. With that, everyone's work will go faster.
+@6467.3
+Yes, sir! I will stake all I am to be your shield.
+@6467.4
+What did you say? Watch closely and learn the art of my defense!
+@6468
+Hey, <c25>Kongming</c>! I'll toughen you up, so brace yourself!
+@6468.1
+I can't lose to the young ones yet! <c25>Yan Yan</c>, let's go!
+@6468.2
+<c25>Zhang Fei</c>, you drive your men too hard. Earning their hatred serves no purpose.
+@6468.3
+This drill is joint with <c25>Xu Zhu</c>'s unit. Men, don't fall behind!
+@6468.4
+What? A wild horse? Interesting... I'll catch it myself!
+@6468.5
+This drill is joint with <c25>Ling Tong</c>'s unit... Looks like there'll be another ruckus.
+@6468.6
+<c25>Shangxiang</c>, come along! Today I'll teach you the knack of riding!
+@6468.7
+Brother, hurry up! You promised we would spar today!
+@6468.8
+<c25>Gongyi</c>! Crossing swords like this reminds me of our river pirate days!
+@6468.9
+These horsemen are the backbone of our army. <c25>Gao Shun</c>, let us train them hard.
+@6468.10
+Look, <c25>Jia Xu</c>! Your strategy, joined to this battle-hardened unit!
+@6468.11
+<c25>Chen Gong</c>, ready the horses! We ride out to the outskirts!
+@6469
+Heh heh... I may not look it, but farming toughened me. I won't give up so easily.
+@6469.1
+Quite right, <c25>Huang Zhong</c>! Let us show them the strength and grit of veterans!
+@6469.2
+Even so, Brother! Anyone who dies in training is useless on the battlefield anyway.
+@6469.3
+Listen, men! This time we're with <c25>Dian Wei</c>'s unit. We must not lose!
+@6469.4
+What's the matter, <c25>Dian Wei</c>? You look ready to chase tigers again.
+@6469.5
+Right! Today I'll show you whose unit is better!
+@6469.6
+Brother, don't hold back! I want to be stronger than anyone!
+@6469.7
+W-wait, <c25>Shangxiang</c>! Can't you be a little more ladylike?
+@6469.8
+Ah... the two of us did such reckless things back then. Good times!
+@6469.9
+Teamed with <c25>Zhang Liao</c>, I fear nothing. I'm itching to fight already!
+@6469.10
+Most reassuring. I look forward to your exploits, <c25>Zhang Xiu</c>.
+@6469.11
+Yes, sir! I, <c25>Chen Gong</c>, will follow you wherever you go.
+@6470
+Understood.
+@6472
+To raise gold income, commerce should come first.
+@6472.1
+With thorough cultivation, we can count on our food income.
+@6472.2
+First secure income, then grow the population by patrols. That is the standard way.
+@6472.3
+Food is consumed every day. Please keep an eye on your food reserves.
+@6472.4
+<officer1.ﾚ>, food income only comes in autumn. Please be careful.
+@6472.5
+Gold income comes every season. It makes a useful yardstick.
+@6472.6
+Stipends are paid every ten days. That is basic.
+@6472.7
+I hear soldiers in a unit eat more food than soldiers in a city.
+@6472.8
+Gates, forts, outposts and compounds are manned by archers, so they are ideal for defense.
+@6472.9
+I hear compounds have platforms... So they can deal with distant enemies too.
+@6472.10
+I hear forts are fitted for rockfall... Truly a rock-solid defense.
+@6472.11
+Wounded soldiers seem to recover faster in larger facilities.
+@6472.12
+Near their own cities, soldiers fight with greater spirit.
+@6472.13
+However strong a unit may be, without morale it is fragile.
+@6472.14
+Only experience in a unit builds seasoned strength.
+@6472.15
+They say tactics come from experience... I would steal them eagerly, even from enemy officers.
+@6472.16
+I wonder if captured officers are easier to employ.
+@6472.17
+It seems best to search not only cities, but all sorts of areas.
+@6472.18
+Searching seems to bring all sorts of events besides finding people and items.
+@6472.19
+Sometimes it may be worth ignoring advice and searching anyway.
+@6472.20
+Morale falls sharply once elation ends... Inspire is a double-edged sword.
+@6472.21
+In disarray, many soldiers desert... Beware of enemy confusion.
+@6472.22
+Forces that fulfill requests can be trusted, after all.
+@6472.23
+A ruler who releases prisoners unconditionally shows true greatness of heart.
+@6472.24
+They say a gift to the enemy can even make their units in battle withdraw...
+@6472.25
+A ruler who betrays good faith and declares war will lose credibility.
+@6472.26
+Even his own officers will lose heart with a ruler who betrays good faith and declares war.
+@6472.27
+Officers are human too. Being taken prisoner weakens their loyalty.
+@6472.28
+A ruler who values his officers can be trusted, after all.
+@6472.29
+In some areas, it seems drills can be held during a search.
+@6473
+To rule the west, governing <c25>Liang Province</c> is essential. Please take care.
+@6473.1
+Once the realm is unified, we can expand westward. Then <c25>Liang Province</c> will be the key.
+@6473.2
+<c25>Liang Province</c> is a land of many revolts... Thinking past unification, we should act now.
+@6474
+<officer1.ﾚ>, pacify <c25>Yang</c>, <c25>Jiao</c> and southern <c25>Yi Province</c>, and the road south will open.
+@6474.1
+For campaigns abroad after unification, we should destroy either the <c25>Shanyue</c> or the <c25>Nanman</c>.
+@6474.2
+With growth after unification in mind, do not neglect the lands south of the river.
+@6475
+Destroy the northern tribes, and prosperity at home after unification is assured.
+@6475.1
+I hear cities near the tribes breed many revolts... I want rock-solid defenses there.
+@6475.2
+If you want peace after unification, destroy either the <c25>Qiang</c> or the <c25>Wuwan</c>.
+@6476
+When peace comes, I bet everyone will talk about how the big cities are booming!
+@6476.1
+When the war's over, I wanna study in a big city.
+@6476.2
+If the big cities are a mess, peace won't be much fun.
+@6477
+Neither the target nor the policy has been changed.
+@6479
+All hands, act according to the policy announced!
+@6479.1
+The policy has changed. Make sure word reaches everyone!
+@6479.2
+To respond flexibly, let us change our policy here.
+@6480
+Very well. I will pass the new policy on to the officers and men.
+@6480.1
+Orders for a policy change. All hands, act according to the new policy!
+@6480.2
+All hands, act according to the policy announced!
+@6481.1
+The policy is changed. Make sure word reaches everyone!
+@6481.2
+To respond flexibly, we will change our policy here.
+@6482
+Very well. I will pass the new policy on to the officers and men.
+@6482.1
+Orders for a policy change. All hands, follow the new policy!
+@6482.2
+All hands, act as the policy says!
+@6483
+Understood. I shall pass the new policy on to the officers and men.
+@6483.1
+Each of you, act according to the new policy!
+@6485
+To survive these chaotic times, training oneself matters most.
+@6485.1
+I never knew learning new things could be such fun.
+@6485.2
+Steady effort, day after day, is what matters most.
+@6486
+It is nice to learn all sorts of things now and then.
+@6486.1
+I feel like learning more and more new things.
+@6486.2
+I want to put what I've learned to use in building our nation soon.
+@6487
+To survive these chaotic times, training oneself matters most.
+@6487.1
+I never knew learning new things could be such fun.
+@6487.2
+Steady effort, day after day, is what matters most.
+@6488
+It is good to learn all sorts of things now and then.
+@6488.1
+I feel like learning more and more new things.
+@6488.2
+I'd like to put what I've learned to use in building our nation soon.
+@6489
+I will do my best to make use of what I have learned.
+@6489.1
+I feel I have grown as a person. Please look forward to my future deeds.
+@6489.2
+There is no royal road to learning. I intend to keep learning all I can.
+@6490
+Learning all sorts of things now and then ain't bad.
+@6490.1
+This is what all my hard work gets you!
+@6490.2
+I may not look it, but I'm a quick learner!
+@6491
+When a man has been away three days, look at him with new eyes.
+@6491.1
+I still have so much to learn.
+@6491.2
+I am still unskilled. I fall far short of those before me.
+@6493
+If someone else needs it, it can't be helped.
+@6493.1
+Thanks to this charm, I've been able to learn many things.
+@6494
+If someone else needs it, so be it.
+@6494.1
+Thanks to this charm, I have learned many things.
+@6495
+I don't like it, but it can't be helped.
+@6495.1
+I had grown rather fond of this charm, too...
+@6496
+If someone else needs it, there is nothing for it.
+@6496.1
+Thanks to this charm, I have been able to learn many things.
+@6423.2
+Let us all breathe as one and train, so we can march to war at any time.
+@6471
+Understood.
+@6481
+All hands, act according to the policy announced!
+@6483.2
+All hands, act according to the policy announced!
+@6497
+There are no written orders.
+@6498
+There are no serving officers.
+@6499
+There are no troops.
+@6033
+Forgive me... I could not keep the oath we swore in the Peach Garden...
+@6033.1
+How bitter... I could not keep the oath we swore in the Peach Garden...
+@6033.2
+Forgive me, Brother. I could not keep the oath we swore in the Peach Garden...
+@6033.3
+Why did Heaven let me be born into this age...
+@6033.4
+I cannot die with my back to my lord. Turn me to face him.
+@6035
+I fought well. I have no regrets.
+@6035.1
+My fortune in battle ends here. Still, I have no regrets.
+@6035.2
+I'll be waiting for you in the next world.
+@6035.3
+This body may perish, but my spirit will not! Remember that.
+@6036
+At least I am spared the shame of being bound...
+@6036.1
+Watch closely how I, <officer0.ﾚ>, meet my end.
+@6036.2
+Such is the fate of a warrior.
+@6036.3
+In death I shall become a spirit that guards this land.
+@6037
+Next to all the blood I have spilled, this is but a trickle...
+@6037.1
+Has Heaven abandoned me...
+@6037.2
+I regret nothing in my life...
+@6037.3
+It cannot be helped...
+@6038
+Argh!
+@6038.1
+Eek... Eeek!
+@6038.2
+Ugh...
+@6039
+I fought well. No regrets.
+@6039.1
+So my fortune in battle ends here. But I have no regrets.
+@6039.2
+I'll be waiting for you in the next world!
+@6039.3
+This body may rot away, but my spirit will not! Remember that!
+@6040
+At least I am spared the shame of the rope...
+@6040.1
+Watch well how I, <officer0.ﾚ>, meet my end.
+@6040.2
+This too is a warrior's fate.
+@6041
+Next to all the blood I have spilled, this is nothing...
+@6041.1
+So Heaven has forsaken me...
+@6042.2
+Gwah!
+@6044
+Parent and child we may be, but now we are enemies. I cannot surrender.
+@6044.1
+You would ask your own parent to become a traitor?
+@6044.2
+Would you rather have a parent who betrays her lord for personal feelings?
+@6045
+Parent and child we may be, but now we are enemies. I cannot surrender.
+@6045.1
+You would ask your own child to become a traitor?
+@6045.2
+I was not raised to betray my lord for personal feelings.
+@6046
+We may share the same blood, but now we are enemies. I cannot surrender.
+@6046.1
+You would have our family produce a traitor?
+@6046.2
+No one in our family would betray her lord for personal feelings.
+@6047
+We may share the same blood, but now we are enemies. I cannot surrender.
+@6047.1
+You would have our family produce a traitor?
+@6047.2
+No one in our family would ever betray their lord for personal feelings.
+@6048
+My life belongs to my lord. Whatever you say is in vain.
+@6048.1
+Such nonsense... However many times I am reborn, I serve only one lord.
+@6048.2
+You underestimate me. My body may be captive, but my heart remains with my lord.
+@6049
+My life belongs to my lord. Nothing you say will change that.
+@6049.1
+Please, no such nonsense. However many times I am reborn, I serve only one lord.
+@6049.2
+Do not underestimate me. My body may be captive, but my heart remains with my lord.
+@6050
+A loyal retainer does not serve two lords. Persuasion is futile.
+@6050.1
+You don't seem to know the word loyalty. I won't listen to such talk.
+@6050.2
+Stop it. No amount of persuasion will ever bend me.
+@6051
+A loyal retainer does not serve two lords. Your persuasion is in vain.
+@6051.1
+Do you not know the meaning of loyalty? I do not wish to hear such talk.
+@6051.2
+Please stop... Whatever persuasion you use, I will never bend.
+@6052
+What a poor joke. I have no intention of changing lords.
+@6052.1
+You take me too lightly. Surrender is out of the question.
+@6052.2
+Could you even trust someone who changes sides so easily?
+@6053
+That is a poor joke. I have no intention of changing lords.
+@6053.1
+You take me too lightly. Surrender is out of the question.
+@6053.2
+Surely you could not trust someone who changes sides so easily.
+@6054
+Parent and child we may be, but now we are enemies. I will not surrender.
+@6054.1
+You would tell your own parent to become a traitor?
+@6054.2
+Would you rather have a parent who betrays his lord for personal feelings?
+@6056
+We may share the same blood, but now we are enemies. I will not surrender.
+@6056.1
+You would have our family produce a traitor?
+@6056.2
+No one in our family would betray his lord for personal feelings.
+@6058
+My life is already pledged to my lord. Whatever you say is in vain.
+@6058.1
+Such nonsense... However many times I am reborn, I serve one lord alone.
+@6058.2
+Do not underestimate me! My body may be captive, but my heart is with my lord.
+@6058.3
+Ridiculous... Changing lords to save one's own life is not what a real man does!
+@6058.4
+Do not mock me! Just how far do you mean to insult me, <officer0.ﾚ>?!
+@6059
+A loyal retainer does not serve two lords. Persuasion is futile.
+@6059.1
+A true man does not serve two lords.
+@6059.2
+You don't seem to know the word loyalty. I won't hear such talk.
+@6059.3
+Enough! Whatever persuasion you use, I will never bend.
+@6059.4
+As if the likes of you could ever command me, <officer0.ﾚ>!
+@6060
+A poor joke. I have no intention of changing lords.
+@6060.1
+Don't take me so lightly. Surrender is out of the question.
+@6060.2
+How could you trust someone who changes sides so easily?
+@6060.3
+So you think so little of me, <officer0.ﾚ>.
+@6062
+Is this all you are made of... You have shown your true colors.
+@6062.1
+I'm glad to be rid of you. When next we meet, we will be enemies.
+@6062.2
+Treat people like this and don't expect to keep your seat forever.
+@6063
+What?! What fault have I ever committed...
+@6063.1
+You came this far only thanks to our efforts. How can you not see that?!
+@6063.2
+To think our lives were valued so cheaply...!
+@6064
+If this continues, this force will not last long...
+@6064.1
+Is this all you are made of... All my loyal service was for nothing...
+@6064.2
+So this was never the place where I belonged...
+@6065
+So this is all you're made of. You've shown your true colors.
+@6065.1
+I'm glad to be rid of you. When next we meet, we'll be enemies.
+@6065.2
+Treat people like this and don't think you'll keep your seat forever.
+@6066
+What?! What fault could I have committed?
+@6066.1
+What?! Have you lost your mind?!
+@6067
+If this goes on, this force will not last long...
+@6067.1
+Is this all you are made of... What was all my loyal service for...
+@6067.2
+So this was never the place where I belonged...
+@6069
+Thank you. I will repay this kindness someday...
+@6069.1
+I owe you a great debt. Next time, I hope we meet somewhere other than a battlefield.
+@6069.2
+Our paths may differ, but someday I hope to ride side by side with you.
+@6070
+Thank you very much. I will not forget this kindness.
+@6070.1
+I owe you a great debt. Next time, I hope we meet somewhere other than a battlefield.
+@6070.2
+Our paths may differ, but someday I hope we can ride side by side.
+@6071
+<officer1.ﾚ>, I am in your debt this time. Until we meet again.
+@6071.1
+You have my thanks.
+@6071.2
+I was careless this time. Next time I will not lose.
+@6072
+I am grateful. But know that there is no room for mercy in war.
+@6072.1
+Thank you for your kindness. May we both stay in good health until we meet again.
+@6072.2
+I was ready to lose my head. You have my gratitude.
+@6073
+How fortunate for me that <officer1.ﾚ> is no tyrant.
+@6073.1
+...I am deeply grateful for your kindness.
+@6073.2
+I am truly moved by the virtue of <officer1.ﾚ>.
+@6074.1
+I owe you a great debt. Next time, let's meet somewhere other than a battlefield.
+@6074.2
+Our paths may differ, but someday I'd like to ride side by side with you.
+@6075.1
+I owe you a great debt. Next time, I hope we meet somewhere other than a battlefield.
+@6075.2
+Our paths may differ, but someday I hope we can ride side by side.
+@6076
+I suppose I should thank you. Farewell.
+@6076.1
+I was careless this time, but next time I won't lose.
+@6077
+<officer1.ﾚ>, I owe you one this time. Until we meet again.
+@6077.1
+My thanks.
+@6077.2
+I was merely careless this time. Next time I will not lose.
+@6078
+I am grateful. But know that there is no room for mercy in war.
+@6078.1
+I thank you for your kindness. May we both stay in good health until we meet again.
+@6078.2
+I was ready to lose my head. I thank you.
+@6079
+Lucky for me that <officer1.ﾚ> is no tyrant...
+@6079.1
+...I am deeply grateful for your kindness.
+@6081
+I will use everything I have ever learned to help you.
+@6081.1
+I accept. From now on, come to me with anything at all.
+@6081.2
+With my divine strategies, I will live up to your expectations.
+@6082
+If I can be of help, I will gladly assist.
+@6082.1
+Very well. I accept the post of Advisor.
+@6082.2
+I will do my very best to live up to your expectations.
+@6083
+I will put all my strategy and tactics to use for you.
+@6083.1
+I accept. From now on, come to me with anything.
+@6083.2
+With my divine strategies, I shall repay this honor.
+@6084
+I will strive to be worthy of the title of Advisor.
+@6084.1
+Understood. I accept the post of Advisor.
+@6084.2
+I will do my utmost to repay this honor.
+@6085
+Leave it to me. I will surely meet your expectations.
+@6085.1
+You shall see the full brilliance of my strategy and tactics.
+@6085.2
+I, <officer0.ﾚ>, will stake my life on leading you to victory, my lord.
+@6086
+I humbly accept the post of Advisor.
+@6086.1
+Understood. From now on, consult me on any matter.
+@6086.2
+I will exhaust all my wisdom to meet your expectations.
+@6087
+I have little talent, but I will do everything I can to meet your expectations.
+@6087.1
+This is too great an honor. I will strive to be of help.
+@6087.2
+Understood. I will do what little I can.
+@6087.3
+I will give my all to fulfill this duty and never stain the name of our army.
+@6089
+If that is the case, I will gladly hand over the post.
+@6089.1
+I have no objection either.
+@6089.2
+A fine choice. I was going to recommend the same.
+@6090
+For <officer2.ﾚ>, I will gladly hand over the post.
+@6090.1
+If <officer2.ﾚ> is to succeed me, I have no objection.
+@6090.2
+<officer2.ﾚ> will make a splendid Advisor.
+@6091
+If that's the case, I'll gladly hand over the post.
+@6091.1
+With this appointment, I can only agree.
+@6091.2
+A fine choice. No objections.
+@6092
+For <officer2.ﾚ>, I'll gladly hand over the post.
+@6092.1
+If <officer2.ﾚ> is to succeed me, I have no objection.
+@6092.2
+<officer2.ﾚ> will make a fine Advisor.
+@6093
+If that is the case, I shall gladly hand over the post.
+@6093.1
+I have no objection.
+@6093.2
+I believe it is a fine choice. I have no objection.
+@6094
+For <officer2.ﾚ>, I shall gladly hand over the post.
+@6094.1
+If <officer2.ﾚ> is to succeed me, I have no objection.
+@6094.2
+I am certain <officer2.ﾚ> will make a splendid Advisor.
+@6096
+To be relieved of the post of Advisor in this way...
+@6096.1
+I have no choice but to obey my lord's command...
+@6096.2
+Do you mean I, <officer0.ﾚ>, was not up to the task...
+@6097.1
+I have no choice but to obey my lord's command, but...
+@6097.2
+Are you saying I, <officer0.ﾚ>, was not good enough...
+@6098.1
+I can only obey my lord's command...
+@6098.2
+So I, <officer0.ﾚ>, was not up to the task...
+@6099
+<officer0.ﾚ> has been appointed Advisor of the <force0.ﾇ> army.
+@6101
+I will stake my life to live up to your expectations.
+@6101.1
+How generous. I will put it to good use.
+@6101.2
+Keep expecting great deeds from me, <officer0.ﾚ>.
+@6102
+I mean to stake my life to live up to your expectations.
+@6102.1
+How generous. I'll put it to good use.
+@6102.2
+Keep expecting great deeds from me, <officer0.ﾚ>.
+@6103
+I will strive to live up to your expectations.
+@6103.1
+I will take this chance to work even harder.
+@6103.2
+This gives me fresh heart for the work ahead.
+@6104
+I suppose I'll strive to live up to your expectations.
+@6104.1
+I'll take this chance to work even harder.
+@6104.2
+This gives me fresh heart for the work ahead.
+@6105
+I intend to stake my life to meet your expectations, my lord.
+@6105.1
+To repay this kindness, I will spare no toil in your service.
+@6105.2
+I am most grateful. This is more than I ever hoped for.
+@6105.3
+Please continue to expect great deeds from me, <officer0.ﾚ>.
+@6106
+I will strive to meet your expectations.
+@6106.1
+I will take this chance to work even harder.
+@6106.2
+I am most grateful.
+@6106.3
+This gives me fresh heart for the work ahead.
+@6106.4
+I never imagined you thought so highly of me.
+@6107
+I'll do a fair job for what I've been given.
+@6107.1
+How generous! I'll put it to good use.
+@6107.2
+Keep expecting great deeds from me, <officer0.ﾚ>!
+@6109
+This is too harsh. What fault have I ever committed?
+@6109.1
+If this goes on, the people's hearts will turn away...
+@6109.2
+Does my lord have some plan in mind... No, but still...
+@6110
+This is too harsh. What fault have I ever committed?
+@6110.1
+If this goes on, the people's hearts will turn away...
+@6110.2
+Is there some plan behind this? ...No, but still...
+@6111
+To be treated like this...
+@6111.1
+Is this how one who stands above others behaves...
+@6111.2
+If it has come to this, I have my own ideas...
+@6112.1
+Is this how a leader behaves...
+@6112.2
+If it comes to this, I have plans of my own...
+@6113
+This is too harsh, my lord. Have I committed some fault...
+@6113.1
+Is this my reward for all my loyal service...
+@6113.2
+If you do such things, the people's hearts will turn away...
+@6113.3
+My lord must have some plan in mind... No, but still...
+@6114.1
+It seems I, <officer0.ﾚ>, am no longer wanted...
+@6114.2
+Is this all you are made of... Perhaps you are not someone I should serve.
+@6114.4
+Perhaps I should show that I have ideas of my own.
+@6115.1
+It seems I, <officer0.ﾚ>, am no longer wanted...
+@6115.2
+Is this all you are made of... Perhaps you are not worth serving.
+@6115.4
+Perhaps I should show that I have plans of my own.
+@6116
+Delegation orders for <force0.ﾎ> District have been changed.
+@6117
+<force0.ﾎ> District has been formed.
+@6119
+...You are right. Very well, I will become your vassal.
+@6119.1
+I understand how you feel. Let us walk this path together.
+@6119.2
+As a parent, how could I refuse my child's request?
+@6120
+...Your words have opened my eyes. I will gladly become your vassal.
+@6120.1
+I had lost sight of filial duty... From now on I will serve you as a vassal.
+@6120.2
+To refuse now would go against filial duty. Please, take me as your vassal.
+@6121
+...Your words have opened my eyes. I will become your vassal.
+@6121.1
+I understand how you feel. I will gladly serve you.
+@6121.2
+A family is meant to support one another... I will gladly become your vassal.
+@6122.1
+I understand how you feel. Please, take me as your vassal.
+@6122.2
+A family is meant to support one another... I will gladly serve you.
+@6123
+...I feel as if the clouds have parted to show clear sky. Please take me as your vassal.
+@6123.1
+To meet a true leader here... I will gladly lend you my help.
+@6123.2
+<officer1.ﾚ>, you are the leader I seek. If you will have me, I will spare no toil in your service.
+@6124
+It cannot be helped. From now on I will be an officer of <officer1.ﾚ>.
+@6124.1
+As a captive, there is nothing I can do. I will surrender.
+@6124.2
+I was prepared to lose my head. I welcome the chance to surrender.
+@6125
+Such generous words for one who fought against you. From now on I will mend my ways.
+@6125.1
+I yield. I will work hard to be of use to <officer1.ﾚ>.
+@6125.2
+I should swallow my shame and stay alive.
+@6126
+Only the living can work for the realm. I will surrender.
+@6126.1
+This too must be fate. I place my life in your hands.
+@6126.2
+You are too kind. If I can be of use, please make use of me.
+@6127
+If it means staying alive, I will gladly bear the disgrace.
+@6127.1
+As they say, nothing can be done without life. I will quietly obey.
+@6127.2
+If you spare me, I, <officer0.ﾚ>, will gladly lend you my help.
+@6128
+...You're right. Very well, I will become your vassal.
+@6128.1
+I understand how you feel. Let us walk this path together.
+@6128.2
+As a parent, how could I refuse my child's request?
+@6130
+...You're right. Your words have opened my eyes. I will become your vassal.
+@6130.1
+I understand how you feel. I will gladly serve you.
+@6130.2
+A family is meant to support one another... I will gladly become your vassal.
+@6132
+...I feel as if the clouds have parted to show clear sky. I beg you, take me as your vassal.
+@6133
+It can't be helped. From now on I'll be an officer of the <force0.ﾇ> army.
+@6133.1
+As a captive, there's nothing I can do. I'll surrender.
+@6134
+It cannot be helped. From now on I shall be an officer of <officer1.ﾚ>.
+@6135.1
+I yield. I shall work hard to be of use to <officer1.ﾚ>.
+@6135.2
+I suppose I should swallow my shame and stay alive.
+@6136.2
+You are too kind. If I can be of use, I beg you, make use of me.
+@6138
+Ranks have been changed in the <force0.ﾇ> army.
+@6139
+It seems some officers are unhappy with their ranks.
+@6140
+<officer0.ﾚ> was given <item0.C>.
+@6141
+<item0.C> was confiscated from <officer0.ﾚ>.
+@6143
+Our unit rides out in person! Everyone, do not fall behind!
+@6143.1
+Everyone, follow me! The glory is yours for the taking!
+@6143.2
+Our unit now goes to war. Everyone, I leave the home front to you.
+@6144
+I will surely win victories and repay your trust.
+@6144.1
+I will set out now. I will surely send back good news.
+@6144.2
+Understood. Look forward to our unit's success.
+@6145
+Our unit rides out in person! Everyone, don't fall behind!
+@6145.1
+Everyone, follow me! The glory is yours for the taking!
+@6145.2
+Our unit now goes to war! Everyone, I leave the home front to you.
+@6146
+I will surely win victories and prove worthy of your trust.
+@6146.1
+Then I'll set out now. Wait for good news!
+@6146.2
+Understood. Look forward to our unit's success.
+@6147
+I will surely win victories for you to see, my lord.
+@6147.1
+I will set out now. Please await good news.
+@6147.2
+Understood. Please look forward to our unit's success on the battlefield.
+@6148
+I will surely win victories!
+@6148.1
+Finally, my turn to shine! Let's make it flashy!
+@6150
+<place0.ｫ> is of strategic importance. I will go there myself.
+@6150.1
+A good chance to learn the lay of the land in <place0.ｫ>. Let's set out at once.
+@6150.2
+For our future strategy, I should see <place0.ｫ> with my own eyes at least once.
+@6151
+Understood. I will go and build a strategic stronghold.
+@6151.1
+Then I will start work at once.
+@6151.2
+Understood. I will work with all my might to meet your expectations.
+@6152
+<place0.ｫ> is of strategic importance. I'll go there myself.
+@6152.1
+A good chance to learn the lay of the land in <place0.ｫ>. Let's set out at once.
+@6152.2
+For our future strategy, I should see <place0.ｫ> with my own eyes at least once.
+@6153
+Understood. I'll go and build a strategic stronghold.
+@6153.1
+Then I'll start work at once.
+@6153.2
+Understood. I'll work with all my might to meet your expectations.
+@6154
+Leave it to me. I will go and build a strategic stronghold.
+@6154.1
+Then I will start work at once. Please await its completion.
+@6154.2
+Understood. I will work with all my might to meet your expectations.
+@6155
+I'll build one that's extra sturdy!
+@6155.1
+No time to dawdle. Let's get to it!
+@6155.2
+If I'm leading troops, fighting the enemy suits me better.
+@6157
+<place0.ｬ> is of no use to us now. Let us demolish it.
+@6157.1
+<place0.ｬ> no longer seems to have any strategic value. Let us demolish it.
+@6157.2
+We will demolish <place0.ｬ>. Everyone, make ready at once!
+@6158
+<place0.ｬ> is of no use to us now. Let's demolish it.
+@6158.1
+<place0.ｬ> no longer seems to have any strategic value. Let's demolish it.
+@6158.2
+We will demolish <place0.ｬ>. Everyone, make ready at once!
+@6159
+We don't need <place0.ｬ> anymore! Tear it down.
+@6159.1
+We're done with <place0.ｬ>. Smash it!
+@6159.2
+<place0.ｬ> comes down. Tear it apart, quickly!
+@6160
+The <force0.ﾇ> army demolished <place0.｣>.
+@6162
+Meeting the people in person is also a ruler's duty.
+@6162.1
+One must see and hear with one's own eyes and ears how the people truly live.
+@6162.2
+A good chance to learn our army's reputation in <place0.ｫ>.
+@6163
+Then I will go and raise our army's reputation in <place0.ｫ>.
+@6163.1
+Understood. I will be sure to spread word of your virtue.
+@6163.2
+The people of <place0.ｫ> will surely be pleased with our rule.
+@6164
+Meeting the people in person is also a ruler's duty.
+@6164.1
+I must see and hear for myself how the people truly live.
+@6164.2
+A good chance to learn our army's reputation in <place0.ｫ>.
+@6165
+Then I'll go and raise our army's reputation in <place0.ｫ>.
+@6165.1
+Understood. I'll be sure to spread word of my lord's virtue.
+@6165.2
+The people of <place0.ｫ> will surely be pleased with our rule.
+@6166
+Leave it to me. I will go and raise our army's reputation in <place0.ｫ>.
+@6166.1
+Understood. I will be sure to spread word of my lord's virtue.
+@6167
+Right! I'll round up every villain I find!
+@6167.1
+Once they know I'm watching, the crooks will run for the hills!
+@6167.2
+Heh heh heh. Maybe a drink on the way back... Just kidding!
+@6168
+No state can stand if it neglects its people. Let us go at once.
+@6168.1
+Rule that ignores the people has no future. I will take a good look.
+@6168.2
+A fine idea. Such efforts will surely bear fruit one day.
+@6169
+I hear lawsuits are piling up in a nearby county. I will settle them in no time.
+@6169.1
+Understood. I will have a drink first, then go.
+@6169.2
+Well then, shall I take my time getting started?
+@6170
+If our army's reputation grows, the people will flock to us.
+@6170.1
+To enrich the land and strengthen the army, we must win the people's hearts.
+@6170.2
+I will go and show them that only our army can govern this land.
+@6171
+Understood. To win wars, we need a united people.
+@6171.1
+I am always shut away indoors. A change of scenery will do me good.
+@6171.2
+Well then, I shall go and get some fresh air for a change.
+@6174
+With my own hands I will bring even greater prosperity to <place0.ｫ>.
+@6174.1
+To build up our strength, I will work on commerce myself.
+@6174.2
+I should see the state of our finances with my own eyes.
+@6175
+Understood. I will give it my all to meet your expectations.
+@6175.1
+I will make <place0.ｫ> a fine city worthy of our army's name.
+@6175.2
+Very well. I promise <place0.ｫ> will flourish even more.
+@6176
+With my own hands I'll bring even greater prosperity to <place0.ｫ>.
+@6176.1
+To build up our strength, I'll work on commerce myself.
+@6176.2
+I need to see the state of our finances with my own eyes.
+@6177
+Understood. I'll give it my all to meet your expectations.
+@6177.1
+I'll make <place0.ｫ> a fine city worthy of our army's name.
+@6177.2
+Very well. I promise <place0.ｫ> will flourish even more.
+@6178
+Understood. I will give it my all to meet your expectations.
+@6178.1
+I will make <place0.ｫ> a fine city worthy of our army's name.
+@6178.2
+Leave it to me. I promise <place0.ｫ> will flourish even more.
+@6179
+Guess I'll go, if only to pay for my drinks.
+@6179.1
+Oh, brother. What a pain.
+@6179.2
+Me counting coins? That's just not my style.
+@6180
+I will check that trade is carried out according to the law.
+@6180.2
+Understood. I will see to every matter, large or small.
+@6181
+Handling coins makes me miss my days back in Xie County.
+@6181.1
+Leave it to me. I, <officer0.ﾚ>, am rather good at counting money.
+@6181.2
+Understood. I will keep a close watch on the markets with my own two eyes.
+@6182
+Revenue in <place0.｢> rose to <num0> (+<num1>) and gold income to <num2> (+<num3>).
+@6184
+Food is the foundation of the state. Let us begin by cultivating <place0.ｫ>.
+@6184.1
+I will clear farmland myself and lay a firm foundation for the state.
+@6184.2
+Now and then, I must tour the farmland myself.
+@6185
+Understood. Look forward to the autumn harvest.
+@6185.1
+Very well. I will make <place0.ｫ> even more fertile.
+@6185.2
+The farmers will surely answer your authority with all their strength.
+@6186
+Food is the foundation of the state. Let's begin by cultivating <place0.ｫ>.
+@6186.1
+I'll clear farmland myself and lay a firm foundation for the state.
+@6186.2
+Now and then, I need to tour the farmland myself.
+@6187
+Understood. Look forward to the autumn harvest.
+@6187.1
+Very well. I'll make <place0.ｫ> even more fertile.
+@6187.2
+The farmers will surely answer our army's virtue with all their strength.
+@6188
+Understood. Please look forward to the autumn harvest.
+@6188.1
+Leave it to me. I will make <place0.ｫ> even more fertile.
+@6188.2
+The farmers will surely answer our army's authority with all their strength.
+@6189
+Guess I'll head out. A drink tastes best after a hard day's work.
+@6189.1
+Oh, all right. I'll lend the common folk a hand for once.
+@6189.2
+<officer0.ﾚ> goes with a <c25>Viper Blade</c>, right? Me holding a hoe just isn't a pretty picture.
+@6190
+Watching the farmers work reminds me of my days at Wo Long Ridge, farming in fine weather and reading in the rain.
+@6190.1
+Waging war without food stores is reckless. I will see the fields well tilled.
+@6190.2
+"Well fed and clothed, people learn manners." We must feed the people first, as the bedrock of the state.
+@6191
+This makes me miss the days when I wove mats in Lou Sang Village.
+@6191.1
+No matter how high I rise, the smell of earth puts me at ease... It isn't a bad feeling.
+@6191.2
+It is the people's toil that lets us devote ourselves to affairs of state. We must be grateful.
+@6192
+This brings back my days in my home village of Lou Sang.
+@6192.1
+It is embarrassing, but no matter how high I rise, the smell of earth calms me.
+@6192.2
+It is the people's toil that lets us devote ourselves to affairs of state. We must be grateful.
+@6193
+Harvest in <place0.｢> rose to <num0> (+<num1>) and food income to <num2> (+<num3>).
+@6195
+Then let us strengthen the defenses of <place0.ｬ>.
+@6195.1
+With my own hands I will make <place0.ｬ> an iron wall.
+@6195.2
+With firm defenses, our army will have far more strategic options.
+@6196
+Very well. I will make <place0.ｬ> an impregnable fortress.
+@6196.1
+Understood. I will work on the repairs day and night to meet your expectations.
+@6196.2
+Then I will start on the repairs to <place0.ｬ> at once.
+@6197
+Well then, let's strengthen the defenses of <place0.ｬ>.
+@6197.1
+With my own hands I'll make <place0.ｬ> an iron wall.
+@6197.2
+With firm defenses, our army will have far more strategic options.
+@6198
+Very well. I'll make <place0.ｬ> an impregnable fortress.
+@6198.1
+Understood. I'll work on the repairs day and night to meet your expectations.
+@6198.2
+Then I'll start on the repairs to <place0.ｬ> at once.
+@6199
+Leave it to me. I will make <place0.ｬ> an impregnable fortress.
+@6199.1
+Understood. I will work on the repairs day and night to meet your expectations.
+@6199.2
+Then I will start on the repairs to <place0.ｬ> at once.
+@6200
+All right! Anyone slacking off is going to work twice as hard!
+@6200.1
+With me keeping watch, there'll be no shoddy work!
+@6200.2
+All right! I'll make the defenses of <place0.ｬ> rock solid!
+@6201
+Durability of <place0.｣> rose to <num0> (+<num1>). The officers' mastery has increased.
+@6202
+Repairs to <place0.｣> are complete.
+@6204
+The defenses of <place0.ｬ> are now perfect.
+@6204.1
+With <place0.ｬ> as our shield, we can hold our own even against a great army.
+@6204.2
+Truly solid as a rock. Now we can fight freely without worrying about home.
+@6205
+<place0.ｬ> is fully prepared. Let us move on to the next task.
+@6205.1
+Even a great army will not take <place0.ｬ> easily now.
+@6205.2
+A perfect finish. Surely <officer1.ﾚ> will be satisfied.
+@6206
+The defenses of <place0.ｬ> are now perfect.
+@6206.1
+With <place0.ｬ> as our shield, we can hold our own even against a great army.
+@6206.2
+Truly solid as a rock. Now we can fight freely without worrying about home.
+@6207
+<place0.ｬ> is fully prepared. On to the next task.
+@6207.1
+No army, however great, will take <place0.ｬ> easily now.
+@6207.2
+A perfect finish. Surely <officer1.ﾚ> will be satisfied.
+@6208
+<place0.ｬ> is fully prepared. Let us move on to the next task.
+@6208.1
+Even a great army will not take <place0.ｬ> easily now.
+@6208.2
+The work on <place0.ｬ> is perfect. Please inspect it.
+@6209
+That's that, all done!
+@6209.1
+That'll do! Not that I need to worry about defense anyway!
+@6209.2
+Heh heh heh. Now I can enjoy a good drink!
+@6211
+Then let us start recruiting soldiers at once.
+@6211.1
+Soldiers are the backbone of our army. I will go and gather the best myself.
+@6211.2
+With the way our army treats its men, the people of <place0.ｫ> will gladly volunteer.
+@6212
+Very well. I will gather men who are ready to fight.
+@6212.1
+Drawn by your authority, promising soldiers will gather in swarms.
+@6212.2
+Understood. I will issue a call within <place0.ｫ> at once.
+@6213
+Well then, let's start recruiting soldiers at once.
+@6213.1
+Soldiers are the backbone of our army. I'll go and gather the best myself.
+@6213.2
+With the way our army treats its men, the people of <place0.ｫ> will gladly volunteer.
+@6214
+Very well. I'll gather men who are ready to fight.
+@6214.1
+Drawn by my lord's authority, promising soldiers will gather in swarms.
+@6214.2
+Understood. I'll issue a call within <place0.ｫ> at once.
+@6215
+Leave it to me. I will gather men who are ready to fight.
+@6215.1
+Drawn by my lord's authority, promising soldiers will gather in swarms.
+@6216
+All right! I'll round up the town thugs and make soldiers of them!
+@6216.1
+I hope I get some who can survive my training!
+@6216.2
+All right! If anyone looks promising, I'll drag him back here!
+@6218
+Then let us raise the soldiers' morale and prepare for battle.
+@6218.1
+War is coming soon. Let us tighten discipline so we are always ready to fight.
+@6218.2
+I will go myself and put some fire into our elite troops.
+@6219
+Very well. I will make the soldiers of <place0.ｬ> burn hot enough to scorch the sky.
+@6219.1
+Before your authority, the soldiers of <place0.ｬ> will surely take heart.
+@6219.2
+Understood. I will put <place0.ｬ> on a war footing at once.
+@6220
+Well then, let's raise everyone's morale and prepare for battle.
+@6220.1
+War is coming soon. Time to tighten discipline so we're always ready.
+@6220.2
+I'll go myself and put some fire into our elite troops.
+@6221
+Very well. I'll make the soldiers of <place0.ｬ> burn hot enough to scorch the sky.
+@6221.1
+Before my lord's authority, the soldiers of <place0.ｬ> will surely take heart.
+@6221.2
+Understood. I'll put <place0.ｬ> on a war footing at once.
+@6222
+Leave it to me. I will make the soldiers of <place0.ｬ> burn hot enough to scorch the sky.
+@6222.1
+Before my lord's authority, the soldiers of <place0.ｬ> will surely take heart.
+@6222.2
+Understood. I will put <place0.ｬ> on a war footing at once.
+@6223
+All right! I'll drill them hard!
+@6223.1
+Lucky dogs, getting drilled by me in person!
+@6223.2
+If they survive my drills, they might amount to something!
+@6224
+Morale of the soldiers in <place0.｣> rose to <num0> (+<num1>). The officers' mastery has increased.
+@6226
+Trading in person once in a while isn't so bad.
+@6226.1
+I am also concerned about keeping rice prices stable... I will go myself.
+@6226.2
+While I am at it, I will check the supplies in the granary.
+@6227
+Very well. I will go and trade at once.
+@6227.1
+If I mention your name, the merchants of <place0.ｫ> will gladly deal with us.
+@6227.2
+Understood. I will check our stockpiles at once.
+@6228
+Trading in person once in a while isn't so bad.
+@6228.1
+I'm also concerned about keeping rice prices stable... I'll go myself.
+@6228.2
+While I'm at it, I'll check the supplies in the granary.
+@6229
+Very well. I'll go and trade at once.
+@6229.1
+If I mention our army's name, the merchants of <place0.ｫ> will gladly deal with us.
+@6229.2
+Understood. I'll check our stockpiles at once.
+@6230
+Leave it to me. I will go and trade at once.
+@6230.1
+If I mention our army's name, the merchants of <place0.ｫ> will gladly deal with us.
+@6230.2
+Understood. I will go and check our stockpiles at once.
+@6231
+I'm no good at this sort of thing.
+@6231.1
+If those merchants start whining, I'll knock them flat!
+@6231.2
+They see my face and still won't knock off a single coin. The nerve of them!
+@6233
+Perhaps I'll do a little work...
+@6233.1
+It seems I am valued to some extent...
+@6233.2
+It seems my strength is needed.
+@6234
+I believe my work has earned it. This is only what I deserve.
+@6234.1
+If I didn't get at least this much, there would be no point in serving.
+@6234.2
+Just as I'd expect of <officer1.ﾚ>. I look forward to your continued favor.
+@6235
+How generous. Look forward to my work from now on.
+@6235.1
+I understand your kindness well. Thank you.
+@6235.2
+I promise to do even greater deeds.
+@6236.2
+...It seems my strength is needed after all.
+@6237
+I believe my work has earned it. This is only what I deserve.
+@6237.1
+If I did not receive at least this much, there would be no point in serving.
+@6237.2
+Just as I would expect of <officer1.ﾚ>. I look forward to your continued favor.
+@6238
+Guess I'll do a little work for you...
+@6238.1
+Seems I'm valued to some extent...
+@6238.2
+...Seems my strength is needed after all.
+@6239
+I've done the work to earn it. This is only what I deserve.
+@6239.1
+If I didn't get at least this much, there'd be no point in serving.
+@6239.2
+I'll be counting on your continued favor.
+@6240
+How generous. Expect great work from me.
+@6240.1
+I understand your kindness. My thanks.
+@6240.2
+I promise to do even greater deeds.
+@6241
+Perhaps I'll do a little work...
+@6242
+I believe my work has earned it. This is only my due.
+@6242.1
+Without at least this much, there would be no point in serving.
+@6242.2
+Just as I would expect of <officer1.ﾚ>. I count on your continued favor.
+@6243.1
+This gives me fresh heart for the work ahead.
+@6243.2
+I shall answer this honor with even greater deeds.
+@6244
+Today I'll have a drink with this!
+@6244.1
+Now I can pay off my tab with the old man at the tavern.
+@6244.2
+With this much, I won't run short of drink today.
+@6246
+I am not feeling well, but this is no time to complain... I will go to <place0.ｬ>.
+@6246.1
+Needs must. Moving to <place0.ｬ> comes before my health.
+@6246.2
+It can't be helped. I will rest once I reach <place0.ｬ>.
+@6247
+I will now hurry to <place0.ｬ>. Everyone, I leave the rest to you.
+@6247.1
+Everyone, from now on <place0.ｬ> will be my base.
+@6247.2
+Everyone, I leave this place to you. I am moving to <place0.ｬ>.
+@6248
+I ruined my health overworking, and now I am told to move to <place0.ｬ>...
+@6248.1
+...I am not feeling well, but orders are orders. I will head for <place0.ｬ>.
+@6248.2
+Very well. But I will be taking a rest in <place0.ｬ>.
+@6249
+Understood. I will head for <place0.ｬ> at once.
+@6249.1
+Very well. I will work to my heart's content in <place0.ｬ>.
+@6249.2
+Look forward to my deeds in <place0.ｬ>.
+@6250
+I am not well, but this is no time to complain... I shall go to <place0.ｬ> myself.
+@6250.1
+Needs must. Moving to <place0.ｬ> comes before my health.
+@6250.2
+It can't be helped. I'll rest once I reach <place0.ｬ>.
+@6251
+I will now hurry to <place0.ｬ>. Everyone, I leave the rest to you.
+@6251.1
+Everyone, from now on <place0.ｬ> will be my base!
+@6251.2
+Everyone, I leave this place to you. My men are moving to <place0.ｬ>.
+@6252
+I ruined my health overworking, and now I'm told to move to <place0.ｬ>...
+@6252.1
+...I'm not feeling well, but orders are orders. I'll head for <place0.ｬ>.
+@6252.2
+Understood. But I'll be taking a rest in <place0.ｬ>.
+@6253
+Understood. I'll head for <place0.ｬ> at once.
+@6253.1
+Very well. I'll work to my heart's content in <place0.ｬ>.
+@6253.2
+Look forward to my deeds in <place0.ｬ>.
+@6254.1
+...I am not feeling well, but orders are orders. I will move to <place0.ｬ>.
+@6254.2
+Understood. If possible, I would like to rest in <place0.ｬ>.
+@6255
+Understood. I will hurry to <place0.ｬ>.
+@6255.1
+Leave it to me. I will work to my heart's content in <place0.ｬ>.
+@6255.2
+Please look forward to my deeds in <place0.ｬ>.
+@6256
+Well, let's get going!
+@6256.1
+If you need my strength, I've got no choice!
+@6256.2
+All right! Next I'll run wild in <place0.ｬ>!
+@6258
+For the future, touring <place0.ｫ> would not be bad.
+@6258.1
+If I do not search in person, I will never meet promising talent.
+@6258.2
+Then I will go to <place0.ｫ>. Everyone, I leave the home front to you.
+@6259
+Then I will set out for <place0.ｫ> at once. Please await good news.
+@6259.1
+Leave it to me. I will miss no rumor, however small.
+@6259.2
+I will carry out my mission with the utmost care so I can bring a good report.
+@6260
+For the future, touring <place0.ｫ> wouldn't be bad.
+@6260.1
+If I don't search in person, I'll never meet promising talent.
+@6260.2
+Then I'm off to <place0.ｫ>. Everyone, I leave the home front to you.
+@6261
+Then I'll set out for <place0.ｫ> at once. Wait for good news.
+@6261.1
+Leave it to me. I'll miss no rumor, however small.
+@6261.2
+I'll carry out my mission with the utmost care so I can bring a good report.
+@6262
+Then I will set out for <place0.ｫ> at once. Please await good news.
+@6262.1
+Leave it to me. I will miss no rumor, however small.
+@6262.2
+I will carry out my mission with the utmost care so I can bring a good report.
+@6263
+Oh, brother. Me, out looking for people.
+@6263.1
+Hope I at least find some cheap wine.
+@6263.2
+Fine, I'll go.
+@6265
+I am going to meet them in person. They can hardly brush me off.
+@6265.1
+I must recruit this person at any cost. I will go myself.
+@6265.2
+If I succeed, our army's might will grow even greater.
+@6266
+Leave it to me. I will surely bring them back.
+@6266.1
+Then I will set out for <place0.ｫ>. Wait for good news.
+@6266.2
+If I, <officer0.ﾚ>, go in person, I am sure to get a good answer.
+@6267
+I'm going in person. They can hardly brush me off.
+@6267.1
+I must recruit this one at any cost. I'll go myself.
+@6267.2
+If I succeed, our army's might will grow even greater.
+@6268
+Leave it to me. I'll bring them back for sure.
+@6268.1
+Then I'll set out for <place0.ｫ>. Expect good news.
+@6268.2
+If I, <officer0.ﾚ>, go in person, I'm sure to get a good answer.
+@6269
+Leave it to me. I will surely bring them back.
+@6269.1
+Then I shall set out for <place0.ｫ>. Please look forward to good news.
+@6270
+Leave it to me. I'll talk them into it for sure.
+@6270.1
+If they start whining, I'll grab them by the scruff of the neck and drag them here!
+@6270.2
+A little scare from me and they won't say no!
+@6272
+With my brilliant plan, <officer2.ﾚ>'s unit is nothing to fear.
+@6272.1
+Someone like <officer2.ﾚ> will never see through my plot.
+@6272.2
+Everyone! <officer2.ﾚ>'s unit is sure to be halted. Do not miss that chance!
+@6273
+Understood. I will surely throw <officer2.ﾚ>'s unit into confusion.
+@6273.1
+Making <officer2.ﾚ>'s unit dance to our tune is no trouble at all. Wait and see.
+@6273.2
+<officer2.ﾚ>'s unit seems lax against spies. They will fall for the plot easily.
+@6274
+With my brilliant plan, <officer2.ﾚ>'s unit is nothing to fear.
+@6274.1
+Someone like <officer2.ﾚ> won't see through my plot.
+@6274.2
+Everyone! <officer2.ﾚ>'s unit will be halted for sure. Don't miss that chance!
+@6275
+Understood. I'll surely throw <officer2.ﾚ>'s unit into confusion.
+@6275.1
+Making <officer2.ﾚ>'s unit dance to our tune is no trouble at all. Just watch.
+@6275.2
+<officer2.ﾚ>'s unit seems lax against spies. They'll fall for the plot easily.
+@6276.1
+Making <officer2.ﾚ>'s unit dance to our tune is no trouble at all. Please look forward to it.
+@6276.2
+<officer2.ﾚ>'s unit seems lax against spies. They will fall for the plot easily.
+@6277
+All right! I'll go spread some big fat lies!
+@6277.1
+This kind of hassle really isn't my line of work.
+@6277.2
+Well then, I'm off.
+@6279
+If the <force0.ﾇ> and <force1.ﾇ> armies clash, our army will have more options.
+@6279.1
+With luck, I can sow discord between the <force0.ﾇ> and <force1.ﾇ> armies.
+@6279.2
+Then I will set out at once. Everyone, prepare for battle!
+@6280
+Understood. I will surely set the two tigers at each other's throats.
+@6280.1
+The <force0.ﾇ> and <force1.ﾇ> armies can never be of one mind. Please await good news.
+@6280.2
+Then I will go at once and drive a wedge between the <force0.ﾇ> and <force1.ﾇ> armies.
+@6281
+If the <force0.ﾇ> and <force1.ﾇ> armies clash, our army will have more options.
+@6281.1
+With luck, I can sow discord between the <force0.ﾇ> and <force1.ﾇ> armies.
+@6281.2
+Then I'm setting out at once! Everyone, prepare for battle!
+@6282
+Understood. I'll surely set the two tigers at each other's throats.
+@6282.1
+The <force0.ﾇ> and <force1.ﾇ> armies can never be of one mind. Wait for good news!
+@6282.2
+Then I'll go at once and drive a wedge between the <force0.ﾇ> and <force1.ﾇ> armies.
+@6283.1
+The <force0.ﾇ> and <force1.ﾇ> armies can never be of one mind. Please await good news.
+@6283.2
+Then I shall go at once and drive a wedge between the <force0.ﾇ> and <force1.ﾇ> armies.
+@6285
+If <officer2.ﾚ> and <officer3.ﾚ> turn against each other, our chance will come.
+@6285.1
+Everyone! Watch closely the brilliance of my schemes!
+@6285.2
+I will now head for <place0.ｬ>. Everyone, I leave the rest to you.
+@6286
+Understood. I will surely fill <officer2.ﾚ> with doubt and suspicion.
+@6286.1
+Then I will set out for <place0.ｬ> at once. Please await good news.
+@6286.2
+Once rumors spread in <place0.ｬ>, <officer3.ﾚ> will not be able to ignore <officer2.ﾚ>.
+@6287
+If <officer2.ﾚ> and <officer3.ﾚ> turn against each other, our chance will come.
+@6287.1
+Everyone! Watch closely the brilliance of my schemes!
+@6287.2
+I'm heading for <place0.ｬ> now. Everyone, I leave the rest to you.
+@6288
+Understood. I'll surely fill <officer2.ﾚ> with doubt and suspicion.
+@6288.1
+Then I'll set out for <place0.ｬ> at once. Expect results.
+@6288.2
+Once rumors spread in <place0.ｬ>, <officer3.ﾚ> won't be able to ignore <officer2.ﾚ>.
+@6289
+Understood. I shall surely fill <officer2.ﾚ> with doubt and suspicion.
+@6289.1
+Then I shall set out for <place0.ｬ> at once. Please look forward to the results.
+@6291
+Slipping in myself isn't a bad idea. It will help when we attack <place0.ｬ> later.
+@6291.1
+Working as a mere officer now and then isn't so bad.
+@6291.2
+The supplies the <force0.ﾇ> army gathered should serve our just cause.
+@6292
+Leave it to me. <place0.ｬ> is already in the palm of my hand.
+@6292.1
+Then I will slip into <place0.ｬ> at once and seize the enemy's supplies.
+@6292.2
+If it succeeds, the <force0.ﾇ> army will be thrown into a panic.
+@6293
+Slipping in myself isn't a bad idea. It'll help when we attack <place0.ｬ> later.
+@6293.1
+Working as a mere officer now and then isn't bad.
+@6293.2
+The supplies the <force0.ﾇ> army gathered should serve our just cause.
+@6294
+Leave it to me. <place0.ｬ> is already in the palm of my hand.
+@6294.1
+Then I'll slip into <place0.ｬ> at once and seize the enemy's supplies.
+@6294.2
+If it succeeds, the <force0.ﾇ> army will be thrown into a panic.
+@6295.1
+Then I shall slip into <place0.ｬ> now and seize the enemy's supplies.
+@6295.2
+If it succeeds, the <force0.ﾇ> army will surely be thrown into a panic.
+@6296
+Heh heh heh. What shall I make off with?
+@6296.1
+For me, sneaking into <place0.ｬ> is child's play.
+@6296.2
+To think they hoarded all that just for us. Serves them right.
+@6298
+I will bring down the defenses of <place0.ｬ> with my own hands! Everyone, prepare for battle!
+@6298.1
+Now and then I must set a scheme in motion myself.
+@6298.2
+Everyone! Watch closely as <place0.ｬ> burns to the ground!
+@6299
+The defenses of <place0.ｬ> are nothing. I will surely meet your expectations.
+@6299.1
+Understood. I will slip into <place0.ｬ> at once and burn the enemy's defenses.
+@6299.2
+I can already picture the <force0.ﾇ> army in a panic. Please await good news.
+@6300
+I'll bring down the defenses of <place0.ｬ> with my own hands! Everyone, prepare for battle!
+@6300.1
+Now and then I need to set a scheme in motion myself.
+@6300.2
+Everyone! Watch closely as <place0.ｬ> burns to the ground!
+@6301
+The defenses of <place0.ｬ> are nothing. I'll surely meet your expectations.
+@6301.1
+Understood. I'll slip into <place0.ｬ> at once and burn the enemy's defenses.
+@6301.2
+I can already picture the <force0.ﾇ> army in a panic. Wait for good news.
+@6302
+The defenses of <place0.ｬ> are nothing at all. I will surely meet your expectations.
+@6302.2
+I can already picture the <force0.ﾇ> army in a panic. Please await good news.
+@6303
+Time to light a big flashy fire!
+@6303.1
+This is right up my alley. Let's start a huge blaze!
+@6303.2
+I can already picture the <force0.ﾇ> army in a panic.
+@6305
+I will go and put some fire into <officer2.ﾚ>'s unit myself.
+@6305.1
+Once they hear my voice, <officer2.ﾚ>'s unit will rally.
+@6305.2
+It would be bad if <officer2.ﾚ>'s unit broke... I will go myself.
+@6306
+Understood. I will surely lift the spirits of <officer2.ﾚ>'s unit.
+@6306.1
+With encouragement from us, <officer2.ﾚ>'s unit will recover.
+@6306.2
+<officer2.ﾚ>'s unit will surely rise to the occasion.
+@6307
+I'll go and put some fire into <officer2.ﾚ>'s unit myself.
+@6307.1
+Once they hear my voice, <officer2.ﾚ>'s unit will rally.
+@6307.2
+It'd be bad if <officer2.ﾚ>'s unit broke... I'll go myself.
+@6308
+Understood. I'll surely lift the spirits of <officer2.ﾚ>'s unit.
+@6308.1
+With encouragement from us, <officer2.ﾚ>'s unit will recover.
+@6308.2
+<officer2.ﾚ>'s unit will surely rise to the occasion.
+@6309
+Understood. I shall surely lift the spirits of <officer2.ﾚ>'s unit.
+@6310
+A pep talk from me and <officer2.ﾚ>'s unit will come back to life!
+@6310.1
+Right, time to go kick <officer2.ﾚ>'s unit in the rear!
+@6310.2
+Nobody makes a sorry show in front of me and gets away with it!
+@6312
+I will now go to the aid of <officer2.ﾚ>'s unit. Everyone, I leave the home front to you.
+@6312.1
+We cannot afford to lose <officer2.ﾚ>'s unit. I will go to their aid myself.
+@6312.2
+Once they see me, <officer2.ﾚ>'s unit will rally.
+@6313
+Leave it to me. I will surely save <officer2.ﾚ>'s unit.
+@6313.1
+Understood. I will rush to <officer2.ﾚ>'s unit with all speed.
+@6313.2
+Once they see reinforcements, <officer2.ﾚ>'s unit will come back to life.
+@6314
+I'm off to aid <officer2.ﾚ>'s unit. Everyone, I leave the home front to you.
+@6314.1
+We can't afford to lose <officer2.ﾚ>'s unit. I'll go to their aid myself.
+@6314.2
+Once they see me, <officer2.ﾚ>'s unit will rally.
+@6315
+Leave it to me. I'll surely save <officer2.ﾚ>'s unit.
+@6315.1
+Understood. I'll rush to <officer2.ﾚ>'s unit with all speed.
+@6315.2
+Once they see reinforcements, <officer2.ﾚ>'s unit will come back to life.
+@6316.2
+Once they see reinforcements, <officer2.ﾚ>'s unit will surely come back to life.
+@6317
+We leave right now! Anyone who dawdles gets left behind!
+@6317.1
+I'll rush to <officer2.ﾚ>'s unit with all speed.
+@6317.2
+Once they see reinforcements, <officer2.ﾚ>'s unit will come back to life!
+@6319
+With my plot, <officer2.ﾚ>'s unit is like a newborn babe. It will be easy to throw them into disorder.
+@6319.1
+I can already see <officer2.ﾚ>'s unit in a panic. Everyone, prepare to attack!
+@6319.2
+<officer2.ﾚ>'s command is child's play. Breaking that unit should be easy.
+@6320
+<officer2.ﾚ>'s unit is nothing but a rabble. They will fall for the plot easily.
+@6320.1
+Leave it to me. I will scatter the ranks of <officer2.ﾚ>'s unit.
+@6320.2
+I see gaps in the discipline of <officer2.ﾚ>'s unit. I can meet your expectations.
+@6321
+With my plot, <officer2.ﾚ>'s unit is like a newborn babe... Easy to throw into disorder.
+@6321.1
+I can already see <officer2.ﾚ>'s unit in a panic. Everyone, prepare to attack!
+@6321.2
+<officer2.ﾚ>'s command is child's play. Breaking that unit should be easy.
+@6322
+<officer2.ﾚ>'s unit is nothing but a rabble. They'll fall for the plot easily.
+@6322.1
+Leave it to me. I'll scatter the ranks of <officer2.ﾚ>'s unit.
+@6322.2
+I see gaps in the discipline of <officer2.ﾚ>'s unit. I can meet your expectations.
+@6323
+<officer2.ﾚ>'s unit is nothing but a rabble. They will fall for the plot easily.
+@6323.1
+Leave it to me. I will scatter the ranks of <officer2.ﾚ>'s unit.
+@6323.2
+I see gaps in the discipline of <officer2.ﾚ>'s unit. I will surely meet your expectations.
+@6324
+Time to stir up <officer2.ﾚ>'s unit!
+@6324.1
+I'll have <officer2.ﾚ>'s men crying for their mothers!
+@6324.2
+Time for me to show what I can do!
+@6326
+I must have them released at any cost... I should go myself.
+@6326.1
+I cannot leave these negotiations to anyone else. Everyone, I leave the home front to you!
+@6326.2
+I will set out at once. They must be waiting anxiously.
+@6327
+Understood. I will surely complete my mission and meet your expectations.
+@6327.1
+I, <officer0.ﾚ>, will win them over even if it costs my life.
+@6327.2
+If I plead sincerely, they will agree. Await good news.
+@6328.1
+I can't leave these negotiations to anyone else. Everyone, I leave the home front to you!
+@6328.2
+I'll set out at once. They must be waiting anxiously.
+@6329
+Understood. I'll surely complete my mission and meet your expectations.
+@6329.1
+I, <officer0.ﾚ>, will win them over even if it costs my life.
+@6329.2
+If I plead sincerely, they'll agree. Wait for good news.
+@6330
+Understood. I shall surely complete my mission and meet your expectations.
+@6330.1
+I, <officer0.ﾚ>, shall win them over even if it costs my life.
+@6330.2
+If I plead sincerely, they will surely agree. Please await good news.
+@6331
+Breaking up talks is more my thing...
+@6331.1
+Negotiating really isn't for me...
+@6331.2
+Talking with my fists, now that I'm good at...
+@6333
+We must take <place0.ｬ> at all costs. I will go myself.
+@6333.1
+To move the <force0.ﾇ> army, I, <officer0.ﾚ>, must go in person.
+@6333.2
+Let us set out, then. Everyone, prepare for the attack on <place0.ｬ>!
+@6334
+If I explain the gains of taking <place0.ｬ>, they will surely agree. Please await good news.
+@6334.1
+Leave it to me. I, <officer0.ﾚ>, will surely win them over.
+@6334.2
+Killing with a borrowed sword is basic strategy... I will surely get the <force0.ﾇ> army moving.
+@6335
+We must take <place0.ｬ> at all costs. I'll go myself.
+@6335.1
+To move the <force0.ﾇ> army, I, <officer0.ﾚ>, have to go in person.
+@6335.2
+Let's set out, then. Everyone, prepare for the attack on <place0.ｬ>!
+@6336
+If I explain the gains of taking <place0.ｬ>, they'll surely agree. Wait for good news.
+@6336.1
+Leave it to me. I, <officer0.ﾚ>, will win them over for sure.
+@6336.2
+Killing with a borrowed sword is basic strategy... I'll get the <force0.ﾇ> army moving.
+@6337.1
+Leave it to me. I, <officer0.ﾚ>, shall surely win over <officer2.ﾚ>.
+@6337.2
+Killing with a borrowed sword is basic strategy... I shall surely get the <force0.ﾇ> army moving.
+@6339
+For our army's sake or not, to go myself bearing gifts to the <force0.ﾇ> army...
+@6339.1
+For now we must win the favor of the <force0.ﾇ> army... Humbling ourselves cannot be helped.
+@6339.2
+If my going in person satisfies them, it is a small price.
+@6340
+Understood. I will be sure to convey our army's good faith.
+@6340.1
+Leave it to me. I will find out what the <force0.ﾇ> army truly intends.
+@6340.2
+I will set out now. Please await good news.
+@6341
+For our army's sake or not, to go myself bearing gifts to the <force0.ﾇ> army...
+@6341.1
+For now we must win the favor of the <force0.ﾇ> army... Humbling ourselves can't be helped.
+@6341.2
+If our going to them satisfies them, it's a small price.
+@6342
+Understood. I'll be sure to convey our army's good faith.
+@6342.1
+Leave it to me. I'll find out what the <force0.ﾇ> army truly intends.
+@6342.2
+I'll set out now. Wait for good news.
+@6343
+Understood. I shall be sure to convey our army's good faith.
+@6343.1
+Leave it to me. I shall find out what the <force0.ﾇ> army truly intends.
+@6343.2
+I shall set out now. Please await good news.
+@6345
+A final ultimatum to the <force0.ﾇ> army. Courtesy demands that I go in person.
+@6345.1
+If going to them lets them save face, it is a small price.
+@6345.2
+It is only proper that I deliver the final word with my own hands.
+@6346
+Understood. I will be sure to convey our army's will.
+@6346.1
+I, <officer0.ﾚ>, will win them over with reason.
+@6346.2
+Either way, this will make the <force0.ﾇ> army's intentions clear.
+@6347
+A final ultimatum to the <force0.ﾇ> army... Courtesy demands that I go in person.
+@6347.1
+If going to them lets them save face, it's a small price.
+@6347.2
+It's only proper that I deliver the final word with my own hands.
+@6348
+Understood. I'll be sure to convey our army's will.
+@6348.1
+I, <officer0.ﾚ>, will win them over with reason.
+@6348.2
+Either way, this will make the <force0.ﾇ> army's intentions clear.
+@6349
+Understood. I shall be sure to convey our army's will.
+@6350
+By order of my lord, <officer0.ﾚ>, I am here to execute you, <officer1.ﾚ>. ...Prepare yourself!
+@6350.1
+<officer0.ﾚ> desires the head of <officer1.ﾚ>. Please prepare yourself.
+@6350.2
+Such is the way of this chaotic age... <officer1.ﾚ>, meet your end with dignity.
+@6350.3
+It pains me to say it, but I have come to take your head.
+@6350.4
+I am told to ask for an end worthy of the name <officer1.ﾚ>. Please prepare yourself.
+@6351
+<officer0.ﾚ>, held captive by the <force0.ﾇ> army, has been executed.
+@6352
+It pains me to say it, but you must leave our army.
+@6352.1
+Our army no longer has need of your strength, <officer1.ﾚ>. Please leave.
+@6352.2
+I am told that one such as you, <officer1.ﾚ>, is wasted on our army. Please depart.
+@6352.3
+I am told there is no more stipend to give you, <officer1.ﾚ>. Please leave at once.
+@6352.4
+I am told that the discontented need not stay. Go wherever you please.
+@6353
+You are released as a special favor. Leave before my lord reconsiders.
+@6353.1
+I am told you are forgiven this time. But do not forget the might of our army.
+@6353.2
+I will untie your bonds. But I am told there will be no next time.
+@6353.3
+I am told no words can be found to persuade you, <officer1.ﾚ>. This time, you are released.
+@6355
+Our army now declares war to destroy the <force0.ﾇ> army! Everyone, follow me!
+@6355.1
+Everyone, as of today our army parts ways with the <force0.ﾇ> army!
+@6355.2
+Such is the way of this chaotic age... Everyone, raise your voices! Our enemy is the <force0.ﾇ> army!
+@6356
+Our army now declares war to destroy the <force0.ﾇ> army! Everyone, follow me!
+@6356.1
+Everyone, as of today our army parts ways with the <force0.ﾇ> army!
+@6356.2
+Such is the way of this chaotic age... Everyone, raise your voices! Our enemy is the <force0.ﾇ> army!
+@6357
+The <force0.ﾇ> army declared war on the <force1.ﾇ> army.
+@6359
+It is time... Everyone, the coalition against <force1.ﾉ> is hereby dissolved!
+@6359.1
+As of today, the coalition against <force1.ﾉ> is dissolved! I trust no one objects!
+@6359.2
+The coalition against <force1.ﾉ> is now dissolved! Make sure the lords are told!
+@6360
+As of today, our army leaves the coalition against <force1.ﾉ>! I trust no one objects!
+@6360.1
+The coalition exists in name only... Everyone, we leave the coalition against <force1.ﾉ>!
+@6360.2
+Our army now declares its withdrawal from the coalition against <force1.ﾉ>!
+@6361
+It's time... Everyone! The coalition against <force1.ﾉ> is hereby dissolved!
+@6361.1
+As of today, the coalition against <force1.ﾉ> is dissolved! Any objections?!
+@6361.2
+The coalition against <force1.ﾉ> is now dissolved! Make sure the lords are told!
+@6362
+As of today, our army leaves the coalition against <force1.ﾉ>! Any objections?!
+@6362.1
+The coalition exists in name only... Everyone, we're leaving the coalition against <force1.ﾉ>!
+@6362.2
+Our army now declares its withdrawal from the coalition against <force1.ﾉ>!
+@6363
+The <force0.ﾇ> army declared the coalition against <officer1.ﾚ> dissolved.
+@6363.1
+The <force0.ﾇ> army declared its withdrawal from the coalition against <officer1.ﾚ>.
+@6365
+Our pledge to the <force0.ﾇ> army is void! Let everyone understand this!
+@6365.1
+Our alliance with the <force0.ﾇ> army is over! Everyone, they are our enemy now!
+@6365.2
+We now break our pact with the <force0.ﾇ> army! I trust no one objects!
+@6366
+As of today, our pledge to the <force0.ﾇ> army is void! Let everyone understand this!
+@6366.1
+Our alliance with the <force0.ﾇ> army is over! Everyone, they're our enemy now!
+@6366.2
+We now break our pact with the <force0.ﾇ> army! Any objections?!
+@6368
+Our unit marches on <place0.ｬ>! Everyone, advance in perfect order!
+@6368.1
+Our unit now heads for <place0.ｬ>! I leave the home front to you!
+@6368.2
+Our unit's target is <place0.ｬ>! Don't fall behind!
+@6369
+Then let us march on <place0.ｬ>.
+@6369.1
+Understood. I will head for <place0.ｬ> day and night.
+@6369.2
+Since I, <officer0.ﾚ>, am going, there is no need to worry about <place0.ｬ>.
+@6370
+Our unit marches on <place0.ｬ>! Everyone, advance in perfect order!
+@6370.1
+Our unit now heads for <place0.ｬ>! I leave the home front to you!
+@6370.2
+Our unit's target is <place0.ｬ>! Don't fall behind!
+@6371
+Then let us march on <place0.ｬ>.
+@6371.1
+Understood. I'll head for <place0.ｬ> day and night.
+@6371.2
+Since I, <officer0.ﾚ>, am going, there's no need to worry about <place0.ｬ>.
+@6372
+Then I shall march on <place0.ｬ>.
+@6372.1
+Understood. I shall head for <place0.ｬ> day and night.
+@6372.2
+Since I, <officer0.ﾚ>, am going, you need not worry about <place0.ｬ>.
+@6373
+All right! Off to <place0.ｬ>!
+@6373.1
+No enemies to fight this time, huh? Well, it beats sitting still.
+@6373.2
+Since I'm going, there's nothing to worry about in <place0.ｬ>!
+@6374
+Gold and food were traded.\nGold: <num0> (+<num1>)\nFood: <num2> (-<num3>)
+@6375
+Gold and food were traded.\nGold: <num0> (-<num1>)\nFood: <num2> (+<num3>)
+@6377
+I suppose I must handle the persuasion myself.
+@6377.1
+I must win them over at any cost. I will go myself.
+@6378
+Leave it to me. I will surely win them over.
+@6378.1
+I accept. Wait for good news.
+@6379
+I suppose I must handle the persuasion myself.
+@6380
+Leave it to me. I'll win them over for sure.
+@6380.1
+I accept. Wait for good news.
+@6381
+Leave it to me. I shall surely win them over.
+@6381.1
+Understood. Please await good news.
+@6383
+You take me too lightly. Surrender is out of the question.
+@6383.2
+Stop it. However much you try to persuade me, I will never bend.
+@6387
+To think I would have to give up <item0.C>... How bitter.
+@6387.1
+Only I, <officer0.ﾚ>, can make proper use of <item0.C>.
+@6387.2
+To think that I, <officer0.ﾚ>, would suffer such disgrace...
+@6388
+To think I'd have to give up <item0.C>... How bitter.
+@6388.1
+Only I, <officer0.ﾚ>, can make proper use of <item0.C>.
+@6389
+To think I would have to give up <item0.C>... It is bitter indeed.
+@6389.1
+I assure you, only I, <officer0.ﾚ>, can make proper use of <item0.C>.
+@6389.2
+I never thought that I, <officer0.ﾚ>, would suffer such disgrace.
+@6391
+I will now move troops to <place0.ｬ> in haste. I leave the home front to you!
+@6391.1
+These are precious elite troops. I will lead them to <place0.ｫ> myself.
+@6391.2
+Reinforcing <place0.ｬ> is urgent. Keep up with me!
+@6392
+<place0.ｬ> is waiting for reinforcements. I will set out at once.
+@6392.1
+I will take every care that the enemy does not notice us on the way to <place0.ｬ>.
+@6392.2
+Understood. I will organize the troops at once and hurry to <place0.ｬ>.
+@6393
+I will now move troops to <place0.ｬ> in haste. I leave the home front to you!
+@6393.1
+These are precious elite troops. I'll lead them to <place0.ｬ> myself.
+@6393.2
+Reinforcing <place0.ｬ> is urgent. Keep up with me!
+@6394
+<place0.ｬ> is waiting for reinforcements. Let's set out at once.
+@6394.1
+I'll take every care that the enemy doesn't notice us on the way to <place0.ｬ>.
+@6394.2
+Understood. I'll organize the troops at once and hurry to <place0.ｬ>.
+@6395
+<place0.ｬ> must be waiting for reinforcements. I shall set out at once.
+@6395.1
+I shall take every care that the enemy does not notice us on the way to <place0.ｬ>.
+@6395.2
+Understood. I shall organize the troops at once and hurry to <place0.ｬ>.
+@6396
+<place0.ｬ> is waiting for reinforcements. Let's set out right away!
+@6396.1
+Got it. I'll head for <place0.ｬ>.
+@6396.2
+Right, I'll hurry to <place0.ｬ> at once.
+@6398
+First we must secure our food. Let us all tour the farmland and work on cultivation.
+@6398.1
+I will now go around encouraging the farmers. Everyone, follow me.
+@6398.2
+With this group touring together, the work will go smoothly.
+@6399
+We all get along well. With this group, cultivation will go smoothly.
+@6399.1
+Understood. Let us work as one on cultivation.
+@6399.2
+Working together, we will surely turn <place0.ｫ> into rich, fertile land.
+@6400
+First we must secure our food. We will all tour the farmland and work on cultivation.
+@6400.1
+I'm going around to encourage the farmers. Everyone, follow me.
+@6400.2
+With this group touring together, the work will go smoothly.
+@6401
+We all get along well. With this group, cultivation will go smoothly.
+@6401.1
+Understood. Let's work as one on cultivation.
+@6401.2
+Working together, we'll surely turn <place0.ｫ> into rich, fertile land.
+@6402
+We all get along well. With this group, cultivation should go smoothly.
+@6402.1
+Understood. Let us work as one on cultivation.
+@6402.2
+Working together, we shall surely turn <place0.ｫ> into rich, fertile land.
+@6403
+Come on, let's show we get along just as well as <officer1.ﾚ> and <officer2.ﾚ> do!
+@6403.1
+Look, everyone! <officer1.ﾚ> and <officer2.ﾚ> work in perfect step!
+@6403.2
+My, how quick! With <officer1.ﾚ> and <officer2.ﾚ> together, any problem is solved in no time!
+@6405
+I will now tour the markets of <place0.ｫ>. Everyone, follow me.
+@6405.1
+This work is the very core of our finances. I will hear everyone's views before I decide.
+@6405.2
+With this group on the job, the work will go smoothly.
+@6406
+If we work together, <place0.ｫ> will prosper overnight.
+@6406.1
+With this group, even the tangled business of the markets will be handled without a slip.
+@6406.2
+We get along well, so let us work with one heart.
+@6407
+I'll now tour the markets of <place0.ｫ>. Everyone, follow me.
+@6407.1
+This work is the very core of our finances. I'll hear everyone's views before I decide.
+@6407.2
+With this group on the job, the work will go smoothly.
+@6408
+If we work together, <place0.ｫ> will prosper overnight.
+@6408.1
+With this group, even the tangled business of the markets will be handled without a slip.
+@6408.2
+We get along well, so let's work with one heart.
+@6409
+If we work together, <place0.ｫ> shall prosper overnight.
+@6409.1
+With this group, even the tangled business of the markets shall be handled without a slip.
+@6409.2
+We get along well, so let us put our hearts together into the work.
+@6410
+<officer1.ﾚ> and <officer2.ﾚ> know each other well. Their work goes so much faster.
+@6410.1
+We will take the teamwork of <officer1.ﾚ> and <officer2.ﾚ> as our model.
+@6410.2
+We will handle the chores so as not to disturb <officer1.ﾚ> and <officer2.ﾚ>.

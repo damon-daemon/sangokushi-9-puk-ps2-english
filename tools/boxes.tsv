@@ -1,0 +1,1587 @@
+# file	first	last	sink	note   (from notes/boxmap/boxmap.tsv, 2026-12-12; sinks = tl.SINKS)
+msg	0	0	cell	[G] scenario / stage title
+msg	1	1	scenario-desc	[G] scenario / stage description
+msg	2	2	cell	[G] scenario / stage title
+msg	3	3	scenario-desc	[G] scenario / stage description
+msg	4	4	cell	[G] scenario / stage title
+msg	5	5	scenario-desc	[G] scenario / stage description
+msg	6	6	cell	[G] scenario / stage title
+msg	7	7	scenario-desc	[G] scenario / stage description
+msg	8	8	cell	[G] scenario / stage title
+msg	9	9	scenario-desc	[G] scenario / stage description
+msg	10	10	cell	[G] scenario / stage title
+msg	11	11	scenario-desc	[G] scenario / stage description
+msg	12	12	cell	[G] scenario / stage title
+msg	13	13	scenario-desc	[G] scenario / stage description
+msg	14	14	cell	[G] scenario / stage title
+msg	15	15	scenario-desc	[G] scenario / stage description
+msg	16	16	cell	[G] scenario / stage title
+msg	17	17	scenario-desc	[G] scenario / stage description
+msg	18	18	cell	[G] scenario / stage title
+msg	19	19	scenario-desc	[G] scenario / stage description
+msg	20	20	cell	[G] scenario / stage title
+msg	21	21	scenario-desc	[G] scenario / stage description
+msg	22	22	cell	[G] scenario / stage title
+msg	23	23	scenario-desc	[G] scenario / stage description
+msg	24	24	cell	[G] scenario / stage title
+msg	25	25	scenario-desc	[G] scenario / stage description
+msg	26	26	cell	[G] scenario / stage title
+msg	27	27	scenario-desc	[G] scenario / stage description
+msg	28	28	cell	[G] scenario / stage title
+msg	29	29	scenario-desc	[G] scenario / stage description
+msg	30	30	cell	[G] scenario / stage title
+msg	31	31	scenario-desc	[G] scenario / stage description
+msg	32	32	cell	[G] scenario / stage title
+msg	33	33	scenario-desc	[G] scenario / stage description
+msg	34	34	cell	[G] scenario / stage title
+msg	35	35	scenario-desc	[G] scenario / stage description
+msg	36	36	cell	[G] scenario / stage title
+msg	37	37	scenario-desc	[G] scenario / stage description
+msg	38	38	cell	[G] scenario / stage title
+msg	39	39	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	40	40	cell	[G] scenario / stage title
+msg	41	41	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	42	42	cell	[G] scenario / stage title
+msg	43	43	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	44	44	cell	[G] scenario / stage title
+msg	45	45	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	46	46	cell	[G] scenario / stage title
+msg	47	47	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	48	48	cell	[G] scenario / stage title
+msg	49	49	story-desc	[V] tutorial description (auto-sized box beside the picture, JP 15 cells; measured phase 3 session 11)
+msg	50	50	cell	[G] scenario / stage title
+msg	51	51	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	52	52	cell	[G] scenario / stage title
+msg	53	53	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	54	54	cell	[G] scenario / stage title
+msg	55	55	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	56	56	cell	[G] scenario / stage title
+msg	57	57	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	58	58	cell	[G] scenario / stage title
+msg	59	59	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	60	60	cell	[G] scenario / stage title
+msg	61	61	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	62	62	cell	[G] scenario / stage title
+msg	63	63	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	64	64	cell	[G] scenario / stage title
+msg	65	65	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	66	66	cell	[G] scenario / stage title
+msg	67	67	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	68	68	cell	[G] scenario / stage title
+msg	69	69	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	70	70	cell	[G] scenario / stage title
+msg	71	71	challenge-desc	[V] challenge scenario description (beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	72	72	cell	[G] scenario / stage title
+msg	73	73	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	74	74	cell	[G] scenario / stage title
+msg	75	75	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	76	76	cell	[G] scenario / stage title
+msg	77	77	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	78	78	cell	[G] scenario / stage title
+msg	79	79	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	80	80	cell	[G] scenario / stage title
+msg	81	81	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	82	82	cell	[G] scenario / stage title
+msg	83	83	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	84	84	cell	[G] scenario / stage title
+msg	85	85	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	86	86	cell	[G] scenario / stage title
+msg	87	87	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	88	88	cell	[G] scenario / stage title
+msg	89	89	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	90	90	cell	[G] scenario / stage title
+msg	91	91	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	92	92	cell	[G] scenario / stage title
+msg	93	93	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	94	94	cell	[G] scenario / stage title
+msg	95	95	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	96	96	cell	[G] scenario / stage title
+msg	97	97	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	98	98	cell	[G] scenario / stage title
+msg	99	99	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	100	100	cell	[G] scenario / stage title
+msg	101	101	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	102	102	cell	[G] scenario / stage title
+msg	103	103	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	104	104	cell	[G] scenario / stage title
+msg	105	105	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	106	106	cell	[G] scenario / stage title
+msg	107	107	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	108	108	cell	[G] scenario / stage title
+msg	109	109	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	110	110	cell	[G] scenario / stage title
+msg	111	111	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	112	112	cell	[G] scenario / stage title
+msg	113	113	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	114	114	cell	[G] scenario / stage title
+msg	115	115	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	116	116	cell	[G] scenario / stage title
+msg	117	117	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	118	118	cell	[G] scenario / stage title
+msg	119	119	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	120	120	cell	[G] scenario / stage title
+msg	121	121	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	122	122	cell	[G] scenario / stage title
+msg	123	123	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	124	124	cell	[G] scenario / stage title
+msg	125	125	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	126	126	cell	[G] scenario / stage title
+msg	127	127	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	128	128	cell	[G] scenario / stage title
+msg	129	129	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	130	130	cell	[G] scenario / stage title
+msg	131	131	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	132	132	cell	[G] scenario / stage title
+msg	133	133	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	134	134	cell	[G] scenario / stage title
+msg	135	135	story-desc	[V] trial stage description (stage screen beside the map: 15 cells x 14 lines, measured phase 3 session 11)
+msg	136	1225	cell	[G] data table: names / readings / field labels 1088; tactic name / reading 2
+msg	1226	1226	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1227	1228	cell	[G] tactic name / reading
+msg	1229	1229	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1230	1231	cell	[G] tactic name / reading
+msg	1232	1232	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1233	1234	cell	[G] tactic name / reading
+msg	1235	1235	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1236	1237	cell	[G] tactic name / reading
+msg	1238	1238	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1239	1240	cell	[G] tactic name / reading
+msg	1241	1241	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1242	1243	cell	[G] tactic name / reading
+msg	1244	1244	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1245	1246	cell	[G] tactic name / reading
+msg	1247	1247	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1248	1249	cell	[G] tactic name / reading
+msg	1250	1250	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1251	1252	cell	[G] tactic name / reading
+msg	1253	1253	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1254	1255	cell	[G] tactic name / reading
+msg	1256	1256	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1257	1258	cell	[G] tactic name / reading
+msg	1259	1259	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1260	1261	cell	[G] tactic name / reading
+msg	1262	1262	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1263	1264	cell	[G] tactic name / reading
+msg	1265	1265	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1266	1267	cell	[G] tactic name / reading
+msg	1268	1268	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1269	1270	cell	[G] tactic name / reading
+msg	1271	1271	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1272	1273	cell	[G] tactic name / reading
+msg	1274	1274	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1275	1276	cell	[G] tactic name / reading
+msg	1277	1277	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1278	1279	cell	[G] tactic name / reading
+msg	1280	1280	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1281	1282	cell	[G] tactic name / reading
+msg	1283	1283	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1284	1285	cell	[G] tactic name / reading
+msg	1286	1286	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1287	1288	cell	[G] tactic name / reading
+msg	1289	1289	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1290	1291	cell	[G] tactic name / reading
+msg	1292	1292	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1293	1294	cell	[G] tactic name / reading
+msg	1295	1295	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1296	1297	cell	[G] tactic name / reading
+msg	1298	1298	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1299	1300	cell	[G] tactic name / reading
+msg	1301	1301	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1302	1303	cell	[G] tactic name / reading
+msg	1304	1304	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1305	1306	cell	[G] tactic name / reading
+msg	1307	1307	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1308	1309	cell	[G] tactic name / reading
+msg	1310	1310	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1311	1312	cell	[G] tactic name / reading
+msg	1313	1313	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1314	1315	cell	[G] tactic name / reading
+msg	1316	1316	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1317	1318	cell	[G] tactic name / reading
+msg	1319	1319	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1320	1321	cell	[G] tactic name / reading
+msg	1322	1322	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1323	1324	cell	[G] tactic name / reading
+msg	1325	1325	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1326	1327	cell	[G] tactic name / reading
+msg	1328	1328	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1329	1330	cell	[G] tactic name / reading
+msg	1331	1331	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1332	1333	cell	[G] tactic name / reading
+msg	1334	1334	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1335	1336	cell	[G] tactic name / reading
+msg	1337	1337	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1338	1339	cell	[G] tactic name / reading
+msg	1340	1340	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1341	1342	cell	[G] tactic name / reading
+msg	1343	1343	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1344	1345	cell	[G] tactic name / reading
+msg	1346	1346	desc-tactic	[G] tactic description (list Info column, measured phase 3 session 3)
+msg	1347	1800	cell	[G] data table: names / readings / field labels
+msg	1801	1802	unused	[G] empty string
+msg	1803	1810	cell	[G] data table: names / readings / field labels
+msg	1811	4750	name	[V] name token table
+msg	4751	4752	cell	[G] data table: names / readings / field labels
+msg	4753	4754	unused	[G] empty string
+msg	4755	4756	cell	[G] data table: names / readings / field labels
+msg	4757	4758	unused	[G] empty string
+msg	4759	4760	cell	[G] data table: names / readings / field labels
+msg	4761	4762	unused	[G] empty string
+msg	4763	4764	cell	[G] data table: names / readings / field labels
+msg	4765	4766	unused	[G] empty string
+msg	4767	4768	cell	[G] data table: names / readings / field labels
+msg	4769	4770	unused	[G] empty string
+msg	4771	4772	cell	[G] data table: names / readings / field labels
+msg	4773	4774	unused	[G] empty string
+msg	4775	4776	cell	[G] data table: names / readings / field labels
+msg	4777	4778	unused	[G] empty string
+msg	4779	4780	cell	[G] data table: names / readings / field labels
+msg	4781	4782	unused	[G] empty string
+msg	4783	4784	cell	[G] data table: names / readings / field labels
+msg	4785	4786	unused	[G] empty string
+msg	4787	4788	cell	[G] data table: names / readings / field labels
+msg	4789	4790	unused	[G] empty string
+msg	4791	4792	cell	[G] data table: names / readings / field labels
+msg	4793	4794	unused	[G] empty string
+msg	4795	4796	cell	[G] data table: names / readings / field labels
+msg	4797	4798	unused	[G] empty string
+msg	4799	4800	cell	[G] data table: names / readings / field labels
+msg	4801	4802	unused	[G] empty string
+msg	4803	4804	cell	[G] data table: names / readings / field labels
+msg	4805	4806	unused	[G] empty string
+msg	4807	4808	cell	[G] data table: names / readings / field labels
+msg	4809	4810	unused	[G] empty string
+msg	4811	4812	cell	[G] data table: names / readings / field labels
+msg	4813	4814	unused	[G] empty string
+msg	4815	4816	cell	[G] data table: names / readings / field labels
+msg	4817	4818	unused	[G] empty string
+msg	4819	4820	cell	[G] data table: names / readings / field labels
+msg	4821	4822	unused	[G] empty string
+msg	4823	4824	cell	[G] data table: names / readings / field labels
+msg	4825	4826	unused	[G] empty string
+msg	4827	4828	cell	[G] data table: names / readings / field labels
+msg	4829	4830	unused	[G] empty string
+msg	4831	4832	cell	[G] data table: names / readings / field labels
+msg	4833	4834	unused	[G] empty string
+msg	4835	4836	cell	[G] data table: names / readings / field labels
+msg	4837	4838	unused	[G] empty string
+msg	4839	4840	cell	[G] data table: names / readings / field labels
+msg	4841	4842	unused	[G] empty string
+msg	4843	4844	cell	[G] data table: names / readings / field labels
+msg	4845	4846	unused	[G] empty string
+msg	4847	4848	cell	[G] data table: names / readings / field labels
+msg	4849	4850	unused	[G] empty string
+msg	4851	4852	cell	[G] data table: names / readings / field labels
+msg	4853	4854	unused	[G] empty string
+msg	4855	4856	cell	[G] data table: names / readings / field labels
+msg	4857	4858	unused	[G] empty string
+msg	4859	4860	cell	[G] data table: names / readings / field labels
+msg	4861	4862	unused	[G] empty string
+msg	4863	4864	cell	[G] data table: names / readings / field labels
+msg	4865	4866	unused	[G] empty string
+msg	4867	4868	cell	[G] data table: names / readings / field labels
+msg	4869	4870	unused	[G] empty string
+msg	4871	4872	cell	[G] data table: names / readings / field labels
+msg	4873	4874	unused	[G] empty string
+msg	4875	4876	cell	[G] data table: names / readings / field labels
+msg	4877	4878	unused	[G] empty string
+msg	4879	4880	cell	[G] data table: names / readings / field labels
+msg	4881	4882	unused	[G] empty string
+msg	4883	4884	cell	[G] data table: names / readings / field labels
+msg	4885	4886	unused	[G] empty string
+msg	4887	4888	cell	[G] data table: names / readings / field labels
+msg	4889	4890	unused	[G] empty string
+msg	4891	4892	cell	[G] data table: names / readings / field labels
+msg	4893	4894	unused	[G] empty string
+msg	4895	4896	cell	[G] data table: names / readings / field labels
+msg	4897	4898	unused	[G] empty string
+msg	4899	4900	cell	[G] data table: names / readings / field labels
+msg	4901	4902	unused	[G] empty string
+msg	4903	4904	cell	[G] data table: names / readings / field labels
+msg	4905	4906	unused	[G] empty string
+msg	4907	4908	cell	[G] data table: names / readings / field labels
+msg	4909	4910	unused	[G] empty string
+msg	4911	4912	cell	[G] data table: names / readings / field labels
+msg	4913	4914	unused	[G] empty string
+msg	4915	4916	cell	[G] data table: names / readings / field labels
+msg	4917	4918	unused	[G] empty string
+msg	4919	4920	cell	[G] data table: names / readings / field labels
+msg	4921	4922	unused	[G] empty string
+msg	4923	4924	cell	[G] data table: names / readings / field labels
+msg	4925	4926	unused	[G] empty string
+msg	4927	4928	cell	[G] data table: names / readings / field labels
+msg	4929	4930	unused	[G] empty string
+msg	4931	4932	cell	[G] data table: names / readings / field labels
+msg	4933	4934	unused	[G] empty string
+msg	4935	4936	cell	[G] data table: names / readings / field labels
+msg	4937	4938	unused	[G] empty string
+msg	4939	4940	cell	[G] data table: names / readings / field labels
+msg	4941	4942	unused	[G] empty string
+msg	4943	4944	cell	[G] data table: names / readings / field labels
+msg	4945	4946	unused	[G] empty string
+msg	4947	4948	cell	[G] data table: names / readings / field labels
+msg	4949	4950	unused	[G] empty string
+msg	4951	4952	cell	[G] data table: names / readings / field labels
+msg	4953	4954	unused	[G] empty string
+msg	4955	4956	cell	[G] data table: names / readings / field labels
+msg	4957	4958	unused	[G] empty string
+msg	4959	4960	cell	[G] data table: names / readings / field labels
+msg	4961	4962	unused	[G] empty string
+msg	4963	4964	cell	[G] data table: names / readings / field labels
+msg	4965	4966	unused	[G] empty string
+msg	4967	4968	cell	[G] data table: names / readings / field labels
+msg	4969	4970	unused	[G] empty string
+msg	4971	4972	cell	[G] data table: names / readings / field labels
+msg	4973	4974	unused	[G] empty string
+msg	4975	4976	cell	[G] data table: names / readings / field labels
+msg	4977	4978	unused	[G] empty string
+msg	4979	4980	cell	[G] data table: names / readings / field labels
+msg	4981	4982	unused	[G] empty string
+msg	4983	4984	cell	[G] data table: names / readings / field labels
+msg	4985	4986	unused	[G] empty string
+msg	4987	4988	cell	[G] data table: names / readings / field labels
+msg	4989	4990	unused	[G] empty string
+msg	4991	4992	cell	[G] data table: names / readings / field labels
+msg	4993	4994	unused	[G] empty string
+msg	4995	4996	cell	[G] data table: names / readings / field labels
+msg	4997	4998	unused	[G] empty string
+msg	4999	5000	cell	[G] data table: names / readings / field labels
+msg	5001	5002	unused	[G] empty string
+msg	5003	5004	cell	[G] data table: names / readings / field labels
+msg	5005	5006	unused	[G] empty string
+msg	5007	5008	cell	[G] data table: names / readings / field labels
+msg	5009	5010	unused	[G] empty string
+msg	5011	5012	cell	[G] data table: names / readings / field labels
+msg	5013	5014	unused	[G] empty string
+msg	5015	5016	cell	[G] data table: names / readings / field labels
+msg	5017	5018	unused	[G] empty string
+msg	5019	5020	cell	[G] data table: names / readings / field labels
+msg	5021	5022	unused	[G] empty string
+msg	5023	5024	cell	[G] data table: names / readings / field labels
+msg	5025	5026	unused	[G] empty string
+msg	5027	5028	cell	[G] data table: names / readings / field labels
+msg	5029	5030	unused	[G] empty string
+msg	5031	5032	cell	[G] data table: names / readings / field labels
+msg	5033	5034	unused	[G] empty string
+msg	5035	5036	cell	[G] data table: names / readings / field labels
+msg	5037	5038	unused	[G] empty string
+msg	5039	5040	cell	[G] data table: names / readings / field labels
+msg	5041	5042	unused	[G] empty string
+msg	5043	5044	cell	[G] data table: names / readings / field labels
+msg	5045	5046	unused	[G] empty string
+msg	5047	5048	cell	[G] data table: names / readings / field labels
+msg	5049	5050	unused	[G] empty string
+msg	5051	5052	cell	[G] data table: names / readings / field labels
+msg	5053	5054	unused	[G] empty string
+msg	5055	5056	cell	[G] data table: names / readings / field labels
+msg	5057	5058	unused	[G] empty string
+msg	5059	5060	cell	[G] data table: names / readings / field labels
+msg	5061	5062	unused	[G] empty string
+msg	5063	5064	cell	[G] data table: names / readings / field labels
+msg	5065	5066	unused	[G] empty string
+msg	5067	5068	cell	[G] data table: names / readings / field labels
+msg	5069	5070	unused	[G] empty string
+msg	5071	5072	cell	[G] data table: names / readings / field labels
+msg	5073	5074	unused	[G] empty string
+msg	5075	5076	cell	[G] data table: names / readings / field labels
+msg	5077	5078	unused	[G] empty string
+msg	5079	5080	cell	[G] data table: names / readings / field labels
+msg	5081	5082	unused	[G] empty string
+msg	5083	5084	cell	[G] data table: names / readings / field labels
+msg	5085	5086	unused	[G] empty string
+msg	5087	5088	cell	[G] data table: names / readings / field labels
+msg	5089	5090	unused	[G] empty string
+msg	5091	5092	cell	[G] data table: names / readings / field labels
+msg	5093	5094	unused	[G] empty string
+msg	5095	5096	cell	[G] data table: names / readings / field labels
+msg	5097	5098	unused	[G] empty string
+msg	5099	5100	cell	[G] data table: names / readings / field labels
+msg	5101	5102	unused	[G] empty string
+msg	5103	5104	cell	[G] data table: names / readings / field labels
+msg	5105	5106	unused	[G] empty string
+msg	5107	5108	cell	[G] data table: names / readings / field labels
+msg	5109	5110	unused	[G] empty string
+msg	5111	5112	cell	[G] data table: names / readings / field labels
+msg	5113	5114	unused	[G] empty string
+msg	5115	5116	cell	[G] data table: names / readings / field labels
+msg	5117	5118	unused	[G] empty string
+msg	5119	5120	cell	[G] data table: names / readings / field labels
+msg	5121	5122	unused	[G] empty string
+msg	5123	5124	cell	[G] data table: names / readings / field labels
+msg	5125	5126	unused	[G] empty string
+msg	5127	5128	cell	[G] data table: names / readings / field labels
+msg	5129	5130	unused	[G] empty string
+msg	5131	5132	cell	[G] data table: names / readings / field labels
+msg	5133	5134	unused	[G] empty string
+msg	5135	5136	cell	[G] data table: names / readings / field labels
+msg	5137	5138	unused	[G] empty string
+msg	5139	5140	cell	[G] data table: names / readings / field labels
+msg	5141	5142	unused	[G] empty string
+msg	5143	5144	cell	[G] data table: names / readings / field labels
+msg	5145	5146	unused	[G] empty string
+msg	5147	5148	cell	[G] data table: names / readings / field labels
+msg	5149	5150	unused	[G] empty string
+msg	5151	5655	cell	[G] data table: names / readings / field labels 503; formation name / reading 2
+msg	5656	5656	desc-formation	[G] formation description
+msg	5657	5658	cell	[G] formation name / reading
+msg	5659	5659	desc-formation	[G] formation description
+msg	5660	5661	cell	[G] formation name / reading
+msg	5662	5662	desc-formation	[G] formation description
+msg	5663	5664	cell	[G] formation name / reading
+msg	5665	5665	desc-formation	[G] formation description
+msg	5666	5667	cell	[G] formation name / reading
+msg	5668	5668	desc-formation	[G] formation description
+msg	5669	5670	cell	[G] formation name / reading
+msg	5671	5671	desc-formation	[G] formation description
+msg	5672	5673	cell	[G] formation name / reading
+msg	5674	5674	desc-formation	[G] formation description
+msg	5675	5676	cell	[G] formation name / reading
+msg	5677	5677	desc-formation	[G] formation description
+msg	5678	5679	cell	[G] formation name / reading
+msg	5680	5680	desc-formation	[G] formation description
+msg	5681	5682	cell	[G] formation name / reading
+msg	5683	5683	desc-formation	[G] formation description
+msg	5684	5685	cell	[G] formation name / reading
+msg	5686	5686	desc-formation	[G] formation description
+msg	5687	5688	cell	[G] formation name / reading
+msg	5689	5689	desc-formation	[G] formation description
+msg	5690	5691	cell	[G] formation name / reading
+msg	5692	5692	desc-formation	[G] formation description
+msg	5693	5694	cell	[G] formation name / reading
+msg	5695	5695	desc-formation	[G] formation description
+msg	5696	5697	cell	[G] formation name / reading
+msg	5698	5698	desc-formation	[G] formation description
+msg	5699	5700	cell	[G] formation name / reading
+msg	5701	5701	desc-formation	[G] formation description
+msg	5702	5703	cell	[G] formation name / reading
+msg	5704	5704	desc-formation	[G] formation description
+msg	5705	5706	cell	[G] formation name / reading
+msg	5707	5707	desc-formation	[G] formation description
+msg	5708	5709	cell	[G] formation name / reading
+msg	5710	5710	desc-formation	[G] formation description
+msg	5711	5712	cell	[G] formation name / reading
+msg	5713	5713	desc-formation	[G] formation description
+msg	5714	5715	cell	[G] formation name / reading
+msg	5716	5716	desc-formation	[G] formation description
+msg	5717	5718	cell	[G] formation name / reading
+msg	5719	5719	desc-formation	[G] formation description
+msg	5720	5721	cell	[G] formation name / reading
+msg	5722	5722	desc-formation	[G] formation description
+msg	5723	5724	cell	[G] formation name / reading
+msg	5725	5725	desc-formation	[G] formation description
+msg	5726	5727	cell	[G] formation name / reading
+msg	5728	5728	desc-formation	[G] formation description
+msg	5729	5730	cell	[G] formation name / reading
+msg	5731	5731	desc-formation	[G] formation description
+msg	5732	5733	cell	[G] formation name / reading
+msg	5734	5734	desc-formation	[G] formation description
+msg	5735	5736	cell	[G] formation name / reading
+msg	5737	5737	desc-formation	[G] formation description
+msg	5738	5739	cell	[G] formation name / reading
+msg	5740	5740	desc-formation	[G] formation description
+msg	5741	5742	cell	[G] formation name / reading
+msg	5743	5743	desc-formation	[G] formation description
+msg	5744	6032	cell	[G] data table: names / readings / field labels
+msg	6033	6098	speech	[V] via jump/call 59; site 7
+msg	6099	6099	narration	[V] site
+msg	6100	6115	speech	[V] via jump/call 14; site 2
+msg	6116	6117	narration	[V] site
+msg	6118	6137	speech	[V] via jump/call 19; site 1
+msg	6138	6141	narration	[V] site
+msg	6142	6159	speech	[V] via jump/call 15; site 3
+msg	6160	6160	narration	[V] site
+msg	6161	6171	speech	[V] via jump/call 10; site 1
+msg	6172	6172	narration	[V] site
+msg	6173	6181	speech	[V] via jump/call 8; site 1
+msg	6182	6182	narration	[V] site
+msg	6183	6192	speech	[V] via jump/call 9; site 1
+msg	6193	6193	narration	[V] site
+msg	6194	6200	speech	[V] via jump/call 6; site 1
+msg	6201	6202	narration	[V] site
+msg	6203	6223	speech	[V] via jump/call 18; site 3
+msg	6224	6224	narration	[V] site
+msg	6225	6350	speech	[V 120 G 6] via jump/call 103; site 17; officer dialogue 6
+msg	6351	6351	narration	[V] site
+msg	6352	6356	speech	[V] site 3; via jump/call 2
+msg	6357	6357	narration	[V] site
+msg	6358	6362	speech	[V] via jump/call 4; site 1
+msg	6363	6363	narration	[V] site
+msg	6364	6455	speech	[V 84 G 8] via jump/call 65; site 19; officer dialogue 8
+msg	6456	6458	narration	[V] site
+msg	6459	6496	speech	[V 25 G 13] via jump/call 16; officer dialogue 13; site 9
+msg	6497	6595	helpline	[G] command error / order help line
+msg	6596	6596	narration	[V] site
+msg	6597	6600	helpline	[G] command error / order help line
+msg	6601	6601	tutorial-hint	[I] site
+msg	6602	6626	helpline	[G] command error / order help line
+msg	6627	6627	sysdlg	[V] site
+msg	6628	6681	helpline	[I 3 G 51] command error / order help line 51; site 3
+msg	6682	6683	sysdlg	[V] site
+msg	6684	6692	speech	[V] site 8; via jump/call 1
+msg	6693	6694	helpline	[G] command error / order help line
+msg	6695	6695	sysdlg	[V] site
+msg	6696	6733	helpline	[G] command error / order help line
+msg	6734	6736	sysdlg	[V] site
+msg	6737	6756	helpline	[V 5 G 15] command error / order help line 15; site 5
+msg	6757	6757	speech	[V] site
+msg	6758	6761	helpline	[G] command error / order help line
+msg	6762	6770	speech	[V] via jump/call 8; site 1
+msg	6771	6772	still	[V] site
+msg	6773	6773	narration	[V] site
+msg	6774	6774	sysdlg	[V] site
+msg	6775	6775	narration	[V] site
+msg	6776	6780	speech	[V] via jump/call 4; site 1
+msg	6781	6781	narration	[V] site
+msg	6782	6808	speech	[V 26 G 1] via jump/call 24; site 2; officer dialogue 1
+msg	6809	6811	narration	[V] site
+msg	6812	6812	still	[V] site; some ids also reach narration
+msg	6813	6813	narration	[V] site
+msg	6814	6858	speech	[V] via jump/call 41; site 4
+msg	6859	6859	still	[V] site
+msg	6860	6861	narration	[V] site
+msg	6862	6862	sysdlg	[V] site
+msg	6863	6863	speech	[G] officer dialogue
+msg	6864	6864	sysdlg	[V] site
+msg	6865	6876	speech	[V] via jump/call 10; site 2
+msg	6877	6877	still	[V] site
+msg	6878	6880	narration	[V] site
+msg	6881	6894	speech	[V] via jump/call 12; site 2
+msg	6895	6895	narration	[V] site
+msg	6896	6974	speech	[V 78 G 1] via jump/call 75; site 3; officer dialogue 1
+msg	6975	6975	still	[V] site
+msg	6976	6977	narration	[V] site
+msg	6978	6978	still	[V] site
+msg	6979	6979	narration	[V] site
+msg	6980	6984	speech	[G] officer dialogue
+msg	6985	6986	narration	[V] site
+msg	6987	7008	speech	[G] officer dialogue
+msg	7009	7010	narration	[V] site
+msg	7011	7054	speech	[G] officer dialogue
+msg	7055	7055	sysdlg	[V] site
+msg	7056	7120	speech	[G] officer dialogue
+msg	7121	7123	narration	[V] site
+msg	7124	7192	speech	[G] officer dialogue
+msg	7193	7193	narration	[V] site
+msg	7194	7228	speech	[G] officer dialogue
+msg	7229	7230	narration	[V] site
+msg	7231	7274	speech	[G] officer dialogue
+msg	7275	7276	narration	[V] site
+msg	7277	7747	speech	[V 80 G 391] officer dialogue 391; via jump/call 63; site 17
+msg	7748	7865	duel	[I] via jump/call 114; site 4
+msg	7866	7881	speech	[V 15 G 1] via jump/call 12; site 3; officer dialogue 1
+msg	7882	7882	still	[V] site
+msg	7883	7884	narration	[V] site
+msg	7885	7912	speech	[V 7 G 21] officer dialogue 21; via jump/call 4; site 3
+msg	7913	7913	narration	[V] site
+msg	7914	7961	duel	[I] via jump/call 43; site 5
+msg	7962	7962	narration	[V] site
+msg	7963	7963	sysdlg	[V] site
+msg	7964	7982	speech	[V 18 G 1] via jump/call 16; site 2; officer dialogue 1
+msg	7983	7983	narration	[V] site
+msg	7984	7984	speech	[G] officer dialogue
+msg	7985	7991	narration	[V] site
+msg	7992	7993	speech	[G] officer dialogue
+msg	7994	7995	narration	[V] site
+msg	7996	7996	speech	[V] site
+msg	7997	7998	still	[V] site
+msg	7999	8000	narration	[V] site
+msg	8001	8006	speech	[V 5 G 1] via jump/call 4; officer dialogue 1; site 1
+msg	8007	8008	narration	[V] site
+msg	8009	8011	still	[V] site
+msg	8012	8013	narration	[V] site
+msg	8014	8023	speech	[V] via jump/call 9; site 1
+msg	8024	8024	narration	[V] site
+msg	8025	8048	speech	[V 23 G 1] via jump/call 21; site 2; officer dialogue 1
+msg	8049	8050	narration	[V] site
+msg	8051	8051	speech	[G] officer dialogue
+msg	8052	8053	narration	[V] site
+msg	8054	8205	speech	[V 128 G 24] via jump/call 101; site 27; officer dialogue 24
+msg	8206	8207	narration	[V] site
+msg	8208	8208	still	[V] site
+msg	8209	8210	narration	[V] site
+msg	8211	8218	speech	[V 5 G 3] via jump/call 4; officer dialogue 3; site 1
+msg	8219	8219	sysdlg	[V] site
+msg	8220	8223	narration	[V] site
+msg	8224	8229	speech	[V 5 G 1] site 3; via jump/call 2; officer dialogue 1
+msg	8230	8230	narration	[V] site
+msg	8231	8233	speech	[V] via jump/call 2; site 1
+msg	8234	8235	still	[V] site
+msg	8236	8260	speech	[V 23 G 2] via jump/call 18; site 5; officer dialogue 2
+msg	8261	8263	narration	[V] site
+msg	8264	8264	speech	[G] officer dialogue
+msg	8265	8267	narration	[V] site
+msg	8268	8324	speech	[V 56 G 1] via jump/call 46; site 10; officer dialogue 1
+msg	8325	8325	narration	[V] site
+msg	8326	8326	speech	[G] officer dialogue
+msg	8327	8327	narration	[V] site
+msg	8328	8328	still	[V] site
+msg	8329	8329	narration	[V] site
+msg	8330	8330	sysdlg	[V] site
+msg	8331	8344	speech	[G] officer dialogue
+msg	8345	8345	narration	[V] site
+msg	8346	8381	speech	[V] via jump/call 27; site 9
+msg	8382	8382	sysdlg	[V] site
+msg	8383	8383	cell	[G] prompt / event name / BGM title
+msg	8384	8384	sysdlg	[V] site
+msg	8385	8385	cell	[G] prompt / event name / BGM title
+msg	8386	8386	sysdlg	[V] site
+msg	8387	8388	narration	[V] site
+msg	8389	8429	cell	[G] prompt / event name / BGM title
+msg	8430	8517	sysdlg	[V 13 I 2 G 73] save / load / editor message 73; site 15
+msg	8518	8518	choice	[V] site
+msg	8519	8522	bioauto	[V] 8519 = bio page text of an officer without a biography (0x26C7EC), calls 8520-8522
+msg	8523	8524	sysdlg	[I 4 G 2] via jump/call 3; save / load / editor message 2; site 1
+msg	8525	8525	cell	[I] site
+msg	8526	8531	sysdlg	[V 1 G 5] save / load / editor message 5; site 1
+msg	8532	8532	choice	[V] site
+msg	8533	8570	sysdlg	[V 21 G 17] site 21; save / load / editor message 17; some ids also reach sysdlg
+msg	8571	8571	still	[V] site
+msg	8572	8574	ending	[V 1 G 2] unification ending 2; site 1
+msg	8575	8576	speech	[V] site
+msg	8577	8581	ending	[G] unification ending
+msg	8582	8587	speech	[V] site
+msg	8588	8588	choice	[V] site
+msg	8589	8589	sysdlg	[V] site
+msg	8590	8636	ending	[V 27 I 8 G 12] site 35; unification ending 12
+msg	8637	8637	sysdlg	[V] site
+msg	8638	8638	ending	[I] site
+msg	8639	8642	helpline	[V] site
+msg	8643	8648	speech	[V] site
+msg	8649	8652	sysdlg	[V] site
+msg	8653	8654	helpline	[V] site
+msg	8655	8685	ending	[G] unification ending
+msg	8686	8799	desc-item	[G] item description
+msg	8800	8800	desc-item	[V] generic item description (switch on item type; phase 2 fix)
+msg	8801	8820	desc-kingdom	[G] kingdom description (list column, phase 3 session 3)
+msg	8821	8828	desc-title	[G] court-title description (list column, measured phase 3 session 3)
+msg	8829	8829	unused	[G] empty string
+msg	8830	8905	desc-rank	[G] rank description (list column, phase 3 session 3)
+msg	8906	8906	narration	[V] site
+msg	8907	8910	speech	[V] site
+msg	8911	8911	still	[V] site
+msg	8912	8912	speech	[V] site
+msg	8913	8918	narration	[V] site
+msg	8919	8919	still	[V] site
+msg	8920	8923	speech	[V] via jump/call 3; site 1
+msg	8924	8924	narration	[V] site
+msg	8925	8928	speech	[V] via jump/call 3; site 1
+msg	8929	8929	narration	[V] site
+msg	8930	8932	speech	[V] site
+msg	8933	8933	narration	[V] site
+msg	8934	8934	speech	[V] site
+msg	8935	8935	narration	[V] site
+msg	8936	8936	speech	[V] site
+msg	8937	8937	narration	[V] site
+msg	8938	8938	still	[V] site
+msg	8939	8940	speech	[V] site
+msg	8941	8941	sysdlg	[V] site
+msg	8942	8944	speech	[V] site
+msg	8945	8946	narration	[V] site
+msg	8947	8947	speech	[V] site
+msg	8948	8948	choice	[V] site
+msg	8949	8951	speech	[V] site
+msg	8952	8952	narration	[V] site
+msg	8953	8954	speech	[V] site
+msg	8955	8955	narration	[V] site
+msg	8956	8956	speech	[V] site
+msg	8957	8958	narration	[V] site
+msg	8959	8960	speech	[V] site
+msg	8961	8961	narration	[V] site
+msg	8962	8962	speech	[V] site
+msg	8963	8963	narration	[V] site
+msg	8964	8966	speech	[V] site
+msg	8967	8967	narration	[V] site
+msg	8968	8976	speech	[V] via jump/call 6; site 3
+msg	8977	8977	narration	[V] site
+msg	8978	8978	sysdlg	[V] site
+msg	8979	8979	narration	[V] site
+msg	8980	8980	speech	[V] site
+msg	8981	8982	narration	[V] site
+msg	8983	8985	speech	[V] site
+msg	8986	8986	narration	[V] site
+msg	8987	8988	speech	[V] site
+msg	8989	8989	narration	[V] site
+msg	8990	8990	speech	[V] site
+msg	8991	8992	narration	[V] site
+msg	8993	8993	speech	[V] site
+msg	8994	8994	narration	[V] site
+msg	8995	8998	speech	[V] site
+msg	8999	8999	narration	[V] site
+msg	9000	9003	speech	[V] site
+msg	9004	9004	still	[V] site
+msg	9005	9007	speech	[V] site
+msg	9008	9008	narration	[V] site
+msg	9009	9009	speech	[V] site
+msg	9010	9010	narration	[V] site
+msg	9011	9011	speech	[V] site
+msg	9012	9014	narration	[V] site
+msg	9015	9015	still	[V] site
+msg	9016	9016	narration	[V] site
+msg	9017	9017	still	[V] site
+msg	9018	9018	speech	[V] site
+msg	9019	9019	narration	[V] site
+msg	9020	9025	speech	[V 3 G 3] officer dialogue 3; site 2; via jump/call 1
+msg	9026	9026	still	[V] site
+msg	9027	9027	speech	[V] site
+msg	9028	9029	narration	[V] site
+msg	9030	9030	still	[V] site
+msg	9031	9031	choice	[V] site
+msg	9032	9035	narration	[V] site
+msg	9036	9036	sysdlg	[V] site
+msg	9037	9037	still	[V] site
+msg	9038	9039	narration	[V] site
+msg	9040	9040	sysdlg	[V] site
+msg	9041	9041	still	[V] site
+msg	9042	9043	narration	[V] site
+msg	9044	9044	sysdlg	[V] site
+msg	9045	9045	still	[V] site
+msg	9046	9047	narration	[V] site
+msg	9048	9048	choice	[V] site
+msg	9049	9049	still	[V] site
+msg	9050	9050	speech	[G] officer dialogue
+msg	9051	9051	narration	[V] site
+msg	9052	9052	speech	[G] officer dialogue
+msg	9053	9053	narration	[V] site
+msg	9054	9054	still	[V] site
+msg	9055	9055	speech	[V] site
+msg	9056	9056	narration	[V] site
+msg	9057	9057	speech	[V] site
+msg	9058	9058	narration	[V] site
+msg	9059	9060	speech	[V] site
+msg	9061	9061	narration	[V] site
+msg	9062	9062	speech	[V] site
+msg	9063	9063	narration	[V] site
+msg	9064	9064	speech	[V] site
+msg	9065	9065	narration	[V] site
+msg	9066	9081	choice	[V] site
+msg	9082	9115	speech	[G] officer dialogue
+msg	9116	9129	narration	[V] site
+msg	9130	9148	sysdlg	[V 4 G 15] event title card / confirmation 15; site 4
+msg	9149	9423	helpline	[V 5 G 270] bottom help line 270; site 5
+msg	9424	9424	sysdlg	[V] site
+msg	9425	9543	helpline	[G] bottom help line
+msg	9544	9545	narration	[V] site
+msg	9546	9635	helpline	[V 7 G 83] bottom help line 83; site 7
+msg	9636	9636	sysdlg	[V] site
+msg	9637	9696	helpline	[V 1 G 59] bottom help line 59; site 1
+msg	9697	9698	sysdlg	[V] site
+msg	9699	9864	helpline	[V 18 G 148] bottom help line 148; site 18
+msg	9865	9865	sysdlg	[V] site
+msg	9866	9887	helpline	[G] bottom help line
+msg	9888	9888	choice	[V] site
+msg	9889	9896	helpline	[G] bottom help line
+msg	9897	9897	sysdlg	[V] site
+msg	9898	9898	cell	[G] help term title
+msg	9899	9901	help	[G] help body page
+msg	9902	9902	cell	[G] help term title
+msg	9903	9917	help	[G] help body page
+msg	9918	9918	cell	[G] help term title
+msg	9919	9919	help	[G] help body page
+msg	9920	9920	cell	[G] help term title
+msg	9921	9921	help	[G] help body page
+msg	9922	9922	cell	[G] help term title
+msg	9923	9933	help	[G] help body page
+msg	9934	9934	cell	[G] help term title
+msg	9935	9939	help	[G] help body page
+msg	9940	9940	cell	[G] help term title
+msg	9941	9947	help	[G] help body page
+msg	9948	9948	cell	[G] help term title
+msg	9949	9949	help	[G] help body page
+msg	9950	9950	cell	[G] help term title
+msg	9951	9951	help	[G] help body page
+msg	9952	9952	cell	[G] help term title
+msg	9953	9953	help	[G] help body page
+msg	9954	9954	cell	[G] help term title
+msg	9955	9955	help	[G] help body page
+msg	9956	9956	cell	[G] help term title
+msg	9957	9963	help	[G] help body page
+msg	9964	9964	cell	[G] help term title
+msg	9965	9967	help	[G] help body page
+msg	9968	9968	cell	[G] help term title
+msg	9969	9969	help	[G] help body page
+msg	9970	9970	cell	[G] help term title
+msg	9971	9971	help	[G] help body page
+msg	9972	9972	cell	[G] help term title
+msg	9973	9991	help	[G] help body page
+msg	9992	9992	cell	[G] help term title
+msg	9993	9993	help	[G] help body page
+msg	9994	9994	cell	[G] help term title
+msg	9995	9995	help	[G] help body page
+msg	9996	9996	cell	[G] help term title
+msg	9997	9997	help	[G] help body page
+msg	9998	9998	cell	[G] help term title
+msg	9999	9999	help	[G] help body page
+msg	10000	10000	cell	[G] help term title
+msg	10001	10001	help	[G] help body page
+msg	10002	10002	cell	[G] help term title
+msg	10003	10003	help	[G] help body page
+msg	10004	10004	cell	[G] help term title
+msg	10005	10005	help	[G] help body page
+msg	10006	10006	cell	[G] help term title
+msg	10007	10007	help	[G] help body page
+msg	10008	10008	cell	[G] help term title
+msg	10009	10009	help	[G] help body page
+msg	10010	10010	cell	[G] help term title
+msg	10011	10011	help	[G] help body page
+msg	10012	10012	cell	[G] help term title
+msg	10013	10013	help	[G] help body page
+msg	10014	10014	cell	[G] help term title
+msg	10015	10015	help	[G] help body page
+msg	10016	10016	cell	[G] help term title
+msg	10017	10017	help	[G] help body page
+msg	10018	10018	cell	[G] help term title
+msg	10019	10019	help	[G] help body page
+msg	10020	10020	cell	[G] help term title
+msg	10021	10021	help	[G] help body page
+msg	10022	10022	cell	[G] help term title
+msg	10023	10023	help	[G] help body page
+msg	10024	10024	cell	[G] help term title
+msg	10025	10025	help	[G] help body page
+msg	10026	10026	cell	[G] help term title
+msg	10027	10027	help	[G] help body page
+msg	10028	10028	cell	[G] help term title
+msg	10029	10029	help	[G] help body page
+msg	10030	10030	cell	[G] help term title
+msg	10031	10031	help	[G] help body page
+msg	10032	10032	cell	[G] help term title
+msg	10033	10033	help	[G] help body page
+msg	10034	10034	cell	[G] help term title
+msg	10035	10035	help	[G] help body page
+msg	10036	10036	cell	[G] help term title
+msg	10037	10037	help	[G] help body page
+msg	10038	10038	cell	[G] help term title
+msg	10039	10039	help	[G] help body page
+msg	10040	10040	cell	[G] help term title
+msg	10041	10041	help	[G] help body page
+msg	10042	10042	cell	[G] help term title
+msg	10043	10043	help	[G] help body page
+msg	10044	10044	cell	[G] help term title
+msg	10045	10045	help	[G] help body page
+msg	10046	10046	cell	[G] help term title
+msg	10047	10047	help	[G] help body page
+msg	10048	10048	cell	[G] help term title
+msg	10049	10049	help	[G] help body page
+msg	10050	10050	cell	[G] help term title
+msg	10051	10051	help	[G] help body page
+msg	10052	10052	cell	[G] help term title
+msg	10053	10053	help	[G] help body page
+msg	10054	10054	cell	[G] help term title
+msg	10055	10055	help	[G] help body page
+msg	10056	10056	cell	[G] help term title
+msg	10057	10057	help	[G] help body page
+msg	10058	10058	cell	[G] help term title
+msg	10059	10059	help	[G] help body page
+msg	10060	10060	cell	[G] help term title
+msg	10061	10061	help	[G] help body page
+msg	10062	10062	cell	[G] help term title
+msg	10063	10063	help	[G] help body page
+msg	10064	10064	cell	[G] help term title
+msg	10065	10065	help	[G] help body page
+msg	10066	10066	cell	[G] help term title
+msg	10067	10067	help	[G] help body page
+msg	10068	10068	cell	[G] help term title
+msg	10069	10069	help	[G] help body page
+msg	10070	10070	cell	[G] help term title
+msg	10071	10071	help	[G] help body page
+msg	10072	10072	cell	[G] help term title
+msg	10073	10073	help	[G] help body page
+msg	10074	10074	cell	[G] help term title
+msg	10075	10075	help	[G] help body page
+msg	10076	10076	cell	[G] help term title
+msg	10077	10077	help	[G] help body page
+msg	10078	10078	cell	[G] help term title
+msg	10079	10079	help	[G] help body page
+msg	10080	10080	cell	[G] help term title
+msg	10081	10081	help	[G] help body page
+msg	10082	10082	cell	[G] help term title
+msg	10083	10083	help	[G] help body page
+msg	10084	10084	cell	[G] help term title
+msg	10085	10085	help	[G] help body page
+msg	10086	10086	cell	[G] help term title
+msg	10087	10087	help	[G] help body page
+msg	10088	10088	cell	[G] help term title
+msg	10089	10089	help	[G] help body page
+msg	10090	10090	cell	[G] help term title
+msg	10091	10091	help	[G] help body page
+msg	10092	10092	cell	[G] help term title
+msg	10093	10093	help	[G] help body page
+msg	10094	10094	cell	[G] help term title
+msg	10095	10095	help	[G] help body page
+msg	10096	10096	cell	[G] help term title
+msg	10097	10097	help	[G] help body page
+msg	10098	10098	cell	[G] help term title
+msg	10099	10099	help	[G] help body page
+msg	10100	10100	cell	[G] help term title
+msg	10101	10101	help	[G] help body page
+msg	10102	10102	cell	[G] help term title
+msg	10103	10103	help	[G] help body page
+msg	10104	10104	cell	[G] help term title
+msg	10105	10105	help	[G] help body page
+msg	10106	10106	cell	[G] help term title
+msg	10107	10107	help	[G] help body page
+msg	10108	10108	cell	[G] help term title
+msg	10109	10109	help	[G] help body page
+msg	10110	10110	cell	[G] help term title
+msg	10111	10111	help	[G] help body page
+msg	10112	10112	cell	[G] help term title
+msg	10113	10113	help	[G] help body page
+msg	10114	10114	cell	[G] help term title
+msg	10115	10115	help	[G] help body page
+msg	10116	10116	cell	[G] help term title
+msg	10117	10117	help	[G] help body page
+msg	10118	10118	cell	[G] help term title
+msg	10119	10119	help	[G] help body page
+msg	10120	10120	cell	[G] help term title
+msg	10121	10121	help	[G] help body page
+msg	10122	10122	cell	[G] help term title
+msg	10123	10123	help	[G] help body page
+msg	10124	10124	cell	[G] help term title
+msg	10125	10125	help	[G] help body page
+msg	10126	10126	cell	[G] help term title
+msg	10127	10127	help	[G] help body page
+msg	10128	10128	cell	[G] help term title
+msg	10129	10129	help	[G] help body page
+msg	10130	10130	cell	[G] help term title
+msg	10131	10131	help	[G] help body page
+msg	10132	10132	cell	[G] help term title
+msg	10133	10133	help	[G] help body page
+msg	10134	10134	cell	[G] help term title
+msg	10135	10135	help	[G] help body page
+msg	10136	10136	cell	[G] help term title
+msg	10137	10137	help	[G] help body page
+msg	10138	10138	cell	[G] help term title
+msg	10139	10139	help	[G] help body page
+msg	10140	10140	cell	[G] help term title
+msg	10141	10141	help	[G] help body page
+msg	10142	10142	cell	[G] help term title
+msg	10143	10143	help	[G] help body page
+msg	10144	10144	cell	[G] help term title
+msg	10145	10145	help	[G] help body page
+msg	10146	10146	cell	[G] help term title
+msg	10147	10147	help	[G] help body page
+msg	10148	10148	cell	[G] help term title
+msg	10149	10149	help	[G] help body page
+msg	10150	10150	cell	[G] help term title
+msg	10151	10151	help	[G] help body page
+msg	10152	10152	cell	[G] help term title
+msg	10153	10213	help	[G] help body page
+msg	10214	10214	cell	[G] help term title
+msg	10215	10215	help	[G] help body page
+msg	10216	10216	cell	[G] help term title
+msg	10217	10217	help	[G] help body page
+msg	10218	10218	cell	[G] help term title
+msg	10219	10219	help	[G] help body page
+msg	10220	10220	cell	[G] help term title
+msg	10221	10221	help	[G] help body page
+msg	10222	10222	cell	[G] help term title
+msg	10223	10263	help	[G] help body page
+msg	10264	10264	cell	[G] help term title
+msg	10265	10265	help	[G] help body page
+msg	10266	10266	cell	[G] help term title
+msg	10267	10267	help	[G] help body page
+msg	10268	10268	cell	[G] help term title
+msg	10269	10269	help	[G] help body page
+msg	10270	10270	cell	[G] help term title
+msg	10271	10271	help	[G] help body page
+msg	10272	10272	cell	[G] help term title
+msg	10273	10273	help	[G] help body page
+msg	10274	10274	cell	[G] help term title
+msg	10275	10275	help	[G] help body page
+msg	10276	10276	cell	[G] help term title
+msg	10277	10291	help	[G] help body page
+msg	10292	10292	cell	[G] help term title
+msg	10293	10293	help	[G] help body page
+msg	10294	10294	cell	[G] help term title
+msg	10295	10295	help	[G] help body page
+msg	10296	10296	cell	[G] help term title
+msg	10297	10297	help	[G] help body page
+msg	10298	10298	cell	[G] help term title
+msg	10299	10299	help	[G] help body page
+msg	10300	10300	cell	[G] help term title
+msg	10301	10301	help	[G] help body page
+msg	10302	10302	cell	[G] help term title
+msg	10303	10303	help	[G] help body page
+msg	10304	10304	cell	[G] help term title
+msg	10305	10309	help	[G] help body page
+msg	10310	10310	cell	[G] help term title
+msg	10311	10311	help	[G] help body page
+msg	10312	10312	cell	[G] help term title
+msg	10313	10313	help	[G] help body page
+msg	10314	10314	cell	[G] help term title
+msg	10315	10315	help	[G] help body page
+msg	10316	10316	cell	[G] help term title
+msg	10317	10317	help	[G] help body page
+msg	10318	10318	cell	[G] help term title
+msg	10319	10319	help	[G] help body page
+msg	10320	10320	cell	[G] help term title
+msg	10321	10325	help	[G] help body page
+msg	10326	10326	cell	[G] help term title
+msg	10327	10331	help	[G] help body page
+msg	10332	10332	cell	[G] help term title
+msg	10333	10337	help	[G] help body page
+msg	10338	10338	cell	[G] help term title
+msg	10339	10343	help	[G] help body page
+msg	10344	10344	cell	[G] help term title
+msg	10345	10345	help	[G] help body page
+msg	10346	10346	cell	[G] help term title
+msg	10347	10347	help	[G] help body page
+msg	10348	10348	cell	[G] help term title
+msg	10349	10355	help	[G] help body page
+msg	10356	10356	cell	[G] help term title
+msg	10357	10357	help	[G] help body page
+msg	10358	10358	cell	[G] help term title
+msg	10359	10359	help	[G] help body page
+msg	10360	10360	cell	[G] help term title
+msg	10361	10435	help	[G] help body page
+msg	10436	10436	cell	[G] help term title
+msg	10437	10447	help	[G] help body page
+msg	10448	10448	cell	[G] help term title
+msg	10449	10544	help	[G] help body page
+msg	10545	10581	cell	[G] help index letter 36; help term title 1
+msg	10582	10582	help	[G] help body page
+msg	10583	10583	cell	[G] help term title
+msg	10584	10584	help	[G] help body page
+msg	10585	10585	cell	[G] help term title
+msg	10586	10630	help	[G] help body page
+msg	10631	10631	cell	[G] help term title
+msg	10632	10654	help	[G] help body page
+msg	10655	10655	cell	[G] help term title
+msg	10656	10656	help	[G] help body page
+msg	10657	10657	cell	[G] help term title
+msg	10658	10658	help	[G] help body page
+msg	10659	10659	cell	[G] help term title
+msg	10660	10660	help	[G] help body page
+msg	10661	10661	cell	[G] help term title
+msg	10662	10662	help	[G] help body page
+msg	10663	10663	cell	[G] help term title
+msg	10664	10666	help	[G] help body page
+msg	10667	10667	cell	[G] help term title
+msg	10668	10670	help	[G] help body page
+msg	10671	10671	cell	[G] help term title
+msg	10672	10678	help	[G] help body page
+msg	10679	10679	cell	[G] help term title
+msg	10680	10775	help	[G] help body page
+msg	10776	10777	narration	[V] site
+msg	10778	10778	choice	[V] site
+msg	10779	10779	speech	[V] site
+msg	10780	10781	narration	[V] site
+msg	10782	10782	speech	[V] site
+msg	10783	10787	narration	[V 3 G 2] site 3; event narration 2
+msg	10788	10788	still	[V] site
+msg	10789	10789	narration	[V] site
+msg	10790	10790	speech	[V] site
+msg	10791	10791	still	[V] site
+msg	10792	10795	narration	[V 3 G 1] site 3; event narration 1
+msg	10796	10796	speech	[V] site
+msg	10797	10797	narration	[V] site
+msg	10798	10799	still	[V] site
+msg	10800	10803	narration	[V] site
+msg	10804	10804	speech	[V] site
+msg	10805	10805	narration	[V] site
+msg	10806	10806	speech	[V] site
+msg	10807	10807	narration	[V] site
+msg	10808	10808	speech	[V] site
+msg	10809	10811	narration	[V] site
+msg	10812	10812	choice	[V] site
+msg	10813	10828	narration	[V 15 G 1] site 15; event narration 1
+msg	10829	10829	speech	[V] site
+msg	10830	10841	narration	[V 11 G 1] site 11; event narration 1
+msg	10842	10842	sysdlg	[V] site
+msg	10843	10843	still	[V] site
+msg	10844	10844	speech	[V] site
+msg	10845	10854	narration	[V] site
+msg	10855	10855	still	[V] site
+msg	10856	10856	speech	[V] site
+msg	10857	10869	narration	[V 9 G 4] site 9; event narration 4
+msg	10870	10871	sysdlg	[V] site
+msg	10872	10872	narration	[V] site
+msg	10873	10873	sysdlg	[V] site
+msg	10874	10881	speech	[G] tutorial advisor line / prompt
+msg	10882	10882	tutorial-page	[G] tutorial hint page
+msg	10883	10889	speech	[G] tutorial advisor line / prompt
+msg	10890	10890	tutorial-page	[G] tutorial hint page
+msg	10891	10900	speech	[G] tutorial advisor line / prompt
+msg	10901	10903	tutorial-page	[G] tutorial hint page
+msg	10904	10914	speech	[G] tutorial advisor line / prompt
+msg	10915	10915	tutorial-page	[G] tutorial hint page
+msg	10916	10925	speech	[G] tutorial advisor line / prompt
+msg	10926	10926	tutorial-page	[G] tutorial hint page
+msg	10927	10933	speech	[G] tutorial advisor line / prompt
+msg	10934	10934	tutorial-page	[G] tutorial hint page
+msg	10935	10935	speech	[G] tutorial advisor line / prompt
+msg	10936	10936	tutorial-page	[G] tutorial hint page
+msg	10937	10943	speech	[G] tutorial advisor line / prompt
+msg	10944	10946	tutorial-page	[G] tutorial hint page
+msg	10947	10961	speech	[G] tutorial advisor line / prompt
+msg	10962	10962	tutorial-page	[G] tutorial hint page
+msg	10963	10972	speech	[G] tutorial advisor line / prompt
+msg	10973	10974	tutorial-page	[G] tutorial hint page
+msg	10975	10981	speech	[G] tutorial advisor line / prompt
+msg	10982	10982	tutorial-page	[G] tutorial hint page
+msg	10983	10993	speech	[G] tutorial advisor line / prompt
+msg	10994	10994	tutorial-page	[G] tutorial hint page
+msg	10995	10996	speech	[G] tutorial advisor line / prompt
+msg	10997	10997	tutorial-page	[G] tutorial hint page
+msg	10998	10998	speech	[G] tutorial advisor line / prompt
+msg	10999	10999	tutorial-page	[G] tutorial hint page
+msg	11000	11005	speech	[G] tutorial advisor line / prompt
+msg	11006	11008	tutorial-page	[G] tutorial hint page
+msg	11009	11011	speech	[G] tutorial advisor line / prompt
+msg	11012	11012	tutorial-page	[G] tutorial hint page
+msg	11013	11017	speech	[G] tutorial advisor line / prompt
+msg	11018	11024	tutorial-page	[G] tutorial hint page
+msg	11025	11033	speech	[G] tutorial advisor line / prompt
+msg	11034	11036	tutorial-page	[G] tutorial hint page
+msg	11037	11043	speech	[G] tutorial advisor line / prompt
+msg	11044	11044	tutorial-page	[G] tutorial hint page
+msg	11045	11050	speech	[G] tutorial advisor line / prompt
+msg	11051	11051	tutorial-page	[G] tutorial hint page
+msg	11052	11054	speech	[G] tutorial advisor line / prompt
+msg	11055	11055	tutorial-page	[G] tutorial hint page
+msg	11056	11059	speech	[G] tutorial advisor line / prompt
+msg	11060	11060	tutorial-page	[G] tutorial hint page
+msg	11061	11068	speech	[G] tutorial advisor line / prompt
+msg	11069	11069	tutorial-page	[G] tutorial hint page
+msg	11070	11077	speech	[G] tutorial advisor line / prompt
+msg	11078	11078	tutorial-page	[G] tutorial hint page
+msg	11079	11085	speech	[G] tutorial advisor line / prompt
+msg	11086	11088	tutorial-page	[G] tutorial hint page
+msg	11089	11100	speech	[G] tutorial advisor line / prompt
+msg	11101	11101	tutorial-page	[G] tutorial hint page
+msg	11102	11103	speech	[G] tutorial advisor line / prompt
+msg	11104	11104	tutorial-page	[G] tutorial hint page
+msg	11105	11110	speech	[G] tutorial advisor line / prompt
+msg	11111	11111	tutorial-page	[G] tutorial hint page
+msg	11112	11114	speech	[G] tutorial advisor line / prompt
+msg	11115	11119	tutorial-page	[G] tutorial hint page
+msg	11120	11150	speech	[G] tutorial advisor line / prompt
+msg	11151	11151	tutorial-page	[G] tutorial hint page
+msg	11152	11159	speech	[G] tutorial advisor line / prompt
+msg	11160	11160	sysdlg	[V] site
+msg	11161	11164	speech	[G] tutorial advisor line / prompt
+msg	11165	11167	tutorial-page	[G] tutorial hint page
+msg	11168	11168	speech	[G] tutorial advisor line / prompt
+msg	11169	11171	tutorial-page	[G] tutorial hint page
+msg	11172	11172	speech	[G] tutorial advisor line / prompt
+msg	11173	11173	tutorial-page	[G] tutorial hint page
+msg	11174	11181	speech	[G] tutorial advisor line / prompt
+msg	11182	11187	tutorial-page	[G] tutorial hint page
+msg	11188	11188	speech	[G] tutorial advisor line / prompt
+msg	11189	11189	tutorial-page	[G] tutorial hint page
+msg	11190	11191	speech	[G] tutorial advisor line / prompt
+msg	11192	11243	tutorial-page	[G] tutorial hint page
+msg	11244	11244	speech	[G] tutorial advisor line / prompt
+msg	11245	11254	tutorial-page	[G] tutorial hint page
+msg	11255	11255	speech	[G] tutorial advisor line / prompt
+msg	11256	11259	tutorial-page	[G] tutorial hint page
+msg	11260	11269	speech	[G] tutorial advisor line / prompt
+msg	11270	11275	tutorial-page	[G] tutorial hint page
+msg	11276	11279	speech	[G] tutorial advisor line / prompt
+msg	11280	11280	tutorial-page	[G] tutorial hint page
+msg	11281	11281	speech	[G] tutorial advisor line / prompt
+msg	11282	11284	tutorial-page	[G] tutorial hint page
+msg	11285	11285	speech	[G] tutorial advisor line / prompt
+msg	11286	11286	tutorial-page	[G] tutorial hint page
+msg	11287	11287	speech	[G] tutorial advisor line / prompt
+msg	11288	11289	tutorial-page	[G] tutorial hint page
+msg	11290	11291	speech	[G] tutorial advisor line / prompt
+msg	11292	11292	tutorial-page	[G] tutorial hint page
+msg	11293	11293	speech	[G] tutorial advisor line / prompt
+msg	11294	11294	tutorial-page	[G] tutorial hint page
+msg	11295	11299	speech	[G] tutorial advisor line / prompt
+msg	11300	11300	tutorial-page	[G] tutorial hint page
+msg	11301	11303	speech	[G] tutorial advisor line / prompt
+msg	11304	11307	tutorial-page	[G] tutorial hint page
+msg	11308	11308	cell	[I] site
+msg	11309	11376	speech	[G] tutorial advisor line / prompt
+msg	11377	11377	sysdlg	[V] site
+msg	11378	11381	speech	[G] tutorial advisor line / prompt
+msg	11382	11385	tutorial-hint	[I] site
+msg	11386	11396	speech	[G] tutorial advisor line / prompt
+msg	11397	11397	tutorial-hint	[I] site
+msg	11398	11400	speech	[G] tutorial advisor line / prompt
+msg	11401	11401	helpline	[V] site
+msg	11402	11407	speech	[G] tutorial advisor line / prompt
+msg	11408	11408	helpline	[V] site
+msg	11409	11412	speech	[G] tutorial advisor line / prompt
+msg	11413	11413	helpline	[V] site
+msg	11414	11418	speech	[G] tutorial advisor line / prompt
+msg	11419	11419	helpline	[V] site
+msg	11420	11421	speech	[G] tutorial advisor line / prompt
+msg	11422	11667	log	[V 155 G 91] site 155; report one-liner 91; some ids also reach narration
+msg	11668	11773	mapspeech	[V] via jump/call 95; site 11
+msg	11774	11778	speech	[G] field / battle dialogue
+msg	11779	11788	mapspeech	[V] via jump/call 8; site 2
+msg	11789	11797	speech	[G] field / battle dialogue
+msg	11798	11806	mapspeech	[V] via jump/call 8; site 1
+msg	11807	11815	speech	[G] field / battle dialogue
+msg	11816	11833	mapspeech	[V] via jump/call 16; site 2
+msg	11834	11842	speech	[V] via jump/call 8; site 1
+msg	11843	11901	mapspeech	[V] via jump/call 52; site 7
+msg	11902	11937	speech	[G] field / battle dialogue
+msg	11938	11982	mapspeech	[V] via jump/call 40; site 5
+msg	11983	12009	speech	[V 9 G 18] field / battle dialogue 18; via jump/call 8; site 1
+msg	12010	12045	mapspeech	[V] via jump/call 32; site 4
+msg	12046	12063	speech	[G] field / battle dialogue
+msg	12064	12081	mapspeech	[V] via jump/call 16; site 2
+msg	12082	12090	speech	[G] field / battle dialogue
+msg	12091	12287	mapspeech	[V] via jump/call 176; site 21
+msg	12288	12479	speech	[G] field / battle dialogue
+msg	12480	12488	mapspeech	[V] via jump/call 8; site 1
+msg	12489	12700	speech	[G] field / battle dialogue
+msg	12701	12879	mapspeech	[V] via jump/call 157; site 22
+msg	12880	12881	speech	[G] field / battle dialogue
+msg	12882	12917	desc-1line	[G] challenge period / victory condition
+msg	12918	12953	speech	[V] site
+msg	12954	12954	narration	[V] site
+msg	12955	12956	speech	[V] site
+msg	12957	12957	choice	[V] site
+msg	12958	12958	speech	[V] site
+msg	12959	12959	still	[V] site
+msg	12960	12961	speech	[V] site
+msg	12962	12962	narration	[V] site
+msg	12963	12964	speech	[V] site
+msg	12965	12965	narration	[V] site
+msg	12966	12966	speech	[V] site
+msg	12967	12967	narration	[V] site
+msg	12968	12969	speech	[V] site
+msg	12970	12970	choice	[V] site
+msg	12971	12971	speech	[V] site
+msg	12972	12972	narration	[V] site
+msg	12973	12978	speech	[V] site
+msg	12979	12979	choice	[V] site
+msg	12980	12980	speech	[V] site
+msg	12981	12981	narration	[V] site
+msg	12982	12984	speech	[V] site
+msg	12985	12985	narration	[V] site
+msg	12986	12986	speech	[V] site
+msg	12987	12987	narration	[V] site
+msg	12988	12988	speech	[V] site
+msg	12989	12989	narration	[V] site
+msg	12990	12992	speech	[V] site
+msg	12993	12994	narration	[V] site
+msg	12995	12997	speech	[V] site
+msg	12998	12998	choice	[V] site
+msg	12999	13000	speech	[V] site
+msg	13001	13001	narration	[V] site
+msg	13002	13002	speech	[V] site
+msg	13003	13004	narration	[V] site
+msg	13005	13006	speech	[V] site
+msg	13007	13007	narration	[V] site
+msg	13008	13008	speech	[V] site
+msg	13009	13009	narration	[V] site
+msg	13010	13011	speech	[G] event dialogue
+msg	13012	13012	narration	[G] event narration
+msg	13013	13019	speech	[V 3 G 4] event dialogue 4; site 3
+msg	13020	13020	choice	[V] site
+msg	13021	13021	speech	[V] site
+msg	13022	13022	narration	[V] site
+msg	13023	13023	speech	[V] site
+msg	13024	13025	narration	[V] site
+msg	13026	13032	speech	[V] site
+msg	13033	13033	choice	[V] site
+msg	13034	13034	speech	[V] site
+msg	13035	13035	narration	[V] site
+msg	13036	13036	speech	[V] site
+msg	13037	13037	narration	[V] site
+msg	13038	13044	speech	[V] site
+msg	13045	13045	choice	[V] site
+msg	13046	13046	speech	[V] site
+msg	13047	13047	still	[V] site
+msg	13048	13048	speech	[V] site
+msg	13049	13049	narration	[V] site
+msg	13050	13053	speech	[V 3 G 1] site 3; event dialogue 1
+msg	13054	13054	narration	[V] site
+msg	13055	13056	speech	[V] site
+msg	13057	13057	choice	[V] site
+msg	13058	13058	speech	[V] site
+msg	13059	13059	narration	[V] site
+msg	13060	13060	speech	[V] site
+msg	13061	13061	narration	[V] site
+msg	13062	13065	speech	[V] site
+msg	13066	13066	choice	[V] site
+msg	13067	13068	speech	[V] site
+msg	13069	13071	narration	[V] site
+msg	13072	13073	speech	[V] site
+msg	13074	13074	narration	[V] site
+msg	13075	13078	speech	[V] site
+msg	13079	13079	choice	[V] site
+msg	13080	13080	speech	[V] site
+msg	13081	13081	narration	[V] site
+msg	13082	13082	speech	[V] site
+msg	13083	13083	narration	[V] site
+msg	13084	13085	speech	[V] site
+msg	13086	13086	narration	[V] site
+msg	13087	13092	speech	[V] site
+msg	13093	13093	narration	[V] site
+msg	13094	13094	speech	[V] site
+msg	13095	13096	narration	[V] site
+msg	13097	13100	speech	[V] site
+msg	13101	13101	narration	[V] site
+msg	13102	13104	speech	[V] site
+msg	13105	13105	choice	[V] site
+msg	13106	13106	speech	[V] site
+msg	13107	13108	narration	[V] site
+msg	13109	13109	speech	[V] site
+msg	13110	13111	narration	[V] site
+msg	13112	13114	speech	[V] site
+msg	13115	13115	choice	[V] site
+msg	13116	13117	speech	[V] site
+msg	13118	13118	narration	[V] site
+msg	13119	13120	speech	[V] site
+msg	13121	13122	narration	[V] site
+msg	13123	13124	speech	[V] site
+msg	13125	13125	choice	[V] site
+msg	13126	13127	speech	[V] site
+msg	13128	13128	narration	[V] site
+msg	13129	13130	speech	[V] site
+msg	13131	13132	narration	[V] site
+msg	13133	13134	speech	[V] site
+msg	13135	13135	choice	[V] site
+msg	13136	13136	speech	[V] site
+msg	13137	13137	narration	[V] site
+msg	13138	13140	speech	[V] site
+msg	13141	13141	still	[V] site
+msg	13142	13143	narration	[V] site
+msg	13144	13146	speech	[V] site
+msg	13147	13148	narration	[V] site
+msg	13149	13149	still	[V] site
+msg	13150	13152	speech	[V] site
+msg	13153	13153	choice	[V] site
+msg	13154	13154	speech	[V] site
+msg	13155	13156	narration	[V] site
+msg	13157	13159	speech	[V] site
+msg	13160	13160	narration	[V] site
+msg	13161	13161	speech	[V] site
+msg	13162	13162	still	[V] site
+msg	13163	13164	narration	[V] site
+msg	13165	13165	speech	[V] site
+msg	13166	13166	still	[V] site
+msg	13167	13167	narration	[V] site
+msg	13168	13168	speech	[G] event dialogue
+msg	13169	13171	narration	[V] site
+msg	13172	13174	speech	[V] site
+msg	13175	13176	narration	[V] site
+msg	13177	13177	speech	[V] site
+msg	13178	13179	narration	[V] site
+msg	13180	13180	speech	[V] site
+msg	13181	13181	narration	[V] site
+msg	13182	13185	speech	[V] site
+msg	13186	13187	narration	[V] site
+msg	13188	13191	speech	[V] site
+msg	13192	13193	narration	[V] site
+msg	13194	13194	speech	[V] site
+msg	13195	13196	narration	[V] site
+msg	13197	13197	speech	[V] site
+msg	13198	13198	narration	[V] site
+msg	13199	13202	speech	[V] site
+msg	13203	13210	narration	[V] site
+msg	13211	13212	speech	[V] site
+msg	13213	13213	narration	[V] site
+msg	13214	13214	speech	[V] site
+msg	13215	13215	story-desc	[V] story description (select screen 0x38B664: plain SetText, 15 cells x 14 lines, measured phase 3 session 11)
+msg	13216	13216	narration	[G] trial narration
+msg	13217	13242	speech	[V 25 G 1] site 25; trial dialogue 1
+msg	13243	13243	narration	[V] site
+msg	13244	13248	speech	[V] site
+msg	13249	13250	narration	[V 1 G 1] site 1; trial narration 1
+msg	13251	13280	speech	[V] site
+msg	13281	13281	narration	[V] site
+msg	13282	13284	speech	[V] site
+msg	13285	13286	narration	[V 1 G 1] site 1; trial narration 1
+msg	13287	13314	speech	[V] site
+msg	13315	13315	narration	[V] site
+msg	13316	13318	speech	[V] site
+msg	13319	13320	narration	[V 1 G 1] site 1; trial narration 1
+msg	13321	13334	speech	[V] site
+msg	13335	13336	duel	[I] site
+msg	13337	13339	speech	[G] trial dialogue
+msg	13340	13341	duel	[I] site
+msg	13342	13353	speech	[V 6 G 6] trial dialogue 6; site 6
+msg	13354	13354	narration	[V] site
+msg	13355	13359	speech	[V] site
+msg	13360	13361	narration	[V 1 G 1] site 1; trial narration 1
+msg	13362	13383	speech	[V] site
+msg	13384	13389	duel	[I] site
+msg	13390	13395	speech	[G] trial dialogue
+msg	13396	13398	duel	[I] site
+msg	13399	13400	speech	[G] trial dialogue
+msg	13401	13402	duel	[I] site
+msg	13403	13407	speech	[G] trial dialogue
+msg	13408	13408	log	[V] site
+msg	13409	13414	speech	[V] site
+msg	13415	13415	narration	[V] site
+msg	13416	13419	speech	[V] site
+msg	13420	13421	narration	[V 1 G 1] site 1; trial narration 1
+msg	13422	13431	speech	[V] site
+msg	13432	13433	narration	[V] site
+msg	13434	13444	speech	[V] site
+msg	13445	13446	duel	[I] site
+msg	13447	13450	speech	[G] trial dialogue
+msg	13451	13452	duel	[I] site
+msg	13453	13456	speech	[G] trial dialogue
+msg	13457	13458	duel	[I] site
+msg	13459	13461	speech	[G] trial dialogue
+msg	13462	13463	duel	[I] site
+msg	13464	13473	speech	[V 5 G 5] trial dialogue 5; site 5
+msg	13474	13474	still	[V] site
+msg	13475	13475	narration	[G] trial narration
+msg	13476	13485	speech	[V] site
+msg	13486	13487	narration	[V] site
+msg	13488	13494	speech	[V] site
+msg	13495	13496	duel	[I] site
+msg	13497	13499	speech	[G] trial dialogue
+msg	13500	13504	duel	[I] site
+msg	13505	13516	speech	[V 10 G 2] site 10; trial dialogue 2
+msg	13517	13517	still	[V] site
+msg	13518	13518	narration	[G] trial narration
+msg	13519	13526	speech	[V] site
+msg	13527	13528	narration	[V] site
+msg	13529	13539	speech	[V] site
+msg	13540	13541	duel	[I] site
+msg	13542	13544	speech	[G] trial dialogue
+msg	13545	13546	duel	[I] site
+msg	13547	13554	speech	[V 3 G 5] trial dialogue 5; site 3
+msg	13555	13555	still	[V] site
+msg	13556	13556	story-desc	[V] story description (select screen 0x38B664: plain SetText, 15 cells x 14 lines, measured phase 3 session 11)
+msg	13557	13557	narration	[G] trial narration
+msg	13558	13596	speech	[V 32 G 7] site 32; trial dialogue 7
+msg	13597	13597	narration	[V] site
+msg	13598	13600	speech	[V] site
+msg	13601	13602	narration	[V 1 G 1] site 1; trial narration 1
+msg	13603	13624	speech	[V 16 G 6] site 16; trial dialogue 6
+msg	13625	13625	narration	[V] site
+msg	13626	13629	speech	[V] site
+msg	13630	13631	narration	[V 1 G 1] site 1; trial narration 1
+msg	13632	13645	speech	[V 8 G 6] site 8; trial dialogue 6
+msg	13646	13647	duel	[I] site
+msg	13648	13670	speech	[V 13 G 10] site 13; trial dialogue 10
+msg	13671	13671	narration	[V] site
+msg	13672	13675	speech	[V] site
+msg	13676	13677	narration	[V 1 G 1] site 1; trial narration 1
+msg	13678	13697	speech	[V 14 G 6] site 14; trial dialogue 6
+msg	13698	13700	duel	[I] site
+msg	13701	13719	speech	[V 9 G 10] trial dialogue 10; site 9
+msg	13720	13720	narration	[V] site
+msg	13721	13722	speech	[V] site
+msg	13723	13724	narration	[V 1 G 1] site 1; trial narration 1
+msg	13725	13758	speech	[V 27 G 7] site 27; trial dialogue 7
+msg	13759	13759	narration	[V] site
+msg	13760	13764	speech	[V] site
+msg	13765	13766	narration	[V 1 G 1] site 1; trial narration 1
+msg	13767	13778	speech	[V 4 G 8] trial dialogue 8; site 4
+msg	13779	13780	duel	[I] site
+msg	13781	13783	speech	[G] trial dialogue
+msg	13784	13785	duel	[I] site
+msg	13786	13793	speech	[V 3 G 5] trial dialogue 5; site 3
+msg	13794	13794	still	[V] site
+msg	13795	13795	narration	[G] trial narration
+msg	13796	13833	speech	[V 30 G 8] site 30; trial dialogue 8
+msg	13834	13834	still	[V] site
+msg	13835	13835	narration	[G] trial narration
+msg	13836	13874	speech	[V 29 G 10] site 29; trial dialogue 10
+msg	13875	13875	still	[V] site
+msg	13876	13876	story-desc	[V] story description (select screen 0x38B664: plain SetText, 15 cells x 14 lines, measured phase 3 session 11)
+msg	13877	13877	narration	[G] trial narration
+msg	13878	13904	speech	[V] site
+msg	13905	13906	duel	[I] site
+msg	13907	13909	speech	[G] trial dialogue
+msg	13910	13911	duel	[I] site
+msg	13912	13926	speech	[V 10 G 5] site 10; trial dialogue 5
+msg	13927	13927	narration	[V] site
+msg	13928	13930	speech	[V] site
+msg	13931	13932	narration	[V 1 G 1] site 1; trial narration 1
+msg	13933	13966	speech	[V] site
+msg	13967	13968	narration	[V 1 G 1] site 1; trial narration 1
+msg	13969	13993	speech	[V 19 G 6] site 19; trial dialogue 6
+msg	13994	13994	narration	[V] site
+msg	13995	13998	speech	[V] site
+msg	13999	14000	narration	[V 1 G 1] site 1; trial narration 1
+msg	14001	14073	speech	[V] site
+msg	14074	14074	narration	[V] site
+msg	14075	14076	speech	[V] site
+msg	14077	14078	narration	[V 1 G 1] site 1; trial narration 1
+msg	14079	14099	speech	[V 15 G 6] site 15; trial dialogue 6
+msg	14100	14100	narration	[V] site
+msg	14101	14102	speech	[V] site
+msg	14103	14104	narration	[V 1 G 1] site 1; trial narration 1
+msg	14105	14133	speech	[V 21 G 8] site 21; trial dialogue 8
+msg	14134	14134	still	[V] site
+msg	14135	14135	narration	[G] trial narration
+msg	14136	14163	speech	[V 19 G 9] site 19; trial dialogue 9
+msg	14164	14164	still	[V] site
+msg	14165	14167	speech	[V] site
+msg	14168	14168	still	[V] site
+msg	14169	14169	narration	[G] trial narration
+msg	14170	14199	speech	[V 22 G 8] site 22; trial dialogue 8
+msg	14200	14200	still	[V] site
+msg	14201	14201	story-desc	[V] story description (select screen 0x38B664: plain SetText, 15 cells x 14 lines, measured phase 3 session 11)
+msg	14202	14202	narration	[G] trial narration
+msg	14203	14219	speech	[V] site
+msg	14220	14221	narration	[V 1 G 1] site 1; trial narration 1
+msg	14222	14245	speech	[V 21 G 3] site 21; trial dialogue 3
+msg	14246	14247	narration	[V 1 G 1] site 1; trial narration 1
+msg	14248	14264	speech	[V 15 G 2] site 15; trial dialogue 2
+msg	14265	14266	narration	[V 1 G 1] site 1; trial narration 1
+msg	14267	14288	speech	[V 15 G 7] site 15; trial dialogue 7
+msg	14289	14289	still	[V] site
+msg	14290	14290	story-desc	[V] story description (select screen 0x38B664: plain SetText, 15 cells x 14 lines, measured phase 3 session 11)
+msg	14291	14291	narration	[G] trial narration
+msg	14292	14317	speech	[V 19 G 7] site 19; trial dialogue 7
+msg	14318	14319	narration	[V 1 G 1] site 1; trial narration 1
+msg	14320	14336	speech	[V 11 G 6] site 11; trial dialogue 6
+msg	14337	14338	narration	[V 1 G 1] site 1; trial narration 1
+msg	14339	14348	speech	[V 4 G 6] trial dialogue 6; site 4
+msg	14349	14355	duel	[I] site
+msg	14356	14364	speech	[V 4 G 5] trial dialogue 5; site 4
+msg	14365	14366	narration	[V 1 G 1] site 1; trial narration 1
+msg	14367	14383	speech	[V 10 G 7] site 10; trial dialogue 7
+msg	14384	14385	duel	[I] site
+msg	14386	14387	speech	[G] trial dialogue
+msg	14388	14390	duel	[I] site
+msg	14391	14399	speech	[V 4 G 5] trial dialogue 5; site 4
+msg	14400	14400	still	[V] site
+msg	14401	14401	speech	[G] trial dialogue
+msg	14402	14473	desc-1line	[G] trial period / condition / notice
+msg	14474	14480	speech	[V] site
+msg	14481	14483	desc-1line	[G] trial period / condition / notice
+msg	14484	14484	still	[V] site
+msg	14485	14497	speech	[V] site
+msg	14498	14509	still	[V] site
+msg	14510	14511	narration	[V] site
+msg	14512	14521	still	[V] site
+msg	14522	14532	speech	[V] site
+msg	14533	14533	still	[V] site
+msg	14534	14537	speech	[V] site
+msg	14538	14539	still	[V] site
+msg	14540	14541	speech	[V] site
+msg	14542	14542	still	[V] site
+msg	14543	14543	desc-1line	[G] trial period / condition / notice
+msg	14544	15701	name	[V] name token table
+msg	15702	15703	desc-1line	[G] training UI line
+msg	15704	15704	narration	[V] site
+msg	15705	15713	desc-1line	[G] training UI line
+msg	15714	15777	speech	[V] site 39; via jump/call 25
+msg	15778	15779	narration	[V] site
+msg	15780	15846	speech	[V] site 44; via jump/call 23
+msg	15847	15848	desc-1line	[G] training UI line
+msg	15849	15912	speech	[V] via jump/call 39; site 25
+msg	15913	15922	desc-1line	[I 9 G 1] site 9; training UI line 1
+msg	15923	15925	still	[V] site
+msg	15926	15928	speech	[V] site 2; via jump/call 1
+msg	15929	15929	narration	[V] site
+msg	15930	15932	speech	[V] site 2; via jump/call 1
+msg	15933	15933	narration	[V] site
+msg	15934	15936	speech	[V] site 2; via jump/call 1
+msg	15937	15938	narration	[V] site
+msg	15939	15946	speech	[V] via jump/call 6; site 2
+msg	15947	15947	choice	[I] site
+msg	15948	15979	speech	[V 24 G 8] site 14; via jump/call 10; training dialogue 8
+msg	15980	15986	narration	[V] site
+msg	15987	15989	still	[V] site
+msg	15990	15991	narration	[V] site
+msg	15992	15992	still	[V] site
+msg	15993	15994	speech	[G] training dialogue
+msg	15995	15996	desc-1line	[G] training UI line
+msg	15997	16011	speech	[V] via jump/call 10; site 5
+rtdn	0	719	bio	[V] officer biography (JP 4 lines x 36 cells; box 368 px x 4 lines, emulator 2026-12-12)

@@ -1,0 +1,2256 @@
+@7112
+Nonsense! Did you really think I would grant such a request?
+@7112.1
+I refuse! What a pity you won't get to profit while we fight!
+@7112.2
+Know who you are talking to. I won't have my army made light of like this!
+@7113
+Our army has no strength to spare for that. Please ask another time.
+@7113.1
+Our army has its own strategy. I cannot take on that request.
+@7113.2
+With an army as strong as yours, surely you have no need of ours?
+@7114
+Our army has no strength to spare for that. You will have to ask another time.
+@7114.1
+Our army has its own strategy. I can't take that on.
+@7114.2
+With an army as strong as yours, you hardly need ours, do you?
+@7115
+I am sorry, but we are in no state to send troops. Please ask another time.
+@7115.1
+I meant to agree, but my officers stopped me. Perhaps another time.
+@7115.2
+I know it is a request from a friend, but please give up on it this time.
+@7116
+I'm sorry, but we are in no state to send troops now. Ask me another time.
+@7116.1
+I meant to agree, but my officers stopped me... Forgive me.
+@7116.2
+I know it is a request from a friend, but you must give up on it this time.
+@7117
+Nonsense... Did you truly think I would grant such a request?
+@7117.1
+I refuse. What a pity you won't profit while others fight.
+@7117.2
+Consider whom you address, and kindly stop making light of our army.
+@7118
+Nonsense! Did you think I would grant such a request?
+@7118.1
+I refuse! Too bad you won't get to profit while we fight!
+@7118.2
+Watch who you're talking to! I've had enough of you scorning my army!
+@7119
+Our army has no strength to spare for that. Kindly ask another time.
+@7120
+Our army has no strength to spare for that. Ask me another time.
+@7120.1
+Our army has its own strategy. I can't take that on.
+@7120.2
+With an army as strong as yours, you have no need of ours.
+@7121
+The <force0.ﾇ> army has accepted the request for troops against <place0.｣>.
+@7122
+The <force0.ﾇ> army has cancelled its joint campaign with the <force1.ﾇ> army.
+@7123
+The <force0.ﾇ> army has refused the request for troops against <place0.｣>.
+@7125
+Would you please release <officer2.ﾚ> of our army?
+@7125.1
+I beg you. Couldn't you somehow give <officer2.ﾚ> back?
+@7125.2
+We, too, want this settled peacefully... Please release <officer2.ﾚ>.
+@7125.3
+Our army cannot do without <officer2.ﾚ>. Couldn't you reconsider?
+@7126
+Will you not release <officer2.ﾚ> of our army?
+@7126.1
+I ask you. I want <officer2.ﾚ> returned, one way or another.
+@7126.2
+We, too, want this settled peacefully... Release <officer2.ﾚ>, I ask you.
+@7126.3
+Our army cannot do without <officer2.ﾚ>. Can nothing be done?
+@7127
+Would you kindly release <officer2.ﾚ> of our army?
+@7127.1
+I humbly beg you. Please return <officer2.ﾚ> to us.
+@7127.2
+We, too, wish to settle this peacefully... I ask you to release <officer2.ﾚ>.
+@7127.3
+Our army cannot do without <officer2.ﾚ>. Please, show us mercy...
+@7129
+When asked like that, I cannot refuse. I will return the prisoner at once.
+@7129.1
+Very well. I will set the prisoner free at once.
+@7129.2
+Rest assured. On the name of <officer0.ﾚ>, I will release the prisoner.
+@7130
+When you ask so nicely, I can't refuse. I'll return the prisoner at once.
+@7130.1
+All right. I'll set the prisoner free at once.
+@7130.2
+Don't worry. On the name of <officer0.ﾚ>, I will release the prisoner.
+@7131
+I will release the prisoner as a special favor. Do not defy our army again.
+@7131.1
+A favor done now may be useful later... Very well, I will hand the prisoner over.
+@7131.2
+I will make an exception and release the prisoner. But there will be no next time.
+@7132
+I'll release the prisoner as a special favor. Don't defy our army again.
+@7132.1
+A favor done now could be useful later... Very well, I'll hand the prisoner over.
+@7132.2
+Just this once, I'll release the prisoner. But there won't be a next time!
+@7133
+Very well. Please do not forget our army's good faith.
+@7133.1
+When asked like this, I cannot refuse. I will return the prisoner.
+@7133.2
+I have no particular objection. I will release the prisoner.
+@7134
+Very well. Do not forget our army's good faith.
+@7134.1
+When asked like this, I can hardly refuse. I'll return the prisoner.
+@7134.2
+I have no particular objection. I'll release the prisoner.
+@7135
+When asked like that, I cannot refuse. I shall return the prisoner at once.
+@7135.2
+Please rest assured. On the name of <officer0.ﾚ>, I shall release the prisoner.
+@7136
+When asked like that, I cannot refuse. I shall return the prisoner at once.
+@7136.1
+Hm, very well. I shall set the prisoner free at once.
+@7136.2
+Rest easy. On the name of <officer0.ﾚ>, I shall release the prisoner.
+@7137
+I will release the prisoner as a special favor. Kindly do not defy our army again.
+@7137.1
+A favor done now may be useful later... Very well, I will hand the prisoner over.
+@7138
+I'll release the prisoner as a special favor. Don't you dare defy my army again!
+@7138.1
+A favor done now could come in handy later... Fine, take the prisoner.
+@7138.2
+Just this once, I'll let the prisoner go! But don't count on a next time.
+@7139
+Very well. Kindly do not forget our army's good faith.
+@7140
+Very well. Do not forget our army's good faith.
+@7140.1
+When asked like this, I can hardly refuse. I shall return the prisoner.
+@7140.2
+Hm, I have no particular objection. I shall release the prisoner.
+@7142
+I would like to accept, but would you not at least release <officer2.ﾚ>?
+@7142.1
+You should be holding <officer2.ﾚ> of our army. First, release <officer2.ﾚ>.
+@7142.2
+I am sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7143
+I'd like to accept, but couldn't you release <officer2.ﾚ> first?
+@7143.1
+You're holding <officer2.ﾚ> of our army, aren't you? First, release <officer2.ﾚ>.
+@7143.2
+I'm sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7144
+What a thing to ask... First, release <officer2.ﾚ>. Then we can talk.
+@7144.1
+Please release <officer2.ﾚ>. That is the least we require.
+@7144.2
+Release <officer2.ﾚ> first, and show us some good faith, would you?
+@7145
+What a thing to ask... First, release <officer2.ﾚ>! Then we can talk!
+@7145.1
+Release <officer2.ﾚ>! That is the least I require!
+@7145.2
+Release <officer2.ﾚ> first, and let's see some good faith from you.
+@7146
+If <officer2.ﾚ>, who is held prisoner, is released, I will accept.
+@7146.1
+The release of <officer2.ﾚ> is my condition. If you agree to it, I will accept.
+@7146.2
+Unless we negotiate as equals, it is not worth it. <officer2.ﾚ> must be released.
+@7147
+If you release <officer2.ﾚ>, who is held prisoner, I might accept.
+@7147.1
+The release of <officer2.ﾚ> is my condition. If you agree, I'll accept.
+@7147.2
+Unless we deal as equals, it's not worth it. <officer2.ﾚ> must be released.
+@7148
+I would like to accept, but would you not release <officer2.ﾚ> first?
+@7148.1
+Are you not holding <officer2.ﾚ> of our army? First, release <officer2.ﾚ>.
+@7148.2
+I am very sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7149
+I would like to accept... but release <officer2.ﾚ> first, will you?
+@7149.1
+You're holding <officer2.ﾚ> of our army, aren't you? First, release <officer2.ﾚ>.
+@7149.2
+Sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7150.1
+Kindly release <officer2.ﾚ>. That is the least we require.
+@7150.2
+Release <officer2.ﾚ> first, and kindly show us some good faith.
+@7151
+What drivel... First, release <officer2.ﾚ>. Then we can talk.
+@7151.1
+Release <officer2.ﾚ>. That is the least I demand.
+@7151.2
+Release <officer2.ﾚ> first, and let me see some good faith from you.
+@7152
+If <officer2.ﾚ>, who is held prisoner, is released, I will hand over ours too.
+@7152.1
+The release of <officer2.ﾚ> is my condition. If you agree, I will release ours.
+@7153
+If you release <officer2.ﾚ>, who is held prisoner, I'll hand over ours too.
+@7153.1
+The release of <officer2.ﾚ> is my condition. If you agree, I'll release ours.
+@7485
+Form ranks! Charge on my signal and finish off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7485.1
+Everyone, <tactic0.a>! Shoot down <officer1.ﾚ>'s unit as you ride straight through!
+@7485.2
+Cavalry, are you ready? We will drive off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7486
+Ready your bows! Close in on <officer1.ﾚ>'s unit and loose <tactic0.a> together!
+@7486.1
+Men, prepare for <tactic0.a>! Gallop past the enemy's front and loose arrow after arrow!
+@7486.2
+Prepare for <tactic0.a>! Show them what our mounted archers can do!
+@7487
+Form ranks! Charge on my signal and finish off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7487.1
+Everyone, <tactic0.a>! Shoot down <officer1.ﾚ>'s unit and ride straight through!
+@7487.2
+Cavalry, ready? We drive off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7489
+Raise your crossbows! Concentrate on one part of the garrison... <tactic0.a>!
+@7489.1
+Take aim! Shoot down the garrison with <tactic0.a>!
+@7489.2
+Pick your targets! <tactic0.a> where the garrison stands thickest!
+@7490
+Everyone, aim well at the enemy garrison! We will mow them down with <tactic0.a>!
+@7490.1
+Pick your targets! We will use <tactic0.a> where the garrison stands thickest!
+@7490.2
+Take aim! We will break the enemy garrison's spirit with <tactic0.a>!
+@7491
+Raise those crossbows! Hit one part of the garrison hard... <tactic0.a>!
+@7491.1
+Take aim! Shoot that garrison down with <tactic0.a>!
+@7491.2
+Pick your targets! <tactic0.a> into the thick of the garrison!
+@7492
+Everyone, aim well at the enemy garrison! Mow them down with <tactic0.a>!
+@7492.1
+Pick your targets! We use <tactic0.a> where the garrison is thickest!
+@7492.2
+Take aim! Break the enemy garrison's spirit with <tactic0.a>!
+@7493
+Raise your crossbows! Concentrate on one part of the enemy line... <tactic0.a>!
+@7493.1
+Take aim! Shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7493.2
+Pick your targets! Focus <tactic0.a> where <officer1.ﾚ>'s unit is thickest!
+@7494
+Everyone, aim well at <officer1.ﾚ>'s unit! We will mow them down with <tactic0.a>!
+@7494.1
+Pick your targets! We will use <tactic0.a> where <officer1.ﾚ>'s unit is thickest!
+@7494.2
+Take aim! We will break the spirit of <officer1.ﾚ>'s unit with <tactic0.a>!
+@7495
+Raise those crossbows! Hit one part of the enemy line hard... <tactic0.a>!
+@7495.1
+Take aim! Shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7495.2
+Pick your targets! Focus <tactic0.a> into the thick of <officer1.ﾚ>'s unit!
+@7496
+Everyone, aim well at <officer1.ﾚ>'s unit! Mow them down with <tactic0.a>!
+@7496.1
+Pick your targets! We use <tactic0.a> where <officer1.ﾚ>'s unit is thickest!
+@7496.2
+Take aim! Break the spirit of <officer1.ﾚ>'s unit with <tactic0.a>!
+@7498
+Split the archers into squads! Take turns with <tactic0.a> and scatter the garrison!
+@7498.1
+Men, <tactic0.a>! No need to aim, just keep shooting!
+@7498.2
+Prepare for <tactic0.a>! Keep shooting until I give the signal!
+@7499
+Everyone, <tactic0.a>! Silence the garrison with a ceaseless attack!
+@7499.1
+Take position for <tactic0.a>! Rain every arrow we have down on the enemy garrison!
+@7499.2
+Ready for <tactic0.a>? Shoot on my signal! Pierce the enemy garrison!
+@7153.2
+Unless we deal as equals, it is not worth it. <officer2.ﾚ> must be released.
+@7155
+Even friends must observe courtesy... Would you not pay at least <num0> gold?
+@7155.1
+<officer2.ﾚ> is a person of note. Would you not pay at least <num0> gold?
+@7155.2
+I am sorry, but I would like some <num0> gold in return.
+@7156
+Even friends must observe courtesy... I'd like at least <num0> gold.
+@7156.1
+<officer2.ﾚ> is a person of note. You can pay at least <num0> gold.
+@7156.2
+I'm sorry, but I'd like some <num0> gold.
+@7157
+Surely you have not sunk so low as to begrudge gold for your officer's safety? I will take <num0> gold.
+@7157.1
+<officer2.ﾚ> is a person of note. Without at least <num0> gold, there is nothing to discuss.
+@7157.2
+Considering all that has passed between us, isn't <num0> gold cheap?
+@7158
+Surely you haven't sunk so low as to begrudge gold for your officer's safety? I'll take <num0> gold!
+@7158.1
+<officer2.ﾚ> is a person of note. Without at least <num0> gold, there's nothing to discuss!
+@7158.2
+Considering all that has passed between us, <num0> gold is cheap, isn't it?
+@7159
+If I receive <num0> gold, I will hand the prisoner over.
+@7159.1
+<num0> gold is my condition. If you agree to it, I will release the prisoner.
+@7159.2
+For <officer2.ﾚ>'s sake, surely <num0> gold is no great loss?
+@7160
+Pay <num0> gold and I'll hand the prisoner over.
+@7160.1
+<num0> gold is my condition. If you agree, I'll release the prisoner.
+@7161
+Even friends must observe courtesy... Would you not kindly pay at least <num0> gold?
+@7161.1
+<officer2.ﾚ> is a person of note. Would you not kindly pay at least <num0> gold?
+@7161.2
+I am very sorry, but I would like some <num0> gold in return.
+@7162
+Even friends must observe courtesy... Will you not pay at least <num0> gold?
+@7162.1
+<officer2.ﾚ> is a person of note. You will pay at least <num0> gold.
+@7162.2
+Sorry, but I'd like some <num0> gold.
+@7163
+Surely you have not sunk so low as to begrudge gold for your officer's safety? I shall take <num0> gold.
+@7163.1
+<officer2.ﾚ> is a person of note. Without at least <num0> gold, there is nothing to discuss.
+@7163.2
+Considering all that has passed between us, is <num0> gold not cheap?
+@7164
+Surely you haven't sunk so low as to begrudge gold for your officer's safety? Pay me <num0> gold!
+@7164.1
+<officer2.ﾚ> is a person of note. Without at least <num0> gold, there's nothing to discuss!
+@7164.2
+Considering all that has passed between us, isn't <num0> gold cheap?
+@7165.2
+For <officer2.ﾚ>'s sake, surely <num0> gold is no great loss to you?
+@7166
+Pay <num0> gold and I will hand the prisoner over.
+@7166.1
+<num0> gold is my condition. If you agree, I will release the prisoner.
+@7166.2
+For <officer2.ﾚ>'s sake, <num0> gold is no great loss, is it?
+@7168
+You ask a great deal. I would like at least <item0.C> in return.
+@7168.1
+For both our sakes and for <officer2.ﾚ>, would you not give me <item0.C>?
+@7168.2
+I am sorry, but could I not at least have <item0.C>?
+@7169
+You ask a great deal. I'd like at least <item0.C> in return.
+@7169.1
+For both our sakes and for <officer2.ﾚ>, I'd like you to give me <item0.C>.
+@7169.2
+I'm sorry, but couldn't you at least give me <item0.C>?
+@7170
+How very convenient for you. Can you not at least offer <item0.C>?
+@7170.1
+Without <item0.C> at the least, there is nothing to discuss. If you refuse, please leave.
+@7170.2
+If I receive <item0.C>, I will accept that as a sign of good faith.
+@7171
+How very convenient for you! Can't you at least offer <item0.C>?
+@7171.1
+Without <item0.C> at the least, there's nothing to discuss! If you don't like it, you may leave.
+@7171.2
+Hand over <item0.C>, and I'll accept that as a sign of good faith.
+@7172
+<officer2.ﾚ> is a person of note. If I receive <item0.C>, I will hand the prisoner over.
+@7172.1
+<item0.C> is my condition. If you give it to me, I will gladly release the prisoner.
+@7172.2
+For <officer2.ﾚ>'s sake, surely <item0.C> is no great loss?
+@7173
+<officer2.ﾚ> is a person of note. If I get <item0.C>, I'll hand the prisoner over.
+@7173.1
+<item0.C> is my condition. If you give it to me, I'll gladly release the prisoner.
+@7174.1
+For both our sakes and for <officer2.ﾚ>, would you not kindly give me <item0.C>?
+@7174.2
+I am very sorry, but might I not at least have <item0.C>?
+@7175
+You ask a great deal. I would like at least <item0.C> in return...
+@7175.1
+For both our sakes and for <officer2.ﾚ>, will you not give me <item0.C>?
+@7175.2
+Sorry, but will you not at least give me <item0.C>?
+@7176.1
+Without <item0.C> at the least, there is nothing to discuss. If you refuse, you shall leave.
+@7177
+How very convenient for you. Can you not even offer <item0.C>?
+@7177.1
+Without <item0.C> at the least, there's nothing to discuss. If you don't like it, leave.
+@7177.2
+Hand over <item0.C>, and I'll accept that as a sign of good faith.
+@7178.2
+For <officer2.ﾚ>'s sake, surely <item0.C> is no great loss to you?
+@7179
+<officer2.ﾚ> is a person of note. If I get <item0.C>, I will hand the prisoner over.
+@7179.1
+<item0.C> is my condition. If you give it to me, I will gladly release the prisoner.
+@7179.2
+For <officer2.ﾚ>'s sake, <item0.C> is no great loss, is it?
+@7181
+I am sorry, but I cannot release <officer2.ﾚ> now. Please ask another time.
+@7182
+I'm sorry, but I can't release <officer2.ﾚ> now. Ask me another time.
+@7182.1
+I meant to grant it, but my officers stopped me... I'm sorry.
+@7182.2
+I know it is a request from a friend, but please give up on it this time.
+@7183
+How could I release <officer2.ﾚ>, who bears us a grudge? Please leave.
+@7183.1
+Your shamelessness knows no bounds. Please leave at once!
+@7183.2
+I cannot possibly grant such a demand. Know your place!
+@7184
+Don't talk nonsense! Do you think I could release <officer2.ﾚ>, who bears us a grudge?!
+@7184.1
+Your shamelessness knows no bounds. Get out of my sight!
+@7184.2
+Of course I won't grant such a demand. Know your place!
+@7185
+That is out of the question. Let us pretend this was never discussed.
+@7185.1
+Releasing <officer2.ﾚ> would be like opening a tiger's cage... Please give up.
+@7185.2
+I refuse. I cannot needlessly add to my enemies.
+@7186
+That's out of the question. Let's pretend this was never discussed.
+@7186.1
+Releasing <officer2.ﾚ> would be like opening a tiger's cage... Give up.
+@7186.2
+I refuse. I can't needlessly add to my enemies, can I?
+@7188
+Sorry, but I cannot release <officer2.ﾚ> now. Ask me another time.
+@7188.2
+I know it is a request from a friend, but please give up on it this time.
+@7189
+Do you think I could release <officer2.ﾚ>, who bears us a grudge?! Kindly leave.
+@7189.1
+Your shamelessness knows no bounds! I must ask you to leave at once!
+@7190
+Don't talk nonsense! You think I could release <officer2.ﾚ>, who bears us a grudge?!
+@7190.1
+Your shamelessness knows no bounds! Get out of here!
+@7190.2
+As if I would grant such a demand. Know your place!
+@7191.2
+I refuse. I cannot needlessly add to my enemies.
+@7192
+That is out of the question. Let us forget this was ever discussed.
+@7192.1
+Releasing <officer2.ﾚ> would be like opening a tiger's cage... Give up this time.
+@7192.2
+I refuse. I can't needlessly add to my enemies.
+@7193
+<officer0.ﾚ> refused to hand over <officer1.ﾚ>.
+@7195
+I've brought these gifts as a greeting. Please accept them.
+@7195.1
+I've brought you a gift with my own hands. You'll accept it, won't you?
+@7195.2
+It's only a small thing, but please accept it.
+@7196
+I have brought these gifts as a greeting. Please do accept them.
+@7196.1
+I have brought you a gift with my own hands. Please do accept it.
+@7196.2
+It is only a small gift, but please accept it.
+@7197
+These are tokens of my lord's goodwill. Please accept them.
+@7197.1
+I've brought a gift from my lord, <officer2.ﾚ>. Please accept it.
+@7197.2
+I've brought these gifts as a greeting. You'll accept them, won't you?
+@7198
+I have brought these gifts as a greeting. Accept them.
+@7198.1
+I have brought you a gift with my own hands. You will accept it, won't you?
+@7198.2
+It is only a small thing, but I hope you will accept it.
+@7199
+I have brought these gifts as a greeting. I would like you to accept them.
+@7199.1
+I have brought you a gift with my own hands. I hope you will accept it.
+@7199.2
+It is only a small gift, but I hope you will accept it.
+@7200
+These are tokens of my lord's goodwill. I hope you will accept them.
+@7200.1
+I have brought a gift from my lord, <officer2.ﾚ>. I hope you will accept it.
+@7200.2
+I have brought these gifts as a greeting. You will accept them, won't you?
+@7201
+These are tokens of my lord's goodwill. Please do accept them.
+@7201.1
+I have brought a gift from my lord, <officer2.ﾚ>. Please do accept it.
+@7201.2
+I have brought these gifts as a greeting. Please be so kind as to accept them.
+@7202
+This is a small token of goodwill. Please do accept it.
+@7202.1
+I have brought you a gift with my own hands. Please do accept it.
+@7204
+You need not go to such trouble. Our army's views will not change.
+@7204.1
+I am sorry you always go to such trouble for us.
+@7204.2
+Thank you for your kindness. We will put these gifts to good use.
+@7205
+You needn't go to such trouble. Our army's views won't change.
+@7205.1
+I'm sorry you always go to such trouble.
+@7205.2
+Thank you for your kindness. We'll put these gifts to good use.
+@7206
+A gift like this is only to be expected. Do not forget such courtesy in the future.
+@7206.1
+I do not intend to feel indebted, but I will take it for now.
+@7206.2
+It seems you understand a little of how things work.
+@7207
+A gift like this is only to be expected. I'd like you to remember such courtesy in the future.
+@7207.1
+I don't intend to feel indebted, but I'll take it off your hands for now.
+@7207.2
+Hmm... It seems you're starting to understand how things work.
+@7208
+How generous. We will put this to good use.
+@7208.1
+I see your sincerity clearly. I will give your goodwill due consideration.
+@7208.2
+How generous. Thank you.
+@7209
+How generous. We'll put this to good use.
+@7209.1
+I see your sincerity clearly. I'll give your goodwill due consideration.
+@7209.2
+I gratefully accept. Thank you.
+@7210
+You need not go to such trouble. Our army's views shall not change.
+@7210.1
+I am sorry you always go to such trouble.
+@7210.2
+I thank you for your kindness. We shall put these gifts to good use.
+@7211
+You need not go to such trouble. Our army's views will not change.
+@7211.1
+Sorry you always go to such trouble.
+@7211.2
+I thank you for your kindness. We will put these gifts to good use.
+@7213
+A gift like this is only to be expected. I'd like you to remember such courtesy in the future.
+@7213.1
+I don't intend to feel indebted, but I'll take it for now.
+@7213.2
+Hmm... It seems you're starting to understand how things work.
+@7214
+How generous. We shall put this to good use.
+@7214.2
+How generous. I thank you.
+@7215
+How generous. We will put this to good use.
+@7215.1
+I see your sincerity clearly. I will give your goodwill due consideration.
+@7215.2
+I gratefully accept. Thank you.
+@7217
+Our army is well supplied. Your kind thought is quite enough.
+@7217.1
+Your army has more need of these goods than ours.
+@7217.2
+If I accept any more kindness, I could never repay it. I must respectfully decline.
+@7218
+Our army is well supplied. Your kind thought is quite enough.
+@7218.1
+Your army has more need of these goods than ours.
+@7218.2
+If I accept any more kindness, I could never repay it. I must decline.
+@7219
+So this is what you offer... You think a gift like this will win my favor?
+@7219.1
+To come as an envoy with a gift like this... You amuse me.
+@7219.2
+I am not so foolish as to stray from my path for a little profit.
+@7220
+So this is what you offer... You think a gift like this will win my favor?
+@7220.1
+Coming as an envoy with a gift like this... You amuse me.
+@7220.2
+I'm not so foolish as to stray from my path for a little profit!
+@7221
+Thank you for coming so far, but I cannot accept this time.
+@7221.1
+I have no reason to accept gifts from your army. I decline.
+@7221.2
+Gifts like this always have strings attached. I cannot simply accept them.
+@7222
+Thank you for coming so far, but I can't accept this time. Come back another day.
+@7222.1
+I have no reason to accept gifts from your army. I decline.
+@7222.2
+Gifts like this always have strings attached. I can't simply accept them.
+@7223
+Our army is well supplied. Your kind thought is quite enough.
+@7223.1
+Your army surely has more need of these goods than ours.
+@7224
+Our army is well supplied. Your kind thought is enough.
+@7224.1
+Your army has more need of these goods than ours.
+@7224.2
+If I accept any more kindness, I could never repay it. I decline.
+@7225.1
+To come as an envoy with a gift like this... You do amuse me.
+@7225.2
+I am not so foolish as to stray from my path for a little profit.
+@7226
+So this is what you offer... You think a gift like this will win my favor?
+@7226.2
+I am not so foolish as to stray from my path for a little profit!
+@7227
+Thank you for coming so far, but I cannot accept this time.
+@7228
+Thank you for coming so far, but I cannot accept this time. Come back another day.
+@7228.1
+I have no reason to accept gifts from your army. I decline.
+@7228.2
+Gifts like this always have strings attached. I cannot simply accept them.
+@7229
+<force1.ﾇ> accepted the gift from <force0.ﾇ>.
+@7230
+<force1.ﾇ> did not accept the gift from <force0.ﾇ>.
+@7232
+You have fought this far. You have no regrets, do you? Now, make your decision.
+@7232.1
+I came in person to deliver this ultimatum, to show my sincerity. You do understand, don't you?
+@7232.2
+I am not asking you to surrender. I want you to lend us your strength and walk with us.
+@7233
+You have fought this far. Surely you have no regrets? Now, please decide.
+@7233.1
+I came in person to deliver this ultimatum, to show my sincerity. Please decide gracefully.
+@7233.2
+I am not asking you to surrender. Please lend us your strength and walk with us.
+@7234
+Accept surrender. Then many lives will be saved.
+@7234.1
+The outcome is already decided, and more war is pointless. Now, make your decision.
+@7234.2
+You lack the strength to end this age of chaos. Please, surrender.
+@7235
+You have fought this far. You have no regrets, surely? Please surrender to us.
+@7235.1
+I came in person to deliver this ultimatum, to show my sincerity. You understand, don't you?
+@7235.2
+I'm not asking you to surrender... I want you to lend us your strength and walk with us!
+@7236
+You have fought this far. Surely you have no regrets? Now, decide.
+@7236.1
+I came in person to deliver this ultimatum, to show my sincerity. Decide with dignity.
+@7236.2
+I do not ask you to surrender. I want you to lend us your strength and walk with us.
+@7237
+Accept surrender. Then many lives will be saved.
+@7237.1
+The outcome is already decided, and more war is pointless. Now, decide.
+@7237.2
+You lack the strength to end this age of chaos. I ask you to surrender to us.
+@7238
+Please accept surrender. Then many lives will be saved.
+@7238.1
+The outcome is already decided, and more war is pointless. Please, make your decision.
+@7238.2
+Your army lacks the strength to end this age of chaos. Pray, surrender to us.
+@7239
+You have fought this far. Surely you have no regrets? Please surrender to our army.
+@7239.1
+I have come in person to deliver this ultimatum, to show my sincerity. Please, decide.
+@7239.2
+I do not ask you to surrender... We only wish to borrow your strength and walk together.
+@7241
+I surrender. If we join forces, this age of chaos will surely end.
+@7241.1
+I was prepared for this... From now on, let me fight at your side.
+@7241.2
+I can safely entrust my soldiers to your army. I ask for your good favor from now on.
+@7242
+If we join forces, no one can stand against us. Now this age of chaos will end.
+@7242.1
+I was prepared for this... From now on, let us fight together.
+@7242.2
+I can safely entrust my soldiers to your army. I ask for your good favor.
+@7243
+I accept the ultimatum. But do not think I have surrendered from the heart.
+@7243.1
+I am tired... Do with me as you will.
+@7243.2
+It is bitter to come to this, but I have no choice but to surrender.
+@7244
+I accept the ultimatum. But don't think I've surrendered from the heart.
+@7244.1
+I'm tired... Do as you like...
+@7244.2
+It's bitter to come to this, but I have no choice but to surrender.
+@7245
+My strength was not enough. I will apologize to the fallen later...
+@7245.1
+No one wishes for more ravages of war... I accept surrender.
+@7245.2
+It cannot be helped... For the sake of the realm, I yield...
+@7245.3
+It seems making an enemy of your army was a mistake... I accept surrender.
+@7246
+My strength was not enough... I will apologize to the fallen later...
+@7246.1
+No one wants more ravages of war... I accept surrender.
+@7246.2
+It can't be helped... For the sake of the realm, I yield...
+@7247
+I surrender. If we join forces, this age of chaos shall surely end.
+@7247.1
+I was prepared for this... From now on, kindly let me fight at your side.
+@7248
+If we join forces, no one can stand against us. Now this age of chaos will end.
+@7248.1
+I was prepared for this... From now on, let me fight at your side.
+@7248.2
+I can safely entrust my soldiers to your army. I ask for your good favor from now on.
+@7249
+I accept the ultimatum. But do not think I have surrendered from the heart.
+@7249.1
+My strength and spirit are spent... Do with me as you will.
+@7249.2
+It is bitter to come to this, but I have no choice but to surrender.
+@7250
+I accept the ultimatum. But do not think I surrender from the heart.
+@7250.1
+My strength and spirit are spent... Do with me as you will.
+@7250.2
+It is bitter to come to this, but I have no choice but to surrender.
+@7251.1
+No one wishes for more ravages of war... I shall accept surrender.
+@7252
+My strength was not enough. I will apologize to the fallen later...
+@7252.1
+No one would wish for more ravages of war... I accept surrender.
+@7252.2
+It cannot be helped... For the sake of the realm, I yield...
+@7252.3
+Making an enemy of your army was a mistake, it seems... I accept surrender.
+@7254
+We have been friends until now, but on this I cannot yield. Please leave.
+@7254.1
+Nonsense... No matter who the enemy, our army will never surrender!
+@7254.2
+To think you saw our army that way... How disappointing...
+@7255
+We've been friends until now, but on this I can't yield. Please leave.
+@7255.1
+Enough nonsense. No matter who the enemy, our army will never surrender!
+@7255.2
+To think you saw our army that way... How disappointing...
+@7256
+Is that a declaration of war? Very well. I will make ready for battle.
+@7256.1
+Did I hear you wrong? Aren't you the one who should be surrendering?
+@7256.2
+Nonsense... I must ask you to stop mocking me, <officer0.ﾚ>.
+@7257
+So this is a declaration of war? Very well. Make ready for battle!
+@7257.1
+Don't make me laugh! Aren't you the ones who should surrender?
+@7257.2
+Don't be absurd! Enough of mocking me, <officer0.ﾚ>!
+@7258
+What are you saying?! Even if I am left alone, I will fight to the end!
+@7258.1
+Please leave. Enough of slighting me, <officer0.ﾚ>!
+@7258.2
+Go back to your castle and prepare for battle. We will settle this on the field.
+@7259
+Don't joke with me. Even if I'm left alone, I'll fight to the end!
+@7259.1
+Enough of slighting me, <officer0.ﾚ>! Or your head will roll!
+@7259.2
+Go home and prepare for battle. I'll give you my answer on the battlefield!
+@7260
+We have been friends until now, but on this I shall not yield! Kindly leave.
+@7260.1
+Nonsense... No matter who the enemy, our army shall never surrender!
+@7261
+We have been friends until now, but on this I will not yield. Leave.
+@7261.1
+Stop this nonsense. No matter who the enemy, our army will never surrender!
+@7261.2
+To think you saw our army that way... A pity...
+@7263
+So this is a declaration of war? Very well. Make ready for battle!
+@7263.1
+Don't make me laugh! Aren't you the ones who should surrender?
+@7263.2
+Don't be absurd! Stop mocking me, <officer0.ﾚ>!
+@7264
+What are you saying?! Even if I am left alone, I shall fight to the end!
+@7264.1
+Kindly leave. I ask you to stop slighting me, <officer0.ﾚ>!
+@7264.2
+Please return and prepare for battle. We shall settle this on the field.
+@7265
+Don't joke with me. Even if I'm left alone, I'll fight to the end!
+@7265.1
+Enough of slighting me, <officer0.ﾚ>! I'll cut off your miserable head!
+@7265.2
+Go home and prepare for battle! I'll give you my answer on the battlefield!
+@7267
+You have decided well. That is the act of a wise ruler.
+@7267.1
+Now no blood will be shed in vain. I thank you on behalf of your people.
+@7267.2
+I understand how you must feel... Leave the rest to me.
+@7268
+You have decided well. That is the act of a wise ruler.
+@7268.1
+Now no blood will be shed in vain. I thank you on behalf of your people.
+@7268.2
+I know how you must feel... Leave the rest to me.
+@7269
+You have made a fine decision. That is truly the act of a wise ruler.
+@7269.1
+Now no blood will be shed in vain. I thank you on behalf of your people.
+@7269.2
+I understand how you must feel. Please leave the rest to me.
+@7271
+You are a candle in the wind, yet you cannot see where the times are going.
+@7271.1
+So be it. Next time, I'll show no mercy.
+@7271.2
+One day you'll regret losing your last hope... How pitiful.
+@7271.3
+To shed blood for nothing, for the sake of pride... How pathetic.
+@7271.4
+Unable to make even a simple judgment like this... Your people will lose all faith in you.
+@7272
+You are a candle in the wind, yet you cannot see where the times are going.
+@7272.1
+So be it. Next time, I will show no mercy.
+@7272.2
+One day you will regret losing your last hope... How pitiful.
+@7272.3
+To shed blood for nothing, for the sake of pride... How pathetic.
+@7272.4
+Unable to make even a simple judgment like this... Your people will lose all faith in you.
+@7273
+Your army's fate is a candle in the wind... You cannot see where the times are going.
+@7273.1
+So be it. Next time, I will show no mercy.
+@7273.2
+One day you will regret losing your last hope... How pitiful.
+@7273.3
+To shed blood for nothing, for the sake of pride... How pathetic.
+@7273.4
+Unable to make even a simple judgment like this... Your people will surely lose faith in you.
+@7274
+Your army's fate is a candle in the wind... You cannot see where the times are going.
+@7274.1
+So be it. Next time, I shall show no mercy.
+@7274.2
+One day you shall regret losing your last hope... How pitiful.
+@7274.3
+To shed blood for nothing, for the sake of pride... How pathetic.
+@7274.4
+Unable to make even a simple judgment like this... Your people shall surely lose faith in you.
+@7275
+<force1.ﾇ> accepted the ultimatum from <force0.ﾇ>.
+@7276
+<force1.ﾇ> rejected the ultimatum from <force0.ﾇ>.
+@7278
+I'd like to fight more, but with no enemies around... Everyone, fall back!
+@7278.1
+The enemy must have hidden at the sight of our brave army. No choice. Fall back!
+@7278.2
+All troops, fall back! There are no more enemies around here!
+@7279
+It's not quite enough, but with no enemies there's nothing for it. Everyone, fall back!
+@7279.1
+There seem to be no enemy units nearby... Let's fall back for now.
+@7279.2
+The enemy here has been wiped out... All troops, fall back!
+@7280
+With no enemies, there's no point staying. All troops, withdraw!
+@7280.1
+There's no sign of the enemy anywhere now. Everyone, withdraw!
+@7280.2
+It seems the enemy here has been wiped out... Let's withdraw for now.
+@7281
+It seems the enemy here has been wiped out... Let's fall back quickly.
+@7281.1
+There seems to be no sign of the enemy. Before we suffer needless losses, all troops, withdraw!
+@7281.2
+With no enemies, there's no work for our army here... Let's withdraw for now.
+@7282
+I want to fight more, but with no enemies around... Everyone, fall back!
+@7282.1
+The enemy must have hidden at the sight of our brave army. No choice. Fall back!
+@7282.2
+All troops, fall back! There are no enemies left around here!
+@7283
+Not quite enough, but with no enemies there is nothing for it. Everyone, fall back!
+@7283.1
+There seem to be no enemy units nearby... Let us fall back for now.
+@7283.2
+The enemy here has been wiped out... All troops, fall back!
+@7284
+With no enemies, there is no point staying. All troops, withdraw!
+@7284.1
+There is no sign of the enemy anywhere now. Everyone, withdraw!
+@7284.2
+The enemy here seems to have been wiped out... Let us withdraw for now.
+@7285
+The enemy here seems to have been wiped out... Let us fall back at once.
+@7285.1
+There seems to be no sign of the enemy. Before we suffer needless losses, all troops, withdraw!
+@7285.2
+With no enemies, there is no work for our army here... Let us withdraw for now.
+@7287
+We now attack <officer1.ﾚ>'s unit! All troops, follow me!
+@7287.1
+Everyone, steel yourselves! Next, we crush <officer1.ﾚ>'s unit!
+@7287.2
+Our next target is <officer1.ﾚ>'s unit! Show them the might of our army!
+@7288
+Our unit will now strike <officer1.ﾚ>'s unit! Prepare for battle!
+@7288.1
+Our unit will now destroy <officer1.ﾚ>'s unit! Everyone, stay sharp!
+@7288.2
+We'll hit <officer1.ﾚ>'s unit in one swift blow! Don't fall behind!
+@7289
+Our unit now moves against <officer1.ﾚ>'s unit! I'm counting on you all!
+@7289.1
+We now attack <officer1.ﾚ>'s unit! All troops, prepare for battle!
+@7289.2
+Everyone, one more push! The way things are going, we can surely beat <officer1.ﾚ>'s unit too!
+@7290
+It seems we can still fight... All troops, prepare for battle! We head for <officer1.ﾚ>'s unit!
+@7290.1
+That is <officer1.ﾚ>'s banner... Now is the time to strike.
+@7290.2
+<officer1.ﾚ>'s unit is right before us. Everyone, prepare for battle!
+@7291
+We now attack <officer1.ﾚ>'s unit! All troops, follow me!
+@7291.1
+Everyone, steel yourselves! Next, we crush <officer1.ﾚ>'s unit!
+@7291.2
+Our next target is <officer1.ﾚ>'s unit! Show them the might of our army!
+@7292
+Our unit will now attack <officer1.ﾚ>'s unit! All troops, prepare for battle!
+@7292.1
+Our unit will now destroy <officer1.ﾚ>'s unit! Everyone, stay sharp!
+@7292.2
+We'll smash <officer1.ﾚ>'s unit in one swift blow! Don't fall behind!
+@7293
+Our unit now moves against <officer1.ﾚ>'s unit! I'm counting on you all!
+@7293.1
+We now attack <officer1.ﾚ>'s unit! All troops, prepare for battle!
+@7293.2
+Everyone, one more push! The way things are going, we can surely beat <officer1.ﾚ>'s unit too!
+@7294
+It seems we can still fight... Right! All troops, prepare for battle! We head for <officer1.ﾚ>'s unit!
+@7294.1
+That is <officer1.ﾚ>'s banner... Now is the time to strike.
+@7294.2
+<officer1.ﾚ>'s unit is right before us. Everyone, prepare for battle!
+@7296
+Fighting on will gain us nothing. Our unit is withdrawing!
+@7296.1
+If we keep advancing, it won't even be a battle. Everyone, fall back!
+@7296.2
+I pushed too hard... No choice! All troops, pull back!
+@7297
+At this rate, it's only a matter of time before we're spent. It's a shame, but let's withdraw.
+@7297.1
+Advancing further would be reckless... Let's fall back at once.
+@7297.2
+Our losses are heavy, and the men are slowing down... Time to pull back.
+@7298
+Our strength has fallen badly. Fighting on is useless. Sound the retreat!
+@7298.1
+We can't keep fighting with our present strength. All troops, pull back!
+@7298.2
+Fighting on won't change the course of battle. We are withdrawing!
+@7299
+If we keep advancing, we'll only be prey for the enemy. Everyone, fall back!
+@7299.1
+Fighting on with our present strength is reckless! All troops, withdraw!
+@7299.2
+Fighting with strength like this is reckless! Pull back, quickly!
+@7300
+Fighting on will gain us nothing. Our unit is withdrawing!
+@7300.1
+If we keep advancing, it will not even be a battle. Everyone, fall back!
+@7300.2
+I pushed too hard... No choice! All troops, pull back!
+@7301
+At this rate, it is only a matter of time before we are spent. It is a shame, but we withdraw.
+@7301.1
+Advancing further would be reckless... We fall back at once.
+@7301.2
+Our losses are heavy, and the men are slowing down... Time to pull back.
+@7302
+Our strength has fallen badly. Fighting on is useless. Right, sound the retreat!
+@7302.1
+We cannot keep fighting with our present strength. All troops, pull back!
+@7302.2
+Fighting on will not change the course of battle. We are withdrawing!
+@7303
+If we keep advancing, we will only be prey for the enemy. Everyone, fall back!
+@7303.1
+Fighting on with our present strength is reckless! All troops, withdraw!
+@7303.2
+Fighting with strength like this is reckless! Pull back, quickly!
+@7305
+Fighting on would be mere recklessness. We withdraw as planned!
+@7305.1
+I'd like to fight more, but orders are orders. Fall back to <place0.ｬ>!
+@7305.2
+That's enough fighting for now. Everyone, pull back!
+@7306
+Everyone, re-form ranks! There's no need to fight further. Pull back to <place0.ｬ>!
+@7306.1
+Good! Our unit has done well. All troops, back to <place0.ｬ>!
+@7306.2
+Our mission is done! Our unit falls back to <place0.ｬ> as planned!
+@7307
+We've fought enough. Our unit pulls back as planned.
+@7307.1
+We mustn't miss the moment to retreat. Our unit is pulling back. Hurry, everyone!
+@7307.2
+Fighting on won't turn the battle in our favor. We are withdrawing!
+@7308
+We've fought enough. We withdraw as first planned. Hurry!
+@7308.1
+It's about time... Right, let's pull back before enemy reinforcements arrive.
+@7308.2
+Staying any longer only adds to the danger. We withdraw to <place0.ｬ> at once!
+@7309
+Fighting on would be mere recklessness. We withdraw as planned!
+@7309.1
+I would like to fight more, but orders are orders. Fall back to <place0.ｬ>!
+@7309.2
+That should be enough fighting. Everyone, pull back!
+@7310
+Everyone, re-form ranks! There is no need to fight further. Pull back to <place0.ｬ>!
+@7310.1
+Good! Our unit has done well. All troops, back to <place0.ｬ>!
+@7310.2
+Our mission is done! Our unit falls back to <place0.ｬ> as planned!
+@7311
+We have fought enough. Our unit pulls back as planned.
+@7311.1
+We must not miss the moment to retreat. Our unit is pulling back! Hurry, everyone!
+@7311.2
+Fighting on will not turn the battle in our favor. We are withdrawing!
+@7000
+What brings you here? A declaration of war?
+@7000.1
+What is it? I have no time to spare for you...
+@7000.2
+If you have business, say it quickly. Otherwise, be gone!
+@7001
+Then let me hear your business.
+@7001.1
+What is your errand? Let me hear what you have to say.
+@7001.2
+Let us get straight to your business.
+@7002
+Then let me hear your business.
+@7002.1
+What is your errand? Let me hear it first.
+@7002.2
+Let us get straight to business.
+@7003.2
+That must make it hard to talk. Feel free to speak more easily.
+@7004
+No need to be so formal. Let me hear your business.
+@7004.1
+Spare me the stiff greetings. Tell me your business first.
+@7004.2
+That must make it hard to talk, no? Speak more freely.
+@7005.1
+What is it? I have no time to waste on you...
+@7005.2
+If you have business, be quick about it. Otherwise, I pray you leave at once.
+@7006
+What brings you here? Come to declare war, have you?
+@7006.1
+What is it? I have no time to waste on you...
+@7006.2
+If you have business, say it quickly. Otherwise, get out!
+@7007.1
+What is your errand? Let me hear what you have to say.
+@7008
+Then let me hear your business.
+@7008.1
+What is your errand? Let me hear it.
+@7008.2
+Get straight to your business.
+@7009
+<officer0.ﾚ>'s <item0.C> passed into the hands of <officer1.ﾚ>.
+@7010
+<officer0.ﾚ>, who was held prisoner, has been released.
+@7012
+<officer1.ﾚ>, thank you for your ready consent.
+@7012.1
+How kind! I knew you would say so, <officer1.ﾚ>.
+@7012.2
+I hope our good relations continue like this.
+@7013
+<officer1.ﾚ>, thank you for your ready consent.
+@7013.1
+I thought you would say so, <officer1.ﾚ>.
+@7013.2
+I hope our good relations will continue like this.
+@7014
+My great task is done. That is a weight off my shoulders.
+@7014.1
+How kind. I hope for your good will from now on.
+@7014.2
+On behalf of my lord, <officer2.ﾚ>, I thank you deeply.
+@7015
+<officer1.ﾚ>, I thank you for your ready consent.
+@7015.1
+Splendid! I knew you would say so, <officer1.ﾚ>.
+@7015.2
+I hope our good relations continue like this.
+@7016
+<officer1.ﾚ>, I thank you for your ready consent.
+@7016.1
+I thought you would say so, <officer1.ﾚ>.
+@7017
+My great task is done. A weight off my shoulders.
+@7017.1
+Much obliged. I count on your good will from now on.
+@7017.2
+On behalf of my lord, <officer2.ﾚ>, I thank you deeply.
+@7018
+My great task is done. That is a weight off my shoulders.
+@7018.1
+Thank you. I hope for your continued good will.
+@7018.2
+On behalf of my lord, <officer2.ﾚ>, I thank you deeply.
+@7019
+Thank you for your ready consent.
+@7019.1
+Thank you. I thought you would say so.
+@7019.2
+I hope our good relations continue like this.
+@7021
+I was ready for terms like that. I will have it prepared at once.
+@7021.1
+Fair terms in exchange... Very well. Let us proceed on those terms.
+@7021.2
+A small price if it settles the matter. I am counting on you.
+@7023
+Very well. In exchange, I accept those terms.
+@7023.1
+Reasonable terms... I will prepare it at once.
+@7023.2
+Terms like that are easily met. I am counting on you.
+@7024
+I was ready for terms like that. I will have it prepared at once.
+@7024.1
+Fair terms in exchange... Very well. We proceed on those terms.
+@7024.2
+A small price if it settles the matter. I am counting on you.
+@7026
+Very well. In exchange, I accept those terms.
+@7026.1
+Reasonable terms... I will have it ready at once.
+@7026.2
+Terms like that are easily met. I am counting on you.
+@7027
+Understood. In exchange, I accept those terms.
+@7027.1
+Those are reasonable terms. I will prepare it at once.
+@7027.2
+Terms like that are easily met. I am counting on you.
+@7028
+I was prepared for terms like that. I will have it readied at once.
+@7028.1
+Fair terms in exchange... Very well. Let us proceed on those terms.
+@7028.2
+A small price if it settles the matter. I am counting on you.
+@7030
+It seems our aims are too far apart. The talks have failed.
+@7030.1
+You are taking advantage of me. I cannot accept such terms.
+@7030.2
+That is out of the question. These talks are over.
+@7030.3
+I could never accept such terms. The talks are off.
+@7030.4
+We cannot agree on terms. A pity, but I must give up the talks.
+@7030.5
+That is... something I cannot promise.
+@7031
+It seems our aims are too far apart. The talks have failed.
+@7031.1
+You take me for a fool. I cannot accept such terms.
+@7031.2
+That is out of the question. These talks are over.
+@7031.3
+I could never accept such terms. The talks are off.
+@7031.4
+We cannot agree on terms. A pity, but I give up the talks.
+@7031.5
+That is... something I cannot promise.
+@7032
+I could never accept such terms. Let us call off the talks.
+@7032.1
+We cannot agree on terms. Regrettably, I must give up the talks.
+@7032.2
+That is... something I cannot promise. I will take my leave.
+@7032.3
+It seems our aims are too far apart. Perhaps another time.
+@7032.4
+You are taking advantage of me. I cannot accept such terms.
+@7032.5
+That is out of the question. Let us end the talks.
+@7034
+You will regret those words, but it will be too late.
+@7034.1
+You think very little of our army.
+@7034.2
+In that case, I will have to find another way.
+@7034.3
+I will remember that answer well.
+@7034.4
+I was polite to you, and this is how you repay me? You go too far.
+@7035
+You will regret those words, but it will be too late.
+@7035.1
+You think very little of our army.
+@7035.2
+In that case, I will have to find another way.
+@7035.3
+I will remember that answer well.
+@7035.4
+I come to you politely, and you grow arrogant...
+@7036
+You will regret those words.
+@7036.1
+You think very little of our army.
+@7036.2
+In that case, we shall find another way.
+@7036.3
+I shall remember that answer well.
+@7036.4
+Such rude words when I came politely. Do not blame me if you regret it.
+@7038
+I want your strength to take <force0.ﾇ>'s <place0.ｬ>.
+@7038.1
+What do you say? Will you not take <force0.ﾇ>'s <place0.ｬ>?
+@7038.2
+I want your strong troops to attack <force0.ﾇ>'s <place0.ｬ>.
+@7039
+I want your strength, <officer1.ﾚ>, to take <force0.ﾇ>'s <place0.ｬ>.
+@7039.2
+I want your strong troops, <officer1.ﾚ>, to attack <force0.ﾇ>'s <place0.ｬ>.
+@7040
+I want your elite troops to attack <force0.ﾇ>'s <place0.ｬ>.
+@7040.1
+To take <force0.ﾇ>'s <place0.ｬ>, I need your strength.
+@7040.2
+For the prosperity of us both, I want you to take <force0.ﾇ>'s <place0.ｬ>.
+@7041
+I want your strength to take <force0.ﾇ>'s <place0.ｬ>.
+@7041.1
+What say you? Will you not take <force0.ﾇ>'s <place0.ｬ>?
+@7041.2
+I want your strong troops to attack <force0.ﾇ>'s <place0.ｬ>.
+@7042
+I want your strength, <officer1.ﾚ>, to take <force0.ﾇ>'s <place0.ｬ>.
+@7042.2
+I want your strong troops, <officer1.ﾚ>, to attack <force0.ﾇ>'s <place0.ｬ>.
+@7043
+I want your elite troops to attack <force0.ﾇ>'s <place0.ｬ>.
+@7043.2
+For the prosperity of us both, I want you to take <force0.ﾇ>'s <place0.ｬ>.
+@7044
+I would ask you, <officer1.ﾚ>, to attack <force0.ﾇ>'s <place0.ｬ> with your elite troops.
+@7044.1
+<officer1.ﾚ>, would you lend us your strength to take <force0.ﾇ>'s <place0.ｬ>?
+@7044.2
+For the prosperity of us both, I would ask you to take <force0.ﾇ>'s <place0.ｬ>.
+@7045
+Would you lend us your strength to take <force0.ﾇ>'s <place0.ｬ>?
+@7045.1
+What do you say? Would you take <force0.ﾇ>'s <place0.ｬ> for us?
+@7045.2
+I would ask your army to attack <force0.ﾇ>'s <place0.ｬ> with its strong troops.
+@7047
+I want your strength to take <place0.ｬ>.
+@7047.1
+What do you say? Will you not take <place0.ｬ>?
+@7047.2
+I want your strong troops to attack <place0.ｬ>.
+@7048
+I want your strength, <officer1.ﾚ>, to take <place0.ｬ>.
+@7048.2
+I want your strong troops, <officer1.ﾚ>, to attack <place0.ｬ>.
+@7049
+I want your elite troops to attack <place0.ｬ>.
+@7049.1
+To take <place0.ｬ>, I need your strength.
+@7049.2
+For the prosperity of us both, I want you to take <place0.ｬ>.
+@7050
+I want your strength to take <place0.ｬ>.
+@7050.1
+What say you? Will you not take <place0.ｬ>?
+@7050.2
+I want your strong troops to attack <place0.ｬ>.
+@7051
+I want your strength, <officer1.ﾚ>, to take <place0.ｬ>.
+@7051.2
+I want your strong troops, <officer1.ﾚ>, to attack <place0.ｬ>.
+@7052
+I want your elite troops to attack <place0.ｬ>.
+@7052.2
+For the prosperity of us both, I want you to take <place0.ｬ>.
+@7053
+I would ask you, <officer1.ﾚ>, to attack <place0.ｬ> with your elite troops.
+@7053.1
+<officer1.ﾚ>, would you lend us your strength to take <place0.ｬ>?
+@7053.2
+For the prosperity of us both, I would ask you to take <place0.ｬ>.
+@7054
+I would ask you to lend us your strength to take <place0.ｬ>.
+@7054.1
+What do you say? Would you take <place0.ｬ> for us?
+@7054.2
+I would ask your army to attack <place0.ｬ> with its strong troops.
+@7055
+You have accepted a request from the <force0.ﾇ> army. That request will be canceled. Are you sure?
+@7057
+Leave it to me. I gladly accept.
+@7057.1
+Very well. I will prepare for war at once.
+@7057.2
+Rest assured. On the name of <officer0.ﾚ>, I will take <place0.ｬ>.
+@7058
+Leave it to me. I gladly accept.
+@7058.2
+Rest assured. On the name of <officer0.ﾚ>, I will take <place0.ｬ>, you will see.
+@7059
+Taking <place0.ｬ> would expand our power too. I accept your proposal.
+@7059.1
+This would benefit our army as well... I accept.
+@7059.2
+I will accept this time. But next time, it is your turn.
+@7060
+Taking <place0.ｬ> would expand our power too. I will go along with it.
+@7060.1
+This would benefit our army as well... I will accept.
+@7060.2
+I will accept this time. But next time, it is your turn.
+@7061
+Very well. You shall see the full might of our army.
+@7061.1
+When asked like this, I cannot refuse. I accept.
+@7061.2
+I have no objection. I accept your request.
+@7062
+Very well. Behold the full might of our army.
+@7062.1
+When asked like this, I can hardly refuse. I will accept.
+@7062.2
+I have no objection. I will accept your request.
+@7063
+Leave it to me! I gladly accept.
+@7063.1
+Understood! I will prepare for war at once.
+@7063.2
+Rest assured. On the name of <officer0.ﾚ>, I shall take <place0.ｬ>.
+@7064
+Leave it to me! I gladly accept.
+@7064.1
+Right, understood! I will prepare for war at once.
+@7064.2
+Rest assured. On the name of <officer0.ﾚ>, I will take <place0.ｬ>.
+@7065
+Taking <place0.ｬ> would expand our power as well. I accept your proposal.
+@7065.1
+This would benefit our army as well... I shall accept.
+@7065.2
+I shall accept this time. But next time, it is your turn.
+@7066
+Taking <place0.ｬ> would expand our power too... I will go along with it.
+@7066.1
+This would benefit our army too... I will accept.
+@7066.2
+I will accept this time. But next time, it is your turn.
+@7067.1
+When asked like this, I cannot refuse. I shall accept.
+@7068
+Very well. I will show you the full might of our army.
+@7068.1
+When asked like this, I cannot refuse. I accept.
+@7068.2
+Hmm, I have no objection. I accept your request.
+@7070
+I would like to accept, but could you not at least release <officer2.ﾚ>?
+@7070.1
+I need <officer2.ﾚ> to take <place0.ｬ>. Would you not grant the release?
+@7070.2
+I am sorry, but unless <officer2.ﾚ> is released, I must refuse.
+@7071
+I would like to accept, but could you not at least release <officer2.ﾚ>?
+@7071.1
+<officer2.ﾚ> is vital to taking <place0.ｬ>... I want that prisoner released.
+@7071.2
+I am sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7072
+And what do you ask of me...? First release <officer2.ﾚ>. Then we can talk.
+@7072.1
+Release <officer2.ﾚ>. That is the least I ask.
+@7072.2
+First release <officer2.ﾚ>, and show me some good faith.
+@7312
+We have fought enough. We withdraw as first planned. Hurry!
+@7312.1
+It is about time... Right, we pull back before enemy reinforcements arrive.
+@7312.2
+Staying any longer only adds to the danger. We withdraw to <place0.ｬ> at once!
+@7314
+We can still fight! After <officer1.ﾚ>'s unit! Hurry!
+@7314.1
+If we refuse to fight with the enemy before us, we'll be called cowards. Strike <officer1.ﾚ>'s unit!
+@7314.2
+Acting without orders can be made up for with merit. Our unit will now hit <officer1.ﾚ>'s unit!
+@7315
+Now we can crush <officer1.ﾚ>'s unit! Press the attack in one push!
+@7315.1
+Our unit charges on! If we attack with unstoppable force, we can break <officer1.ﾚ>'s unit!
+@7315.2
+Decisions on the battlefield are ours to make! All troops, charge! Strike <officer1.ﾚ>'s unit!
+@7316
+If we hit <officer1.ﾚ>'s unit now, it will pay off later. Right, the retreat is off!
+@7316.1
+We mustn't miss this chance! Our unit advances on and heads for <officer1.ﾚ>'s unit!
+@7316.2
+It'll be a nuisance if <officer1.ﾚ>'s unit roams free. Let's hit them before we withdraw.
+@7317
+<officer1.ﾚ>'s unit is right before us... The retreat is off. Strike <officer1.ﾚ>'s unit!
+@7317.1
+We still have strength to spare. Let's not withdraw yet, and advance a little further.
+@7317.2
+With our present strength, we can fight without withdrawing. We head for <officer1.ﾚ>'s unit!
+@7318
+We can still fight! After <officer1.ﾚ>'s unit! Hurry!
+@7318.1
+If we refuse to fight with the enemy before us, we will be called cowards. Strike <officer1.ﾚ>'s unit!
+@7318.2
+Acting without orders can be made up for with merit! Our unit will now hit <officer1.ﾚ>'s unit!
+@7319
+Now we can crush <officer1.ﾚ>'s unit! Press the attack in one push!
+@7319.1
+Our unit charges on! If we attack with unstoppable force, we will break <officer1.ﾚ>'s unit!
+@7319.2
+Decisions on the battlefield are ours to make! All troops, charge! Strike <officer1.ﾚ>'s unit!
+@7320
+If we hit <officer1.ﾚ>'s unit now, it will pay off later. Right, the retreat is off!
+@7320.1
+We must not miss this chance! Our unit advances on and heads for <officer1.ﾚ>'s unit!
+@7320.2
+It will be a nuisance if <officer1.ﾚ>'s unit roams free. We hit them before we withdraw.
+@7321
+<officer1.ﾚ>'s unit is right before us? The retreat is off. All troops, strike <officer1.ﾚ>'s unit!
+@7321.1
+We still have strength to spare. We will not withdraw yet, but advance a little further.
+@7321.2
+At our present strength, staying will not hurt us badly. On to <officer1.ﾚ>'s unit!
+@7322
+That must be an enemy commander! Take this arrow!
+@7322.1
+Enemy commander, prepare yourself! Take this!
+@7322.2
+Feel the skill of my bow with your own body!
+@7323
+Gwah! Curse you...
+@7323.1
+Argh! C-curse you...
+@7323.2
+Ugh-ugh-ugh!
+@7323.3
+Aaagh! M-my arm...!
+@7324
+Ah! ...This is nothing. I can still fight!
+@7324.1
+Ugh! ...Th-this is nothing! I can still fight!
+@7324.2
+Nngh!
+@7324.3
+Argh! M-my leg...!
+@7325
+Ugh! ...This is nothing!
+@7325.1
+Tch! ...Th-this is nothing!
+@7325.2
+Ugh!
+@7325.3
+Eeek! A-an arrow...!
+@7327
+Here we go, men! Now is the time to show our unit's <tactic0.a>!
+@7327.1
+Pikemen, form ranks! We take <tactic0.a> to <officer1.ﾚ>'s unit!
+@7327.2
+Find your courage! We'll break <officer1.ﾚ>'s unit with <tactic0.a>!
+@7328
+Gather your strength deep within. Now is the time to show our unit's <tactic0.a>!
+@7328.1
+Rouse your courage! We will break <officer1.ﾚ>'s unit with <tactic0.a>!
+@7328.2
+Everyone, prepare for <tactic0.a>! We now cut through <officer1.ﾚ>'s unit!
+@7329
+Here we go, men! Now is the time to show our unit's <tactic0.a>!
+@7329.1
+Pikemen, form ranks! We take <tactic0.a> to <officer1.ﾚ>'s unit!
+@7329.2
+Summon your courage! Break <officer1.ﾚ>'s unit with <tactic0.a>!
+@7330
+Gather your strength deep within. Now is the time to show our unit's <tactic0.a>!
+@7330.1
+Rouse your courage! Break <officer1.ﾚ>'s unit with <tactic0.a>!
+@7330.2
+Everyone, prepare for <tactic0.a>! We now move to cut through <officer1.ﾚ>'s unit!
+@7332
+Well done, <c25><officer2.ﾚ></c>! You are my pride and joy!
+@7333
+Mother is cutting through the enemy lines! We follow her!
+@7334
+Father is cutting through the enemy lines! Don't fall behind!
+@7335
+We follow too! Help Father and trample the enemy lines!
+@7336
+Don't fall behind Brother! Surpassing him is my goal, after all!
+@7337
+Just like <c25><officer2.ﾚ></c>! At his side, even I could...
+@7338
+I cannot let my dear sister face danger alone. Follow her, all of you.
+@7339
+Lord <c25><officer2.ﾚ></c>, I will go with you.
+@7340
+We will support <c25><officer2.ﾚ></c>. Attack, but do not get in her way.
+@7341
+Sister, don't push yourself! Leave this to me!
+@7342
+Lord <c25><officer2.ﾚ></c>! Leave this to me!
+@7343
+We'll support <c25><officer2.ﾚ></c>! Everyone, get ready, quickly!
+@7344
+Oh no! Brother beat me to it! ...Grr, how annoying.
+@7345
+I can't lose either! Come on, let's go!
+@7346
+Support my sister-in-law! If anything happened to her, I couldn't face my brother!
+@7347
+That's my husband! I can't lose to you either... as your wife!
+@7348
+Well done, <c25><officer2.ﾚ></c>! You are my pride and joy!
+@7349
+Mother is launching <tactic0.a>! Follow her!
+@7350
+Father is launching <tactic0.a>! Don't fall behind!
+@7351
+Well done, <c25><officer2.ﾜ></c>, my sworn brother! How reassuring!
+@7351.1
+Now is the time to show what the Peach Garden Oath means! Follow <c25><officer2.ﾜ></c>!
+@7351.2
+Fight without fear, <c25><officer2.ﾜ></c>! I, <c25><officer0.ﾚ></c>, will join you!
+@7352
+Well done, <c25><officer2.ﾜ></c>, my sworn brother! I can't sit idle either!
+@7352.2
+Wait, wait, <c25><officer2.ﾜ></c>! I, <c25><officer0.ﾚ></c>, will join you!
+@7353
+A splendid attack. Truly a man among men!
+@7353.1
+Well done, <c25><officer2.ﾚ></c>! A warrior worth a thousand!
+@7353.2
+Well done, <c25><officer2.ﾚ></c>! You fight as if your whole body were courage!
+@7354
+That's my wife! The name "Bow Princess" is well earned!
+@7355
+Oh, what a precise attack! Truly the Sleeping Dragon!
+@7356
+Now is the time to repay my teacher! Follow!
+@7357
+Well done, <c25><officer2.ﾜ></c>! The name "White Horse General" is well earned!
+@7358
+Brother, don't you forget about me!
+@7358.1
+Now is the time to show the bond of sworn brothers, stronger than blood! Follow, follow!
+@7358.2
+Don't fall behind, men! Support my brother!
+@7359
+<c25><officer2.ﾜ></c>, don't you forget about me!
+@7359.1
+<c25><officer2.ﾜ></c> has made his move! Don't fall behind!
+@7359.2
+<c25><officer2.ﾜ></c> knows no restraint. I must keep a firm hold on the reins!
+@7360
+To think I fell behind. Well done, <c25><officer2.ﾚ></c>!
+@7361
+He never misses an opening. Well done, <c25><officer2.ﾚ></c>!
+@7362
+Ha ha ha! <officer2.ﾚ> is working hard!
+@7363
+Well done, <c25><officer2.ﾚ></c>. He fights a shrewd battle.
+@7364
+I am the first of the Five Tiger Generals! Don't let that Ma whelp lord it over us!
+@7365
+Don't leave me out, brother! Take me with you!
+@7365.1
+Hey, hey, brother! Leave the vanguard to the great <officer0.ﾚ>!
+@7365.2
+Nice one, brother! That's what it takes to be my big brother!
+@7366
+Don't leave me out, brother! Take me with you!
+@7366.1
+Tch, brother! You should've left the vanguard to the great <officer0.ﾚ>!
+@7366.2
+Nice one, brother! That's what it takes to be my big brother!
+@7367
+He beat me to it! Well, if it's <c25><officer2.ﾜ></c>, I can't complain.
+@7368
+Heh heh heh! Me and that drinking Fledgling Phoenix, we really get along!
+@7369
+I won't let <officer2.ﾚ> hog all the glory! Follow me, men!
+@7370
+<c25><officer2.ﾜ></c> has made his move! I cannot be left behind. Follow!
+@7371
+Working hard, <officer2.ﾚ>. When we get home, I will play the zither for you as thanks.
+@7372
+Well done, <c25><officer2.ﾜ></c>! Such a handsome face, and such a fierce attack!
+@7373
+Well done, <c25><officer2.ﾚ></c>! That's the man I picked!
+@7374
+Damn! <c25><officer2.ﾚ></c> beat me to it!
+@7375
+Well done, <officer2.ﾚ>! That's the wife of the Little Conqueror!
+@7376
+That's my daughter! Men, follow <c25><officer2.ﾚ></c>!
+@7377
+Don't fall behind <c25><officer2.ﾚ></c>! Who knows what she'll say to me later!
+@7378
+That's my cousin. I can't sit idle either!
+@7379
+Beaten to it by <c25><officer2.ﾚ></c>... I must be losing my touch!
+@7380
+<c25><officer2.ﾚ></c>, striking before me! What a cool-faced, crafty little brother!
+@7381
+Don't let <c25><officer2.ﾚ></c> take all the glory! We follow too!
+@7382
+Don't fall behind <c25><officer2.ﾚ></c>! Show them we're in a different class!
+@7383
+Follow, follow! We are the hands and feet of Lord <officer2.ﾚ>!
+@7384
+Ready to attack! We support <c25><officer2.ﾜ></c>. Drive off the remaining enemy!
+@7385
+We support <c25><officer2.ﾜ></c>. Any enemy he misses, we strike down ourselves!
+@7386
+Splendid. With that woman general, I can trust her with my back.
+@7387
+Don't fall behind Lord <officer2.ﾚ>! We'll show the young ones what war is!
+@7387.1
+Don't fall behind <officer2.ﾚ>! We'll show the young ones what war is!
+@7388
+Oh, well done, Lord <officer2.ﾚ>. We can't lose either. Show the young ones what experience means!
+@7388.1
+Oh, well done, <officer2.ﾚ>. We can't lose either. Show the young ones what experience means!
+@7389
+Know us, small fry! The Twin Pillars of Bohai: <officer0.ﾚ> and <officer2.ﾚ>!
+@7390
+Ha ha ha! Before <officer0.ﾚ> and <officer2.ﾚ>, no enemy stands a chance!
+@7391
+Well done, <c25><officer2.ﾚ></c>! It is a joy to fight together!
+@7392
+So this is the peerless warrior! The height of martial skill is still far off!
+@7393
+Well done, <c25><officer2.ﾚ></c>. He strikes with perfect timing. A man I would not want as an enemy.
+@7394
+<c25><officer2.ﾜ></c> is cutting through the enemy lines! We support him from left and right!
+@7395
+Damn! Brother beat me to it again!
+@7396
+We leave breaking the enemy lines to Brother. We strike the remnants!
+@7397
+Eager, aren't you, <c25><officer2.ﾜ></c>? We will support you!
+@7398
+Well done, <c25><officer2.ﾜ></c>. As quick to attack as ever!
+@7399
+Well done, <c25><officer2.ﾜ></c>! That's the man I respect!
+@7400
+Well done, <c25><officer2.ﾜ></c>! I can't match your speed in attack!
+@7401
+Now is no time to dwell on personal grudges. Follow!
+@7402
+<c25><officer2.ﾜ></c> is breaking the enemy! Support him!
+@7403
+Well done, <c25><officer2.ﾜ></c>! I can't lose either!
+@7404
+Don't fall behind <officer2.ﾚ>! Falling behind here would shame my father's name!
+@7405
+Support <officer2.ﾚ>! Show teamwork worthy of our fathers' bond!
+@7406
+Well done, my sworn brother! Falling behind here would stain my father's name!
+@7407
+Well done, <c25><officer2.ﾜ></c>, my sworn brother! If I fall behind here, Father will roar at me!
+@7408
+Well done, <c25><officer2.ﾚ></c>! That's the man I believed in!
+@7409
+If I fall behind here, I could never face my father!
+@7410
+I fell behind, eh... Well, never mind. All that matters is winning.
+@7411
+Curse you, <officer2.ﾚ>! Jumping ahead won't change the result of last week's strength contest!
+@7412
+<officer2.ﾚ> jumped ahead! Still sore about losing yesterday's strength contest!
+@7413
+Well done, <c25><officer2.ﾚ></c>. There is no better ally!
+@7414
+Well done, <c25><officer2.ﾚ></c>. What a joy to fight together!
+@7415
+Don't fall behind Lord Cheng! We follow too!
+@7416
+Look, Lord Cheng has made his move! Support him!
+@7417
+Well done, <c25><officer2.ﾚ></c>! I can't lose either!
+@7418
+Don't fall behind Lord <officer2.ﾚ>! We follow him wherever he goes!
+@7419
+We prepare <tactic0.a> too! Hurry!
+@7419.1
+This is the moment. Take position for <tactic0.a>!
+@7419.2
+We use <tactic0.a> too! Are you ready?!
+@7420
+We prepare <tactic0.a> too! Hurry!
+@7420.1
+This is the moment. Take position for <tactic0.a>!
+@7420.2
+We use <tactic0.a> too! Are you ready?!
+@7422
+We can't fall behind! We go too!
+@7422.1
+Don't forget about us! Everyone, don't fall behind!
+@7422.2
+We mustn't let this momentum stop! We join in too!
+@7423
+We cannot fall behind! Follow!
+@7423.1
+Don't forget about us! Everyone, don't fall behind!
+@7423.2
+We must not let this momentum stop! We join in too!
+@7425
+You'll regret taking us on!
+@7425.1
+Prepare yourselves!
+@7425.2
+Stop us if you can!
+@7426
+You will regret taking us on!
+@7426.1
+Prepare yourselves!
+@7428
+This is the might of the <force0.ﾇ> army!
+@7428.1
+We'll teach you what war really is!
+@7428.2
+Behold the unity of the <force0.ﾇ> army!
+@7429
+This is the might of the <force0.ﾇ> army!
+@7429.1
+We will teach you what war really is!
+@7429.2
+Behold the unity of the <force0.ﾇ> army!
+@7431
+Aaargh!
+@7431.1
+Eeek!
+@7431.2
+Help me!
+@7432
+Ugh! Curse you, <officer1.ﾚ>'s unit!
+@7432.1
+Gwah! <officer1.ﾚ>'s unit got us good!
+@7432.2
+Tch! <officer1.ﾚ>'s unit won't get away with this!
+@7433
+Hmm... So this is the strength of <officer1.ﾚ>'s unit. Not bad...
+@7433.1
+<officer1.ﾚ>'s unit got us good... I'll pay them back for this!
+@7433.2
+Hmm... That this should happen to me, <officer0.ﾚ>...
+@7434
+Tch... I never reckoned on losses this heavy...
+@7434.1
+Blast! We must regroup quickly...
+@7434.2
+They got us... I must do something...
+@7435
+Wha-! W-we can't hold out like this!
+@7435.1
+Wha-! Wh-what power! We must call for reinforcements!
+@7435.2
+Wha-! T-to be beaten in a place like this!
+@7436.1
+Gwah! <officer1.ﾚ>'s unit got us good!
+@7436.2
+Tch! <officer1.ﾚ>'s unit will not get away with this!
+@7437
+Hmm... So this is the strength of <officer1.ﾚ>'s unit. They got us...
+@7437.1
+<officer1.ﾚ>'s unit is no pushover... I will pay them back for this!
+@7438
+Tch... I never reckoned on losses this heavy...
+@7438.2
+They got us... I must do something...
+@7439
+Wha-! W-we cannot hold out like this!
+@7439.1
+Wha-! Wh-what power! We must call for reinforcements!
+@7439.2
+Wha-! T-to be beaten in a place like this!
+@7441
+Heh heh. Your <tactic0.a> doesn't work on me!
+@7441.1
+You call that <tactic0.a>?! Don't make me laugh!
+@7441.2
+You call this <tactic0.a>? How pathetic! Go back and try again!
+@7442
+Your tactics are full of holes! Next, we'll treat you to ours!
+@7442.1
+Is that all?! Now it's our turn. We'll show you!
+@7442.2
+As if that attack could hurt us! Pity the soldiers led by a commander who can't use tactics.
+@7443
+Heh heh. I had already reckoned on that. We are fully prepared.
+@7443.1
+Heh heh. I, <officer0.ﾚ>, can see through your <tactic0.a> easily.
+@7444.2
+What <tactic0.a>? Such a fuss over so little! Don't scare me like that!
+@7445
+Ha ha ha! Your <tactic0.a> does not work on me!
+@7445.1
+You call that <tactic0.a>?! Don't make me laugh!
+@7445.2
+You call this <tactic0.a>? How pathetic! Go back and try again!
+@7446
+Your tactics are full of holes! Next, we will treat you to ours!
+@7446.1
+Is that all?! Now it is our turn. We will show you!
+@7446.2
+As if that attack could hurt us! Pity the soldiers led by a commander who cannot use tactics.
+@7447
+Heh heh. I had already reckoned on that. We are fully prepared.
+@7447.1
+Heh heh. I, <officer0.ﾚ>, can see through your <tactic0.a> easily.
+@7447.2
+That was nothing. It seems you do not even know what <tactic0.a> is.
+@7448
+Wh-what? That was nothing. What a waste of a fright.
+@7448.1
+Hm? This is <tactic0.a>? ...It seems to have failed.
+@7448.2
+What <tactic0.a>? Such a fuss over so little! Don't try to scare me!
+@7450
+Blast! I missed the perfect chance...
+@7450.1
+Grr... That this should happen to me, <officer0.ﾚ>...
+@7450.2
+Th-this wasn't supposed to happen...
+@7451
+Blast! I missed the perfect chance...
+@7453
+Pikemen, forward! Smash <officer1.ﾚ>'s unit with <tactic0.a>!
+@7453.1
+Men, are you ready?! We drive back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7453.2
+Take this, you weaklings of <officer1.ﾚ>'s unit! This is our <tactic0.a>!
+@7454
+We break <officer1.ﾚ>'s unit with <tactic0.a>. Pikemen, form a line!
+@7454.1
+Everyone, rouse your martial spirit! We press the enemy lines with <tactic0.a>!
+@7454.2
+<officer1.ﾚ>'s unit, open your eyes and watch! This is our <tactic0.a>!
+@7455
+Pikemen, forward! Smash <officer1.ﾚ>'s unit with <tactic0.a>!
+@7455.1
+Men, are you ready?! We drive back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7455.2
+Take this, you weaklings of <officer1.ﾚ>'s unit! This is our <tactic0.a>!
+@7456
+We break <officer1.ﾚ>'s unit with <tactic0.a>. Pikemen, form a line!
+@7456.1
+Everyone, rouse your martial spirit! We press the enemy lines with <tactic0.a>!
+@7456.2
+<officer1.ﾚ>'s unit, open your eyes and watch! This is our <tactic0.a>!
+@7458
+<officer1.ﾚ>'s unit, prepare yourselves! Stop our raging <tactic0.a> if you can!
+@7458.1
+Men, <tactic0.a>! Horse and rider as one, we crush <officer1.ﾚ>'s unit!
+@7458.2
+Before my <tactic0.a>, <officer1.ﾚ>'s unit is mere dirt! Men, follow me!
+@7459
+With my <tactic0.a>, we now pierce <officer1.ﾚ>'s unit! Ride through in one charge!
+@7459.1
+Ready your spears! Now we break <officer1.ﾚ>'s unit with my <tactic0.a>!
+@7459.2
+Everyone, prepare for <tactic0.a>! Horse and rider as one, we crush <officer1.ﾚ>'s unit!
+@7460
+<officer1.ﾚ>'s unit, prepare yourselves! Stop our raging <tactic0.a> if you can!
+@7460.1
+Men, <tactic0.a>! Horse and rider as one, we crush <officer1.ﾚ>'s unit!
+@7461
+With my <tactic0.a>, we now pierce <officer1.ﾚ>'s unit! Ride through in one charge!
+@7461.1
+Ready your spears! Now break <officer1.ﾚ>'s unit with my <tactic0.a>!
+@7461.2
+Everyone, prepare for <tactic0.a>! Horse and rider as one, crush <officer1.ﾚ>'s unit!
+@7462
+Behold the might of the Ma clan, forged on the plains of <c25>Liang Province</c>! Face my <tactic0.a>!
+@7462.1
+The Ma clan's <tactic0.a> is no common <tactic0.a>! See the difference!
+@7462.2
+Horses are like our own arms and legs! Feel the power of a true <tactic0.a>!
+@7463
+Behold the might of the Ma clan, forged on the plains of <c25>Liang Province</c>! Face my <tactic0.a>!
+@7463.1
+The Ma clan's <tactic0.a> is no common <tactic0.a>! See the difference!
+@7463.2
+Horses are like our own arms and legs! Feel the power of a true <tactic0.a>!
+@7464
+This is how you handle cavalry! Feel the power of a true <tactic0.a>!
+@7464.1
+This is the real <tactic0.a>! Stop it if you can!
+@7464.2
+Wa ha ha! As if you lot could stop my <tactic0.a>!
+@7466
+Now! Strike the flank of <officer1.ﾚ>'s unit with <tactic0.a> and drive in a wedge!
+@7466.1
+<officer1.ﾚ>'s unit, remember this well! This is our unit's <tactic0.a>!
+@7466.2
+Cavalry, forward! Push back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7467
+Cavalry, ready your spears! We push back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7467.1
+Send the cavalry to the front. We force the issue with <tactic0.a>!
+@7467.2
+We have caught the flank of <officer1.ﾚ>'s unit. Now is the chance for <tactic0.a>!
+@7468
+Now! Strike the flank of <officer1.ﾚ>'s unit with <tactic0.a> and drive in a wedge!
+@7468.1
+<officer1.ﾚ>'s unit, remember this well! This is our unit's <tactic0.a>!
+@7468.2
+Cavalry, forward! Push back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7469
+Cavalry, ready your spears! Push back <officer1.ﾚ>'s unit with <tactic0.a>!
+@7469.1
+Send the cavalry to the front. We force the issue with our unit's <tactic0.a>!
+@7469.2
+We have caught the flank of <officer1.ﾚ>'s unit. Now is the chance for <tactic0.a>!
+@7471
+Nock your arrows! Shoot down the garrison with <tactic0.a>!
+@7471.1
+Ready your bows! Finish off that pesky garrison with <tactic0.a>!
+@7471.2
+Cavalry, halt! Pin down the enemy garrison with <tactic0.a>!
+@7472
+The garrison is in the way. Shoot them down with <tactic0.a>!
+@7472.1
+Everyone, prepare for <tactic0.a>! Shoot the garrison at my signal!
+@7472.2
+We mow down the enemy garrison with <tactic0.a>. Everyone, aim well!
+@7473
+Nock your arrows! Shoot down the garrison with <tactic0.a>!
+@7473.1
+Ready your bows! Finish off that pesky garrison with <tactic0.a>!
+@7473.2
+Cavalry, halt! Finish off the garrison with <tactic0.a>!
+@7474
+The garrison is in the way. Shoot them down with <tactic0.a>!
+@7474.1
+Everyone, prepare for <tactic0.a>! Shoot down the garrison at my signal!
+@7474.2
+We mow down the enemy garrison with <tactic0.a>. Everyone, aim well!
+@7475
+Nock your arrows! Shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7475.1
+Ready your bows! Finish off that pesky <officer1.ﾚ>'s unit with <tactic0.a>!
+@7475.2
+Cavalry, halt! Pin down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7476
+Ready your bows! We finish off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7476.1
+Everyone, prepare for <tactic0.a>! Loose your arrows at <officer1.ﾚ>'s unit on my signal!
+@7476.2
+We mow down <officer1.ﾚ>'s unit with <tactic0.a>. Everyone, aim well!
+@7477
+Nock your arrows! Shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7477.1
+Ready your bows! Finish off that pesky <officer1.ﾚ>'s unit with <tactic0.a>!
+@7477.2
+Cavalry, halt! Pin down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7478
+Ready your bows! Finish off <officer1.ﾚ>'s unit with <tactic0.a>!
+@7478.1
+Everyone, prepare for <tactic0.a>! Loose your arrows at <officer1.ﾚ>'s unit on my signal!
+@7478.2
+We mow down <officer1.ﾚ>'s unit with <tactic0.a>. Everyone, aim well!
+@7480
+Ready your arrows! Close in on the garrison and loose <tactic0.a> all at once!
+@7480.1
+Men, prepare for <tactic0.a>! Ride across the enemy's front and loose arrow after arrow!
+@7480.2
+Prepare for <tactic0.a>! Show them our army's skill with horse and bow!
+@7481
+Form ranks! Charge on my signal and finish off the garrison with <tactic0.a>!
+@7481.1
+Everyone, <tactic0.a>! Shoot down the garrison as you ride through in one charge!
+@7481.2
+Cavalry, are you ready? We drive out the garrison with <tactic0.a>!
+@7482
+Ready your arrows! Close in on the garrison and loose <tactic0.a> all at once!
+@7483
+Form ranks! Charge on my signal and finish off the garrison with <tactic0.a>!
+@7483.1
+Everyone, <tactic0.a>! Shoot down the garrison as you ride through in one charge!
+@7483.2
+Cavalry, are you ready? We drive out the garrison with <tactic0.a>!
+@7484
+Ready your arrows! Close in on <officer1.ﾚ>'s unit and loose <tactic0.a> all at once!
+@7073
+And what do you ask of me...? First release <officer2.ﾚ>. Then we talk!
+@7073.1
+Release <officer2.ﾚ>. That is the least I ask!
+@7073.2
+First release <officer2.ﾚ>, and show me some good faith.
+@7074
+If <officer2.ﾚ>, now your prisoner, is released, I will accept.
+@7074.1
+The release of <officer2.ﾚ> is my condition. If you agree, I will accept.
+@7074.2
+Without <officer2.ﾚ>, taking <place0.ｫ> is hard. The release comes first.
+@7075
+If you release <officer2.ﾚ>, now your prisoner, I might accept.
+@7075.1
+The release of <officer2.ﾚ> is my condition. If you agree, I will accept.
+@7075.2
+Without <officer2.ﾚ>, taking <place0.ｬ> would be hard. The release comes first.
+@7076
+I would like to accept, but could you not at least release <officer2.ﾚ>, I pray?
+@7076.1
+I need <officer2.ﾚ> to take <place0.ｬ>. I pray you grant the release.
+@7077
+I would like to accept, but will you not at least release <officer2.ﾚ>?
+@7077.1
+I need <officer2.ﾚ> to take <place0.ｬ>... Will you not grant the release?
+@7077.2
+Sorry, but unless <officer2.ﾚ> is released, I can only refuse.
+@7078
+And what do you ask of me...? First release <officer2.ﾚ>. Then we can talk.
+@7078.1
+I pray you release <officer2.ﾚ>. That is the least I ask.
+@7078.2
+First release <officer2.ﾚ>, and show me some good faith.
+@7079
+And what do you ask of me...? First release <officer2.ﾚ>! Then we talk.
+@7079.1
+Release <officer2.ﾚ>. That is the least I demand!
+@7079.2
+First release <officer2.ﾚ>, and show me some good faith.
+@7080
+If you would release <officer2.ﾚ>, now your prisoner, I will accept.
+@7081
+If you release <officer2.ﾚ>, now your prisoner, I might accept.
+@7081.1
+The release of <officer2.ﾚ> is my condition. If you agree, I accept.
+@7081.2
+Without <officer2.ﾚ>, taking <place0.ｬ> is hard. The release comes first.
+@7083
+This will drain our strength. Could you not at least pay <num0> gold?
+@7083.1
+Taking <place0.ｬ> will cost <num0> gold... Would you pay it?
+@7083.2
+I am sorry, but I would like <num0> gold or so in return.
+@7084
+This will drain our strength. I would like at least <num0> gold.
+@7084.1
+Taking <place0.ｬ> will cost <num0> gold... Would you pay it?
+@7084.2
+Sorry, but I would like <num0> gold or so in return.
+@7085
+Expecting us to fight for nothing? How convenient. I will take <num0> gold.
+@7085.1
+Without <num0> gold or so, there is nothing to discuss.
+@7085.2
+Considering our history, is <num0> gold not cheap?
+@7086
+Expecting me to fight for nothing? How convenient. You will pay <num0> gold!
+@7086.1
+Unless I get <num0> gold or so, there is nothing to discuss.
+@7086.2
+Considering our history, don't you think <num0> gold is cheap?
+@7087
+War is costly in every way. If you pay <num0> gold, I will accept.
+@7087.1
+<num0> gold is my condition. If you agree, I will accept.
+@7087.2
+To fund the attack on <place0.ｬ>, you will pay <num0> gold or so.
+@7088
+War is costly in every way. If I receive <num0> gold, I may accept.
+@7088.1
+<num0> gold is my condition. If you agree, I will accept.
+@7088.2
+To fund the attack on <place0.ｬ>, I would have you pay <num0> gold or so.
+@7089.1
+Taking <place0.ｬ> will cost <num0> gold... Would you be willing to pay it?
+@7089.2
+I am sorry, but I would ask <num0> gold or so in return.
+@7090
+This will drain our strength. Will you not pay at least <num0> gold?
+@7090.1
+Taking <place0.ｬ> will cost <num0> gold... Will you not pay it?
+@7090.2
+Sorry, but I would want <num0> gold or so in return.
+@7091
+Expecting us to fight for nothing? Is that not rather convenient? I will take <num0> gold.
+@7091.1
+Without <num0> gold or so, there is nothing to discuss.
+@7092
+Expecting me to fight for nothing? How convenient. You will pay <num0> gold.
+@7092.1
+Without <num0> gold or so, there is nothing to talk about.
+@7092.2
+Considering our history, is <num0> gold not cheap?
+@7093
+War is costly in every way. If I receive <num0> gold, I will accept.
+@7093.1
+<num0> gold is my condition. If you agree, I shall accept.
+@7093.2
+To fund the attack on <place0.ｬ>, I would have you pay <num0> gold or so.
+@7094
+War is costly in every way. If you pay <num0> gold, I might accept.
+@7094.1
+<num0> gold is my condition. If you agree, I accept.
+@7094.2
+To fund the attack on <place0.ｬ>, you will pay <num0> gold or so.
+@7096
+You ask a great deal. I would like you to give me <item0.C>, at least.
+@7096.1
+It is for the attack on <place0.ｬ>. Would you give me <item0.C>?
+@7096.2
+I am sorry, but could I not have <item0.C> at least?
+@7097
+You ask a great deal. I would like <item0.C>, at least.
+@7097.1
+It is for the attack on <place0.ｬ>. Would you give me <item0.C>?
+@7097.2
+I know it is a lot to ask, but I want <item0.C> at least.
+@7098
+How very convenient for you. Can you not at least provide <item0.C>?
+@7098.1
+Without <item0.C> there is nothing to discuss. If you do not like it, leave.
+@7098.2
+If I receive <item0.C>, I will accept that you are sincere.
+@7099
+How very convenient for you. Can you not even provide <item0.C>?
+@7099.1
+Without <item0.C> there is nothing to discuss. If you do not like it, you may leave.
+@7099.2
+Hand over <item0.C>, and I will accept that you are sincere.
+@7100
+We will be spending our own strength. If I receive <item0.C>, I will accept.
+@7100.1
+<item0.C> is my condition. If you give it to me, I will gladly accept.
+@7100.2
+I need <item0.C> to take <place0.ｬ>. Would you give it to me?
+@7101
+We will be spending our own strength. If I receive <item0.C>, I may accept.
+@7101.1
+<item0.C> is my condition. If you give it to me, I will gladly accept.
+@7101.2
+I need <item0.C> to take <place0.ｬ>. I would like you to hand it over.
+@7102.1
+It is for the attack on <place0.ｬ>. Would you not give me <item0.C>, I pray?
+@7102.2
+I am sorry, but could I not have <item0.C> at least, I pray?
+@7103
+You ask a great deal. I would like you to give me <item0.C>, at least...
+@7103.1
+It is for the attack on <place0.ｬ>. Will you not give me <item0.C>?
+@7103.2
+I know it is a lot to ask, but I want <item0.C> at least.
+@7104
+How very convenient for you. Could you not at least provide <item0.C>, I pray?
+@7104.1
+Without <item0.C> there is nothing to discuss. If you do not like it, leave.
+@7105
+How very convenient for you. Can you not even provide <item0.C>?
+@7105.1
+Without <item0.C> there is nothing to discuss. If you do not like it, get out!
+@7105.2
+Hand over <item0.C>, and I will accept that you are sincere.
+@7106.2
+I need <item0.C> to take <place0.ｬ>. Would you not give it to me, I pray?
+@7107
+We will be spending our own strength. If I get <item0.C>, I might accept.
+@7107.1
+<item0.C> is my condition. If you give it to me, I gladly accept.
+@7107.2
+I need <item0.C> to take <place0.ｬ>. Will you not give it to me?
+@7109
+I am sorry, but we are in no state to send troops. Please ask another time.
+@7109.1
+I meant to agree, but my officers stopped me. Perhaps another time.
+@7109.2
+I know it is no ordinary request, but please give it up this time.
+@7110
+I am sorry, but we are in no state to send troops now. Ask another time.
+@7110.1
+I meant to agree, but my officers stopped me... I am sorry.
+@7110.2
+I know it is no ordinary request, but please give it up this time.
+@7111
+Nonsense... Did you think I would heed such a request?!
+@7111.1
+I refuse... What a pity you will not reap the spoils while we fight.
+@7111.2
+Know who you are talking to. Stop making light of our army.

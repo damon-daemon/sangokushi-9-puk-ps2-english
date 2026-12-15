@@ -1,0 +1,834 @@
+@723
+Xiang Ping
+@725
+Bei Ping
+@727
+Ji
+@729
+Nan Pi
+@731
+Ping Yuan
+@733
+Ye
+@735
+Jin Yang
+@737
+Shang Dang
+@739
+Bei Hai
+@741
+Pu Yang
+@743
+Chen Liu
+@745
+Xia Pi
+@747
+Xiao Pei
+@749
+Xu Chang
+@751
+Ru Nan
+@753
+Luo Yang
+@755
+Chang An
+@757
+An Ding
+@759
+Tian Shui
+@761
+Xi Ping
+@763
+Wu Wei
+@765
+Shou Chun
+@767
+Lu Jiang
+@769
+Mo Ling
+@771
+Wu
+@773
+Hui Ji
+@775
+Chai Sang
+@777
+Wan
+@779
+Xin Ye
+@781
+Xiang Yang
+@783
+Jiang Ling
+@785
+Jiang Xia
+@787
+Chang Sha
+@789
+Wu Ling
+@791
+Gui Yang
+@793
+Ling Ling
+@795
+Xi Cheng
+@797
+Yong An
+@799
+Han Zhong
+@801
+Zi Tong
+@803
+Cheng Du
+@805
+Jiang Zhou
+@807
+Jian Ning
+@809
+Yun Nan
+@811
+Jiao Zhi
+@813
+Wo
+@815
+Wuwan
+@817
+Qiang
+@819
+Shanyue
+@821
+Nanman
+@963
+City
+@964
+Port
+@965
+Gate
+@966
+Gate
+@967
+Gate
+@968
+Gate
+@969
+Camp
+@970
+Outpost
+@971
+Compound
+@972
+Fort
+@973
+Barrier
+@974
+Barrier
+@975
+Obstacle
+@976
+Obstacle
+@977
+Barricade
+@978
+Barricade
+@979
+Golems
+@706
+Forest
+@707
+Hills
+@708
+Barren
+@709
+Plains
+@710
+Barren Plains
+@711
+Light Forest
+@712
+Swamp
+@713
+Mudflat
+@714
+Marsh
+@715
+Shallows
+@716
+Water
+@717
+Bridge
+@718
+Riverbank
+@719
+Rocky Plains
+@720
+Rocky Ground
+@721
+Water 2
+@722
+Water 3
+@566
+Target
+@567
+Force
+@568
+Troops
+@569
+Wounded
+@570
+Status
+@571
+Morale
+@572
+District
+@573
+CMDR
+@574
+Serving
+@575
+Prisoner
+@576
+Unit
+@577
+Structure
+@578
+Type
+@579
+Structure
+@580
+Structure
+@581
+<empty>
+@582
+Facility
+@583
+Merchant Resident Flag
+@584
+Merchant
+@585
+Province
+@586
+Province
+@587
+Map X
+@588
+Map Y
+@589
+Valid Flag
+@590
+Max TP Earned
+@591
+TP Earned
+@592
+District
+@593
+Force
+@594
+Force
+@595
+District
+@596
+City
+@597
+City
+@598
+Total Troops
+@599
+Troops
+@600
+Wounded
+@601
+POP
+@602
+Civilians
+@603
+Draft Pool
+@604
+Serving
+@605
+Prisoner
+@606
+Free
+@607
+Viceroy
+@608
+CMDR
+@609
+Viceroy
+@610
+CMDR
+@611
+LDR
+@612
+INT
+@613
+Power
+@614
+Status
+@615
+Morale
+@616
+Troop Type
+@617
+Orders
+@618
+Goal
+@619
+Next Orders
+@620
+Trust
+@621
+Revenue
+@622
+Max
+@623
+Harvest
+@624
+Max
+@625
+DUR
+@626
+Max DUR
+@627
+Strike
+@628
+Assault
+@629
+Melee
+@630
+Sortie
+@631
+Charge
+@632
+Onslaught
+@633
+Mounted
+@634
+Running
+@635
+Flying
+@636
+Volley
+@637
+Barrage
+@638
+Arrowstorm
+@639
+Ramship
+@640
+Arrowship
+@641
+Warship
+@642
+Tower
+@643
+Ram
+@644
+Catapult
+@645
+Elephants
+@646
+Construct
+@647
+Golems
+@648
+Dismantle
+@649
+Shield
+@650
+Confuse
+@651
+Trap
+@652
+Cajole
+@653
+Illusion
+@654
+Taunt
+@655
+Rally
+@656
+Heal
+@657
+Magic
+@658
+Arrowrain
+@659
+Arrowgale
+@660
+Boarding
+@661
+Storm Board
+@662
+Pit
+@663
+Fire
+@664
+Whirlpool
+@665
+Rockslide
+@666
+Rockfall
+@667
+Platform
+@668
+Trait
+@669
+Adjacent
+@670
+Area
+@671
+Garrison
+@672
+Offense
+@673
+Defense
+@674
+Income
+@675
+Income
+@676
+District Gold
+@677
+District Food
+@678
+Colored Area
+@679
+Colored Area 2
+@680
+Colored Force
+@681
+Colored District
+@682
+Colored Viceroy
+@683
+Colored Commander
+@684
+Colored Province
+@685
+ETA
+@686
+<empty>
+@687
+Colored Area, None
+@688
+Colored Area 2, None
+@689
+ETA
+@690
+Pool +
+@691
+Relations
+@692
+Han Emperor
+@693
+Frontline
+@694
+Traits
+@695
+Area
+@696
+Adjacent
+@697
+Frontline
+@698
+Area
+@699
+Goal 2
+@700
+Engaged 1
+@701
+Engaged 2
+@702
+Tactics
+@703
+Recovery
+@704
+Suitable Officer
+@705
+Suitable Troops
+@823
+Target
+@824
+Force
+@825
+Troops
+@826
+Wounded
+@827
+Status
+@828
+Morale
+@829
+District
+@830
+CMDR
+@831
+Serving
+@832
+Prisoner
+@833
+Unit
+@834
+City
+@835
+Type
+@836
+Structure
+@837
+City
+@838
+<empty>
+@839
+Facility
+@840
+Merchant Resident Flag
+@841
+Merchant
+@842
+Province
+@843
+Province
+@844
+Map X
+@845
+Map Y
+@846
+Valid Flag
+@847
+Max TP Earned
+@848
+TP Earned
+@849
+District
+@850
+Force
+@851
+Force
+@852
+District
+@853
+City
+@854
+City
+@855
+Total Troops
+@856
+Troops
+@857
+Wounded
+@858
+POP
+@859
+Civilians
+@860
+Draft Pool
+@861
+Serving
+@862
+Prisoner
+@863
+Free
+@864
+Viceroy
+@865
+CMDR
+@866
+Viceroy
+@867
+CMDR
+@868
+LDR
+@869
+INT
+@870
+Power
+@871
+Status
+@872
+Morale
+@873
+Troop Type
+@874
+Orders
+@875
+Goal
+@876
+Next Orders
+@877
+Trust
+@878
+Revenue
+@879
+Max
+@880
+Harvest
+@881
+Max
+@882
+DUR
+@883
+Max DUR
+@884
+Strike
+@885
+Assault
+@886
+Melee
+@887
+Sortie
+@888
+Charge
+@889
+Onslaught
+@890
+Mounted
+@891
+Running
+@892
+Flying
+@893
+Volley
+@894
+Barrage
+@895
+Arrowstorm
+@896
+Ramship
+@897
+Arrowship
+@898
+Warship
+@899
+Tower
+@900
+Ram
+@901
+Catapult
+@902
+Elephants
+@903
+Construct
+@904
+Golems
+@905
+Dismantle
+@906
+Shield
+@907
+Confuse
+@908
+Trap
+@909
+Cajole
+@910
+Illusion
+@911
+Taunt
+@912
+Rally
+@913
+Heal
+@914
+Magic
+@915
+Arrowrain
+@916
+Arrowgale
+@917
+Boarding
+@918
+Storm Board
+@919
+Pit
+@920
+Fire
+@921
+Whirlpool
+@922
+Rockslide
+@923
+Rockfall
+@924
+Platform
+@925
+Trait
+@926
+Adjacent
+@927
+Area
+@928
+Garrison
+@929
+Offense
+@930
+Defense
+@931
+Income
+@932
+Income
+@933
+District Gold
+@934
+District Food
+@935
+Colored Area
+@936
+Colored Area 2
+@937
+Colored Force
+@938
+Colored District
+@939
+Colored Viceroy
+@940
+Colored Commander
+@941
+Colored Province
+@942
+ETA
+@943
+<empty>
+@944
+Colored Area, None
+@945
+Colored Area 2, None
+@946
+ETA
+@947
+Pool +
+@948
+Relations
+@949
+Han
+@950
+Frontline
+@951
+Traits
+@952
+Area
+@953
+Adjacent
+@954
+Frontline
+@955
+Area
+@956
+Goal 2
+@957
+Engaged 1
+@958
+Engaged 2
+@959
+Tactics
+@960
+Recovery
+@961
+Suitable Officer
+@962
+Suitable Troops
+@980
+Structure ID
+@981
+Structure
+@982
+Picture ID
+@983
+Cost
+@984
+Max DUR
+@985
+Min DUR
+@986
+Object Size X
+@987
+Object Size Y
+@988
+Attack Range
+@989
+Recovery
+@990
+Required Tactic ID
+@991
+Strike
+@992
+Assault
+@993
+Melee
+@994
+Sortie
+@995
+Charge
+@996
+Onslaught
+@997
+Mounted
+@998
+Running
+@999
+Flying
+@500
+None
+@502
+None
+@504
+None
+@506
+None
+@508
+None
+@510
+None
+@512
+None
+@514
+None
+@516
+None
+@518
+None
+@520
+None
+@522
+None
+@524
+None
+@526
+None
+@528
+None
+@530
+None
+@532
+None
+@534
+None
+@536
+None
+@538
+None
+@540
+None
+@542
+None
+@544
+None
+@546
+None
+@548
+None
+@550
+None
+@552
+None
+@554
+None
+@556
+None
+@558
+None
+@560
+None
+@562
+None
+@564
+None

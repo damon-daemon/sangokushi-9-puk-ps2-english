@@ -1,0 +1,1216 @@
+# UI glossary terms for ELF strings (tools/dev/glossary_ui_build.py); not applied
+e452a10	Enter Number
+e452a20	Min
+e452a28	Max
+e452a30	OK
+e452a58	Help
+e452a60	Glossary
+e452a70	Info Lists
+e452a80	Info
+e452a88	Map
+e452a90	Proceed
+e452a98	Early
+e452aa0	Mid
+e452aa8	Late
+e452ab0	Save
+e452ab8	Load
+e452ac0	City Info\xa0\xa0\xa0\xa0
+e452ad0	City Officers
+e452ae0	Unit Info\xa0\xa0\xa0\xa0
+e452af0	Unit Officers
+e452b00	Force Info\xa0\xa0\xa0\xa0
+e452b10	Force Officers
+e452b20	District Info\xa0\xa0\xa0\xa0
+e452b30	District Officers
+e452b40	All Officers
+e452b48	All Cities
+e452b50	All Forces
+e452b58	All Units
+e452b60	All Districts
+e452b68	All Items
+e452b78	Glossary
+e452b88	Settings
+e452b98	End Game
+e452ba8	Title Screen
+e452bb8	Army
+e452bc0	Staff
+e452bc8	Plots
+e452bd0	Diplomacy
+e452bd8	Appoint
+e452be0	Area Info
+e452bf0	Area Officers
+e452c00	All Areas
+e452c08	All Titles
+e452c10	Other
+e452c18	Force Ranks
+e452c28	Force Tactics
+e452c38	Force Formations
+e452c48	Force Ships
+e452c50	Conditions
+e452c60	Map
+e452c68	Appoint Ranks
+e452c78	Chancellor
+e452c80	Marshal
+e452c88	Protector
+e452c98	Heir
+e452ca0	TP Left %3d
+e452cb8	Item Info\xa0\xa0\xa0\xa0
+e452cc8	Officer Info
+e452cd8	Facility Info
+e452ce8	Close
+e452cf0	Officer
+e452cf8	Unit
+e452d00	City
+e452d08	Force
+e452d10	District
+e452d18	Economy
+e452d20	Strength
+e452d28	Domestic
+e452d30	Status
+e452d38	Period
+e452d48	HP
+e452d50	Han
+e452d58	LDR Exp
+e452d68	WAR Exp
+e452d78	INT Exp
+e452d88	POL Exp
+e452d98	TP
+e452da0	TP Earned
+e452db0	Tactic 1
+e452db8	Tactic 2
+e452dc0	Tactic 3
+e452dc8	Charm
+e452dd0	Bio
+e452dd8	Personal
+e452de0	Exp
+e452df0	ETA
+e452df8	Expense
+e452e00	Income
+e452e08	Projected
+e452e10	Expense
+e452e20	Income
+e452e30	Projected
+e452e40	List
+e452e48	Map
+e452e50	List
+e452e58	Select All
+e452e60	Clear All
+e452e68	Page
+e452e78	Force List
+e452e88	District List
+e452e98	Area List
+e452ea8	City List
+e452eb8	Facility List
+e452ec8	Unit List
+e452ed8	Officer List
+e452ee8	Item List
+e452ef8	Tactic List
+e452f08	Formation List
+e452f18	Kingdom List
+e452f28	Title List
+e452f38	Rank List
+e452f48	Structure List
+e452f58	Target List
+e452f68	Ship List
+e452f70	Select Force
+e452f80	Select District
+e452f90	Select Area
+e452fa0	Select City
+e452fb0	Select Facility
+e452fc0	Select Unit
+e452fd0	Select Officer
+e452fe0	Select Item
+e452ff0	Select Tactic
+e453000	Select Formation
+e453010	Select Kingdom
+e453020	Select Rank
+e453030	Select Structure
+e453040	Select Target
+e453050	Select Ship
+e453058	Select Build Area
+e453068	Selected
+e453098	OK
+e4530a0	Cancel
+e4530a8	Release
+e4530b0	Execute
+e4530b8	Accept
+e4530c0	Refuse
+e4530c8	Officer
+e4530d0	Officers
+e4530e0	Target
+e4530f0	Force
+e4530f8	Acting Force
+e453108	Target
+e453118	Enemy
+e453128	Responder
+e453138	City
+e453140	Area
+e453148	Target Area
+e453158	Unit
+e453160	Target Unit
+e453170	Base
+e453178	Target
+e453188	Enemy
+e453198	Pool +
+e4531a8	Arrival
+e4531b8	Best INT
+e4531c8	Terms
+e4531d0	Reply
+e4531d8	None
+e4531e0	Current
+e4531f0	Position
+e4531f8	Traits
+e453200	Form.
+e453288	Deployment
+e453290	Draft Pool
+e4532a0	Rate
+e4532b0	%2d Food per Gold
+e4532c8	One by One
+e4532d8	Promoted
+e4532e0	Demoted
+e4532e8	Command
+e4532f0	Vacancies
+e453300	Promote All
+e453310	Dismiss All
+e453318	Switch Stats
+e453328	Item
+e453338	Type
+e453340	Stats
+e453348	Tactics
+e453350	Effect
+e453358	Delegation
+e453368	%2d Cities
+e453370	Policy
+e453380	New
+e453388	Change
+e453390	Release
+e453398	Delegate
+e4533a0	Develop
+e4533b0	Conquer
+e4533c0	Seize
+e4533d0	Total Troops
+e4533d8	Gold
+e4533e0	Food
+e4533f0	Ruler Gold
+e4533f8	Ruler Food
+e453408	Ruler District
+e453418	Ruler INT
+e453428	Advisor INT
+e453438	CMDR LDR
+e453448	Trust
+e453450	Revenue
+e453458	Harvest
+e453460	Status
+e453468	Structure
+e453470	Land
+e453478	Water
+e453480	Info
+e453488	Enemy Near
+e453498	Own Retreat
+e4534a8	Pursuit
+e4534b0	Attack
+e4534b8	Ignore
+e4534c0	Allow
+e4534c8	Forbid
+e4534d0	Retreat
+e4534d8	Build %s
+e4534e0	Departure
+e4534f0	Gift
+e453500	Wait
+e453508	%d days
+e453548	in %d days
+e453550	Target
+e453558	+%2d
+e453598	Yes
+e4535a0	No
+e4535a8	Close
+e4535b0	None
+e4535b8	***
+e453748	Hostile
+e453750	Uneasy
+e453758	Neutral
+e453760	Amicable
+e453768	Trusted
+e453770	Normal
+e453780	Develop
+e453790	Conquer
+e4537a0	Seize
+e4537b0	Ruler
+e4537b8	Viceroy
+e4537c0	Advisor
+e4537c8	Officer
+e4537d0	Prisoner
+e4537d8	Free
+e4537e0	Hidden
+e4537e8	Standby
+e4537f0	Dead
+e453800	LDR
+e453808	WAR
+e453810	INT
+e453818	POL
+e453828	Female
+e453830	Impulsive
+e453838	Bold
+e453840	Calm
+e453848	Careful
+e453858	Injured
+e453860	Badly Hurt
+e453868	Front
+e453870	Middle
+e453878	Rear
+e453880	City
+e4538b0	Fort
+e4538b8	Barrier
+e4538c0	Obstacle
+e4538c8	Barricade
+e4538d0	Golems
+e4538d8	Absent
+e4538e0	Visiting
+e4538e8	Resident
+e4538f0	Foot
+e4538f8	Horse
+e453900	Horsebow
+e453908	Bow
+e453910	Navy
+e453918	Siege
+e453920	Protect
+e453928	Schemes
+e453930	Ploys
+e453938	Officer
+e453940	Unit
+e453948	Facility
+e453950	Force
+e453958	None
+e453b80	Horses
+e453b88	Weapons
+e453b90	Manuals
+e453b98	Treatises
+e453ba0	Annals
+e453ba8	Scriptures
+e453bb0	Essays
+e453bb8	Map
+e453bc0	Medicine
+e453bc8	Arcana
+e453bd0	Seal
+e453bd8	Treasures
+e453be0	Decorations
+e453be8	Charm
+e453bf0	Sure Retreat
+e453c00	Repute +100
+e453c10	Unused
+e453c18	Normal
+e453c20	Engaged
+e453c28	Halted
+e453c30	Misled
+e453c38	Disarray
+e453c40	Confused
+e453c48	Routed
+e453c50	Elated
+e453c58	Patrol
+e453c60	Trade
+e453c68	Farm
+e453c70	Repair
+e453c78	Draft
+e453c80	Drill
+e453c88	Buy
+e453c90	Sell
+e453c98	Scrap
+e453ca0	March
+e453ca8	Build
+e453cb0	Send
+e453cb8	Delegate
+e453cc0	Advisor
+e453cc8	Rank
+e453cd0	Reward
+e453cd8	Award
+e453ce0	Take
+e453ce8	Execute
+e453cf0	Dismiss
+e453cf8	Set Policy
+e453d08	Train
+e453d10	Call
+e453d18	Move
+e453d20	Search
+e453d28	Employ
+e453d30	Mislead
+e453d38	Disrupt
+e453d40	Inspire
+e453d48	Rescue
+e453d50	Alienate
+e453d58	Raze
+e453d60	Raid
+e453d68	Rumor
+e453d70	Gift
+e453d78	Request
+e453d80	Swap
+e453d88	Demand
+e453d90	Return
+e453d98	Attack
+e453da0	Advance
+e453dc0	Fort
+e453dc8	Barrier
+e453dd0	Barrier
+e453dd8	Obstacle
+e453de0	Obstacle
+e453de8	Barricade
+e453df0	Barricade
+e453df8	Golems
+e453e00	Transport
+e453e08	Retreat
+e453e10	Prisoners
+e453e20	Applicants
+e453e30	Prisoner
+e453e38	Poach
+e453e40	Unit
+e453e48	Intercept
+e453e50	Reinforce
+e453e58	Capture
+e453e60	Barter
+e453e68	Policy
+e453e70	Idle
+e453e78	Reply
+e453e88	Gift Reply
+e453e98	Decision
+e453ea8	Reply
+e453eb8	Decision
+e453ec8	Reply
+e453ed8	Employ
+e453ee8	Deployment
+e453ef0	Position
+e453ef8	Tactics
+e453f00	Stats
+e453f08	Domestic
+e453f18	Beginner
+e453f20	Expert
+e453f28	Short
+e453f30	Normal
+e453f38	Pause
+e453f48	Fast
+e453f50	Normal
+e453f58	Slow
+e453f60	Historical
+e453f68	Fictional
+e453f70	Normal
+e453f78	What If
+e453f88	On
+e453f90	Off
+e453f98	N/S
+e453fa0	E/W
+e454008	Plains
+e454010	Swamp
+e454018	Water
+e454028	Hills
+e454030	Shallows
+e454038	Stereo
+e454048	Mono
+e454058	Standard
+e454060	Domestic
+e454068	Conquer
+e454078	Seize
+e454088	Province
+e454090	Transport
+e454098	Armament
+e4540c8	Bo Lang Sha
+e454128	Wave Calming General
+e454138	Battle of Ma Ling
+e454148	Battle of Chang Ping
+e454288	Approve
+e454290	Execute
+e454298	Accept
+e4542a0	Refuse
+e4542a8	White Tiger
+e4542b0	Fierce Tiger
+e4542b8	Wild Tiger
+e4542c0	Salt
+e4542c8	Textiles
+e4542d0	Markets
+e4542d8	Trade
+e4542e0	Pasture
+e4542e8	Iron
+e4542f0	Farmland
+e4542f8	Orchards
+e454300	Drought
+e454308	Flood
+e454310	Poor Harvest
+e454318	Plague
+e454320	Badly Hurt
+e454328	Raiders
+e454330	Bandits
+e454338	Pirates
+e454340	Thieves
+e454348	River Pirates
+e454350	Enthrone
+e454360	Dethrone
+e454370	Accept
+e454378	Give Up
+e454380	Fight
+e454388	Flee
+e454390	Subdue
+e454398	Ignore
+e4543a0	Ignore
+e4543a8	Execute
+e4543b0	Accept
+e4543b8	Kill
+e4543c0	Merchant
+e4543c8	Official
+e4543d0	Give %d Gold
+e4543e0	Give %d Food
+e4543f0	Ignore
+e4543f8	Accept
+e454400	Demand More
+e454410	Refuse
+e454418	Accept
+e454420	Demand Money
+e454430	Refuse
+e454438	Accept
+e454440	Refuse
+e454448	Execute
+e454450	Use Force
+e454460	Use Wits
+e454470	Refuse
+e454478	Raiders
+e454480	Bandits
+e454488	River Pirates
+e454490	Mediate by Force
+e4544a0	Mediate Peacefully
+e4544b0	Ignore
+e4544b8	Subdue
+e4544c0	Appease with %d Gold
+e4544d0	Refuse
+e4544d8	Error
+e4544f0	Serpent
+e4544f8	Accept
+e454500	Refuse
+e454508	Execute Merchant
+e454518	Use Force
+e454528	Use Wits
+e454538	Refuse
+e454540	Protect
+e454550	Execute
+e454560	Let Go
+e454568	Punish
+e454578	Use
+e454588	Turn Away
+e454598	Use
+e4545a8	Execute
+e4545b8	Deliver
+e4545c0	Keep It
+e4545d0	Investigate
+e4545e0	Let It Be
+e4545f0	Welcome
+e4545f8	Turn Away
+e454618	-
+e454620	-
+e454640	-
+e4546c0	--
+e4546c8	----
+e4546d8	-----
+e4546e8	-------
+e454760	Proceed
+e454810	Resolve
+e454818	Purpose
+e454820	Duty
+e454828	Balance
+e454830	Fame
+e454838	Own Way
+e454840	Strike
+e454848	Assault
+e454850	Melee
+e454858	Sortie
+e454860	Charge
+e454868	Onslaught
+e454870	Mounted
+e454878	Running
+e454880	Flying
+e454888	Volley
+e454890	Barrage
+e454898	Arrowstorm
+e4548a0	Ramship
+e4548a8	Arrowship
+e4548b0	Warship
+e4548b8	Tower
+e4548c0	Ram
+e4548c8	Catapult
+e4548d0	Elephants
+e4548d8	Construct
+e4548e0	Golems
+e4548e8	Dismantle
+e4548f0	Shield
+e4548f8	Confuse
+e454908	Cajole
+e454910	Illusion
+e454918	Taunt
+e454920	Rally
+e454928	Heal
+e454930	Magic
+e454938	Arrowrain
+e454940	Arrowgale
+e454948	Boarding
+e454950	Storm Board
+e454958	Pit
+e454960	Fire
+e454968	Whirlpool
+e454970	Rockslide
+e454978	Rockfall
+e454980	Platform
+e454988	Settings
+e454998	Difficulty
+e4549a0	Mode
+e4549a8	Message Speed
+e4549b8	BGM Volume
+e4549c8	SE Volume
+e4549d8	Vibration
+e4549e8	Boundaries
+e4549f0	Radar Map
+e454a00	Adjust Screen
+e454a10	Players
+e454a20	Tactics Display
+e454a30	Sound Settings
+e454a40	Speaker Type
+e454a58	Done
+e454a68	Cursor Speed
+e454a78	Create
+e454a88	Edit
+e454a98	Delete
+e454aa8	Load RTK VIII
+e454ab8	Shift Birth Years
+e454ac8	Save
+e454ae0	Custom Officers %3d/100
+e454af8	Register New Officer
+e454b08	Name
+e454b10	Gender
+e454b18	Face
+e454b20	Birth Year
+e454b28	Nature
+e454b30	Ties
+e454b38	Stats
+e454b40	Tactics
+e454b48	Select Force
+e454b58	New Force
+e454b68	Place
+e454b78	Unplace
+e454b88	In Play
+e454b98	Select Force
+e454ba8	New Force
+e454bb8	Change
+e454bc0	Delete
+e454bc8	Change Ruler
+e454bd8	Change Capital
+e454be8	Tutorial
+e454c18	Movies
+e454c28	BGM
+e454c40	Item Collection
+e454c58	Settings
+e454c68	Confirm Start
+e454c78	Edit New Force
+e454c88	Select Force
+e454c98	Select City
+e454ca8	Conditions
+e454cb8	Register New Officer
+e454cc8	Create Officer
+e454cd8	Enter Name
+e454ce8	Select Face
+e454cf0	Set Birth Year
+e454d00	Set Nature
+e454d10	Set Ties
+e454d20	Set Stats
+e454d30	Set Tactics
+e454d40	View Items
+e454d50	Item Info
+e454d60	Sound Settings
+e454d70	Expert Settings
+e454d88	Enemy Strength
+e454d98	Select Story
+e454da8	Select Stage
+e454db8	Register New Item
+e454dc8	Create Item
+e454dd8	Select Picture
+e454de8	Select Type
+e454df8	Set Loyalty
+e454e08	Select Tactic
+e454e18	Edit Officer
+e454e28	Personal
+e454e38	Set Personality
+e454e48	Kanji
+e454e50	Hiragana
+e454e58	Katakana
+e454e60	Letters
+e454e68	Symbols
+e454e70	Other
+e454e88	Affinity
+e454e90	Set
+e454e98	Clear
+e454eb0	Creed
+e454eb8	Trait
+e454ec0	Dead
+e454ec8	Delete
+e454f10	Scenario
+e454f20	Debut
+e454f28	Same Age
+e454f38	Birth Years
+e454f48	Born
+e454f50	-10
+e454f58	+10
+e454f60	Tactic Pts
+e454f68	Player Force
+e454f78	Period
+e454f80	Victory
+e454f90	Defeat
+e454fa0	Collected
+e454fb0	Challenge
+e454fc8	Page
+e454fd0	Name
+e454fd8	Type
+e454fe0	Install
+e454ff0	Uninstall
+e455008	-
+e455010	Difficulty
+e455020	Next
+e455028	Done
+e455038	Done
+e455048	Done
+e455058	Done
+e455078	Very Hard
+e455088	Hard
+e455090	Normal
+e455098	Easy
+e4550a0	Very Easy
+e4550b0	??
+e4550b8	Conquest Type
+e4550c8	Prosperity
+e4550d8	Save
+e4550e0	Load
+e4550e8	Format
+e455100	Start a New Game
+e455120	Load Saved Data
+e455140	Start the Tutorial
+e455160	Start Challenge Mode
+e455180	Register New Officers and Items
+e4551a0	Edit Officers
+e4551b0	View the Gallery
+e455200	Start a Challenge Scenario
+e455220	Start a Trial Story
+e455240	Register a New Officer
+e455260	Register a New Item
+e455280	Watch Movies
+e4552a0	Listen to BGM
+e4552c0	View the Item Collection
+e4552e0	Save
+e4552e8	Load
+e4552f0	Format
+e455308	Save Custom Officers
+e455318	Load Custom Officers
+e455328	Load Settings
+e455340	Load Item Collection
+e455360	Load Event Collection
+e455380	Load Clear Record
+e4553a0	Load Save Info
+e4553b8	Load Common Settings
+e4553c8	Save
+e4553d0	Save Item Collection
+e4553f0	Save Event Collection
+e455410	Save Clear Record
+e455428	Save Officer Edits
+e455438	Load Officer Edits
+e455450	Save Custom Items
+e455470	Load Custom Items
+e455490	Load Trial Story Record
+e4554c0	Save Trial Story Record
+e4554f0	Create Custom Item
+e455510	Edit Custom Item
+e455530	Delete Custom Item
+e455548	Save
+e455560	Custom Items %2d/50
+e455578	Name
+e455580	Picture
+e455588	Type
+e455590	Stats
+e455598	Tactics
+e4555a0	LOY
+e4555a8	Location
+e4555b0	Held by Officer
+e4555c0	Hidden in Area
+e4555d0	Held by %s
+e4555e0	Hidden in %s
+e4555f0	Name
+e4555f8	Stats
+e455600	Personal
+e455608	Nature
+e455610	Tactics
+e455618	Done
+e455628	Tactics
+e455630	Mastery / Specialty
+e455640	Ruler
+e455648	Viceroy
+e455650	Gold
+e455658	Food
+e455660	Repute
+e455668	Relations
+e455670	Period
+e455678	Coalition
+e455680	Leader
+e455688	Target
+e455698	DUR
+e4556a0	Max DUR
+e4556d0	Style
+e4556e0	Personality
+e4556e8	Status
+e4556f0	LOY
+e4556f8	Rank
+e455700	Mastery
+e455708	Prisoners
+e455720	Birth Year
+e455728	Moving
+e455738	 Study
+e455740	Troops
+e455748	Morale
+e455750	CMDR
+e455758	Orders
+e455760	Next Orders
+e455770	 Unit
+e455778	Nearby
+e455788	/
+e455790	%s Planning
+e4557a0	, %d other forces
+e4557b0	Envoy
+e4557b8	%d officers
+e4557c0	 Unit
+e4557c8	Name
+e455ad8	Base
+e455ae0	Force
+e455ae8	Status
+e455af0	Details
+e456820	Base
+e456828	Force
+e456830	Effect
+e456838	Officer
+e456840	Strength
+e456848	Status
+e456850	Details
+e456858	Transport
+e456860	Delegate
+e456868	Move
+e456870	Raze
+e456878	Raid
+e456880	Request
+e456888	Map
+e456890	Base
+e456898	Effect
+e4568a0	Officer
+e4568a8	Strength
+e4568b0	Status
+e4568b8	Details
+e4568c0	Location
+e4568c8	Search
+e4568d0	Location
+e4568d8	Base
+e4568e0	Effect
+e4568e8	Officer
+e4568f0	Strength
+e4568f8	Status
+e456900	Domestic
+e456908	Income
+e456910	Adjacent
+e456918	Details
+e456920	Map
+e456928	Base
+e456930	Effect
+e456938	Officer
+e456940	Strength
+e456948	Status
+e456950	Domestic
+e456958	Income
+e456960	Adjacent
+e456968	Details
+e456970	Delegate
+e456978	Location
+e456980	Position
+e456988	Base
+e456990	Policy
+e456998	Strength
+e4569a0	Gold
+e4569a8	Food
+e4569b0	Details
+e4569b8	Delegate
+e4569c0	Details
+e4569c8	Traits
+e4569d0	Status
+e4569d8	Base
+e4569e0	Strength
+e4569e8	Gold
+e4569f0	Food
+e4569f8	Diplomacy
+e456a00	Request
+e456a08	Details
+e456a10	Map
+e456a18	Status
+e456a20	Base
+e456a28	Strength
+e456a30	Gold
+e456a38	Food
+e456a40	Diplomacy
+e456a48	Request
+e456a50	Details
+e456a58	Delegate
+e456a60	Rumor
+e456a68	Rumor
+e456a70	Request
+e456a78	Gift
+e456a80	Demand
+e456a88	Select
+e456a90	Select
+e456a98	Traits
+e456aa0	Info
+e456aa8	Type
+e456ab0	Traits
+e456ab8	Charm 1
+e456ac0	Charm 2
+e456ac8	Charm 3
+e456ad0	Details
+e456ad8	Traits
+e456ae0	Type
+e456ae8	Details
+e456af0	Traits
+e456af8	Holder
+e456b00	Force
+e456b08	Info
+e456b10	Info
+e456b18	Base
+e456b20	Stats
+e456b28	Force
+e456b30	Base
+e456b38	Orders
+e456b40	Rank
+e456b48	Personal
+e456b50	Stat Exp
+e456b60	Stat Cap
+e456b70	Foot
+e456b78	Horse
+e456b80	Horsebow
+e456b88	Bow
+e456b90	Navy
+e456b98	Siege
+e456ba0	Protect
+e456ba8	Schemes
+e456bb0	Ploys
+e456bb8	Details
+e456bc0	Stats
+e456bc8	Foot
+e456bd0	Horse
+e456bd8	Horsebow
+e456be0	Bow
+e456be8	Navy
+e456bf0	Siege
+e456bf8	Protect
+e456c00	Schemes
+e456c08	Ploys
+e456c10	Foot
+e456c18	Horse
+e456c20	Horsebow
+e456c28	Bow
+e456c30	Navy
+e456c38	Siege
+e456c40	Protect
+e456c48	Schemes
+e456c50	Ploys
+e456c58	Employ
+e456c60	March
+e456c68	Build
+e456c70	Transport
+e456c78	Advisor
+e456c80	Rank
+e456c88	Reward
+e456c90	Award
+e456c98	Execute
+e456ca0	Dismiss
+e456ca8	Patrol
+e456cb0	Commerce
+e456cb8	Cultivate
+e456cc0	Repair
+e456cc8	Draft
+e456cd0	Drill
+e456cd8	Buy
+e456ce0	Sell
+e456ce8	Call
+e456cf0	Move
+e456cf8	Search
+e456d00	Employ
+e456d08	Mislead
+e456d10	Disrupt
+e456d18	Inspire
+e456d20	Rescue
+e456d28	Alienate
+e456d30	Alienate
+e456d38	Raze
+e456d40	Raid
+e456d48	Rumor
+e456d50	Gift
+e456d58	Request
+e456d60	Request
+e456d68	Exchange
+e456d70	Exchange
+e456d78	Demand
+e456d80	Position
+e456d88	Remove
+e456d90	Appears
+e456d98	Change
+e456da0	Delete
+e456db0	Affinity
+e456db8	Ruler
+e456dc0	Chancellor
+e456dc8	Marshal
+e456dd0	Protector
+e456dd8	Heir
+e456de0	Officer
+e456de8	Officer
+e456df0	Officer
+e456df8	Ruler
+e456e00	Train
+e456e08	Edit
+e456e10	Stats
+e456e18	Traits
+e456e20	Effect
+e456e28	Info
+e456e30	Details
+e456e38	Traits
+e456e40	Force
+e456e48	Officer
+e456e50	Strength
+e456e58	Land
+e456e60	Water
+e456e68	Orders
+e456e70	Policy
+e456e78	Details
+e456e80	Mislead
+e456e88	Disrupt
+e456e90	Inspire
+e456e98	Rescue
+e456ea0	Map
+e458be0	RTK IX PUK Play Data
+e45ab38	Status
+e4617c0	Romance of the Three Kingdoms IX with Power Up Kit
+e4620e8	Romance of the Three Kingdoms VIII
+e462100	Romance of the Three Kingdoms VIII with Power Up Kit
+e464af0	Edit Data
+e464b00	Edit Officer
+e464b10	Reset
+e464b18	Specialty
+e464b20	Max
+e464b30	Max
+e464b40	Draft Pool
+e464b50	Civilians
+e464b60	Lessons
+e464b70	Style
+e464b80	Strict
+e464b88	Steady
+e464b90	Caring
+e464b98	Instructor
+e464ba8	Edit District
+e464bb8	Edit City
+e464bc8	Edit Facility
+e464bd8	Edit Obstruction
+e464be8	Honor
+e464bf0	AMB
+e464bf8	Affinity
+e464c00	Life
+e464c08	LOY
+e464c10	Domestic
+e464c18	Strength
+e464c20	Show
+e464c28	Hide
+e464c30	Yes
+e464c38	None
+e464c40	Enemy Strength
+e464c50	Soldier Promotion
+e464c60	Force Merging
+e464c70	Unit Orders
+e464c80	Unit Tactics
+e464c90	Officer Deaths
+e464ca0	Use Officer Edits
+e464cb0	Devise a Tactic
+e464cc0	Impart Knowledge
+e464cd0	Give Lectures
+e464ce0	Special Training
+e464cf0	Join the Drills
+e464d00	Learn Easy Tactics
+e464d20	Learn Hard Tactics
+e464d38	Train Martial Arts
+e464d48	Train Archery
+e464d58	Train Riding
+e464d68	Learn Seamanship
+e464d78	Learn Engineering
+e464d88	Learn Medicine
+e464d98	Preach Willpower
+e464da8	Retreat to the Hills
+e464dc0	Leave to Instructor
+e464dd8	Exceptional
+e464de0	Capable
+e464de8	Ordinary
+e464df0	Unskilled
+e464df8	Plenty
+e464e00	Moderate
+e464e08	A Little
+e464e10	None
+e464e18	Dramatic
+e464e20	Good
+e464e28	Ordinary
+e464e30	Poor
+e464e38	Outstanding
+e464e40	Excellent
+e464e48	Promising
+e464e50	Average
+e464e58	Select Story
+e464e70	Hegemony (House of Cao)
+e464e90	Bonds (House of Sun)
+e464eb0	Loyalty (House of Liu)
+e464ed0	Valor (Lu Bu)
+e464ef0	Piety (Ma Chao)
+e464f08	Select Obstruction
+e464f18	Current
+e464f20	Talent
+e464f28	Results
+e464f30	Reserve
+e464f38	Stat Report
+e464f48	Training Results
+e464f58	Custom Item
+e464f68	Appears
+e464f70	Hidden
+e464f78	Rule Settings
+e464f90	Select Trait
+e464fa0	Select Tactic
+e464fb0	Select Personality
+e464fc0	Set Stats
+e464fd0	Personal
+e464fe0	Done
+e464ff0	Set Tactics
+# top-bar date: fixed cells (184 / 2 / Early); 年 not found as referenced by the scan
+e455780	/
+# hand-written formats (phase 2 session 6): ESC colour codes; the blank twin e453530 has a space + 3 FIG
+# where e453510 has " %3d" (padding of %3d is FIG too, vwf.pad)
+e453510	\e[30mArrival\e[7m %3d\e[30m days\e[m
+e453530	\e[30mArrival \x7f\x7f\x7f days\e[m
+e454fc0	%d
+# single-character strings (visible after the short-string filter fix, phase 3 session 1)
+e453280	Ship
+e453820	Male
+e453850	Healthy
+e453888	 Port
+e453890	 Gate
+e453898	 Camp
+e4538a0	 Outpost
+e4538a8	 Compound
+e453da8	Camp
+e453db0	Outpost
+e453db8	Compound
+e453f80	New
+e453ff8	Forest
+e454000	Barren
+e454020	Bridge
+e4544e0	Tiger
+e4544e8	Bear
+e454900	Trap
+e454f08	Age
+# 軍 appended to force names (speaker plate 0x239FFC, %s%s%s%s formats 0x452648..): dropped
+e455690	
+e4556c0	Surname
+e4556c8	Given
+e455718	Parent
+e456da8	Parent
+e454630	No
+e454638	Done
+e454770	p.
+# symbols / digits / gaiji: keep
+e454608	-
+e454610	-
+e454628	-
+e454658	-
+e454660	-
+e454668	-
+e454670	-
+e454678	-
+e454680	-
+e454688	-
+e454690	-
+e454698	-
+e4546a0	-
+e4546a8	-
+e4546b0	-
+e4546b8	-
+e454730	 (
+e454738	)
+e454778	-
+e454780	-
+e454788	-
+e454790	-
+e454798	-
+e4547a0	-
+e4547a8	-
+e4547b0	-
+e4547b8	-
+e4547c0	-
+e4547c8	-
+e4547d0	-
+e4547f8	-
+e454800	-
+e454808	-
+# remaining strings (phase 3 session 1): formation features, sages (glossary_ui), system lines
+e452a40	Please enter a number.
+e453210	Tactic rate: higher further forward\nSniping: Front and Middle can be sniped\nDuels: between Front rows
+e453560	-
+e453960	Foot tactics trigger easily
+e453980	Foot tactics trigger easily\nEnemy officers caught easily
+e4539b0	Horse tactics trigger easily
+e4539d0	Horse tactics trigger easily\nDuels happen easily
+e453a00	Horse, Horsebow tactics trigger easily
+e453a20	Horse, Horsebow tactics trigger easily\nTactics combo easily
+e453a60	Bow tactics trigger easily
+e453a80	Bow, Horsebow tactics trigger easily\nSnipes easily
+e453ab0	Resists status ailments\nFewer soldiers die
+e453ae0	Weak to Foot tactics
+e453b00	Uses the tactic Arrowrain
+e453b20	Uses the tactic Boarding
+e453b40	Uses the tactic Arrowgale
+e453b60	Uses Storm Boarding and Arrowgale
+e4540a0	\e[25bTaigong Wang\e[b, Fishing Terrace
+e4540b8	\e[25bZhang Liang\e[b
+e4540d0	\e[25bKing Zhuang\e[b of Chu
+e4540e8	\e[25bQu Yuan\e[b
+e4540f8	\e[25bZichan\e[b
+e454108	\e[25bJie Zitui\e[b
+e454118	\e[25bXiang Yu\e[b
+e454158	\e[25bTian Dan\e[b
+e454168	\e[25bYang Youji\e[b
+e454178	\e[25bLi Guang\e[b
+e454188	\e[25bSun Bin\e[b
+e454198	\e[25bTaigong Wang\e[b
+e4541a8	\e[25bHuang Shigong\e[b
+e4541c0	\e[25bSima Rangju\e[b
+e4541d8	\e[25bWu Qi\e[b
+e4541e8	\e[25bLord Xinling\e[b
+e4541f8	\e[25bGuan Zhong\e[b
+e454208	\e[25bYan Ying\e[b
+e454218	\e[25bShang Yang\e[b
+e454228	\e[25bLu Buwei\e[b
+e454240	\e[25bLiu An\e[b, King of Huai Nan
+e454258	\e[25bKong Qiu\e[b
+e454268	\e[25bLaozi\e[b
+e454278	\e[25bZhuang Zhou\e[b
+e4547d8	-
+e4547e0	-
+e4547e8	-
+e4547f0	-
+e454ed0	No room left for new officers\n
+e454ef0	Really delete?
+e45c8f0	Loading from the disc from now on
+e45d100	* Force data invalid
+e45d4a0	* Not a player district
+e460320	No description for %s!
+e4603e0	No dialog message set for %s
+e460410	No dialog message set for %s
+e454750	Scroll
+e452e70	Sort
+e452de8	Item
+e4556d8	Reading
+# Challenge scenario tabs "Normal Scenario" / "What If Scenario" (sprintf 0x37F268 / 0x37F2B0, getter 0x2146D0 + 0x3825E0(13))
+e4609e0	%s %s
+e4609e8	%s %s

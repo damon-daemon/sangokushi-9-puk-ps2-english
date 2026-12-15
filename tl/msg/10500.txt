@@ -1,0 +1,990 @@
+@10501
+Trait
+@10503
+Progress Reports
+@10505
+Horsebow Tactics
+@10507
+Command
+@10509
+Deployment
+@10511
+Learned
+@10513
+Trap
+@10515
+Hostility
+@10517
+Set Policy
+@10519
+Save
+@10521
+Overview Map
+@10523
+Force Info
+@10525
+District Info
+@10527
+City Info
+@10529
+Area Info
+@10531
+Unit Info
+@10533
+Officer Info
+@10535
+Item Info
+@10537
+Study
+@10539
+Projected Gold
+@10541
+Projected Food
+@10543
+Employ Free Officer
+@10581
+Deployment Screen
+@10583
+Position
+@10585
+Domestic
+@10586
+Edit New Force
+@10588
+Select Force on Map
+@10590
+Select City on Map
+@10592
+Challenge Scenario
+@10594
+Clear Conditions
+@10596
+Gallery Menu
+@10598
+Item Collection
+@10600
+View Items
+@10602
+Item Info
+@10604
+Charm Info
+@10608
+Set Birth Year
+@10610
+Set Nature
+@10612
+Set Ties
+@10614
+Set Stats
+@10616
+Set Tactics
+@10618
+Enter Name
+@10620
+TP
+@10622
+Experience
+@10624
+Max Stats
+@10626
+Charm
+@10628
+TP Earned
+@10630
+Advisor (Command)
+@10631
+Rank (Command)
+@10632
+Train
+@10634
+Stat Gain
+@10636
+Set Tactics
+@10638
+New Rank Appointment
+@10640
+Scenario Overview
+@10644
+Facility Info
+@10646
+Jump List
+@10648
+Sound Settings
+@10650
+Select Challenge Mode
+@10652
+Select Story
+@10655
+Story Overview
+@10657
+Select Stage
+@10659
+Stage Overview
+@10661
+Clear Conditions
+@10663
+Expert Settings
+@10667
+Enemy Strength
+@10671
+Edit Officer
+@10674
+Set Personal Data
+@10676
+Set Tactics
+@10679
+Edit Officer
+@10682
+Set Stats
+@10684
+Set Personal Data
+@10686
+Set Personality
+@10688
+Set Tactics
+@10690
+Edit District
+@10692
+Edit City
+@10696
+Set Tactics
+@10698
+Set Traits
+@10700
+Edit Facility
+@10702
+Edit Obstruction
+@10704
+Lessons
+@10706
+Main Menu
+@10712
+Registration Menu
+@10714
+Register New Item
+@10716
+Create Item
+@10720
+Enter Name
+@10722
+Select Picture
+@10724
+Select Type
+@10726
+Set Stats
+@10728
+Set Tactics
+@10730
+Set Loyalty
+@10732
+Unit Info
+@10734
+Rule Settings
+@10736
+Lifespan
+@10738
+Specialty
+@10740
+Civilians
+@10742
+Instructor
+@10744
+Teaching Style
+@10746
+Strict
+@10748
+Steady
+@10750
+Caring
+@10752
+Force Merging
+@10754
+Soldier Promotion
+@10756
+Story
+@10758
+Stage
+@10760
+Clear Conditions
+@10762
+Time Up
+@10764
+Waypoint
+@10766
+Killed in Battle
+@10768
+Custom Item
+@10770
+Type
+@10772
+Location (Item)
+@10774
+City Tactics
+@10881
+\nEmploying Officers\n
+@10889
+\nPatrols\n
+@10900
+\nCultivation and Commerce\n
+@10914
+\nDrafting\n
+@10925
+\nSearching\n
+@10935
+\nDrilling\n
+@10943
+\nMarching\n
+@10961
+\nChanging Orders\n
+@10969
+\nHolding Out\n
+@10981
+\nDealing with Prisoners\n
+@10995
+\nAim of the Game\n
+@10776
+The <force0.ﾇ> army has grown in prestige.
+@10777
+The officers' hopes in <force0.ﾉ> have risen.
+@10778
+<force0.ﾉ>, we have found <officer0.ﾚ> in the palace. What shall we do?
+@10779
+So you are <force0.ﾉ>. We are counting on you.
+@10780
+In month <gD7> of <gD5>, <force0.ﾉ> took <officer0.ﾚ> under protection.
+@10781
+Some officers of the <force0.ﾇ> army seem to welcome the protection of <officer0.ﾚ>.
+@10782
+To think that <num0> years of Han history should end in Our reign...
+@10783
+The Han has been brought to an end by <force0.ﾉ>.
+@10784
+Some officers of the <force0.ﾇ> army seem to condemn the deposing of <officer0.ﾚ>.
+@10785
+<force0.ﾉ>, <officer0.ﾚ> summons you to court.
+@10786
+<force0.ﾉ>... We intend to cede the throne to you.\p Become <c25>Emperor</c> in Our place and lead the people to peace.
+@10787
+Very well... I, <officer0.ﾚ>, will rule the realm and rule it well.
+@10787.1
+Such words are far more than I deserve.\p I, <officer0.ﾚ>, will stake my life on living up to your hopes.
+@10787.2
+Such words are far more than I deserve.\p I will serve with all my heart, so as never to stain Your Majesty's name.
+@10787.3
+Oh, my... what gracious words you bestow on me.\p I, <officer0.ﾚ>, will do all I can to bring peace to the realm.
+@10787.4
+As you wish... I, <officer0.ﾚ>, will rule the realm and rule it well.
+@10787.5
+Such words are far more than I deserve.\p I, <officer0.ﾚ>, will stake my life on living up to your hopes.
+@10787.6
+Such words are far more than I deserve.\p I will serve with all my heart and never stain Your Majesty's name.
+@10788
+In month <gD7> of <gD5>, <force0.ﾉ> received the throne from <officer0.ﾚ>, named the state <force0.ﾇ> and founded a dynasty to succeed the Han.
+@10789
+<force0.ﾉ>, your subjects seem to wish you to ascend the throne as <c25>Emperor</c>.
+@10790
+From now on, I am <c25>Emperor</c>! Let us all join forces and unite the realm as soon as we can.
+@10790.1
+Everyone, from this day I take the title of <c25>Emperor</c>. I ask you all to strive even harder.
+@10790.2
+For the people and the realm, it is time I was called <c25>Emperor</c>. Everyone, I count on you.
+@10790.3
+At last the time has come for me to take the title of <c25>Emperor</c>.\p Everyone, please continue to support me.
+@10790.4
+From now on, I am <c25>Emperor</c>! Together we shall unite the realm, and soon.
+@10790.5
+Hear me, all. From this day We take the title of <c25>Emperor</c>. We expect even greater efforts from you.
+@10790.6
+For the people and for the realm, the time has come for Us to be called <c25>Emperor</c>. We rely on you all.
+@10790.7
+At last the time has come for Us to take the title of <c25>Emperor</c>.\p All of you, continue to support Us.
+@10791
+In month <gD7> of <gD5>, <force0.ﾉ> took the title of <c25>Emperor</c> and named the state <force0.ﾇ>.
+@10792
+<force0.ﾉ>, an imperial envoy from <officer0.ﾚ> has arrived.
+@10793
+<force0.ﾉ>, We grant you the rank of <force0.ﾈ>.\p Continue to serve the Han with all your strength.
+@10794
+In month <gD7> of <gD5>, <force0.ﾉ> was appointed <force0.ﾈ>.
+@10795
+<force0.ﾉ>, your subjects seem to wish you to take the title of <force0.ﾈ>.
+@10796
+From now on, I am <force0.ﾈ>! Everyone, I expect even greater efforts from you.
+@10796.1
+Everyone, from now on I take the title of <force0.ﾈ>. Let us all aim higher still.
+@10796.2
+It seems the time has come for me to be called <force0.ﾈ>... Everyone, I am counting on you.
+@10796.3
+It seems the time has come to take the title of <force0.ﾈ>.\p Everyone, please continue to support me.
+@10796.4
+From now on, I am <force0.ﾈ>! I expect all of you to strive harder still.
+@10796.5
+Hear me, all. I mean to take the title of <force0.ﾈ>. Together we shall climb higher yet.
+@10796.6
+It seems the time has come to call myself <force0.ﾈ>... I rely on you all, as ever.
+@10796.7
+The moment has come to take the title of <force0.ﾈ>.\p All of you, keep lending me your strength.
+@10797
+In month <gD7> of <gD5>, <force0.ﾉ> took the title of <force0.ﾈ>.
+@10798
+In month <gD7> of <gD5>, <c25>Emperor Ling</c>, twelfth <c25>Emperor</c> of the Later Han, died and <c25>Liu Bian</c> took the throne.
+@10799
+In month <gD7> of <gD5>, <c25>Emperor Shao</c>, thirteenth <c25>Emperor</c> of the Later Han, died and <c25>Liu Xie</c> took the throne.
+@10800
+In month <gD7> of <gD5>, <c25>Lu Bu</c> killed <c25>Dong Zhuo</c> and took over the <c25>Dong Zhuo</c> army.
+@10801
+<c25>Dong Zhuo</c> was removed from the court before the "Chain Stratagem" was even needed.
+@10802
+The "Chain Stratagem" was never carried out.
+@10803
+Without the help of <officer0.ﾚ>, the "Chain Stratagem" had to be abandoned.
+@10804
+Lord <c25>Liu Bei</c>, a sage greater than I lives hidden in <c25>Long Zhong</c>.\p Please, go and visit him yourself.
+@10805
+Honored by "The Three Visits", <c25>Zhuge Liang</c> entered the service of <c25>Liu Bei</c>.
+@10806
+Hmm... I seem to recall <c25>Xu Shu</c> saying something about this...
+@10807
+Word of <c25>Zhuge Liang</c> has spread throughout the realm.
+@10808
+...How surprising. To think there is an unknown land beyond the sea...
+@10808.1
+...Astonishing. To think there is an unknown land beyond the sea...
+@10809
+<c25>Wo</c> has appeared beyond the Eastern Sea.
+@10810
+<force0.ﾉ> performed the "Feng Shan rites".
+@10811
+In month <gD7> of <gD5>, <c25>Liu Bei</c> became <c25>King</c> of <c25>Han Zhong</c>.
+@10812
+<force0.ﾉ>, we have found <c25>Liu Xie</c>, the former <c25>Emperor</c> of the Later Han. What shall we do?
+@10813
+<force0.ﾉ> received the throne from <c25>Liu Xie</c> and became <c25>Emperor</c>, heir to the Han.
+@10814
+Relations between the <force0.ﾇ> army and the other forces with an <c25>Emperor</c> have soured.
+@10815
+<force0.ﾉ> executed <c25>Liu Xie</c>, Duke of Shan Yang, removing a future threat.
+@10816
+Some officers of the <force0.ﾇ> army seem to condemn the execution of the Duke of Shan Yang.
+@10817
+Relations between the <force0.ﾇ> army and the forces of the Liu clan have soured.
+@10818
+In month <gD7> of <gD5>, <c25>Zhuge Liang</c> presented the "Memorial on Sending Out the Troops", and <c25>Shu</c>'s fighting spirit soared.
+@10819
+<c25>Zhuge Liang</c> taught tactics to every officer of the <c25>Shu</c> army.
+@10820
+In month <gD7> of <gD5>, <force0.ﾉ> named <c25>Guan Yu</c>, <c25>Zhang Fei</c>, <c25>Zhao Yun</c>, <c25>Huang Zhong</c> and <c25>Ma Chao</c> the "Five Tiger Generals".
+@10821
+The "Five Tiger Generals" swore anew their loyalty to the <force0.ﾇ> army.
+@10822
+Each of the "Five Tiger Generals" learned a tactic.
+@10823
+In month <gD7> of <gD5>, <c25>Sun Ce</c> and <c25>Zhou Yu</c> married <c25>Da Qiao</c> and <c25>Xiao Qiao</c>.
+@10824
+<c25>Sun Ce</c> and <c25>Zhou Yu</c> each learned a tactic.
+@10825
+<c25>Cao Cao</c> seems to have turned hostile toward the <c25>Sun Ce</c> army.
+@10826
+In month <gD7> of <gD5>, <c25>Liu Bei</c> married <c25>Sun Shangxiang</c>, and she joined the <c25>Liu Bei</c> army.
+@10827
+Relations between the <c25>Liu Bei</c> army and the <force0.ﾇ> army have deepened.
+@10828
+<c25>Liu Bei</c> and <c25>Sun Shangxiang</c> each learned a tactic.
+@10829
+I too was thinking of serving Lord <c25>Cao Cao</c>.\p As a gift, let me tell you where the <c25>Yuan Shao</c> army is weakest.
+@10830
+In month <gD7> of <gD5>, a surprise raid on Wu Chao won the Battle of <c25>Guan Du</c> for the <c25>Cao Cao</c> army.
+@10831
+The <c25>Yuan Shao</c> army near <c25>Guan Du</c> lost many officers and men.
+@10832
+Much of the <c25>Yuan Shao</c> army's food was burned by the <c25>Cao Cao</c> army.
+@10833
+The prestige of the <c25>Cao Cao</c> army resounds throughout the realm.
+@10834
+The prestige of the <c25>Yuan Shao</c> army has collapsed.
+@10835
+The officers' hopes in <c25>Cao Cao</c> have risen.
+@10836
+In month <gD7> of <gD5>, a fire attack destroyed the <force1.ﾇ> army, and the <force0.ﾇ> army won the Battle of Chi Bi.
+@10837
+The <force0.ﾇ> army near <c25>Lu Kou</c> lost many officers and men.
+@10838
+Much of the <force1.ﾇ> army's food was burned by the <force0.ﾇ> army.
+@10839
+The prestige of the <force0.ﾇ> army resounds throughout the realm.
+@10840
+The prestige of the <force0.ﾇ> army has collapsed.
+@10841
+The officers' hopes in the <force0.ﾇ> army have risen.
+@10842
+<force0.ﾉ>, the realm is eager to see <force1.ﾉ> overthrown.\nDeclare a campaign to overthrow <force1.ﾉ>?
+@10843
+In month <gD7> of <gD5>, a coalition against <force1.ﾉ> was formed, with <force0.ﾉ> as its leader.
+@10844
+We shall right the wrongs of <force0.ﾉ> and show the realm our righteous cause!
+@10845
+The <force0.ﾇ> army has grown in prestige.
+@10846
+Relations among the forces of the coalition against <force0.ﾉ> have grown stronger.
+@10847
+Relations between the coalition members and the <force0.ﾇ> army have worsened.
+@10848
+The lords could not agree, and no coalition against <force0.ﾉ> was formed.
+@10849
+The fall of its leader, the <force0.ﾇ> army, broke up the coalition against <force1.ﾉ>.
+@10850
+The death of its leader, <force0.ﾉ>, broke up the coalition against <force1.ﾉ>.
+@10851
+Most of its members destroyed, the coalition against <force0.ﾉ> has ceased to exist.
+@10852
+In month <gD7> of <gD5>, the coalition against <force0.ﾉ> disbanded without overthrowing <force0.ﾉ>.
+@10853
+<force0.ﾉ> has died, so the coalition against <force0.ﾉ> has disbanded.
+@10854
+The <force0.ﾇ> army has been destroyed, so the coalition against <force0.ﾉ> has disbanded.
+@10855
+Thanks to the <force1.ﾇ> army, the coalition against <force0.ﾉ> has destroyed the <force0.ﾇ> army.
+@10856
+At last we beat the <force0.ﾉ> army! The realm has seen our just cause.
+@10857
+The <force1.ﾇ> army, victor over the <force0.ﾇ> army, has grown in prestige.
+@10858
+The coalition against <force0.ﾉ> has disbanded.
+@10859
+A rift has opened between the <force1.ﾇ> army and the members of the coalition against <force0.ﾉ>.
+@10860
+Betrayed by its leader, the <force1.ﾇ> army, the coalition against <force0.ﾉ> was forced to disband.
+@10861
+The <force1.ﾇ> army broke away and was expelled from the coalition against <force0.ﾉ>.
+@10862
+Betrayed by the <force1.ﾇ> army, the coalition against <force0.ﾉ> was forced to disband.
+@10863
+The <force0.ﾇ> army has lost its credit.
+@10864
+Some officers of the <force0.ﾇ> army seem to condemn this betrayal.
+@10866
+Yes, sir. I shall do my utmost.
+@10866.1
+Yes, sir. I will prove worthy of the title I have received.
+@10866.2
+Yes, sir. I am most grateful.
+@10867
+Understood. I, <officer0.ﾚ>, will surely live up to Your Majesty's hopes.
+@10867.1
+This title is more than I deserve, a great honor.\p I, <officer0.ﾚ>, will stake my life on living up to Your Majesty's hopes.
+@10867.2
+This title is more than I deserve, a great honor.\p I will serve with all my heart, so as never to stain Your Majesty's name.
+@10867.3
+For this honorable title, I, <officer0.ﾚ>, cannot thank you enough.\p I will keep doing my utmost to meet Your Majesty's hopes.
+@10868
+The <force0.ﾇ> army can now form an Imperial Guard.
+@10869
+<officer0.ﾚ>'s Leadership is now <num2> (+<num1>).
+@10869.1
+<officer0.ﾚ>'s War is now <num2> (+<num1>).
+@10869.2
+<officer0.ﾚ>'s Intelligence is now <num2> (+<num1>).
+@10869.3
+<officer0.ﾚ>'s Politics is now <num2> (+<num1>).
+@10870
+Requests with the <force0.ﾇ> army may be canceled.\nProceed?
+@10871
+Hostility with member forces will end, and some units may retreat.\nProceed?
+@10872
+Districts of coalition members against <force0.ﾉ> that targeted one another have been set to delegate.
+@10873
+Hostility with member forces will end, and the delegate policy of some facilities will change.\nProceed?
+@10874
+End the tutorial. Are you sure?
+@10875
+Hear the explanation of Employ again?
+@10876
+Hear the explanation again?
+@10877
+You cannot save during the tutorial.
+@10878
+You cannot load during the tutorial.
+@10879
+I'm afraid this is as far as the tutorial lets you play. Please try again.
+@10880
+I'm afraid things turned out badly. Please try again.
+@10882
+To hire an officer who serves no force, use the "Employ" command. First select a facility: press the <g F0BC> button on <c25>Xin Ye</c> and the commands appear. Then, guided by the quick help at the bottom of the screen, choose "Personnel" then "Employ" to open the Employ screen. You need not set anything there: the target (<c25>Xu Shu</c>) and the officer (<c25>Liu Bei</c>) are already chosen. Just press "OK" (the <g F0BE> button also means "OK"). That completes the command. Then press the <g F0BE> button to let time pass; the actions take place in the Action Phase. Will <c25>Xu Shu</c> accept <c25>Liu Bei</c>'s invitation? Watch what <c25>Xu Shu</c> says in the Action Phase. Now let's try it.
+@10883
+I have fierce generals but no men of wisdom. Ah, is there no sage who will save me?
+@10884
+Heaven and earth upturned, the Han near its fall; a sage would serve a wise lord, who seeks, yet knows me not.
+@10885
+That bearing, that poise, that timing... Could he be the Sleeping Dragon or the Fledgling Phoenix?
+@10886
+You are the very man I have been seeking. Please, teach me all you know.
+@10887
+With me in your service, fear nothing! Domestic affairs, war, all solved! Now, let us learn the controls!
+@10888
+It just won't work... But if I keep coming back, <c25>Xu Shu</c> is sure to open his heart!
+@10890
+To build up your nation, first raise the population: raise the city's reputation (Trust) to draw people in. "Patrol" is the key command for this. As Trust rises, the population grows each season (months 1, 4, 7, 10), and so does the city's income. This time, let's Patrol. From the command menu choose "Facility" then "Patrol". This time, choose the officers yourself: press the "Officers" button to open the list of Liu Bei's officers. Up to 5 can Patrol at once. Select all 4 with the <g F0BC> button and press "OK". Here too the <g F0BE> button means "OK" in one press: a handy shortcut. Now let's play. Patrol until Xin Ye's Trust is 500 or more.
+@10891
+Advisor, we have a big problem already. If <c25>Cao Cao</c> attacked this small, poor <c25>Xin Ye</c>...
+@10892
+Giving the right orders without haste: that is the mark of a wise lord! First, let us build up the nation!
+@10893
+Look how fast Trust is rising! The people will multiply! The nation will prosper!
+@10894
+It will indeed! And with more people, our gold and food income will grow too!
+@10895
+All seems to be going well. We will reach our goal soon.
+@10896
+Everyone! Keep up the good work!
+@10897
+Let us have every officer do it. Even officers with sooo little Politics have some effect.
+@10898
+... Why are you looking at me?
+@10899
+The work is not going well. The goal feels sooo far away...
+@10901
+The commands that raise a city's gold and food income are "Commerce" and "Cultivate". "Commerce" raises the city's Revenue, which increases the gold income each season (months 1, 4, 7 and 10). "Cultivate" raises the city's Harvest, which increases the food income in month 7. Both work the same way as "Patrol". Repeat them until Revenue and Harvest reach 200.
+@10902
+In the officer list, officers are sorted by Intelligence for "Patrol" and by Politics for "Cultivate". That is because the command works best when "Patrol" goes to officers with high Intelligence and "Cultivate" to officers with high Politics. Commands in the "Facility" menu, such as "Patrol" and "Cultivate", can be given only once a turn. When you have several officers, give each one the command that suits him, and run your domestic affairs efficiently (and save gold). Now the game continues. Harvest is done, so next do Commerce.
+@10903
+In the officer list, officers are sorted by Intelligence for "Patrol" and by Politics for "Commerce". That is because the command works best when "Patrol" goes to officers with high Intelligence and "Commerce" to officers with high Politics. Commands in the "Facility" menu, such as "Patrol" and "Commerce", can be given only once a turn. When you have several officers, give each one the command that suits him, and run your domestic affairs efficiently (and save gold). Now the game continues. Revenue is done, so next let's Cultivate.
+@10904
+Ha ha! Wherever I walk in town, people call out to me. How popular I am!
+@10905
+You have won the people's hearts! Now on to the next stage. Let us make the nation rich!
+@10906
+We're raking it in!
+@10907
+That we are! Our army will grow even mightier!
+@10908
+So you raised the Harvest first. That shows you truly care for the people.
+@10909
+Heh... Well, yes.
+@10910
+Revenue first, is it? Aha, gold before rice, eh?!
+@10911
+Gold, gold! No more poverty for me!
+@10912
+If everyone sets to it, the work will go faster.
+@10913
+No results yet. The goal is still far off...
+@10915
+To raise soldiers, you give the "Draft" command. Press the <g F0BC> button on <c25>Xin Ye</c> to give the command. The officers you choose decide how many soldiers you can draft; the more officers, the better the result. Soldiers cost gold to draft, one for each man, and afterwards they eat food, one for each man. "Draft" is a costly command. After giving it, press the <g F0BE> button to end the turn. This time, Draft until you have 18000 troops.
+@10916
+An able advisor and rich land... Our nation is secure!
+@10917
+We are still far short of soldiers... Even my brilliant art of war needs soldiers to work with.
+@10918
+The soldiers are pouring in! Now even <c25>Cao Cao</c> won't dare lay a hand on us!
+@10919
+He won't! The moment he does, my brilliant scheme will blow up in his face!
+@10920
+The soldiers are gathering nicely.
+@10921
+Everyone, lend me more of your strength!
+@10922
+Leave it to officers with high Leadership. Drafting goes better that way. You, <c25>Liu Bei</c>, are a bit...
+@10923
+...
+@10924
+The work is not going well. Soldiers are slow to come.
+@10926
+"Search" looks for officers the world does not yet know and invites them to serve you. The steps are much the same as before. Choose <c25>Xin Ye</c> as the "Target Area". Searching with as many officers as possible works best. When the Action Phase begins, the search of <c25>Xin Ye</c> starts. Sometimes you may even find gold or items...
+@10927
+An officer who turns down an offer to serve becomes a free officer. "Employ" lets you invite him again.
+@10928
+The nation prospers and our soldiers have grown. Our strength is complete. All that is left...
+@10929
+"Men", you mean? I hear there is a great hero in <c25>Xin Ye</c>. Why not search for him?
+@10930
+<c25>Xin Ye</c> grows ever stronger! <c25>Guan Yu</c>, <c25>Zhang Fei</c>, and now <c25>Zhao Yun</c>... Who's afraid of <c25>Cao Cao</c>!
+@10931
+... Er, what about me?
+@10932
+There seem to be more talented men about. Search quickly, before another force takes them!
+@10933
+We just can't find anyone. Is he taking a nap? Or off fishing with a friend?
+@10934
+This ends the domestic part of the tutorial. Early in the game, repeat what you have just learned to secure a steady income. Once you are used to the game, put what you learned here to use and try "building the nation your own way". For example, this time everyone did domestic work, but weighing cost against results, it may be wiser to have only the most able do it. The next chapter explains how to build a nation ready for war. Be sure to play it too.
+@10936
+The "Drill" command raises morale. High morale makes your units and facilities attack harder. It is a command you will always want to give before a battle. The steps are the same as for "Draft": press the <g F0BC> button on <c25>Xin Ye</c> and choose "Drill" under "Facility". The more officers, the better the result. This time, Drill until morale reaches 95.
+@10937
+We have gathered quite a lot of soldiers! It must be my reputation...
+@10938
+War is not a contest of numbers. Only when the soldiers are disciplined does victory come into sight.
+@10939
+With morale this high, we can fight!
+@10940
+We can indeed! My generalship will be sharper than ever!
+@10941
+Let those with high War do it. I am a bit...
+@10942
+The soldiers are dozing off...
+@10944
+<c9>[Clear Conditions]</c> Drive back the Lu Kuang army <c9>[Points]</c> 1. Units fight automatically when they meet their target 2. Tactics trigger automatically, depending on the officers' placement and the terrain 3. A unit with 0 troops or 0 morale is destroyed
+@10945
+Time to march out. <c25>Lu Kuang</c>'s unit of the <c25>Cao Cao</c> army is advancing from the north of <c25>Xin Ye</c>. Let's march against <c25>Lu Kuang</c>'s unit. "Military" then "March" opens the March screen. First choose 5 officers; the most able ones are best. Formation and deployment are already set so that you can march at once. Leave them as they are this time. If you want to change them, press the <g F0BA><g F0BB> buttons on the March screen to open the help, and try it with that.
+@10946
+When the unit is set up, choose the unit to attack: select "<c25>Lu Kuang</c>'s unit" between <c25>Xin Ye</c> and <c25>Wan</c>. The unit's route is shown: check it, then select <c25>Lu Kuang</c>'s unit again to confirm. Leave the last item, the policy, as it is. That completes the March command. If you get lost, the quick help at the bottom of the screen will guide you. When you are done, press the <g F0BE> button to let time pass. The battle begins in the Action Phase.
+@10947
+Ah! The <c25>Cao Cao</c> army is attacking! Wh-what do I do?
+@10948
+Fear not. A genius advisor's first battle, a day to remember... I will scatter <c25>Lu Kuang</c>'s unit!
+@10949
+I am uneasy about morale... But let's try fighting.
+@10950
+Let us try... With my wits, we will manage somehow.
+@10951
+Go! Get them!
+@10952
+... (gulp)
+@10953
+My lord! This is no time to sit calmly! March out, quickly!
+@10954
+It can't be helped. Let us hold out in the city.
+@10955
+We did it! Victory is ours!
+@10956
+Naturally! Against my wits, <c25>Lu Kuang</c> is no match at all!
+@10957
+The enemy is quite good.
+@10958
+It is a close fight.
+@10959
+Heh heh... <c25>Lu Kuang</c> is getting rattled!
+@10960
+One more push and victory is ours! Push!
+@10500
+The number of officers <c10>belonging to the facility or unit</c>, including the Ruler, Advisor and Viceroy, but not prisoners or free officers.\n\n In the facility info it is shown as N / serving officers, where N is the number of serving officers <c10>stationed</c> in the facility right now.
+@10502
+A special attack of facilities and obstructions: the "<c10>Rockfall</c>" of Forts and some cities and gates, the "<c10>Platform</c>" of Compounds and others (range +1), and the "<c10>Counter</c>" of Golems.
+@10504
+<c10>Report messages</c> shown at the bottom of the screen during the Action Phase. When several things happen at once, the most important news is shown.\n\n During the Strategy Phase, <g F0B8><g F0B9> button -> "<c10>Overview Map</c>" shows all progress reports. Use it to see less important news, or reports you missed.
+@10506
+A powerful ranged attack from horseback. It <c10>also works against facilities</c>, so it is useful in both field battles and sieges. There are three: "<c10>Mounted</c>", "<c10>Running</c>" and "<c10>Flying</c>".\n\n Horsebow Mastery rises when the officer carries out "<c10>Drill</c>", or when someone in the same unit triggers a Horsebow tactic.
+@10508
+The <c10>number of troops</c> an officer <c10>can take along</c> as commander. It rises as the officer's court title or rank rises. Commanding more troops gives an advantage in war.
+@10510
+The placement of officers in a unit: <c10>front, middle and rear</c>.\n\n <c9>[Front]</c>\nTriggers tactics easily\nChallenges (and receives) duels\nMay fail to escape when the unit is routed\n <c9>[Middle]</c>\nTriggers tactics normally\nMay be sniped (the front too)\n <c9>[Rear]</c>\nRarely triggers tactics\nEscapes easily when the unit is routed
+@10512
+The <c10>number of tactics</c> an officer has. It grows when the officer learns tactics while carrying out orders or in war. To learn a tactic, the Mastery of its class must reach a certain value. With "<c10>Train</c>" you can also have officers learn tactics with training points.
+@10514
+Sets a trap <c10>suited to the terrain</c> against an enemy unit.\n\n <c9>[How to Trigger]</c>\n1. Put an officer with the tactic "<c10>Trap</c>" (Scheme tactic) in the unit.\n2. Approach an enemy unit on this terrain: earth, grass, forest, water, near rocky hills.\n\n <c9>[Effect on Success]</c>\n<g F0CD>Scheme Mastery, INT Exp\n<g F0CE>Enemy unit's troops (+ Confused)
+@10516
+Forces that regard each other as "<c10>enemies</c>": Relations are "<c10>Uneasy</c>" or "<c10>Hostile</c>".\n\n A unit passing close to a hostile force's facility may be attacked, even if you have no intention of invading that force.
+@10518
+Check the orders and press OK.
+@10520
+Saves the current game so you can continue at any time. Up to 4 saves can be kept.\n\n <c9>[Save slot buttons]</c>\nSave in any slot you like. Choosing a slot that already holds a save overwrites it.
+@10522
+See the situation of all China on one screen. Use the <g F0B0><g F0B2> buttons to switch the information shown.\n\n The bottom of the screen records everything that happened in the last Action Phase. Handy for checking <c16>progress reports</c> you skipped, or for reading them at your own pace.
+@10524
+Shows information on a force. Switch pages with left / right on the directional buttons. The pages are:\n <c9>[Strength]</c> population and troops\n <c9>[Economy]</c> gold and food\n <c9>[Diplomacy]</c> relations, requests, coalitions\n <c9>[District] to [Officers]</c> open the lists of the force's districts ... officers
+@10526
+Shows information on a district. Switch pages with left / right on the directional buttons. The pages are:\n <c9>[Strength]</c> population and troops\n <c9>[Economy]</c> gold and food\n <c9>[City] to [Officers]</c> open the lists of the district's cities ... officers
+@10528
+Shows information on a city. Switch pages with left / right on the directional buttons. The pages are:\n <c9>[Domestic]</c> domestic values, gold and food\n <c9>[Strength]</c> population and troops\n <c9>[Area] to [Officers]</c> open the lists of the city's areas ... officers
+@10530
+Shows information on an area.\n\n <c9>[Units]</c>\nIf the area has a facility, lists the units that belong to it.\n <c9>[Officers]</c>\nIf the area has a facility, lists the officers who belong to it.
+@10532
+Shows information on a unit. Switch pages with left / right on the directional buttons. The pages are:\n <c9>[Status]</c> troops, morale, officers\n <c9>[Orders]</c> target and policy\n <c9>[Formation]</c> deployment\n <c9>[Land]</c> attack power on land\n <c9>[Water]</c> attack power on water\n <c9>[Officers]</c> open the unit's officer list
+@10534
+Shows information on an officer. Switch pages with left / right on the directional buttons. The pages are:\n <c9>[Stats]</c> stats and Exp\n <c9>[Orders]</c> rank and current orders\n <c9>[Personal]</c> personality, health, parents\n <c9>[Tactics 1-3]</c> tactics learned and Mastery\n <c9>[Bio]</c> life story\n <c9>[Items]</c> open the list of items held
+@10536
+Shows information on an item. Only for charms can you switch pages with left / right on the directional buttons. The pages are:\n <c9>[Traits]</c> basic item information\n <c9>[Charm]</c> special effects of the charm
+@10538
+An officer in a <c10>city where study is possible</c> can study there each season (<c10>January, April, July, October</c>). Study takes <c10>3 months</c>, and teaches the lowest-level tactic of a class.\n\n Each city teaches one tactic. Only one officer at a time can be sent to study, and some Mastery in that tactic's class is required.
+@10540
+The gold you are expected to hold at the next income (<c10>January, April, July, October</c>).
+@10542
+The food you are expected to hold at the next income (<c10>July</c>).
+@10544
+Choose whether to invite the officer found by searching to serve you.\n\n <c9>[Employ]</c>\nInvite the officer to serve.\n <c9>[Cancel]</c>\nReturn without inviting. The officer found becomes a free officer.\n\n <c9>[Effect]</c>\n<g F0CD>Officers (if employment succeeds)
+@10962
+A unit in the field acts on its "Policy": with "Retreat" as next order, it returns to its facility when its task is done. But some commanders ignore the policy: an "Impulsive" officer hates to retreat. Then, or when the unexpected happens, change its orders at once. Right now <c25>Cao Ren</c>'s unit from the north and <c25>Li Dian</c>'s unit from the east are advancing on <c25>Xin Ye</c>. Fall back to <c25>Xin Ye</c> and prepare. If the unit is already retreating, just go on to the Action Phase. If not, change its orders: press the <g F0BC> button on the unit, choose "Advance" and order it back to <c25>Xin Ye</c>.
+@10963
+Now, let's go home and drink to victory!
+@10964
+To the victory of my lord and his genius advisor! Cheers!
+@10965
+Come, come! Let us all raise a cup!
+@10966
+I can hardly wait.
+@10967
+Hmm... The unit has lost its way.
+@10968
+We are lost... Where is <c25>Xin Ye</c>?
+@10970
+A report! A great army led by <c25>Cao Ren</c> is attacking <c25>Xin Ye</c>!
+@10971
+Wh-what? Oh, I've made <c25>Cao Cao</c> angry! Advisor, wh-what do we do?
+@10972
+Nothing to worry about. This time, let us try holding out in this castle.
+@10973
+<c25>Cao Ren</c>'s unit from the north and <c25>Li Dian</c>'s from the east: some 20,000 men in all. You lack the soldiers to meet both, and if you hold out, <c25>Li Dian</c>'s catapults are a threat. Split your soldiers in half: with one half form a unit under <c25>Guan Yu</c> and march against <c25>Li Dian</c>; keep the other half in the city to hold out against <c25>Cao Ren</c>. The "Catapult" formation is weak in the field. A unit led by <c25>Guan Yu</c>, with his high Leadership, can beat it with half the soldiers. Choose the "Cross" formation, which favors foot tactics, and put <c25>Guan Yu</c> or <c25>Zhang Fei</c>, who know the "Melee" tactic, in the front: a strong setup (see the quick help).
+@10974
+Once <c25>Li Dian</c>'s unit is beaten, press the <g F0BC> button on <c25>Guan Yu</c>'s unit, choose "Attack" and send it against <c25>Cao Ren</c>'s unit. Going straight back to <c25>Xin Ye</c> would mean a long fight. Instead, the right move is to challenge <c25>Cao Ren</c> in the field, ready to die if need be, and turn the tables with tactics. Move your units with good judgment and a small disadvantage is easily overcome. But be sure to keep half your soldiers in <c25>Xin Ye</c>.
+@10975
+Ha ha ha! I'm not afraid of <c25>Cao Cao</c> anymore!
+@10976
+Indeed! Next time, shall we be the ones to give him a fright?
+@10977
+Advisor, how goes the battle?
+@10978
+Rest easy. Victory is certain.
+@10978.1
+There is nothing to worry about.
+@10978.2
+Rest easy. <c25>Cao Ren</c> must be getting nervous.
+@10978.3
+All is going well, my lord.
+@10978.4
+Heh heh... The tide is on our side.
+@10979
+... Isn't this bad?...
+@10980
+N-no... It's n-not decided yet.
+@10982
+When you destroy a unit, you can capture the officers who failed to escape. To take a prisoner into your service, use "Employ". It succeeds more easily if your force's Repute is high or the prisoner's Honor or Loyalty is low. If you "Execute" a prisoner, relations with his force drop, but at times a ruthless decision is needed. "Dismiss" sets the prisoner free; he returns to his own force, and relations with that force improve. This time, deal with them as you like. Repeat the commands until no prisoners are left in <c25>Xin Ye</c>.
+@10983
+Everyone! Well done!
+@10984
+Ha ha ha, such praise makes me blush!
+@10985
+Now, what shall I do with the captured officers?
+@10986
+That is up to you, my lord...
+@10987
+This is what happens to those who defy me!
+@10988
+W-weren't you supposed to be a benevolent lord...?
+@10989
+The fruit of my virtue!
+@10990
+... Y-yes, of course.
+@10991
+... I-it's fine to let them go! My camp is overflowing with talent!
+@10992
+You look a little lonely...
+@10993
+There are still prisoners in the jail. Let us decide what to do with them soon.
+@10994
+This ends the march part of the tutorial. You have seen how much the battle depends on how you form your units and give your orders. In the next part, "Sieges", you go on the attack. Keep what you learned here in mind and you will pick it up quickly. Good luck!
+@10996
+[Learn the Aim of the Game]
+@10997
+You are a ruler of the Three Kingdoms era, and your aim is to unite the land of China. Destroy the other rulers by war or ultimatum, and when your force alone rules the land, you have won. You do not need to rule the cities of the foreign tribes. The cities are in the middle of the screen. There are 45 cities in all (not counting the foreign tribes).
+@10998
+The cities are in the middle of the screen. There are 45 cities in all (not counting the foreign tribes).
+@10999
+About the bars above a city: The green bar is the city's Durability. When it reaches 0, the city falls. The blue bar is the morale of the city's soldiers. High morale raises their attack; at 0 morale the soldiers desert. The number at the top is the city's troops, the most important value in war. If it reaches 0, the city falls too.
+@10582
+The screen where you set the officers' positions and choose the <c16>tactics</c> to trigger.\n\n <c9>[Position]</c>\nOpens the position screen (see the help of that screen).\n <c9>[Tactics]</c>\nOpens the tactics screen (see the help of that screen).
+@10584
+Sets the positions of the officers in the unit. Press the <g F0BC> button to pick an officer, move with the directional buttons and confirm with the <g F0BC> button.\n <c9>[Front]</c>\nTriggers <c16>tactics</c> easily\nChallenges (and receives) <c16>duels</c>\nMay fail to escape when the unit is routed\n <c9>[Middle]</c>\nTriggers tactics normally\nMay be <c16>sniped</c> (the front too)\n <c9>[Rear]</c>\nRarely triggers tactics\nEscapes easily when the unit is routed
+@10587
+Changes a <c16>new force</c> you have already created.\n\n <c9>[Change Ruler]</c>\nChanges the <c16>Ruler</c>. Choose the new Ruler from the list of <c16>custom officers</c>.\n <c9>[Change Capital]</c>\nChanges the city it rules. Choose the new capital from the empty cities that no one rules.
+@10589
+Choose a force on the map. Moving the cursor onto a force button on the map updates the force info on the right. Press the <g F0BC> button to confirm. When choosing one force, the screen then closes. When choosing two or more, you can go on to the next force; press the <g F0BE> button to finish and close the screen. The <g F0B4> button switches to a list of forces to choose from.
+@10591
+Choose a city on the map. Moving the cursor onto a city button on the map updates the city info on the right. Press the <g F0BC> button to confirm. When choosing one city, the screen then closes. When choosing two or more, you can go on to the next city; press the <g F0BE> button to finish and close the screen. The <g F0B4> button switches to a list of cities to choose from.
+@10593
+Choose the scenario to play. There are 3 normal scenarios and 2 what-if scenarios. Choosing a scenario shows its overview.\n\n <c9>[Normal Scenarios]</c>\nScenarios based on history.\n <c9>[What-If Scenarios]</c>\nScenarios original to "Romance of the Three Kingdoms IX".
+@10595
+The confirmation screen of a challenge scenario.\n\n <c9>[Period]</c>\nThe conditions must be met within this period.\n <c9>[Conditions]</c>\nMeeting any victory condition within the period brings the ending. Meeting any defeat condition means game over.\n <c9>[Difficulty (default settings only)]</c>\nThe difficulty of the scenario, in 5 levels from Very Hard to Very Easy.
+@10597
+Enjoy the BGM, movies and items.\n\n <c9>[Listen to BGM]</c>\nListen to the BGM played in the game.\n <c9>[Watch Movies]</c>\nWatch any movie you have already seen in the game.\n <c9>[Item Collection]</c>\nSee the items you have owned in the game.
+@10599
+See the <c16>items</c> you have owned in the game.\n\n <c9>[Collected]</c>\nShows as a percentage how much of all the items you have collected.\n <c9>[Category buttons]</c>\nSee the items you have collected.
+@10601
+See, by category, the <c16>items</c> you have owned.\n\n <c9>[Item]</c>\nShows its details.
+@10603
+See the details of an <c16>item</c>.\n\n <c9>[Effect]</c>\nThe item's special effect. Some items guarantee a retreat, others raise <c16>Repute</c>.\n <c9>[Stats]</c>\nThe <c16>stats</c> raised and the <c16>tactics</c> learned by owning the item.\n <c9>[Description]</c>\nA description of the item.
+@10605
+See the details of a <c16>charm</c>.\n\n <c9>[Exp]</c>\nShows which <c16>stat</c> gains <c16>Exp</c> faster when you own it.\n <c9>[Mastery]</c>\nShows which class gains <c16>Mastery</c> faster when you own it.\n <c9>[Description]</c>\nA description of each charm.
+@10607
+Installs the game data of "Romance of the Three Kingdoms IX with Power Up Kit" on the "PlayStation BB Unit", or uninstalls it. Installing shortens loading times for smoother play.\n <c9>[Install]</c>\nInstalls to the "PlayStation BB Unit".\n <c9>[Uninstall]</c>\nDeletes the game data of "Romance of the Three Kingdoms IX with Power Up Kit" installed on the "PlayStation BB Unit".
+@10609
+Sets the year a <c16>custom officer</c> was born. Move the bar with left / right on the directional buttons to set the <c16>birth year</c>. The officer <c16>appears</c> at the age of 15.
+@10611
+Sets the creed and <c16>personality</c> of a <c16>custom officer</c>.\n\n <c9>[Creed]</c>\nThe belief the officer always lives by. It decides the values of "<c16>Honor</c>" and "<c16>Ambition</c>".\n <c9>[Personality]</c>\nThe officer's personality. It changes how the officer acts.
+@10613
+Sets the <c16>parent</c> of a <c16>custom officer</c> and an officer with good <c16>Affinity</c>. You may leave them unset.\n\n <c9>[Set Parent]</c>\nSets the custom officer's parent. Parent and child must be at least 15 years apart in age.\n <c9>[Set Affinity]</c>\nSets an officer with good Affinity to the custom officer. If unset, the custom officer gets the same Affinity as the parent (random if there is no parent).
+@10615
+Sets the <c16>stats</c> of a custom officer. Move the bars with left / right on the directional buttons to set each stat freely.
+@10617
+Sets the <c16>tactics</c> of a <c16>custom officer</c>. Choose freely within your tactic points; stronger tactics cost more points. Pick a tactic with the <g F0BC> button; pressing the same tactic button again deselects it. <c16>Mastery</c> depends on how many tactics you choose in each class.\n <c9>[Example]</c>\nChoose 2 <c16>Foot tactics</c>\n-> Foot Mastery of about 350
+@10619
+Sets the <c16>surname, given name and courtesy name</c> and the reading of a custom officer. Surname, given name and courtesy name take up to 4 letters each, the reading up to 10 kana. The courtesy name and the reading may be left empty.\n\n Switch between surname, given name, courtesy name and reading with the <g F0B0><g F0B2> buttons. Switch the character set with the <g F0B4><g F0B6> buttons.
+@10621
+Short for <c10>training points</c>. Used with "<c10>Train</c>" to raise an officer's stats or teach tactics.\n\n Training points are earned, for example, by:\n 1. Conquering a city, port or gate\n 2. A successful "Ultimatum" or poaching a commander\n 3. "Dismissing" or "Exchanging" prisoners\n 4. Tactic combos\n 5. Events
+@10623
+Short for <c10>experience toward raising max stats</c>. Each of the four stats (<c10>Leadership, War, Intelligence, Politics</c>) has its own.\n\n When an officer acts on orders, the Exp of the stat that suits the order rises. Plots, diplomacy and the like give more Exp <c10>when they succeed</c>. When Exp passes a certain value, the max of that stat rises by 1. The closer a stat is to 100, the more Exp it needs.
+@10625
+A kind of "<c10>room</c>" left to "<c10>Train</c>". Each of the four stats (<c10>Leadership, War, Intelligence, Politics</c>) has its own.\n\n To raise a max stat, Exp must build up to a certain value. The higher the stat, the more Exp is needed.
+@10627
+A special item. Owning one makes Exp or Mastery rise <c10>about 3 times</c> as fast as normal.\n\n There is a charm for the Exp of each of the 4 stats and for the Mastery of each of the 9 classes.
+@10629
+Training points earned by <c10>conquering a city, port or gate</c>. The value differs by area.\n\n The <c10>less time</c> the conquest or destruction takes, the more points you earn.
+@10633
+Use <c16>training points</c> to raise an officer's <c16>stats</c> or teach <c16>tactics</c>.\n\n <c9>[Target Officer]</c>\nChoose the officer to train.\n <c9>[Stats]</c>\nOpens the stat gain screen.\n <c9>[Tactics]</c>\nOpens the tactic selection screen. Learning a tactic needs some Mastery, and stronger tactics cost more training points.
+@10635
+Spend <c16>training points</c> to raise an officer's <c16>stats</c>.\n\n <c9>[Leadership to Politics]</c>\nPress the button of the stat to raise and set its new value. It cannot go above the officer's <c16>max stat</c>. Raising a stat by 1 costs 10 training points.
+@10637
+Choose the <c16>tactics</c> to trigger after marching.\n\n <c9>[Choosing tactics]</c>\n - Some tactics trigger more easily in certain <c16>formations</c>.\n - To attack <c16>facilities</c>, choose <c16>Horsebow</c>, <c16>Bow</c>, <c16>Scheme</c> or <c16>Ploy</c> tactics.\n - For <c16>combos</c>, give the same tactic to several officers.\n - Power x <c16>War</c> is a rough guide to the damage dealt.\n - For Ploy and Scheme tactics, <c16>Intelligence</c> decides the chance of success and the damage.
+@10639
+Appoint the new Three Excellencies, who will carry the nation's future, and an heir.\n\n <c9>[Tips]</c>\n - The Chancellor is the pillar of the state: choose someone you can trust.\n - The Generalissimo needs the strength to hold the army together.\n - The Protector of the West must be strong enough not to lose duels against tribal officers.\n - For the heir, it is vital to choose someone everyone will accept.
+@10641
+Check the contents of the scenario. If it is all right, press the <g F0BC> button.
+@10642
+Sets the game <c16>settings</c>.\n\n <c9>[Message Speed]</c>\nSets how long <c16>messages</c> stay on screen. With "Pause" they stay until a button is pressed.\n <c9>[Cursor Speed]</c>\nSets how fast the cursor moves on the map.\n <c9>[Tactics Display]</c>\nTurns ON / OFF the close-up animation shown when a duel or an attack <c16>tactic</c> is triggered.
+@10643
+<c9>[Vibration]</c>\nTurns the vibration function ON / OFF.\n <c9>[Boundaries]</c>\nChoose whether boundaries are shown on the map.\n <c9>[Radar Map]</c>\nChoose whether the radar map is shown at the top right of the screen.\n <c9>[Sound Settings]</c>\nOpens the sound settings screen.\n <c9>[Adjust Screen]</c>\nSets the screen colors and display area.
+@10645
+Shows information on a facility.\n\n <c9>[Units]</c>\nLists the units that belong to the facility.\n <c9>[Officers]</c>\nLists the officers who belong to the facility.
+@10647
+Choose a facility or unit of your force from a list and jump to its location. Press the <g F0B4> button once for your facility list, once more for your unit list. Moving the cursor jumps to that facility or unit; selecting it with the <g F0BC> button opens the command menu.
+@10649
+Sound settings. They can also be changed during the game.\n\n <c9>[Speaker Type]</c>\nSets stereo or mono for BGM and sound effects.\n <c9>[BGM Volume]</c>\nAdjusts the volume of the BGM played in the game, with left / right on the directional buttons.\n <c9>[SE Volume]</c>\nAdjusts the volume of sound effects, with left / right on the directional buttons.
+@10651
+Choose the challenge mode to play: <c10>Challenge Scenario</c> or <c10>Trial Story</c>.\n\n A challenge scenario is a <c10>short scenario</c> with a limited playing area and a limited time to clear it. A trial story is a <c10>multi-scenario</c> made up of several stages.
+@10653
+Choose the <c16>story</c> to play. Each story is made up of <c10>several stages</c>. How you play each <c16>stage</c> changes how the story unfolds.
+@10654
+<c9>[Wei Story]</c>\nA <c16>story</c> centered on <c25>Cao Cao</c>.\n <c9>[Wu Story]</c>\nA story centered on <c25>Sun Quan</c>.\n <c9>[Shu Story]</c>\nA story centered on <c25>Liu Bei</c> and <c25>Zhuge Liang</c>.
+@10656
+Check the contents of the story. If it is all right, press the <g F0BC> button.
+@10658
+Choose the <c16>stage</c> to play. When playing for the first time, choose the top stage. <c16>Clearing</c> a stage lets you choose the next one. How you play a stage may change which stage comes next. Once a stage can be chosen, you can play it at any time.
+@10660
+Check the contents of the stage. If it is all right, press the <g F0BC> button.
+@10662
+The clear conditions of a trial story.\n\n <c9>[Period]</c>\nThe conditions must be met within this period.\n <c9>[Conditions]</c>\nMeeting any victory condition within the period brings the ending. Meeting any defeat condition means game over.
+@10664
+Settings for advanced players.\n\n <c9>[Enemy Strength]</c>\nSets the <c10>strength</c> of all computer <c16>forces</c> in the game.\n <c9>[Soldier Promotion]</c>\nDecides whether soldier promotion events occur. With "Yes" you can raise nameless soldiers into "officers" and create all kinds of officers.
+@10665
+<c9>[Force Merging]</c>\nDecides whether force merging events occur. With "Yes", computer forces join into one and stand against the player.\n <c9>[Unit Orders]</c>\nSets whether the <c10>orders</c> of enemy <c16>units</c> are shown on the unit info screen.\n <c9>[Unit Tactics]</c>\nSets whether the <c16>tactics</c> of enemy officers are shown on the unit info screen.
+@10666
+<c9>[Officer Deaths]</c>\nSets <c16>death in battle</c> to "Yes" or "No". With "Yes", officers may die in combat or in duels.
+@10668
+Sets the <c10>strength</c> of all computer <c16>forces</c>. With every item at "<c10>0</c>" you play with the settings of the original "Romance of the Three Kingdoms IX".\n\n <c9>[Gold]</c>\nSets the <c16>gold</c> at the start of the game. Gold increases by the amount entered.\n <c9>[Food]</c>\nSets the <c16>food</c> at the start of the game. Food increases by the amount entered.
+@10669
+<c9>[Domestic]</c>\nSets <c16>Trust</c>, <c16>Revenue</c>, <c16>Harvest</c> and <c16>Durability</c> at the start of the game. Domestic values rise by the amount entered.\n <c9>[Troops]</c>\nSets the number of <c16>troops</c> at the start of the game. Troops increase by the amount entered.\n <c9>[Morale]</c>\nSets <c16>morale</c> at the start of the game. Morale rises by the amount entered.
+@10670
+<c9>[Strength]</c>\nSets the <c10>attack power</c> of <c16>units</c>. At the maximum of 200%, units attack with 3 times the power of the original "Romance of the Three Kingdoms IX" settings.
+@10672
+Edit officer data. When you start a new game, you can <c10>always play with your edits</c>.\n\n <c9>[Stats]</c>\nSets the <c16>stats</c>.\n <c9>[Personal]</c>\nSets personal data such as Honor.
+@10673
+<c9>[Personality]</c>\nSets the <c16>personality</c>. Press it to open the personality screen.\n <c9>[Tactics]</c>\nSets the <c16>tactics</c>.
+@10675
+Sets an officer's personal data. Move the bars with left / right on the directional buttons to set <c16>Honor</c>, <c16>Ambition</c>, <c16>Affinity</c> and <c16>Lifespan</c> freely.
+@10677
+Sets the <c16>tactics</c> an officer has learned, their <c16>Mastery</c>, and whether each <c10>class</c> is a <c16>specialty</c>. An officer can learn any number of tactics.\n\n The <g F0B4><g F0B6> buttons switch between the tactics screen and the Mastery / Specialty screen.
+@10678
+Sets the <c16>Mastery</c> of the <c16>tactics</c> an officer has learned, and whether each <c10>class</c> is a <c16>specialty</c>.\n\n The <g F0B4><g F0B6> buttons switch to the screen for setting the tactics the officer has learned.
+@10680
+Edit officer data. The edits <c10>apply only to the game in progress</c>.\n\n <c9>[Stats]</c>\nSets the <c16>stats</c>.\n <c9>[Personal]</c>\nSets personal data such as Loyalty.\n <c9>[Personality]</c>\nSets the <c16>personality</c>.\n <c9>[Tactics]</c>\nSets the <c16>tactics</c>.
+@10681
+<c9>[Personality]</c>\nSets the <c16>personality</c>.\n <c9>[Tactics]</c>\nSets the <c16>tactics</c>.
+@10683
+Sets an officer's <c16>stats</c>. Move the bars with left / right on the directional buttons to set each stat freely.
+@10685
+Sets an officer's personal data. Move the bars with left / right on the directional buttons to set <c16>Loyalty</c>, <c16>Honor</c>, <c16>Ambition</c>, <c16>Affinity</c> and <c16>Lifespan</c> freely.
+@10687
+Sets an officer's <c16>personality</c>. Personality changes how the officer acts.
+@10689
+Sets the <c16>tactics</c> an officer has learned, their <c16>Mastery</c>, and whether each <c10>class</c> is a <c16>specialty</c>. An officer can learn any number of tactics.\n\n The <g F0B0><g F0B2> buttons switch to the tactics of another class.
+@10691
+Edit district data. The edits <c10>apply only to the game in progress</c>.\n\n <c9>[Gold]</c>\nSets the <c16>gold</c> of the <c16>district</c>.\n <c9>[Food]</c>\nSets the district's <c16>food</c>.
+@10693
+Edit <c16>city</c> data. The edits <c10>apply only to the game in progress</c>.\n\n <c9>[Trust]</c>\nSets <c16>Trust</c>.\n <c9>[Revenue]</c>\nSets <c16>Revenue</c>.\n <c9>[Max Revenue]</c>\nSets the maximum Revenue.
+@10694
+<c9>[Harvest]</c>\nSets <c16>Harvest</c>.\n <c9>[Max Harvest]</c>\nSets the maximum Harvest.\n <c9>[Durability]</c>\nSets <c16>Durability</c>.\n <c9>[Max Durability]</c>\nSets the maximum Durability.\n <c9>[Civilians]</c>\nSets the <c16>civilians</c>. Civilians plus the <c16>draft pool</c> make the <c16>population</c>.\n <c9>[Draft Pool]</c>\nSets the size of the draft pool.
+@10695
+<c9>[Troops]</c>\nSets the <c16>troops</c>.\n <c9>[Morale]</c>\nSets <c16>morale</c>.\n <c9>[Tactics]</c>\nSets the <c16>tactic</c> the city triggers.\n <c9>[Trait]</c>\nSets the <c16>trait</c>. Only one can be chosen: <c16>Rockfall</c> or <c16>Platform</c>.
+@10697
+Sets the <c16>tactic</c> a city triggers. With "None", the <c16>city tactic</c> is never triggered.
+@10699
+Sets a city's <c16>trait</c>. With "None", the city attacks only with ordinary arrows.
+@10701
+Edit <c16>facility</c> data (<c16>Port</c>, <c16>Gate</c>, <c16>Camp</c>, <c16>Outpost</c>, <c16>Compound</c>, <c16>Fort</c>). The edits <c10>apply only to the game in progress</c>.\n\n <c9>[Durability]</c>\nSets <c16>Durability</c>.\n <c9>[Troops]</c>\nSets the <c16>troops</c>.\n <c9>[Morale]</c>\nSets <c16>morale</c>.
+@10703
+Edit <c16>obstruction</c> data (<c16>Barrier</c>, <c16>Obstacle</c>, <c16>Barricade</c>, <c16>Golems</c>). The edits <c10>apply only to the game in progress</c>.\n\n <c9>[Durability]</c>\nSets <c16>Durability</c>.
+@10705
+Sets the soldiers' <c16>instructor</c> and <c16>teaching style</c>.\n\n <c9>[Instructor]</c>\nChoose the officer who teaches the soldiers. The instructor's traits tend to pass on to the soldiers.\n <c9>[Teaching Style]</c>\nSets how the soldiers are taught. There are three styles: <c16>Strict</c>, <c16>Steady</c> and <c16>Caring</c>.
+@10707
+The entrance to "Romance of the Three Kingdoms IX with Power Up Kit". Choose any menu you like.\n\n <c9>[Start a New Game]</c>\nPress here to begin a new game. Moves on to <c16>scenario</c> selection.\n <c9>[Load Saved Data]</c>\nContinue a game. Only available when there is <c10>saved data</c>.
+@10708
+<c9>[Start the Tutorial]</c>\nLearn how the game works by actually playing. Recommended if you are new to "Romance of the Three Kingdoms IX with Power Up Kit".\n <c9>[Start Challenge Mode]</c>\nEnjoy <c10>challenge scenarios</c> and <c10>trial stories</c>. Recommended for a quick game.\n <c9>[Register New Officers and Items]</c>\nCreate your own <c16>original officers</c> and <c16>original items</c>.
+@10709
+<c9>[Edit Officers]</c>\nEdit the data of every officer in the game. When you start a new game, you can <c10>always play with your edits</c>.\n <c9>[View the Gallery]</c>\nWatch the movies and listen to the <c16>BGM</c> of the game, and see the items you have obtained.\n <c9>["PlayStation BB Unit"]</c>\nIf you have a "PlayStation BB Unit", you can install or uninstall the game.
+@10710
+Sets the game <c16>settings</c>.\n\n <c9>[Difficulty]</c>\nChoose the game's <c16>difficulty</c>.\n <c9>[Mode]</c>\nWith "Fictional", officers' <c16>personality</c>, <c16>Affinity</c>, <c16>Lifespan</c> and so on change at random.\n <c9>[Custom Items]</c>\nWith "Appears", your <c16>custom items</c> appear in the game.\n <c9>[Use Officer Edits]</c>\nWith "ON", your edited officer data is used in the game.
+@10711
+<c9>[Message Speed]</c>\nSets how long <c16>messages</c> stay on screen.\n <c9>[Tactics Display]</c>\nTurns ON / OFF the close-up animation shown when a duel or an attack <c16>tactic</c> is triggered.\n <c9>[Vibration]</c>\nTurns the vibration function ON / OFF.\n <c9>[Sound Settings]</c>\nOpens the sound settings screen.\n <c9>[Adjust Screen]</c>\nSets the screen colors and display area.
+@10713
+Choose the data to register: <c16>custom officers</c> or <c16>custom items</c>.
+@10715
+Create, delete and otherwise manage <c16>custom items</c>.\n\n <c9>[Create Custom Item]</c>\nMake your own original item. Up to 50 can be registered.\n <c9>[Edit Custom Item]</c>\nChanges a custom item.\n <c9>[Delete Custom Item]</c>\nDeletes a custom item.\n <c9>[Save]</c>\nSaves the data to a memory card (8MB)(for PlayStation 2).
+@10717
+Create a <c16>custom item</c>.\n\n <c9>[Name]</c>\nDecide the item's name.\n <c9>[Picture]</c>\nChoose a picture from the list.\n <c9>[Type]</c>\nChoose the item's <c16>type</c>, such as Horses or Weapons.
+@10718
+<c9>[Stats]</c>\nSets the <c16>stats</c> raised when the item is owned. Items of the <c16>type</c> Horses, Maps, Medicine, Treasures or Decorations give no stats.\n <c9>[Tactics]</c>\nChoose from a list the <c16>tactic</c> that can be used when the item is owned.\n <c9>[Loyalty]</c>\nSets how much <c16>Loyalty</c> rises when the item is given.
+@10719
+<c9>[Location]</c>\nDecides the item's <c16>location</c>: held by an officer of your choice, or hidden in an area of your choice. "Held by Officer" opens the officer selection screen, "Hidden in Area" the area selection screen.
+@10721
+Sets the name and reading of a <c16>custom item</c>. The name takes up to 6 characters, the reading up to 15.\n\n Switch between name and reading with the <g F0B0><g F0B2> buttons. Switch the character set with the <g F0B4><g F0B6> buttons.
+@10723
+Choose the picture of a <c16>custom item</c>. Pick any picture you like from the list.
+@10725
+Choose the <c16>type</c> of a <c16>custom item</c>. The effects and <c16>stats</c> it gives differ by type.
+@10727
+Sets how much the <c16>stats</c> of an officer owning the <c16>custom item</c> rise. The stats given differ by <c16>type</c>. Move the bars with left / right on the directional buttons to set each gain freely.
+@10729
+Sets the <c16>tactic</c> an officer gains by owning the <c16>custom item</c>. With "None", owning the item gives no tactic.
+@10731
+Sets how much the <c16>Loyalty</c> of an officer <c16>awarded</c> the <c16>custom item</c> rises. Move the bar with left / right on the directional buttons to set the gain freely.
+@10733
+Shows information on a unit. If "<c10>Other forces' unit orders</c>" or "<c10>Other forces' unit tactics</c>" is set to "Hide" in the Expert Settings, the orders and tactics are hidden.\n\n <c9>[Officers]</c>\nLists the officers in the unit.
+@10735
+Settings for advanced players.\n\n <c9>[Unit Orders]</c>\nSets whether the <c10>orders</c> of enemy <c16>units</c> are shown on the unit info screen.\n <c9>[Unit Tactics]</c>\nSets whether the <c16>tactics</c> of enemy officers are shown on the unit info screen.\n <c9>[Officer Deaths]</c>\nSets <c16>death in battle</c> to "Yes" or "No". With "Yes", officers may die in combat or in duels.
+@10737
+An officer's lifespan. The higher it is, the <c10>longer</c> the officer lives.
+@10739
+Choosing "Specialty" in officer editing makes the Mastery of that class rise faster.\n [Example]\n Make the "Foot" class a "Specialty"\n -> Foot Mastery rises faster in battle and elsewhere!\n -> Tactics such as "Strike" and "Assault" become easier to learn!
+@10741
+Population that cannot be made into soldiers.
+@10743
+The officer who teaches soldiers. When a promising soldier is found, choose one of your force's serving officers.
+@10745
+The way soldiers are taught: <c10>Strict</c>, <c10>Steady</c> or <c10>Caring</c>. The instructor trains the soldier in this style. The key is how the instructor's personality goes with the style.\n <c9>Strict</c>... stats rise easily.\n <c9>Steady</c>... balanced training.\n <c9>Caring</c>... tactics are learned easily.
+@10747
+One of the teaching styles. Soldiers are trained hard to <c10>grow into officers with high stats</c>. However, the teaching may fail.
+@10749
+One of the teaching styles. Stats and tactic Mastery rise in balance.
+@10751
+One of the teaching styles, aimed mainly at <c10>learning tactics</c>. It tends to produce officers who excel at tactics.
+@10753
+With "Force Merging" set to "Yes" in the Expert Settings, force merging events may occur. When forces merge, two forces combine into one. The player's force never merges.
+@10755
+With "Soldier Promotion" set to "Yes" in the Expert Settings, soldier promotion events may occur. A promoted soldier is raised as an "<c10>officer</c>". The officer's stats depend on how the soldier is taught.
+@10757
+A tale made for trial stories. Each story is made up of <c10>several stages</c>.
+@10759
+A battlefield made for trial stories, with various <c10>clear conditions</c> and <c10>events</c>.
+@10761
+The conditions for clearing a stage of a trial story. Meeting them lets you play the next stage.
+@10763
+In a trial story, failing to meet the clear conditions within the time limit means failure. The time limit differs by stage.
+@10765
+The <c10>point a unit heads for first</c>. Impassable terrain cannot be chosen. Used well, waypoints let you send units on a detour or change their route.
+@10767
+With "Officer Deaths" set to "Yes" in the Expert Settings, officers may die in combat. An officer may be killed by losing a duel, by being sniped or when the unit is routed. Officers placed in the <c10>rear</c> of the formation are less likely to be killed.
+@10769
+A fictional item whose name, type, location and so on you set freely. Up to <c10>50</c> can be registered.
+@10771
+The kind of item. The effects and stats it gives differ by type. Choose from 13 types. "<c10>Charms</c>" cannot be created.
+@10773
+The officer who owns the item, or the place where it is hidden. An officer who owns it may <c10>gain stats or learn tactics</c>. An item hidden in an area does not appear in the game until it is found with "<c10>Search</c>".
+@10775
+Tactics triggered from a city. There are 8: <c10>Volley, Barrage, Arrowstorm, Magic, Confuse, Trap, Cajole and Illusion</c>.\n\n Their power depends on the stats of the city's commander. If the city has no officers or is "<c10>Confused</c>", no tactic is triggered.

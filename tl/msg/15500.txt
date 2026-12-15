@@ -1,0 +1,808 @@
+@15702
+<c25><str0></c>'s Ability Report
+@15703
+<str1>: <str2> <str3>
+@15704
+<officer0.ﾚ>, please choose the instructor for <c25><str0></c>.
+@15705
+Choose the instructor and the teaching style
+@15706
+Choose the instructor
+@15707
+Hard drilling for rapid growth in abilities
+@15708
+Balanced training of abilities and tactics
+@15709
+Training that focuses on tactics
+@15710
+No instructor has been chosen
+@15711
+Train the soldier as set here
+@15712
+Cannot be canceled
+@15713
+Please choose an instructor
+@15714
+I shall leave the training of <c25><str0></c> to <officer1.ﾚ>.
+@15715
+Let us entrust the training of <c25><str0></c> to <officer1.ﾚ>.
+@15716
+I shall take charge of training <c25><str0></c> myself.
+@15717
+I will take charge of training <c25><str0></c> myself.
+@15718
+Leave it to me. I will make a fine officer out of this one.
+@15720
+I shall raise this one well, into the kind of talent our army needs.
+@15721
+I expect you to learn everything I am about to teach you.
+@15722
+Your words are perfectly reasoned, <officer0.ﾚ>, and very easy to understand.
+@15722.1
+Truly the teaching of <officer0.ﾚ>. Every single point convinces me.
+@15723
+If you say so, then teaching you is well worth the effort.
+@15723.1
+Those words encourage me in training you.
+@15724
+If you say so, then teaching you is truly worth the effort.
+@15724.1
+Those words give me heart in training you.
+@15725
+Your teachings are too difficult, <officer1.ﾚ>. Someone like me cannot keep up.
+@15725.1
+At times, <officer1.ﾚ>, I cannot follow what you are saying.
+@15726
+I thought I was teaching you carefully. You still do not understand...?
+@15726.1
+After all the pains I have taken, you still do not understand...
+@15727
+After all the trouble I have taken, you still don't understand...
+@15727.1
+I thought I was teaching you carefully. Don't you understand...?
+@15728
+<c25><str0></c>, the road to mastering oneself has no end. Trust me and keep striving.
+@15728.1
+<c25><str0></c>, you show promise. Do not give up, keep at it.
+@15729
+By training yourself, you can become a greater person. Never give it up.
+@15729.1
+<c25><str0></c>, the road to mastering yourself has no end. Trust me and keep working hard.
+@15730
+Thank you for those words. I will strive every day to live up to your hopes.
+@15730.1
+Your words have sunk in. I will put more into my training than ever.
+@15731
+<c25><str0></c>, at this rate you will never move forward.
+@15731.1
+Not good enough. You lack effort.
+@15732
+<c25><str0></c>! How many times must I say it? Take your training seriously.
+@15732.1
+Not good enough. Put more of yourself into it.
+@15733
+I am sorry. I believe I am trying as hard as I can...
+@15733.1
+I thought I was doing my utmost...
+@15734
+If you have time to say that, put it into your training.
+@15734.1
+I want no excuses. I have never seen anyone like you.
+@15735
+I do not want excuses. I have never seen anyone like you.
+@15735.1
+If you have time to say that, put it into your training.
+@15736
+If you keep training like this, I will soon be no match for you.
+@15736.1
+You improve every day. It is only a matter of time before you surpass me.
+@15737
+You improve every day. It's only a matter of time before you surpass me.
+@15737.1
+If you keep training like this, I'll soon be no match for you.
+@15738
+I am still a novice. I wish to keep striving under your guidance, <officer1.ﾚ>.
+@15738.1
+Not at all. I am nowhere near your level yet, <officer1.ﾚ>.
+@15739
+<officer1.ﾚ>, no matter how hard I train, I cannot stop worrying.
+@15739.1
+<officer1.ﾚ>, will I truly be able to complete my training?
+@15740
+There is no need to hurry. Even if you cannot see it, you are growing.
+@15740.1
+Have faith in yourself. If you keep training, it is bound to come to you.
+@15741
+Have faith in yourself. If you keep training, it will surely come to you.
+@15741.1
+No need to rush. Even if you can't see it, you are growing.
+@15742
+However hard I train, I can never come close to you, <officer1.ﾚ>.
+@15742.1
+No matter how hard I train, it all feels useless.
+@15743
+<c25><str0></c>, what has happened? Your zeal of late is like night and day.
+@15744
+<c25><str0></c>, your eyes have changed when you train. You are like another person.
+@15745
+(My feelings for you changed me, <officer1.ﾚ>. I want to come even a little closer to you.)
+@15745.1
+(My love for you, <officer1.ﾚ>, is what gives me strength.)
+@15746
+<c25><str0></c>, what is wrong? You have seemed downcast for a while. Are you unwell?
+@15747
+<c25><str0></c>, what's wrong? You do nothing but sigh. Has something happened?
+@15748
+(I think of you so much, <officer1.ﾚ>, that I cannot do anything...)
+@15748.1
+(I could never say out loud that I love you, <officer1.ﾚ>.)
+@15749
+<c25><str0></c>, why can you not do as I tell you?
+@15749.1
+<c25><str0></c>, after all I have said, you still do not understand?
+@15750
+<c25><str0></c>, why can't you do as I say? If you have a complaint, say it.
+@15750.1
+<c25><str0></c>, after all I've said, you still don't understand?
+@15751
+You are not always right, <officer1.ﾚ>.
+@15751.1
+I think there is a problem with your way of teaching too, <officer1.ﾚ>.
+@15752
+How dare a greenhorn talk like that? Say such things once you have proven yourself.
+@15752.1
+Still only half trained, and you speak to me like that? Insolent!
+@15753
+If you say so, show me some results first.
+@15753.1
+What did you say?! Still only half trained, and you speak to me like that...
+@15754
+I can achieve it on my own too, without relying on you, <officer1.ﾚ>!
+@15757
+There was no need to go that far... I am losing the will to go on.
+@15757.1
+... What am I training for, I wonder?
+@15758
+<c25><str0></c>, is that all you can do? You have a long way to go.
+@15758.1
+<c25><str0></c>, it is too early to give up. The real work starts now.
+@15759
+<c25><str0></c>, your training is still far from enough. Go and start over.
+@15759.1
+<c25><str0></c>, is that all you can do? You have a long way to go.
+@15760
+This is nothing. I will show results even if I have to grit my teeth.
+@15760.1
+Something like this will not break me!
+@15761
+<c25><str0></c>, is that the best you can do? Pathetic.
+@15761.1
+<c25><str0></c>, you can do better than that. Why are you slacking?!
+@15762
+<c25><str0></c>, put more effort into your training. How disappointing.
+@15762.1
+<c25><str0></c>, is that all your training amounts to? Pathetic.
+@15763
+Even after all this, it is no good... Perhaps I am not up to it.
+@15763.1
+No matter how hard I try, nothing goes right. I have lost all confidence.
+@15764
+<officer1.ﾚ>, I feel unwell. I am willing, but my body will not keep up...
+@15764.1
+<officer1.ﾚ>, I am not myself. I feel somehow sick...
+@15765
+Do not overdo it. Training needs a healthy body. Ease off and stop for now.
+@15765.1
+Overdoing it can make training do more harm than good. Take it easy.
+@15766
+Overdoing it can make training do more harm than good. Take it easy.
+@15766.1
+Don't push yourself. Training needs a healthy body. Ease off and stop for now.
+@15767
+<officer1.ﾚ>, forgive me. I seem to have a fever. My head is spinning...
+@15767.1
+<officer1.ﾚ>, forgive me. I can barely breathe. I feel I could collapse...
+@15768
+At times like these, rest. Ruining your health does no good at all.
+@15768.1
+Do not force yourself. Rest well. You can train at any time.
+@15769
+Do not force yourself. Rest well. You can train at any time.
+@15769.1
+At times like these, rest. Ruining your health does no good at all.
+@15770
+<c25><str0></c>, how is your health?
+@15771
+<c25><str0></c>, how are you feeling?
+@15772
+Thanks to you, I am much better now.
+@15773
+<officer1.ﾚ>! I have fully mastered the <c25><str1></c> tactic!
+@15773.1
+Thanks to your guidance, <officer1.ﾚ>, I have learned the <c25><str1></c> tactic!
+@15774
+Well done. This is the fruit of your own hard work.
+@15774.1
+To think you would come this far... I am glad.
+@15775
+Well done. This is the fruit of your own hard work.
+@15775.1
+Your effort has paid off, <c25><str0></c>. I am as happy as if it were my own.
+@15776
+Studying with you, I too have learned <c25><str1></c>. This is truly a joy.
+@15776.1
+I too have learned <c25><str1></c>. The hardship we shared was not in vain.
+@15777
+I have learned <c25><str1></c> too. The hardship we shared was not in vain.
+@15777.1
+Studying alongside you, I have learned <c25><str1></c> too.
+@15778
+<c25><str0></c> and <officer0.ﾚ> learned <c25><str1></c>.
+@15779
+<c25><str0></c> learned <c25><str1></c>.
+@15780
+<c25><str0></c>, show me <c25><str1></c> just as I taught you.
+@15781
+<c25><str0></c>, show me <c25><str1></c> just as I taught you.
+@15782
+Yes!
+@15783
+... Splendid. I have nothing to add. You have truly made <c25><str1></c> your own.
+@15783.1
+Yes, you have mastered <c25><str1></c>. You have learned my teachings well.
+@15784
+... Wonderful. You have truly made <c25><str1></c> your own.
+@15784.1
+You have mastered <c25><str1></c>. You have learned my teachings well.
+@15785
+I owe it all to your guidance, <officer1.ﾚ>. Thank you.
+@15785.1
+I am grateful to you, <officer1.ﾚ>. My hard work was worth it.
+@15786
+<c25><str0></c>, as I see it, your training is only half done. We cannot stop here.
+@15786.1
+<c25><str0></c>, you still have room to improve.
+@15787
+<c25><str0></c>, you still have room to improve.
+@15787.1
+<c25><str0></c>, as I see it, your training is only half done. It would be a waste to stop.
+@15788
+So you have no regrets, will you not train a little longer?
+@15788.1
+I want to send <c25><str0></c> off with pride. You will keep training.
+@15789
+I want to send <c25><str0></c> off with pride. You will keep training.
+@15789.1
+So you have no regrets, why not train a little longer?
+@15790
+I ask the same of you. I will spare no effort to better myself.
+@15790.1
+I was just about to ask you myself. I will train with all my heart.
+@15791
+<officer1.ﾚ>, I have come to ask to train under another master.
+@15791.1
+Forgive me, but could someone else be my master?
+@15792
+Are you unhappy with <officer1.ﾚ>, whom I appointed?
+@15792.1
+I think <officer1.ﾚ> is doing well... What is wrong, then?
+@15793
+Are you unhappy with <officer1.ﾚ>, whom I appointed?
+@15793.1
+I think <officer1.ﾚ> is doing well... So what is wrong?
+@15794
+To deepen my understanding, I want to learn and study under many masters.
+@15794.1
+I want to learn from many people. That is all I wish.
+@15795
+... Very well. I shall choose a successor. <officer1.ﾚ> will be disheartened.
+@15796
+... All right. Let us choose a successor. I feel bad for <officer1.ﾚ>, though...
+@15797
+Ignoring your own shortcomings and voicing demands? That is utterly wrong-headed!
+@15797.1
+You novice! How can you finish your training with that attitude?!
+@15798
+Speaking so grandly, without knowing your place... Start again from the beginning!
+@15798.1
+Say that once you have proven yourself!
+@15799
+I am sorry. I will go back and train harder.
+@15799.1
+That was foolish of me. I apologize.
+@15800
+I am painfully aware of my own shortcomings. I cannot go on training <c25><str0></c>.
+@15800.1
+I did not have the ability to teach others. I return this duty to you.
+@15801
+What are you saying? You are more than able. Please reconsider.
+@15801.1
+You have come so far. Will you not think it over?
+@15802
+You have come so far... Won't you think it over?
+@15802.1
+What are you saying? You are more than able. Won't you stay?
+@15803
+There must be someone better suited than I.
+@15803.1
+<c25><str0></c> deserves better than a novice like me.
+@15804
+... It cannot be helped. I shall choose a successor.
+@15805
+... It can't be helped. Let us choose a successor.
+@15806
+If I may say so, I can no longer keep up with your guidance, <officer1.ﾚ>.
+@15806.1
+I can no longer train under you, <officer1.ﾚ>.
+@15807
+<c25><str0></c>, there is something to complain about in everything. Patience is part of training too.
+@15808
+<c25><str0></c>, calm down. Is it right to give up so easily?
+@15808.1
+<c25><str0></c>, there is always something to complain about. Patience is part of training too.
+@15809
+Your methods are far too selfish, <officer1.ﾚ>. You just keep pushing me around.
+@15809.1
+We do not get along, <officer1.ﾚ>. Whatever I do, it wears me out...
+@15810
+Thank you for everything. Please forget about me.
+@15810.1
+This is farewell, <officer1.ﾚ>. Please do not look for me.
+@15811
+It seems my methods were too forceful. I shall change them from now on.
+@15811.1
+It seems I asked too much of you. I shall think it over.
+@15812
+It seems my methods were too forceful. I'll change them from now on.
+@15812.1
+It seems I asked too much of you. I'll think it over.
+@15813
+<officer1.ﾚ>, I hear my father back home has fallen ill. I want to go and comfort him.
+@15813.1
+<officer1.ﾚ>, disaster has struck my family home. May I have some leave?
+@15814
+That is worrying. You can train at any time. Go to him.
+@15815
+How terrible. Go at once.
+@15816
+Thank you. I will return as soon as I can.
+@15817
+<officer1.ﾚ>, I am going on a journey for a while. Please forgive me.
+@15817.1
+<officer1.ﾚ>, I will leave this place and travel the land. Please forgive me.
+@15818
+What are you saying, all of a sudden?
+@15818.1
+Are you unhappy about something?
+@15819
+What has come over you all of a sudden?
+@15819.1
+Are you unhappy about something?
+@15820
+While training, I realized that what I lack is broader knowledge.
+@15820.1
+I have decided that to go beyond my limits, I must see the world outside.
+@15821
+If you stop now, what was all your hard work for?
+@15821.1
+If you leave now, all your training so far will be wasted.
+@15822
+If you stop now, what was all your hard work for?
+@15822.1
+If you leave now, all your training so far will go to waste.
+@15823
+<officer1.ﾚ>, please forgive my selfishness.
+@15823.1
+<officer1.ﾚ>, I will never let my training go to waste.
+@15824
+... I see. Do as you please.
+@15824.1
+I see... If the road gets hard, remember your days of training.
+@15825
+... Very well. <c25><str0></c>, do as you see fit.
+@15825.1
+... All right. Follow the path you believe in.
+@15826
+Have you forgotten your oath to fight together to end this age of chaos?
+@15826.1
+If you run away now, you will never again be able to walk with your head held high.
+@15827
+If you run away now, you will never again be able to walk with your head held high.
+@15827.1
+Have you forgotten your oath to fight together to end this age of chaos?
+@15828
+... I am sorry. I was wrong. Please train me hard.
+@15828.1
+Your words have opened my eyes. I wish to train toward even greater heights.
+@15829
+<c25><str0></c>, your mind is elsewhere. Do you even want this?!
+@15829.1
+What is that look? Do you have a complaint about my methods?!
+@15830
+Now, <c25><str0></c>! You are training half-heartedly, aren't you?!
+@15830.1
+<c25><str0></c>! How many times do I have to tell you?!
+@15831
+What am I doing wrong? I am trying as hard as I can.
+@15831.1
+I am working hard too. You need not speak to me like that...
+@15832
+Silence! With that attitude, how can you finish your training?!
+@15832.1
+What did you say?! If you do not want to do this, say so plainly.
+@15833
+Don't be so soft! If you don't want to do this, say so plainly.
+@15833.1
+Be quiet! I don't want you training with such a half-hearted attitude.
+@15834
+Ugh... Do not think you will get away with this!
+@15834.1
+Gwah! Don't get conceited with skills like that!
+@15835
+Ow... So you dare defy me? You will regret this!
+@15835.1
+Ugh, a trainee raising a hand against the master... What do you think you are doing?!
+@15836
+Do not think you can always have your way!
+@15836.1
+I am prepared. I will take you on any time.
+@15837
+Ugh...
+@15838
+Make this pain the fuel of your training!
+@15838.1
+Have you learned your lesson? That is the difference in skill.
+@15839
+I hope that taught you something.
+@15839.1
+You should know your place.
+@15840
+Go on acting so high and mighty. You have disappointed me.
+@15840.1
+How galling... Why must I suffer this...
+@15841
+I will let you off with this for today!
+@15841.1
+Learn from this, and behave yourself from now on!
+@15842
+Defy me again and I will show no mercy!
+@15842.1
+I will keep training you hard, so be ready for it!
+@15843
+Why not try a little reflection for once?!
+@15843.1
+Do you not understand how other people feel?!
+@15844
+<officer1.ﾚ>, allow me to report the results of <c25><str0></c>'s training.
+@15845
+Let me look back on the results of training <c25><str0></c>.
+@15846
+Let us look back on the results of training <c25><str0></c>.
+@15847
+<c25><str0></c>'s Progress Report
+@15849
+<c25><str0></c>'s growth in <str1> has been remarkable.
+@15850
+<c25><str0></c> did better than I expected in <str1>.
+@15851
+<c25><str0></c> did better than I expected in <str1>.
+@15852
+Despite the training, there was no progress in <str1>.
+@15853
+A pity. There was no progress at all in <str1>.
+@15854
+What went wrong, I wonder? There was no progress at all in <str1>.
+@15855
+As for <str1>, a little progress was made.
+@15856
+As for <str1>, there was some progress, if only a little.
+@15857
+As for <str1>, there was a little progress, at least.
+@15858
+Progress in <str1> can be said to be going smoothly.
+@15859
+Progress in <str1> is fair.
+@15860
+Progress in <str1> is fair enough, I would say.
+@15861
+I enjoy training so much. I will master anything.
+@15862
+I am doing fairly well. I want to make every exercise count.
+@15863
+I am not quite at my best, but I will recover and keep striving.
+@15864
+Nothing I do goes right and I am anxious inside, but I will do my best.
+@15865
+I want to keep training at this pace.
+@15866
+I intend to guide <c25><str0></c> strictly, to become a true officer as soon as possible.
+@15867
+I have great hopes for <c25><str0></c>'s efforts from here on.
+@15868
+I have high hopes for <c25><str0></c>'s efforts from here on.
+@15869
+As of today, the training of <c25><str0></c> is complete.
+@15870
+With this, the training of <c25><str0></c> is complete.
+@15871
+And with this, the training of <c25><str0></c> is complete.
+@15872
+<c25><str0></c> excels in every field. There is nothing to fault.
+@15873
+<c25><str0></c> excels in every field. I am satisfied.
+@15874
+<c25><str0></c> excels in every field. I am very pleased.
+@15875
+<c25><str0></c> stands out in every field and should do well anywhere.
+@15876
+<c25><str0></c> stands out in every field. I look forward to what comes next.
+@15877
+<c25><str0></c> stands out in every field. There is much to hope for.
+@15878
+<c25><str0></c> excels in <str1>.
+@15879
+<c25><str0></c> excels in <str1>.
+@15880
+<c25><str0></c> excels in <str1>.
+@15881
+<c25><str0></c> excels in <str1> and <str2>.
+@15882
+<c25><str0></c> excels in <str1> and <str2>.
+@15883
+<c25><str0></c> excels in <str1> and <str2>.
+@15884
+<c25><str0></c> excels in <str1>, <str2> and <str3>.
+@15885
+<c25><str0></c> excels in <str1>, <str2> and <str3>.
+@15886
+<c25><str0></c> excels in <str1>, <str2> and <str3>.
+@15887
+The training did not bear much fruit, and <c25><str0></c> gained no distinctive ability.
+@15888
+The drilling did not bear much fruit. <c25><str0></c>'s abilities are only ordinary. A pity...
+@15889
+The drilling did not bear much fruit. <c25><str0></c>'s abilities turned out ordinary...
+@15890
+In <str1> and <str2>, this one has unrivaled talent and is the pride of our army.
+@15891
+Mastering <str1> and <str2> in particular deserves praise. Put those abilities to good use.
+@15892
+Mastering <str1> and <str2> in particular deserves praise.
+@15893
+Having learned <c25><str1></c> and <c25><str2></c>, this one has a bright future.
+@15894
+I never thought you would learn <c25><str1></c> and <c25><str2></c>. I expect great things.
+@15895
+Learning <c25><str1></c> and <c25><str2></c>... My teaching was worth the effort.
+@15896
+In tactics my instruction fell short. The fault lies in my own lack of ability...
+@15897
+Regrettably, in tactics you fell just short...
+@15898
+A pity, but in tactics you fell just short...
+@15899
+As the training put weight on abilities, I ask your pardon for the progress in tactics.
+@15900
+We did not put effort into tactics, so this result cannot be helped.
+@15901
+We didn't put effort into tactics, so this result can't be helped.
+@15902
+In tactics, I have polished the skills that will help further growth.
+@15903
+In tactics, thanks also to <c25><str0></c>'s effort, the results were fair.
+@15904
+In tactics, thanks also to <c25><str0></c>'s effort, the results were fair enough.
+@15905
+<c25><str0></c>, did the drilling teach you anything?
+@15906
+<c25><str0></c>, is there anything you learned through the drilling?
+@15907
+<c25><str0></c>, what did the drilling teach you?
+@15909
+Thanks to your guidance, <officer1.ﾚ>, I have come this far. I cannot thank you enough.
+@15910
+Thanks to you, I have become a true officer. Thank you.
+@15911
+<c25><str0></c>, I look forward to your deeds from now on.
+@15912
+<c25><str0></c>, from now on I expect you to make full use of your talent.
+@15913
+Talent discovered by <officer0.ﾚ>.
+@15914
+Studied under <officer0.ﾚ>, mainly <str0>.
+@15915
+Asked for a new instructor midway.
+@15916
+Clashed with the instructor midway.
+@15917
+Quarreled with the instructor midway.
+@15918
+Refused special training and ran away.
+@15919
+Left midway on a wandering journey.
+@15920
+Went home midway.
+@15921
+Fell ill midway.
+@15922
+<num0>: joined the <str0> army
+@15923
+Unable to bear the harsh training, <c25><str0></c> left <officer0.ﾚ>.
+@15924
+<c25><str0></c> left <officer0.ﾚ> to return home.
+@15925
+<c25><str0></c> decided to wander the land and left <officer0.ﾚ>.
+@15926
+I spent some time alone to cool my head. I am sorry for the trouble I caused.
+@15927
+Welcome back. Train with a fresh mind and make up for lost time.
+@15928
+I'm glad you came back. Throw yourself into training again and become a true officer.
+@15929
+<c25><str0></c>, whose whereabouts were unknown, has returned to <officer0.ﾚ>.
+@15930
+<officer1.ﾚ>, I am sorry for the trouble while I was away at home.
+@15933
+<c25><str0></c>, who had gone home, has returned to <officer0.ﾚ>.
+@15934
+<officer1.ﾚ>, I reflected on many things on my travels and saw how unready I was.
+@15937
+<c25><str0></c>, who had been wandering, has returned to <officer0.ﾚ>.
+@15938
+Meanwhile, <officer0.ﾚ> and the others...
+@15939
+<officer1.ﾚ>, I would like your advice on which tactics to teach <c25><str0></c>.
+@15941
+Perhaps I should teach <c25><str0></c> a different tactic for once.
+@15941.1
+To broaden <c25><str0></c>'s range, perhaps I should bring in a different tactic.
+@15942
+It might be good to teach <c25><str0></c> a different tactic for once.
+@15942.1
+To broaden <c25><str0></c>'s range, let us bring in a different tactic.
+@15943
+Very well. Let me think about it.
+@15944
+All right. Let me think about it.
+@15945
+Now, what shall I teach...
+@15946
+Now, what should I teach...
+@15947
+<officer0.ﾚ>, please choose the lessons for <c25><str0></c>.
+@15948
+Understood. I will do my best to meet your expectations.
+@15949
+Thank you for the advice. I will do my best to meet your expectations.
+@15950
+Good, now that it is decided, put your heart into it and follow me.
+@15951
+<c25><str0></c>, listen well to what I say and train hard.
+@15952
+<c25><str0></c>, show me what you have learned.
+@15953
+<c25><str0></c>, show me what you have learned.
+@15954
+I did it! I somehow got the hang of it!
+@15954.1
+I did it. I have finally perfected the tactic!
+@15955
+I did it! I somehow mastered the tactic!
+@15955.1
+Thank you. Thanks to you, I pulled it off!
+@15956
+... It is no good. I cannot do it at all.
+@15956.1
+... It is no good. I do not know how to do it.
+@15957
+... It is no good. I thought I did just as I was taught.
+@15957.1
+... It is no good. I thought I had understood your teaching.
+@15958
+... I am sorry. I have no idea what to do or how.
+@15958.1
+... I am sorry. I am completely at a loss.
+@15959
+... It is no good. I do not understand what you mean.
+@15959.1
+... It is no good. Where should I even begin...
+@15960
+Well done. I never thought you would get this far. It moves me...
+@15960.1
+Splendid. Working on it together was worth it.
+@15961
+Well done. Even I didn't think you could get this far.
+@15961.1
+Wonderful. Working on it together was worth it.
+@15962
+You learned it well. My teaching was worth the effort, then.
+@15962.1
+You have learned my teachings well. Fine work.
+@15963
+You learned it well. All my pains were worth it, then.
+@15963.1
+You have learned my teachings well. Congratulations.
+@15964
+Even I have not mastered it myself. You need not blame yourself.
+@15964.1
+I have not mastered this tactic myself. I taught it poorly.
+@15965.1
+I have not mastered this tactic myself. Perhaps I taught it poorly.
+@15966
+Why? Did I teach it the wrong way?
+@15966.1
+No good... Teaching is a hard thing.
+@15967
+Why can't you do it? Was my teaching bad?
+@15967.1
+I thought you could do it. What went wrong?
+@15968
+Teaching <c25><str1></c>, which I have not mastered myself, was asking too much.
+@15968.1
+Perhaps it was a mistake to try to teach a tactic I have not mastered myself.
+@15969
+I have not mastered <c25><str1></c> myself. No wonder you could not grasp it.
+@15969.1
+Perhaps it was a mistake to try to teach a tactic I haven't mastered myself.
+@15970
+Why... I thought I taught it properly. Can <c25><str0></c> not understand it?
+@15970.1
+Was it too soon to teach <c25><str1></c> to <c25><str0></c>?
+@15971
+Why... I thought I taught it carefully. Was it too much for <c25><str0></c>?
+@15971.1
+Was it still too early to teach <c25><str1></c> to <c25><str0></c>?
+@15972
+<c25><str0></c> learned <c25><str1></c>.
+@15973
+<c25><str0></c> learned <c25><str1></c> and <c25><str2></c>.
+@15974
+<c25><str0></c> learned <c25><str1></c>, <c25><str2></c> and <c25><str3></c>.
+@15975
+<c25><str0></c> learned <c25><str1></c>, <c25><str2></c>, <c25><str3></c> and <c25><str4></c>.
+@15976
+<officer0.ﾚ> learned <c25><str1></c>.
+@15977
+<officer0.ﾚ> learned <c25><str1></c> and <c25><str2></c>.
+@15978
+<officer0.ﾚ> learned <c25><str1></c>, <c25><str2></c> and <c25><str3></c>.
+@15979
+<officer0.ﾚ> learned <c25><str1></c>, <c25><str2></c>, <c25><str3></c> and <c25><str4></c>.
+@15982
+<c25><str0></c> could not learn <c25><str1></c>.
+@15983
+<c25><str0></c>, who had run away, has vanished without a trace.
+@15984
+<c25><str0></c>, who had gone home, has vanished without a trace.
+@15985
+<c25><str0></c>, who had been wandering, has vanished without a trace.
+@15986
+<c25><str0></c> has vanished without a trace.
+@15987
+<c25><str0></c> joined the <force0.ﾇ> army.
+@15988
+<officer1.ﾚ> saw talent in a certain soldier and sent for that soldier.
+@15988.1
+<officer0.ﾚ> came before <officer1.ﾚ> with the soldier <c25><str0></c>.
+@15989
+Through <officer0.ﾚ>'s guidance, <c25><str0></c> got the knack of <c25><str1></c>.
+@15990
+<officer0.ﾚ>, <c25><str0></c> no longer has an instructor.
+@15991
+The training of <c25><str0></c> has ended.
+@15992
+<c25><str0></c> also got the knack of <c25><str1></c>.
+@15993
+<c25><str0></c> also got the knack of <c25><str1></c> and <c25><str2></c>.
+@15994
+<c25><str0></c> also got the knack of <c25><str1></c>, <c25><str2></c> and <c25><str3></c>.
+@15995
+\_               Current   Talent
+@15996
+\_               Results   Reserve
+@15997
+<officer1.ﾚ>, I have come with something to tell you.
+@15998
+I sense something shining in the talent of this soldier, <c25><str0></c>.
+@15999
+I sense something shining in the talent of this soldier, <c25><str0></c>.

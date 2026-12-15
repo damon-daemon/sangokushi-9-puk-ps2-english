@@ -1,0 +1,2322 @@
+@7500
+Split the archers into squads! Take turns with <tactic0.a> and drive off the garrison!
+@7500.1
+Men, <tactic0.a>! Don't bother aiming, just shoot and keep shooting!
+@7500.2
+Prepare for <tactic0.a>! Shoot without pause until my signal!
+@7501
+Everyone, <tactic0.a>! Silence the garrison with a ceaseless attack!
+@7501.1
+Take position for <tactic0.a>! Rain every arrow we have on the enemy garrison!
+@7501.2
+Ready for <tactic0.a>? Shoot on my signal! Pierce the enemy garrison!
+@7502
+Split the archers into squads! Take turns with <tactic0.a> and scatter <officer1.ﾚ>'s unit!
+@7503
+Everyone, <tactic0.a>! Silence <officer1.ﾚ>'s unit with a ceaseless attack!
+@7503.1
+Take position for <tactic0.a>! Rain every arrow we have down on <officer1.ﾚ>'s unit!
+@7503.2
+Ready for <tactic0.a>? Shoot on my signal! Pierce <officer1.ﾚ>'s unit!
+@7504
+Split the archers into squads! Take turns with <tactic0.a> and drive off <officer1.ﾚ>'s unit!
+@7505
+Everyone, <tactic0.a>! Silence <officer1.ﾚ>'s unit with a ceaseless attack!
+@7505.1
+Take position for <tactic0.a>! Rain every arrow we have on <officer1.ﾚ>'s unit!
+@7505.2
+Ready for <tactic0.a>? Shoot on my signal! Pierce <officer1.ﾚ>'s unit!
+@7507
+Man the <tactic0.a>! Shoot on my signal! Bring down the garrison!
+@7507.1
+Behold my deadly <tactic0.a>! Feel the attack from the heavens!
+@7507.2
+I have waited for this moment! Taste the terror of my <tactic0.a>!
+@7508
+This is the decisive moment. Give them our best <tactic0.a> now!
+@7508.1
+Bring the <tactic0.a> forward! We will wipe out the enemy garrison with every arrow we have!
+@7508.2
+Prepare the <tactic0.a>! This attack will bring us victory!
+@7509
+Man the <tactic0.a>! Shoot on my signal! Bring that garrison down!
+@7509.1
+Behold my deadly <tactic0.a>! Feel the attack from the heavens!
+@7509.2
+I have waited for this moment! Taste the terror of my <tactic0.a>!
+@7510
+This is where it is decided. Hit them with our best <tactic0.a> now!
+@7510.1
+Bring the <tactic0.a> forward! Wipe out the enemy garrison with every arrow we have!
+@7510.2
+Prepare the <tactic0.a>! This attack will win us the day!
+@7511
+Feel for yourselves the power of the <tactic0.a> I so carefully devised!
+@7511.1
+Behold my secret <tactic0.a>! Feel its power!
+@7511.2
+I prepared <tactic0.a> for just this occasion! Take this!
+@7512
+Man the <tactic0.a>! Shoot on my signal! Bring down <officer1.ﾚ>'s unit!
+@7513
+<officer1.ﾚ>'s unit is trapped! Give them our best <tactic0.a> now!
+@7513.1
+Bring the <tactic0.a> forward! We will wipe out <officer1.ﾚ>'s unit with every arrow we have!
+@7514
+Man the <tactic0.a>! Shoot on my signal! Bring <officer1.ﾚ>'s unit down!
+@7515
+<officer1.ﾚ>'s unit is trapped! Hit them with our best <tactic0.a> now!
+@7515.1
+Bring the <tactic0.a> forward! Wipe out <officer1.ﾚ>'s unit with every arrow we have!
+@7516.1
+Behold my secret <tactic0.a>! <officer1.ﾚ>'s unit, feel its power!
+@7516.2
+Heh heh heh... <officer1.ﾚ>'s unit, you are the next victims of my <tactic0.a>!
+@7516.3
+I prepared <tactic0.a> for just this occasion! <officer1.ﾚ>'s unit, take this!
+@7518
+Raise your crossbows! We will shoot down the garrison with <tactic0.a>!
+@7518.1
+Here I come! Feel the power of my <tactic0.a>!
+@7518.2
+That pesky garrison! I will silence them with my <tactic0.a>!
+@7519
+Everyone, <tactic0.a>! Rain arrows down on the enemy garrison!
+@7519.1
+Now is the time for <tactic0.a>. Everyone, loose your arrows together, like pouring rain!
+@7519.2
+Raise your crossbows! Now we finish off the enemy garrison with my <tactic0.a>!
+@7520
+Raise those crossbows! Shoot the garrison down with <tactic0.a>!
+@7520.1
+Here we go! Feel the power of my <tactic0.a>!
+@7520.2
+Damn that garrison! My <tactic0.a> will shut them up!
+@7521
+Everyone, <tactic0.a>! Rain arrows down on the enemy garrison!
+@7521.1
+Now is the time for <tactic0.a>. Everyone, loose your arrows together, like pouring rain!
+@7521.2
+Raise your crossbows! Now we finish off the enemy garrison with my <tactic0.a>!
+@7522
+Raise your crossbows! We will shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7522.1
+Take this, <officer1.ﾚ>'s unit! Feel the power of my <tactic0.a>!
+@7522.2
+That pesky <officer1.ﾚ>'s unit! I will silence them with my <tactic0.a>!
+@7523
+Everyone, <tactic0.a>! Rain arrows down on <officer1.ﾚ>'s unit!
+@7523.2
+Raise your crossbows! Now we finish off <officer1.ﾚ>'s unit with my <tactic0.a>!
+@7524
+Raise those crossbows! Shoot down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7524.2
+Damn <officer1.ﾚ>'s unit! My <tactic0.a> will shut them up!
+@7525
+Everyone, <tactic0.a>! Rain arrows down on <officer1.ﾚ>'s unit!
+@7525.2
+Raise your crossbows! Now we finish off <officer1.ﾚ>'s unit with my <tactic0.a>!
+@7527
+Now is the time for <tactic0.a>! Men, loose arrow after arrow, like a raging storm!
+@7527.1
+Are the fire arrows ready? Now we settle this with our deadly <tactic0.a>!
+@7527.2
+They are within range! Men, prepare <tactic0.a>! Loose fire arrows without pause!
+@7528
+Is the <tactic0.a> ready? Keep shooting from the towers until every last guard falls!
+@7528.1
+Prepare yourselves! Taste the power of our army's <tactic0.a>!
+@7528.2
+The garrison is within range! Give them our best <tactic0.a> now!
+@7529.1
+Are the fire arrows ready? Now we settle this with our deadly <tactic0.a>!
+@7841
+You think you can beat me, <officer0.ﾚ>?\nCome back in ten years!
+@7841.1
+Now you know the might\nof <officer0.ﾚ>!
+@7841.2
+Challenging me with so little strength?\nDon't make me laugh!
+@7842
+Not worth my time!\nIs there no one stronger?!
+@7842.1
+With strength like that,\nyou are no match for me!
+@7842.2
+Your bravado didn't last\npast the first blow!
+@7843
+I knew the outcome before we fought.\nNow regret your recklessness.
+@7843.1
+This will greatly raise\nthe spirits of our army!
+@7843.2
+Pathetic.\nChoose your opponents with care.
+@7844
+Ha ha ha!\nThat's what you get for underestimating me!
+@7844.1
+Got you!\nNow you know my true strength!
+@7844.2
+This bout goes\nto <officer0.ﾚ>!
+@7845
+There's a reason the likes of you\ncan never beat me!
+@7845.1
+Come at me by the dozen,\nyou'll still never come close!
+@7845.2
+Bwa ha ha!\nMy strength is beyond all reason!
+@7846
+Say nothing, <officer2.ﾚ>...\nI will avenge <officer1.ﾚ>.
+@7846.1
+Wait, <officer2.ﾚ>!\nI, <officer0.ﾚ>, will avenge him!
+@7846.4
+Say nothing, <officer2.ﾚ>...\nNow you face me...
+@7846.6
+<officer2.ﾚ>, how dare you strike Brother...!\nOur brotherhood ends here!
+@7846.7
+Hold it right there!\nAfter Brother, you deal with me!
+@7846.8
+Brother... why strike him down...\nUgh... You deal with me next!
+@7846.9
+Hold it right there!\nAfter my brother, you deal with me!
+@7846.10
+Brother... forgive me...\nI can't just let you go.
+@7846.11
+Brother... forgive me...\nI can't let you walk away.
+@7846.12
+How dare you strike Brother...!\nNext, <officer0.ﾚ> is your opponent!
+@7846.13
+Wait, <officer2.ﾚ>!\nI will avenge Brother!
+@7846.14
+Brother... why strike <officer1.ﾚ>...\n...Next, I, <officer0.ﾚ>, face you!
+@7846.15
+Wait, <officer2.ﾚ>!\nI will avenge <officer1.ﾚ>!
+@7846.16
+Brother... forgive me...\nI cannot back down here.
+@7846.17
+<officer2.ﾚ>... forgive me...\nI cannot back down here.
+@7846.18
+Wait, <officer2.ﾚ>!\nYou struck down <officer1.ﾝ>! I won't forgive it!
+@7846.19
+<officer2.ﾝ>, ready your weapon!\nI cannot back down here!
+@7846.20
+Wait, <officer2.ﾚ>!\nYou struck down <officer1.ﾝ>! Unforgivable!
+@7846.21
+Forgive me, <officer2.ﾝ>!\nNext, <officer0.ﾚ> is your opponent.
+@7848
+With <officer1.ﾚ> struck down,\nI won't stay silent!
+@7848.1
+How dare you strike <officer1.ﾚ>...!\nI'll avenge it right now!
+@7848.2
+Next, <officer0.ﾚ> is your opponent!\nI won't fall like <officer1.ﾚ>.
+@7849
+A child avenges a parent.\nNext, <officer0.ﾚ> is your opponent!
+@7849.1
+Refusing to fight would shame me!\nHave at you!
+@7849.2
+My parent struck down, I can't back away!\nHere I come!
+@7850
+I don't want to fight my own kin,\nbut I cannot back down here.
+@7850.1
+I will settle this bout\nwith my own hands!
+@7850.2
+Not fighting now would only\nbring shame on our family!
+@7851
+Kin avenge their kin!\nNext, <officer0.ﾚ> is your opponent!
+@7851.1
+Next, <officer0.ﾚ> is your opponent!\nI'll show you the strength of my clan!
+@7851.2
+If I back down now,\nI can never face my family again!
+@7852
+Hold it!\nYou still have me to deal with!
+@7852.1
+Oh, how infuriating!\nI'll avenge this myself!
+@7852.2
+Don't get carried away yet!\nNext, <officer0.ﾚ> is your opponent!
+@7853
+You won't win and run!\nNow, ready your weapon!
+@7853.1
+Save your celebrating\nuntil you've beaten <officer0.ﾚ>!
+@7853.2
+As long as <officer0.ﾚ> draws breath,\nyou won't leave here unchallenged!
+@7854
+Backing down now would hurt morale.\nThis time I'll face you!
+@7854.1
+The tide of battle is turning.\nI, <officer0.ﾚ>, must stop it!
+@7854.2
+Oh, don't forget\nabout <officer0.ﾚ>!
+@7855
+Oh no, you don't get away.\nI'll be your next opponent!
+@7855.1
+Sorry to trouble you while you're tired,\nbut this time you face me!
+@7855.2
+I've fought you before, so I can win.\nNow <officer0.ﾚ> is your opponent!
+@7856
+With <officer1.ﾚ> struck down,\nI cannot stay silent!
+@7856.1
+How dare you strike <officer1.ﾚ>...!\nI'll avenge it here and now!
+@7856.2
+Next, <officer0.ﾚ> is your opponent!\nI won't fall like <officer1.ﾚ>!
+@7857
+A son avenges his father.\nNext, <officer0.ﾚ> is your opponent!
+@7857.2
+My father struck down? I cannot stay silent!\nHave at you!
+@7858
+Kin fighting kin...\nBut I cannot back down.
+@7858.1
+I'll settle this bout with my own hands!\nNext, <officer0.ﾚ> is your opponent!
+@7858.2
+Not fighting now would only\nbring shame on our clan!
+@7859
+Kin avenge their kin!\nNext, <officer0.ﾚ> faces you!
+@7859.1
+Next, <officer0.ﾚ> faces you!\nBehold the strength of my clan!
+@7859.2
+If I back down now,\nI could never face my clan again!
+@7860
+Hold!\nThere is still an opponent here!
+@7860.1
+Curses! I, <officer0.ﾚ>,\nwill avenge this!
+@7860.2
+Don't get carried away yet!\nNext, <officer0.ﾚ> faces you!
+@7861
+You won't win and walk away!\nNow, ready your weapon!
+@7861.1
+Save your celebrating\nuntil you've beaten <officer0.ﾚ>!
+@7861.2
+As long as <officer0.ﾚ> draws breath,\nyou will not leave here in peace!
+@7862
+Backing down now would hurt morale.\nThis time, <officer0.ﾚ> faces you!
+@7862.1
+The tide of battle is turning.\nI, <officer0.ﾚ>, must hold it back!
+@7862.2
+Oh, you'd do well not to\nforget about <officer0.ﾚ>!
+@7863
+Oh no, you won't escape.\nNext, <officer0.ﾚ> faces you!
+@7863.1
+Sorry to trouble you while you're tired,\nbut now <officer0.ﾚ> faces you!
+@7863.2
+I've fought you before, so I can win.\nThis time <officer0.ﾚ> faces you!
+@7864
+Backing down now would set a bad example.\nI don't like it, but I have to go.
+@7864.1
+As long as I stand on the front line,\nI suppose I have to face you.
+@7864.2
+It's too late to run now.\nLooks like I have no choice.
+@7865
+Backing down now would set a bad example.\nI don't like it, but I must go.
+@7865.1
+As long as I stand on the front line,\nI suppose I must face you.
+@7865.2
+It's too late to run now.\nIt seems I have no choice.
+@7867
+Things have changed. We can't continue the advance. All troops, turn about!
+@7867.1
+All troops, halt! The advance is called off. We're heading back for now!
+@7867.2
+If we can't enter <place0.ｫ>, there's no point in advancing. We're pulling back!
+@7868
+With things as they are, advancing is pointless. All troops, we retreat!
+@7868.1
+All troops, halt! The advance is called off. Let's head back for now.
+@7868.2
+Since we can't enter <place0.ｫ>, advancing further is useless. Let's pull back for now.
+@7869
+The situation has changed. We cannot continue the advance. All troops, turn about!
+@7869.1
+All troops, halt! The advance is called off. Back we go for now!
+@7869.2
+If we can't enter <place0.ｫ>, advancing is futile. We pull back!
+@7870
+With things as they are, the advance is pointless. All troops, retreat!
+@7870.1
+All troops, halt! The advance is called off. Let us head back for now.
+@7870.2
+Since we cannot enter <place0.ｫ>, advancing further is futile. Let us pull back for now.
+@7872
+It seems someone built there first. All troops, turn about!
+@7872.1
+All troops, halt! Building the <place0.?> is called off. We're heading back for now!
+@7872.2
+With no place left to build, there's no point in marching on. We're pulling back!
+@7873
+Things have changed. We can't build the <place0.?> now. All troops, we retreat!
+@7873.1
+All troops, halt! Building the <place0.?> is called off. Let's head back for now.
+@7873.2
+With no place left to build, there's no point in marching on. Let's pull back for now.
+@7874
+It seems someone built there first. All troops, turn about!
+@7874.1
+All troops, halt! Building the <place0.?> is called off. Back we go!
+@7874.2
+With no place left to build, marching on is futile. We pull back!
+@7529.2
+They are within range! Men, prepare <tactic0.a>! Loose fire arrows without pause!
+@7530
+Is the <tactic0.a> ready? Keep shooting from the towers until the enemy garrison is gone!
+@7530.1
+Prepare yourselves! Taste the power of our <tactic0.a>!
+@7530.2
+The garrison is within range! Hit them with our best <tactic0.a> now!
+@7532
+Is the <tactic0.a> ready? Keep shooting from the towers until <officer1.ﾚ>'s unit is gone!
+@7532.1
+Prepare yourselves, <officer1.ﾚ>'s unit! Taste the power of our army's <tactic0.a>!
+@7532.2
+<officer1.ﾚ>'s unit is within range! Give them our best <tactic0.a> now!
+@7534
+Is the <tactic0.a> ready? Keep shooting from the towers until <officer1.ﾚ>'s unit falls!
+@7534.1
+Prepare yourselves, <officer1.ﾚ>'s unit! Taste the power of our <tactic0.a>!
+@7534.2
+<officer1.ﾚ>'s unit is within range! Hit them with our best <tactic0.a> now!
+@7535
+Challenging me to a naval battle? What reckless fools. Here comes my <tactic0.a>!
+@7535.1
+On the water, no one is my equal! Take my <tactic0.a>!
+@7535.2
+Heh heh heh... I will show you something to take to your grave! This is true <tactic0.a>!
+@7537
+All of you, draw your swords! <tactic0.a> at once and cut <officer1.ﾚ>'s unit to pieces!
+@7537.1
+Now, bring us alongside! <tactic0.a> and cut down <officer1.ﾚ>'s unit!
+@7537.2
+Leap onto their ships! We will sink <officer1.ﾚ>'s unit with <tactic0.a> from their blind side!
+@7538
+Everyone, prepare for <tactic0.a>! We will storm the ships of <officer1.ﾚ>'s unit!
+@7538.1
+Are you ready? ...Good, <tactic0.a>! Break <officer1.ﾚ>'s unit!
+@7538.2
+<officer1.ﾚ>'s unit has shown us its flank! Now our <tactic0.a> will turn the tide!
+@7539.1
+Now, bring us alongside! <tactic0.a> and cut <officer1.ﾚ>'s unit down!
+@7539.2
+Leap onto their ships! Sink <officer1.ﾚ>'s unit with <tactic0.a> from their blind side!
+@7540
+Everyone, prepare for <tactic0.a>! We storm the ships of <officer1.ﾚ>'s unit!
+@7540.1
+Ready? ...Good, <tactic0.a>! Break <officer1.ﾚ>'s unit!
+@7540.2
+<officer1.ﾚ>'s unit has shown its flank! Now is the time for our <tactic0.a> to turn the tide!
+@7542
+All of you, draw your swords! We use <tactic0.a> on <officer1.ﾚ>'s unit! Fight without fear of death!
+@7542.1
+Ram their ships! Crush <officer1.ﾚ>'s unit with merciless <tactic0.a>!
+@7542.2
+Men, <tactic0.a>! Send the ships of <officer1.ﾚ>'s unit to the bottom!
+@7543
+Brace for impact! We will drive the ship in and use <tactic0.a>!
+@7543.1
+The current is with us. Use <tactic0.a> now and sink <officer1.ﾚ>'s unit!
+@7543.2
+I waited for this current! Full speed at <officer1.ﾚ>'s unit and break through with <tactic0.a>!
+@7544
+Swords out, all of you! We hit <officer1.ﾚ>'s unit with <tactic0.a>! Never mind your lives!
+@7544.1
+Ram those ships! Crush <officer1.ﾚ>'s unit with merciless <tactic0.a>!
+@7544.2
+Men, <tactic0.a>! Send the ships of <officer1.ﾚ>'s unit to the bottom!
+@7545
+Brace for impact! We drive the ship in and use <tactic0.a>!
+@7545.1
+The current is with us. Use <tactic0.a> now and sink <officer1.ﾚ>'s unit!
+@7545.2
+I waited for this current! Full speed at <officer1.ﾚ>'s unit, smash through with <tactic0.a>!
+@7546
+Lads, follow me! We'll sink the enemy with <tactic0.a>!
+@7546.1
+Come on, come on, come on! This is <officer0.ﾚ>'s <tactic0.a>!
+@7546.2
+Lads, <tactic0.a>! Give those fellows of <officer1.ﾚ>'s unit a bellyful of water!
+@7548
+How petty! Such cheap tricks will not work on us now!
+@7548.1
+That will not work! A plot like that is useless against us now!
+@7548.2
+You picked the wrong opponent! A plan like that will not break our unity!
+@7549.1
+No effect, none at all! A plot like that will not work on us now!
+@7549.2
+You picked the wrong foe! A plan like that will never break our unity!
+@7551
+Grr... Their morale is so high...
+@7551.1
+Hmm... For now we will just have to fight without plots...
+@7551.2
+They are tough... I must think of some other way...
+@7552
+Grr... What high morale...
+@7552.1
+Hmm... For now we must fight without plots, it seems...
+@7552.2
+A tough foe... I will have to think of something else...
+@7554
+How foolish! I expected something like this and was on guard from the start!
+@7554.1
+I knew you would try that! It paid to warn my soldiers in advance!
+@7554.2
+Heh heh... I prepared for a plan like this long ago!
+@7555
+Fools! I expected something like this and was on guard from the start!
+@7555.1
+So you tried that after all! Warning my soldiers in advance has paid off!
+@7555.2
+Ha ha ha! I was ready for your plan long ago!
+@7557
+Grr... With them that well prepared, the same trick will not work again...
+@7558
+Grr... With them prepared like that, the same trick will never work...
+@7560
+Your general is keeping all the rewards for himself. Didn't you know?
+@7560.1
+Your lord thinks of nothing but more forced labor. It is you who follow him I pity!
+@7560.2
+Your granaries are out of rice! What will you eat to fight tomorrow?
+@7560.3
+Haven't you heard? A great fire swept your town and burned everything to the ground!
+@7561
+Your general keeps all the rewards for himself. Don't you know?
+@7561.1
+Your lord cares only about piling on forced labor. Pity the fools who follow him!
+@7561.2
+Your granaries are out of rice! What will you eat to fight tomorrow?
+@7561.3
+You still don't know? A great fire swept your town and burned it all to ashes!
+@7563
+Nonsense! Our army will not be confused by such lies!
+@7563.1
+Do not listen! They are only lies meant to throw our unit into confusion!
+@7563.2
+Do not be misled! Laugh instead at the enemy who has nothing better than this!
+@7564.1
+Pay no heed! It is nothing but lies meant to throw our unit into confusion!
+@7564.2
+Do not be fooled! Laugh at an enemy who has no better plan than this!
+@7566
+No good... It can't be helped. Let us think of something else.
+@7566.1
+Hmm... It seems I underestimated the enemy...
+@7566.2
+They do not even waver... A plan this simple was never going to work.
+@7567
+No good, then... It can't be helped. I shall think of something else.
+@7567.1
+Hmm... I seem to have underestimated the enemy...
+@7567.2
+Not even a waver... Of course a plan this simple won't work.
+@7568
+What?! If that's true, we shouldn't be fighting!
+@7568.1
+Hey, did you all hear that? Looks like <officer2.ﾚ> is hiding the truth from us.
+@7568.2
+Hey, that was a lie, right? Tell me it's a lie! ...Is it true?
+@7570
+Wh-why you... Such groundless lies...!
+@7570.1
+You there, what are you doing? Those were only lies! Do not be misled!
+@7570.2
+They got me... To fall for a plan as simple as this...!
+@7571
+Wh-why you... Filling their heads with groundless lies...!
+@7571.1
+You there, what are you doing? That was nothing but lies! Do not be misled!
+@7571.2
+They got me... Falling for a plan as simple as this...!
+@7573
+Oh no... They struck the weak point of my <tactic0.a> unit...
+@7573.1
+Grr... The weakness of my <tactic0.a> unit has shown...
+@7573.2
+They got me... Perhaps I used my <tactic0.a> unit in the wrong place...
+@7574
+Damn... They hit the weak point of my <tactic0.a> unit...
+@7574.1
+Grr... The weakness of my <tactic0.a> unit showed...
+@7574.2
+They got me... Perhaps I used my <tactic0.a> unit in the wrong place...
+@7875
+The situation has changed. Building the <place0.?> is impossible. All troops, retreat!
+@7875.1
+All troops, halt! Building the <place0.?> is called off. Let us head back for now.
+@7875.2
+With no place left to build, marching on is futile. Let us pull back for now.
+@7877
+Things have changed. We can't go to <place0.ｫ>. All troops, turn about for <place1.ｫ>!
+@7877.1
+All troops, halt! Our retreat is now to <place1.ｫ>. Turn about, quickly!
+@7877.2
+If we can't enter <place0.ｫ>, there's no point marching on. We're pulling back to <place1.ｫ>!
+@7878
+Since we can't reach <place0.ｫ>, we have no choice but to change course. All troops, make for <place1.ｫ>!
+@7878.1
+All troops, halt! We will retreat to <place1.ｫ> instead. Now, let's hurry!
+@7878.2
+Since we can't enter <place0.ｫ>, we must retreat elsewhere. Let's head for <place1.ｫ>.
+@7879
+The situation has changed. We cannot go to <place0.ｫ>. All troops, turn about for <place1.ｫ>!
+@7879.2
+If we can't enter <place0.ｫ>, marching on is futile. We pull back to <place1.ｫ>!
+@7880
+Since we cannot reach <place0.ｫ>, we are forced to change course. All troops, make for <place1.ｫ>!
+@7880.1
+All troops, halt! We retreat to <place1.ｫ> instead. Now, make haste!
+@7880.2
+Since we cannot enter <place0.ｫ>, we must retreat elsewhere. Let us head for <place1.ｫ>.
+@7881
+<officer0.ﾚ>'s unit of the <force1.ﾇ> army has defected to the <force0.ﾇ> army.
+@7882
+<place0.｣> of the <force1.ﾇ> army has fallen under the control of the <force0.ﾇ> army.
+@7883
+<officer0.ﾚ>, <officer2.ﾚ> has agreed to meet with you.
+@7883.1
+<officer0.ﾚ>, <officer1.ﾚ> was granted an audience with <officer2.ﾚ>.
+@7884
+Morale has fallen. It seems some soldiers are deserting.
+@7885
+At this rate we can't get the supplies to <place0.ｫ>. Pull back!
+@7887
+The enemy is in confusion! Now's the time to show off my <tactic0.a>!
+@7887.1
+Now is our chance! Use the enemy's confusion and launch <tactic0.a>!
+@7887.2
+This is it! Break the confused enemy with <tactic0.a>!
+@7888
+The enemy is in confusion! Now is the time to show my <tactic0.a>!
+@7888.1
+Now's our chance! Seize on the enemy's confusion and launch <tactic0.a>!
+@7888.2
+This is it! Crush the confused enemy with <tactic0.a>!
+@7890
+Now! Strike the broken enemy formation with <tactic0.a>!
+@7890.1
+Don't miss this chance! Hit the gaps in their lines with <tactic0.a>!
+@7890.2
+The enemy lines are in disorder! Now's the time to show off my <tactic0.a>!
+@7891
+Now! Cut down the broken enemy formation with <tactic0.a>!
+@7891.1
+Don't let this chance slip! Exploit the gaps in their lines with <tactic0.a>!
+@7891.2
+The enemy lines are in disorder! Now is the time to show my <tactic0.a>!
+@7893
+Raise your battle cry! Our <tactic0.a> will leave the enemy stunned!
+@7893.1
+Men, <tactic0.a>! Show <officer1.ﾚ>'s unit what real strength is!
+@7893.2
+You weaklings of <officer1.ﾚ>'s unit, here's our secret weapon! Take this, <tactic0.a>!
+@7894
+This is the decisive moment! Brave men of <officer0.ﾚ>, crush the enemy with <tactic0.a>!
+@7894.1
+Now is the time to show our true strength! We'll smash the enemy with <tactic0.a>!
+@7894.2
+Form a wall of spears! With our <tactic0.a>, we'll wipe out <officer1.ﾚ>'s unit!
+@7895
+Raise your battle cry! Our <tactic0.a> will strike terror into the enemy!
+@7895.1
+Men, <tactic0.a>! Teach <officer1.ﾚ>'s unit the difference in strength!
+@7895.2
+Weaklings of <officer1.ﾚ>'s unit, behold our trump card! Take this, <tactic0.a>!
+@7896
+Here is the decisive moment! Brave men who follow <officer0.ﾚ>, crush the enemy with <tactic0.a>!
+@7896.1
+Now is the time to show our true mettle! Shatter the enemy with <tactic0.a>!
+@7896.2
+Form a wall of spears! With our <tactic0.a>, annihilate <officer1.ﾚ>'s unit!
+@7898
+Men, are you ready for <tactic0.a>? ...Now!
+@7898.1
+Men, follow me! We'll scatter <officer1.ﾚ>'s unit with <tactic0.a>!
+@7898.2
+We now launch <tactic0.a>! <officer1.ﾚ>'s unit, prepare yourselves!
+@7899
+We charge head on! Show them the power of our <tactic0.a>!
+@7899.1
+<officer1.ﾚ>'s unit has left an opening. Now is the time for <tactic0.a>!
+@7899.2
+Everyone, <tactic0.a>! Drive back their lines with the weight of our horses!
+@7900
+Men, are you ready for <tactic0.a>? ...Now!
+@7900.1
+Men, follow me! Scatter <officer1.ﾚ>'s unit with <tactic0.a>!
+@7900.2
+We now launch <tactic0.a>! <officer1.ﾚ>'s unit, prepare to die!
+@7901
+We strike them head on! Make them feel the power of our <tactic0.a>!
+@7901.1
+<officer1.ﾚ>'s unit has an opening. Now is the time for <tactic0.a>!
+@7901.2
+All of you, <tactic0.a>! Push back their lines with the might of our cavalry!
+@7903
+Here we come, cowards! Get a good taste of my masterful <tactic0.a>!
+@7903.1
+Ride and take aim! Now our deadly <tactic0.a> sends them to their graves!
+@7903.2
+Now is the time to show the essence of mounted archery! Mow down the garrison with <tactic0.a>!
+@7904
+Make ready for <tactic0.a>! We'll show the world our lightning archery!
+@7904.1
+No enemy can stand before my <tactic0.a>! Shoot down every last defender!
+@7904.2
+I'll show you something to take to your grave! Behold our <tactic0.a>!
+@7905
+Here we come, cowards! Savor the brilliance of my <tactic0.a>!
+@7905.1
+Ride and take aim! Now our deadly <tactic0.a> will send them to their graves!
+@7906
+Prepare <tactic0.a>! Let the world see our lightning archery!
+@7906.1
+No foe can stand before my <tactic0.a>! Shoot down every last defender!
+@7906.2
+Take this to your grave! Behold the <tactic0.a> of my unit!
+@7907
+Cowards of <officer1.ﾚ>'s unit! Get a good taste of my masterful <tactic0.a>!
+@7907.1
+Ride and aim! Our deadly <tactic0.a> sends <officer1.ﾚ>'s unit to the grave!
+@7907.2
+Show them true mounted archery! Mow down <officer1.ﾚ>'s unit with <tactic0.a>!
+@7908
+Make ready for <tactic0.a>! We'll show the world our army's lightning archery!
+@7908.1
+We'll sweep away <officer1.ﾚ>'s unit! No enemy can stand before my <tactic0.a>!
+@7909
+Cowards of <officer1.ﾚ>'s unit! Savor the brilliance of my <tactic0.a>!
+@7910
+Prepare <tactic0.a>! Let the world see our army's lightning archery!
+@7910.1
+We'll sweep away <officer1.ﾚ>'s unit! No foe can stand before my <tactic0.a>!
+@7910.2
+<officer1.ﾚ>'s unit, take this to your grave! Behold the <tactic0.a> of my unit!
+@7911
+Behold the might of the White Horse General who conquered the wilds of <c25>You Province</c>! Face my <tactic0.a>!
+@7911.1
+White Horse Volunteers do no common <tactic0.a>! See the difference!
+@7911.2
+Ready your bows! My Volunteers, show the world the power of our <tactic0.a>!
+@7912
+Good! Our unit enters <place0.ｫ> too!
+@7913
+<officer0.ﾚ> of <officer1.ﾚ>'s unit has challenged <officer2.ﾚ> of <officer3.ﾚ>'s unit to a duel.
+@7915
+Let's see you take this!
+@7915.1
+Here, and here!\nI'm just getting started!
+@7915.2
+I can't lose\nin a place like this!
+@7915.3
+Stop me\nif you can!
+@7916
+I have no use for small fry!
+@7916.1
+Take that, and that, and that!
+@7916.2
+I'll get serious,\njust a little!
+@7917
+Hyah, hyah, hyaaah!
+@7917.1
+Out of my way!
+@7917.2
+I'll run you through!
+@7918
+A gift for your journey to the grave!\nTake this!
+@7918.1
+I'll carve my blade\ninto your flesh!
+@7918.2
+Don't underestimate <officer0.ﾚ>!
+@7919
+This is how\na spear is wielded!
+@7919.1
+Watch closely!\nThis is the spearwork of <c25><officer0.ﾚ></c>!
+@7919.2
+Can you read\nmy divine spear?
+@7920.1
+There is nothing\nmy divine spear cannot pierce!
+@7920.2
+Let's see you show me\na move like this!
+@7921
+You're an eyesore!\nStand aside!
+@7921.1
+Don't stand in my way!
+@7921.2
+Out of the way!
+@7922
+Can you take this?!
+@7922.1
+Here, and here!\nI'm just getting started!
+@7922.2
+I won't lose\nin a place like this!
+@7922.3
+Stop me\nif you can!
+@7924
+Ugh!\nThis is nothing...
+@7924.1
+Ugh!\nMy arms are going numb...
+@7924.2
+Not yet!\nIt's not over yet!
+@7924.3
+Y-you're\nquite good...!
+@7579
+Curse them... Such groundless lies...! I will restore order at once!
+@7579.1
+That I could not stop this confusion... I must keep the damage to a minimum!
+@7579.2
+They got me... But I will see to it that the damage stays small!
+@7580
+Curse them... Such groundless lies...! I will restore order at once!
+@7580.1
+That even I could not stop the confusion... I must keep the damage down!
+@7580.2
+They got me... But by my own strength I will keep the damage small!
+@7582
+Your general is nothing but a reckless boar. He is no match for us!
+@7582.1
+Your general is a brute who only knows how to charge! Come at us without a plan again!
+@7582.2
+<officer1.ﾚ>, have you learned anything about war? Will you fight on mere bravado again?
+@7583
+Is your general letting only his soldiers fight again today? Why not stand at the front for once?
+@7583.1
+Does your general think only of retreat? Will he be the first to flee again today?
+@7583.2
+Your general sees his soldiers as mere pawns. Will you fight for a man like that?
+@7584
+Your general is nothing but a reckless boar. He is no match for us!
+@7584.1
+Your general is a brute who can only charge! Come at us without a plan again!
+@7584.2
+<officer1.ﾚ>, have you learned anything about war? Will you fight on mere bravado again?
+@7585
+Does your general leave the fighting to his soldiers again? Won't he ever stand at the front?
+@7585.1
+Does your general think of nothing but retreat? He will be the first to run again, won't he?
+@7585.2
+Your general treats his soldiers as pawns. Will you really fight for such a man?
+@7587
+What are you saying? Stop your chatter and fight with a weapon in hand!
+@7587.1
+Your tongue moves well enough. Don't you dare claim later that you forgot those words!
+@7587.2
+The weakest dogs bark the loudest. You must be terrified of fighting my unit!
+@7588
+What drivel! Stop your babbling and fight with a weapon in hand!
+@7588.1
+Your tongue is nimble enough. I will not let you forget those words later!
+@7588.2
+The weak bark the loudest. You must be terrified of facing my unit!
+@7590
+Grr... I underestimated how well <officer1.ﾚ> leads that unit...
+@7590.1
+Hmm... The enemy soldiers do not waver. This is not enough to break them...
+@7590.2
+No unrest among the troops... <officer1.ﾚ>'s unit is more united than I thought.
+@7591
+Grr... I underestimated how well <officer1.ﾚ> commands that unit...
+@7591.1
+Hmm... Their soldiers stand firm. This will not break them...
+@7591.2
+No sign of unrest... <officer1.ﾚ>'s unit seems fairly united.
+@7593
+Come to think of it, that's true... Just charging in is like dying for nothing...
+@7593.1
+Seems the enemy's got a plan. If we just keep advancing, we'll get hurt...
+@7593.2
+Now that you mention it, fighting under <officer1.ﾚ> really is hard work...
+@7594
+Come to think of it, that's right... They just expect us to put our necks on the line...
+@7594.1
+It's true... <officer1.ﾚ> looks calm, but maybe he's just a coward...
+@7594.2
+Now that you mention it, what does <officer1.ﾚ> really think of us...?
+@7596
+Why are you wavering? If you lose heart now, all our efforts will be wasted!
+@7596.1
+Tch, to be shaken by such a feeble ploy...
+@7596.2
+The soldiers are shaken. This is bad...
+@7597
+Why do you waver? Lose heart now and all our efforts are wasted!
+@7597.2
+The soldiers are shaken. This is not good...
+@7599
+Some of the soldiers seem shaken. I must stop this quickly!
+@7599.1
+To fall for it so easily... But only some are shaken. We can recover.
+@7599.2
+The soldiers are shaken... I must keep the damage to a minimum myself!
+@7600
+Some of the soldiers seem shaken. I had better stop this early.
+@7600.1
+To fall for it so easily... Still, only a few are shaken. We can recover.
+@7600.2
+The soldiers are shaken... I must keep the damage down myself!
+@7602
+What is wrong? Raise your voices! Our fight has only just begun!
+@7602.1
+I will lead from the front myself! Follow me, everyone!
+@7602.2
+Everyone, find your courage! Now comes the moment of truth!
+@7603
+Come on, one more push! Win here and you can have any reward you want!
+@7603.1
+Heaven's mandate is with me! Everyone, trust in me!
+@7603.2
+Everyone! It is too soon to be exhausted! The real fight starts now!
+@7604
+What is wrong? Raise your voices! Our fight has only just begun!
+@7604.1
+I am leading from the front myself! Do not fall behind!
+@7604.2
+Everyone, find your courage! This is the moment of truth!
+@7605
+Come on, one more push! Win here and the rewards are yours for the asking!
+@7605.1
+Heaven's mandate is with me! Everyone, believe in me!
+@7605.2
+Everyone! It is too early to be spent! The real fight starts now!
+@7607
+Good! We can still fight!
+@7607.1
+The soldiers' spirits are up. Let us show them our true strength!
+@7607.2
+Good! The soldiers have their spirit back! Now we can turn the tide!
+@7607.3
+Yes! This might just work!
+@7608
+Good! We can fight on yet!
+@7608.1
+The soldiers' spirits are up. We will show them what we are truly made of!
+@7608.2
+Good! The men have their spirit back! Now I will turn the tide!
+@7608.3
+Yes! This looks promising!
+@7610
+Swear loyalty to us and you will get fields and tools. No more fear of losing your land!
+@7610.1
+Soldiers of the <force0.ﾇ> army, you need suffer no longer. Come to us and live in comfort.
+@7610.2
+We employ men of talent regardless of birth! Anyone confident in his skill, come!
+@7610.3
+Think of your families! They would be happier if you surrendered to us!
+@7611
+Swear loyalty to us and we will give you fields and tools. No more fear of losing your land!
+@7611.1
+Soldiers of the <force0.ﾇ> army, suffer no more! Come over to us and live in comfort!
+@7611.2
+Our army employs men of talent whatever their birth! Anyone sure of his skill, come!
+@7611.3
+Think of your families! They will be glad if you surrender to us!
+@7613
+Empty words! Such trickery will not work on the brave men of my unit!
+@7613.1
+How foolish! Do you think anyone in my unit would be swayed by such sweet talk?
+@7613.2
+Heh heh, don't make me laugh! One look at my soldiers' faces shows those words are lies!
+@7614
+Empty words! Such trickery will not work on the brave men of my unit!
+@7614.1
+Fools! Did you think anyone in my unit would be swayed by such sweet talk?
+@7614.2
+Ha ha ha, don't make me laugh! One look at my soldiers' faces tells me those are lies!
+@7616
+They will not listen... It is all due to my lack of virtue...
+@7616.1
+Hmm... It never goes that smoothly...
+@7616.2
+No unrest, then... They are better disciplined than I expected...
+@7617
+They will not listen... It is all due to my own lack of virtue...
+@7617.1
+Hmm... Things never go that smoothly...
+@7617.2
+No unrest, then... They are more disciplined than I expected...
+@7618
+Hey, did you hear that? Looks like serving <officer1.ﾚ> would be the smart move!
+@7618.1
+I've got a wife and kids to feed! I'm going over to <officer1.ﾚ>!
+@7618.2
+Right, that settles it! I'll make my name in <officer1.ﾚ>'s unit!
+@7620
+This is bad! The soldiers are defecting one after another! We cannot fight like this.
+@7620.1
+Ugh... If any more soldiers desert, the army will fall apart...
+@7620.2
+Once soldiers begin to desert, not even the finest general can stop them...
+@7621
+This is bad! The soldiers are defecting one after another! We cannot fight like this.
+@7621.1
+Ugh... If more soldiers desert, I cannot hold the army together...
+@7621.2
+Once soldiers start to desert, can even the best general stop them...?
+@7623
+Stop the desertions! We can still hold on to the soldiers who are wavering.
+@7623.1
+They got me... There is nothing to be done about those who left. Calm the ones who remain!
+@7623.2
+Soldiers are defecting?! The enemy's sweet talk has won them over. I must stop this myself!
+@7624
+Stop the desertions! We can still keep the soldiers who are wavering.
+@7624.1
+They got me... Nothing to be done about those who left. Calm the ones who remain!
+@7624.2
+Soldiers are defecting?! They fell for the enemy's sweet talk. I must stop this myself!
+@7626
+Heh heh... Traps will not work on me!
+@7626.1
+I saw through that trap long ago! It will not work on me!
+@7626.2
+It is useless to challenge me with traps! I will see through any trick you set!
+@7627
+Heh heh... Traps do not work on me!
+@7627.1
+I knew of that trap long ago! It will not work on me!
+@7627.2
+Challenging me with traps is pointless! I will see through whatever you set up!
+@7628
+Ha ha ha! Traps will not work on us!
+@7628.1
+I saw through that trap long ago! It will not work on us!
+@7628.2
+It is useless to challenge us with traps! We will see through any trick you set!
+@7629
+Heh heh... Traps will never work on us!
+@7629.1
+I knew of that trap long ago! It will not work on us!
+@7629.2
+Challenging us with traps is pointless! We will see through whatever you set up!
+@7631
+Tch! We must find another way to take on <officer0.ﾚ>'s unit...
+@7631.1
+<officer0.ﾚ>'s unit is unusually watchful... We need a different plan...
+@7631.2
+Damn, it failed... Perhaps I chose the wrong strategy...
+@7632
+Tch! There is nothing for it but to find another way against <officer0.ﾚ>'s unit...
+@7632.1
+<officer0.ﾚ>'s unit is extraordinarily watchful... Only another plan will do...
+@7632.2
+Damn, no good... Perhaps I chose the wrong strategy...
+@7925
+Tch!\n...Not bad!
+@7925.1
+You numbed my hand...\nInteresting.
+@7925.2
+Hmph!\nWhat of it?
+@7926
+Hmph!\nThat didn't hurt one bit!
+@7926.1
+Heh!\nI went easy on you there!
+@7926.2
+Heh heh heh...\nYou've got guts.
+@7927
+Ugh!\n...What is this...
+@7927.1
+Tch...\nI underestimated you!
+@7927.2
+Hmph!\nSo you're of some use after all...
+@7928
+An attack like that\ncounts for nothing!
+@7928.1
+Th-this one\nis truly skilled...
+@7928.2
+I, <c25><officer0.ﾚ></c>,\nwill not break so easily!
+@7929
+Not bad at all!
+@7929.1
+Interesting!\nThis bout is worth fighting!
+@7929.2
+Better than I expected.\nNo need to hold back, then!
+@7930
+A wound like this\nis nothing at all!
+@7930.1
+Hmph!\nWhat's one more scar?
+@7930.2
+This wound\nonly makes me stronger!
+@7931
+That's nothing!
+@7931.1
+...Something's off\nwith me today.
+@7931.2
+<officer0.ﾚ> does not retreat\nover something like this!
+@7932
+Tch...
+@7932.1
+Just a scratch.
+@7932.2
+Hmph... Not bad.
+@7933
+Tch,\nyou got into my blind spot!
+@7933.1
+Cheeky little trick!
+@7933.2
+<officer0.ﾚ> won't take this\nlying down!
+@7934
+Hmmm...!
+@7934.1
+Ugh...!
+@7934.2
+...Not yet!
+@7935
+Nothing ventured, nothing gained!\nThis won't make me flinch!
+@7935.1
+Ha!\nThe real fight starts now!
+@7935.2
+Hmph!\nYou're quite good, aren't you!
+@7936.2
+Not yet!\nIt's not over yet!
+@7936.3
+Y-you're\nquite good...!
+@7938
+Let me show you\nmy secret move!
+@7938.1
+This ends now!\nTake this!
+@7938.2
+Try to withstand\nmy strongest blow!
+@7938.3
+Now you've made me serious!\nHyah!
+@7939
+Playtime is over!
+@7939.1
+This is what\nreal strength looks like!
+@7939.2
+Raaaaagh!
+@7940
+Hrrraaah!
+@7940.1
+Out of my way!
+@7940.2
+Daaaah!
+@7941
+Haaaaah!
+@7941.1
+Come back in ten years!
+@7941.2
+Prepare yourself!
+@7942
+Hyaaah!
+@7942.1
+This blow\nwill decide the bout!
+@7942.2
+Can you withstand\nall the might I have?
+@7943
+Oh ho ho ho!\nThis is the end for you!
+@7943.1
+You're an eyesore!\nOut of my way!
+@7943.2
+This is the end!\nPrepare yourself!
+@7944
+This blow is the reason\nthey call me the Splendid!
+@7944.1
+Let's finish this quickly!\nPrepare yourself!
+@7944.2
+Let it be carved into you!\nThis is the spear of <officer0.ﾚ>!
+@7945
+Bah, what a nuisance!\nEat this!
+@7945.1
+I'll do as I please!
+@7945.2
+Take that, and that, and that!
+@7946
+Ooorrraaah!
+@7946.1
+I'll crush you flat!
+@7946.2
+Expect to lose an arm or two!
+@7947.1
+You will go\nno further than this!
+@7947.2
+This is the Mad Tiger's\nfull-strength blow!
+@7948
+I'll split\nyour skull open!
+@7948.1
+Learn well\nhow fearsome <officer0.ﾚ> is!
+@7948.2
+Die by this blow!
+@7949
+Here's your reward\nfor sticking your neck out!
+@7949.2
+This blow finishes you!
+@7950
+Here's my\nsecret move!
+@7950.1
+This finishes it!\nTake this!
+@7950.2
+Try to withstand\nmy strongest blow!
+@7950.3
+Now you've made me serious!\nTake this!
+@7952
+Eek!
+@7952.1
+Wh-what is this...!
+@7952.2
+Wh-what are you...!
+@7952.3
+D-damn you...
+@7953
+.........Gah!
+@7953.1
+...Wh-what an infuriating bastard!
+@7953.2
+You...\nyou insolent...!
+@7954
+Damn it all!
+@7954.1
+Wh-what the devil?!
+@7954.2
+Y-you rotten dog!
+@7955
+Nngh...!
+@7955.1
+C-careless...
+@7955.2
+F-for <officer0.ﾚ>\nof all people to...
+@7956
+N-not yet!\nI can't fall yet...
+@7956.2
+..........Gah!
+@7957
+I will not lose!\nI cannot afford to lose!
+@7957.2
+Ugh...!\nIs this all my strength amounts to?!
+@7958
+Gwah!
+@7958.1
+Gah...!
+@7960
+Attacks like that\nwon't work on me!
+@7960.1
+Heh,\nyou didn't even graze me!
+@7960.2
+Even a child could dodge\nan attack like that!
+@7960.3
+Is that all?\nWhat a letdown!
+@7961
+Attacks like that\nwon't work on me!
+@7961.1
+Hmph,\nnot even a graze!
+@7961.2
+Even a child could dodge\nan attack like that!
+@7961.3
+Is that all?\nDon't make me laugh!
+@7962
+<officer1.ﾚ>, it seems <officer0.ﾚ> has defected to the <force0.ﾇ> army.
+@7963
+Do you really want to surrender?
+@7965
+You call this <tactic0.a>? How dare you!
+@7965.1
+This is <tactic0.a>? It didn't hurt one bit!
+@7965.2
+This feeble <tactic0.a>? You take <officer0.ﾚ> lightly!
+@7966
+Such a half-baked <tactic0.a> won't work on <officer0.ﾚ>!
+@7966.1
+This is <tactic0.a>?! Go back and start from scratch!
+@7966.2
+Hee hee. You call this <tactic0.a>? I'll remember it as a good joke!
+@7967
+Hee hee. I foresaw something like that. I was fully prepared.
+@7967.1
+Hee hee. Do you think <officer0.ﾚ> can't see through your <tactic0.a>?
+@7967.2
+Not much to it. It seems you don't even know what <tactic0.a> is.
+@7968
+Wh-what? That was nothing. What a waste of a fright.
+@7968.1
+Hm? This is <tactic0.a>? ...It seems it failed.
+@7968.2
+This is <tactic0.a>? Why make such a fuss over so little? Don't scare me like that!
+@7969
+You call this <tactic0.a>? How dare you!
+@7969.1
+This is <tactic0.a>? It didn't hurt one bit!
+@7969.2
+This feeble thing is <tactic0.a>?! Don't take <officer0.ﾚ> lightly!
+@7634
+Here they come! Now, lure the enemy into the pitfall!
+@7634.1
+Everyone, is the <tactic0.a> ready? Now!
+@7634.2
+They came this way after all. Now, send the enemy plunging into the abyss!
+@7634.3
+Good, now draw the enemy in and lure them onto the pitfall!
+@7634.4
+They have blundered in without a clue. Now, lead them into the pitfall!
+@7635
+Here they come! Now, lure the enemy into the pitfall!
+@7635.1
+Everyone, is the <tactic0.a> ready? Go, now!
+@7635.2
+So they came this way after all. Now, send the enemy plunging into the abyss!
+@7635.4
+They have wandered right in without a clue. Now, drag them into the pitfall!
+@7637
+What?! There is a trap! All troops, avoid it!
+@7637.1
+The enemy has set a trap! Stay calm and avoid it! If we are careful, we can get through!
+@7637.2
+Whoa! A trap in a place like this! That was close.
+@7638
+Hmm! A trap! All troops, avoid it!
+@7638.1
+The enemy has laid a trap! Stay calm and avoid it! With care we can get through!
+@7638.2
+Whoa! A trap, here of all places! That was close.
+@7640
+Tch, they saw through it... And I was so sure I had covered everything...
+@7640.1
+They didn't fall for it. Sharp bunch...
+@7640.2
+Hmm, it failed... The enemy general seems to know the art of war...
+@7641
+Tch, they saw through it... And I thought I had covered everything...
+@7641.1
+They didn't fall for it. Curse their sharp instincts...
+@7641.2
+Hmm, a failure... The enemy general seems well versed in the art of war...
+@7643
+Wh-why you! A pitfall? What a cowardly trick!
+@7643.1
+Oh no, a trap! To think they dug a pitfall in a place like this...
+@7643.2
+Curse you, <officer1.ﾚ>'s unit! I will repay this, I swear it!
+@7644
+Oh no... To fall for such a simple trap...
+@7644.1
+Hmm... And I am supposed to know better...
+@7644.2
+Oh no... I got a little too worked up...
+@7645
+Eek! You there! Someone pull me out, quickly!
+@7645.1
+Eeek! Th-they got me...
+@7645.2
+Cowards! Can't you fight fair and square?
+@7646.2
+Curse you, <officer1.ﾚ>'s unit! I will repay this!
+@7647
+Damn... To be caught by such a simple trap...
+@7647.1
+Grr... And I of all people...
+@7647.2
+Damn... I let myself get too hot-headed.
+@7648
+Whoa! You there! Someone pull me out, quick!
+@7648.1
+Argh! Th-they got me...
+@7648.2
+Wh-why you! Can't you fight fair and square?
+@7650
+Oh no, <tactic0.a>! Help our wounded! Save as many as you can!
+@7650.1
+Why are you standing there? Plenty of our comrades can still be saved! Work together to rescue them!
+@7651
+Damn, <tactic0.a>! Help our wounded! Save as many as you can!
+@7651.1
+What are you gawking at? Many of our comrades can still be saved! Work together and get them out!
+@7653
+We lured them in nicely... Now, set the fire!
+@7653.1
+Heh heh, they walked right in without a clue. Now, set fire everywhere at once!
+@7653.2
+Everyone, is the <tactic0.a> ready? Turn this place into a sea of flames!
+@7653.3
+The enemy hasn't noticed the trap. Loose your fire arrows all at once!
+@7654
+We lured them in nicely... Now, set the fire!
+@7654.1
+Heh heh heh, they walked right in without a clue. Now, set fire everywhere at once!
+@7654.2
+Everyone! Is the <tactic0.a> ready? Turn it all into a sea of flames!
+@7654.3
+The enemy has not noticed the trap. Loose your fire arrows all at once!
+@7655
+Learn firsthand the secrets of my fire attacks! Now, loose the fire arrows!
+@7655.1
+No one under heaven handles fire like I do! Face my fire attack!
+@7655.2
+However mighty an army may be, all are powerless before fire. Now, set fire everywhere!
+@7655.3
+I have waited for this moment! I will teach you the true art of fire attacks!
+@7659
+Wh-why you! <tactic0.a>? What a cowardly trick!
+@7659.1
+Damn, a trap! I should never have tried to cross the forest...
+@7659.2
+Curse you, <officer1.ﾚ>'s unit! I will never forget this!
+@7660
+The fire is so fierce... They must have laid fish oil.
+@7660.1
+And I, of all people, neglected to guard against a fire attack...
+@7660.2
+Do not panic. Move upwind and keep clear of the fire!
+@7661
+Eeek! We'll be burned alive!
+@7661.1
+Aah! F-fire...! Somebody help!
+@7661.2
+Cough, cough... I can't see a thing in this smoke. Someone put it out, now!
+@7662.2
+Curse you, <officer1.ﾚ>'s unit! I will never forget this grudge!
+@7663
+The fire is so fierce... So they laid fish oil...
+@7663.2
+Do not panic. Move upwind and avoid the fire!
+@7664
+Whoa! We'll be burned alive!
+@7664.1
+Aah! F-fire...! Somebody help me!
+@7664.2
+Cough, cough... I can't see a thing in this smoke. Someone put it out, now!
+@7667
+Got you! Let the torrent swallow you, ships and all!
+@7667.1
+Now! Hole their hulls and sink them!
+@7667.2
+Now! Drive their ships into the trap and sink them!
+@7667.3
+They came here after all, never suspecting a trap. How foolish.
+@7668
+Got you! Let the torrent swallow you, ships and all!
+@7668.2
+Now! Drive their ships into the trap and sink them!
+@7668.3
+So they came here after all, never suspecting a trap. Fools.
+@7672.1
+Damn! To think they had set a trap in a place like this...
+@7673
+They got me. To fall for such a simple trap...
+@7673.1
+And I, of all people, failed to watch out for <tactic0.a>...
+@7673.2
+To think they had rigged something like this... They got the better of me.
+@7674
+Eek! The ship, the ship is sinking!
+@7674.1
+Aah! W-water...! Somebody help!
+@7674.2
+The water is already up to here! We are going to sink!
+@7676
+They got me. To fall for such a simple trap...
+@7676.2
+To think they had rigged something like this... They got one over on me.
+@7677.1
+Aah! W-water...! Somebody help me!
+@7677.2
+The water's already this high! We're going to sink!
+@7679
+This ship is finished. We move to the next ship. Hurry!
+@7679.1
+Stay calm! Save as many of the men who fell overboard as you can!
+@7679.2
+Don't panic. A ship does not sink that easily. Deal with this calmly!
+@7680
+This ship is finished. We are moving to the next one. Hurry!
+@7680.1
+Stay calm! Save as many of the men who fell overboard as you can!
+@7680.2
+Don't panic. Ships do not sink that easily. Deal with it calmly!
+@7682
+Here they come, not knowing there is a trap... Now, drop the rocks!
+@7682.1
+Everyone, ready? As soon as I give the signal, drop the rocks we gathered.
+@7682.2
+Now, let's bury <officer1.ﾚ>'s unit under the rocks!
+@7682.3
+Now! Cut the ropes and drop the rocks!
+@7683
+Here they come, never suspecting a trap... Now, drop the rocks!
+@7683.1
+Everyone, ready? On my signal, drop the rocks we gathered!
+@7683.2
+Now, bury <officer1.ﾚ>'s unit under the rocks!
+@7683.3
+Now! Cut the ropes, drop the rocks!
+@7687.1
+Damn, a trap! I should never have tried to take this road...
+@7688.2
+Damn... A gorge always invites <tactic0.a>. To forget the basics of war...
+@7689
+I refuse to die in a place like this! Clear the way!
+@7689.1
+Eeek! R-rocks are falling...! Somebody help!
+@7689.2
+Wh-wh-what?! When did they set this up?
+@7690.1
+Damn, a trap! Taking this road was a mistake...
+@7692
+I will not die in a place like this! Out of my way, clear the road!
+@7692.1
+Eeek! R-rocks are falling...! Somebody help me!
+@7694
+Run through at full speed! We will break through in one go. Hurry!
+@7694.1
+We have no choice but to break through in one rush. Now, run for it!
+@7694.2
+All troops, halt! Let the rocks pass! Do not panic!
+@7695
+Ride through at full speed! We break through in one go. Hurry!
+@7695.1
+All we can do is break through in one rush. Now, run for it!
+@7695.2
+All troops, halt! Let the rocks go by! Do not panic!
+@7697
+Now! Feel the power of my <tactic0.a>!
+@7697.1
+Here I come! Let the power of my <tactic0.a> be told for generations!
+@7697.2
+It is about time. I will throw them into chaos with my <tactic0.a>!
+@7698
+Now! Feel the power of my <tactic0.a>!
+@7698.1
+Here I come! Tell your descendants of the might of my <tactic0.a>!
+@7698.2
+The time is right. My <tactic0.a> will throw them into chaos!
+@7699.1
+You came here just to be beaten. My <tactic0.a> will send you to the next world!
+@7700.1
+You came only to be cut down. My <tactic0.a> will send you to the grave!
+@7702
+Everyone, don't be deceived! It is only an illusion! Keep your wits about you!
+@7702.1
+Do not be afraid! I will now say a prayer against evil and dispel this illusion!
+@7702.2
+Everyone, close your eyes! Open them on my signal, and the illusion will be gone!
+@7970
+Such a half-baked <tactic0.a> won't work on <officer0.ﾚ>!
+@7970.1
+This is <tactic0.a>?! Go back and start over!
+@7970.2
+Ha ha ha! You call this <tactic0.a>? I'll remember it as a fine joke!
+@7971
+Heh. I foresaw something like that. My defenses are flawless.
+@7971.1
+Heh heh heh. Do you think <officer0.ﾚ> can't see through your <tactic0.a>?
+@7971.2
+Not much to it. You don't seem to know what <tactic0.a> even is.
+@7972
+Wh-what? That was nothing at all. What a waste of a fright.
+@7972.1
+Hm? This is <tactic0.a>? ...Seems it failed.
+@7972.2
+This is <tactic0.a>? Why such a fuss over so little? Don't try to frighten me!
+@7974
+D-damn you! How dare you...!
+@7974.1
+Blast! I was careless!
+@7974.2
+Ugh! This wasn't supposed to happen...!
+@7975
+Ugh! The enemy was one step ahead of me...
+@7975.1
+They got the better of me! I still have much to learn...
+@7975.2
+How careless of me! Next time I must succeed...
+@7976
+It seems the enemy has the edge over me in <tactic0.a>...
+@7976.1
+Blast. My <tactic0.a> can't break the enemy's defense...
+@7976.2
+How unlike me. Challenging them with <tactic0.a> was a mistake...
+@7977
+Wh-what is this... I'm no match for them...
+@7977.1
+Oh my... To be blocked so easily...
+@7977.2
+Ugh... After all that effort on <tactic0.a>...
+@7978.1
+Blast! Was I careless?!
+@7978.2
+Grrr! This wasn't supposed to happen...!
+@7979
+Ugh! So the enemy was one step ahead...
+@7979.1
+They got the better of me! I am still too green...
+@7979.2
+How careless! Next time I must succeed...
+@7980
+It seems the enemy has the edge in <tactic0.a>...
+@7980.1
+Blast. My <tactic0.a> cannot break the enemy's defense...
+@7980.2
+How unlike me. Challenging them with <tactic0.a> was a mistake, it seems...
+@7981
+Wh-what is this... I am no match for them...
+@7981.1
+Wha... To be blocked so easily...
+@7982
+<officer0.ﾚ> was killed in the melee.
+@7983
+<officer0.ﾚ> was killed in a duel.
+@7984
+<officer0.ﾚ> was shot down and killed.
+@7985
+The gold of the <force0.ﾇ> army, <force1.ﾎ> District, is now <num0> (+<num1>).
+@7985.1
+The gold of the <force0.ﾇ> army is now <num0> (+<num1>).
+@7986
+The gold of the <force0.ﾇ> army, <force1.ﾎ> District, is now <num0> (-<num1>).
+@7986.1
+The gold of the <force0.ﾇ> army is now <num0> (-<num1>).
+@7987
+The food of the <force0.ﾇ> army, <force1.ﾎ> District, is now <num0> (+<num1>).
+@7987.1
+The food of the <force0.ﾇ> army is now <num0> (+<num1>).
+@7988
+The food of the <force0.ﾇ> army, <force1.ﾎ> District, is now <num0> (-<num1>).
+@7988.1
+The food of the <force0.ﾇ> army is now <num0> (-<num1>).
+@7989
+The troops of <place0.｢> are now <num0> (+<num1>).
+@7990
+<officer0.ﾚ> is now <str0>.
+@7991
+<officer0.ﾚ>'s life span has been extended.
+@7992
+<officer0.ﾚ>'s loyalty is now <num0> (+<num1>).
+@7993
+<officer0.ﾚ>'s loyalty is now <num0> (-<num1>).
+@7994
+<officer0.ﾚ> obtained <c25><str0></c>.
+@7995
+<officer0.ﾚ> lost <c25><str0></c>.
+@7996
+From now on, I, <officer0.ﾚ>, shall rule <place0.ｫ>!
+@7996.1
+<officer0.ﾚ> has taken <place0.ｫ>. Who will join me in saving the realm from its troubles?
+@7996.2
+I, <officer0.ﾚ>, claim <place0.ｫ>. Let anyone who objects step forward.
+@7996.3
+People of <place0.ｫ>, from now on you will follow me, <officer0.ﾚ>.
+@7997
+<officer0.ﾚ> broke away from the <force0.ﾇ> army and founded a new force in <place0.｢>.
+@7998
+<officer0.ﾚ> founded a new force in <place0.｢>.
+@7999
+The districts of the <force0.ﾇ> army have been reorganized.
+@7703
+Wh-what <tactic0.a>? It is only an illusion. Keep your wits about you!
+@7703.1
+D-don't be afraid! I will say a prayer now! The illusion should vanish!
+@7703.2
+D-don't look at it! Close your eyes until I give the signal! The illusion will vanish... I think!
+@7704
+Everyone, do not be fooled! It is nothing but an illusion! Keep your wits about you!
+@7704.1
+Do not be afraid! I will now pray to ward off evil and drive this illusion away!
+@7704.2
+Everyone, close your eyes! Open them on my signal, and the illusion will be gone!
+@7705
+Wh-what <tactic0.a>? It is only an illusion. Keep your wits about you!
+@7705.1
+D-don't be afraid! I will pray now! The illusion should vanish!
+@7705.2
+D-don't look! Close your eyes until my signal! The illusion will vanish... I think!
+@7707
+...Tch. The enemy soldiers are quite tough...
+@7707.1
+...Hmm. The enemy shows no sign of fear. They must have mastered it...
+@7707.2
+<tactic0.a> had no effect... They are not to be taken lightly.
+@7707.3
+...It failed. Perhaps I used <tactic0.a> at the wrong time...
+@7708
+...Tch. The enemy soldiers are tougher than they look...
+@7708.1
+...Hmm. The enemy is not shaken. They have mastered their fear...
+@7708.2
+<tactic0.a> did not work... I must not underestimate them.
+@7708.3
+...No effect. Perhaps I used <tactic0.a> at the wrong time...
+@7709
+Eeek! Black shapes swarming in the sky! Help!
+@7709.1
+Wh-what is that?! A huge eye glaring down from the sky! We can't fight that!
+@7709.2
+H-hey, did you see that?! A giant figure in the sky... That's no human!
+@7711
+They got me... Once soldiers are gripped by fear, calming them is next to impossible...
+@7711.1
+Tch, they got me! We are in no state to fight now...
+@7711.2
+Curse their tricks! ...With them this frightened, I doubt I can restore order...
+@7712
+Y-you there! Don't panic...! I said don't panic!
+@7712.1
+D-don't be afraid! Things like this cannot really happen... I think!
+@7712.2
+D-don't look, don't look at it! Looking is what scares you! Do not look!
+@7713
+They got me... Once fear has gripped soldiers, calming them is next to impossible...
+@7713.1
+Tch, they got me! We are in no state to fight now...
+@7713.2
+Curse their tricks! ...With them this terrified, I doubt I can restore order...
+@7714
+Y-you there! Don't panic...! I told you not to panic!
+@7714.1
+D-don't be afraid! Such things cannot happen in reality... I think!
+@7714.2
+D-don't look, don't look at it! Looking is what frightens you! Do not look!
+@7716
+They got me... But only some are frightened. Given time, I can calm them.
+@7716.1
+Tch, they got me! I must calm the troops quickly somehow...!
+@7716.2
+Curse their tricks! ...But the unrest is still small. If I contain it, we can recover.
+@7717
+They got me... But only some are frightened. Given time, I can calm them.
+@7717.2
+Curse their tricks! ...But the unrest is still small. If I contain it, we may recover.
+@7719
+Heh heh... Feel my <tactic0.a>!
+@7719.1
+No enemy can stand before my <tactic0.a>. Here I go!
+@7719.2
+Good! Now I will show you the secrets of my <tactic0.a>!
+@7719.3
+This weather is perfect for <tactic0.a>. Here I go!
+@7720
+Heh heh heh... Feel my <tactic0.a>!
+@7720.1
+No enemy can stand before my <tactic0.a>. Here I come!
+@7720.3
+This weather is perfect for <tactic0.a>. Now, take this!
+@7723
+Wh-what is this fog?! I can't see a thing!
+@7723.1
+R-rocks from the sky! Aaah!
+@7723.2
+A s-sudden gale! I can't keep my eyes open!
+@7727
+Good. Now is the time to use the medicine I have learned.
+@7727.1
+Let's see. I will take care of the wounded.
+@7727.2
+Drinking this medicine will heal your wounds. Hand it out to the wounded.
+@7727.3
+Bring me the injured. I will see to them at once.
+@7728
+Good. Now is the time to put my medical skill to use.
+@7728.1
+Let's see. I will tend to the wounded.
+@7728.2
+This medicine should heal their wounds. Hand it out to the wounded.
+@7728.3
+Bring me the injured. I will have them on their feet in no time.
+@7729
+Oh, the pain is fading! <officer1.ﾚ> is amazing!
+@7729.1
+Huh? My wound's better! <officer1.ﾚ>'s healing is a miracle!
+@7729.2
+<officer1.ﾚ>, thank you. My wound is completely healed!
+@7731
+We now move to attack <place0.ｬ>! All troops, follow me!
+@7731.1
+Everyone, steel yourselves! Next we take <place0.ｬ>!
+@7731.2
+Our next target is <place0.ｬ>! Show them our army's strength!
+@7732
+My unit will now take <place0.ｬ>! Prepare for battle!
+@7732.1
+My unit will now attack <place0.ｬ>! Everyone, stay sharp!
+@7732.2
+We strike <place0.ｬ> while we have the momentum! Do not fall behind!
+@7733
+My unit will now head for <place0.ｬ>! I am counting on all of you!
+@7733.1
+We now attack <place0.ｬ>! All troops, prepare for battle!
+@7733.2
+Everyone, one more push! With our present strength, we can take <place0.ｬ>!
+@7734
+We can still fight... All troops, prepare for battle! We march on <place0.ｬ>!
+@7734.1
+<place0.ｬ> is close... If we strike, it must be now. All troops, march on <place0.ｬ>!
+@7734.2
+<place0.ｬ> is right before us. Everyone, prepare to take it!
+@7735
+We now move to attack <place0.ｬ>! All troops, follow me!
+@7735.1
+Everyone, steel yourselves! Next we take <place0.ｬ>!
+@7735.2
+Our next target is <place0.ｬ>! Show them how strong our army is!
+@7736
+My unit will now attack <place0.ｬ>! All troops, prepare for battle!
+@7736.1
+My unit will now crush <place0.ｬ>! Everyone, stay sharp!
+@7736.2
+We strike <place0.ｬ> now in one push! Don't fall behind!
+@7737
+My unit now heads for <place0.ｬ>! I expect great things from you all!
+@7737.1
+We now attack <place0.ｬ>! All troops, prepare for battle!
+@7737.2
+Everyone, one more push! With the strength we have, we can take <place0.ｬ>!
+@7738
+We can still fight... All troops, prepare for battle! We now march on <place0.ｬ>!
+@7738.1
+<place0.ｬ> is close... Now is the time to strike. All troops, march on <place0.ｬ>!
+@7738.2
+<place0.ｬ> is right in front of us. Everyone, prepare the assault!
+@7740
+We can still fight! We attack <place0.ｬ>! Hurry!
+@7740.1
+With an enemy base before us, there is no reason to run. We will take <place0.ｬ>!
+@7740.2
+Acting on my own can be made up for with results. My unit will now strike <place0.ｬ>!
+@7741
+We can strike <place0.ｬ> now! Keep up the attack and hit them hard!
+@7741.1
+My unit pushes on! If we keep up this unstoppable attack, <place0.ｬ> will fall!
+@7741.2
+Decisions on the battlefield are ours to make. All troops, forward! We will take <place0.ｬ>!
+@7742
+If we take <place0.ｬ> now, it will help us later. Let us head for <place0.ｬ>.
+@7742.1
+We must not miss this chance. My unit will march on to <place0.ｬ>.
+@7742.2
+<place0.ｬ> is a key point we must take. Let us keep up the attack.
+@7743
+<place0.ｬ> is just ahead... Let us head for <place0.ｬ>.
+@7743.1
+We have strength to spare. Let us keep marching.
+@7743.2
+With our present strength, we can fight well enough. Let us head for <place0.ｬ>.
+@7744
+We can still fight! We attack <place0.ｬ>! Hurry!
+@7744.1
+With an enemy base before us, there is no running away. We take <place0.ｬ>!
+@7744.2
+Results will make up for acting alone. My unit now strikes <place0.ｬ>!
+@7745
+We can hit <place0.ｬ> now! Keep up the attack and hit them hard!
+@7745.1
+My unit pushes on! Keep up this unstoppable attack and <place0.ｬ> will fall!
+@7745.2
+Decisions on the battlefield are ours. All troops, forward! We take <place0.ｬ>!
+@7746
+If we take <place0.ｬ> now, we will gain the upper hand later. On to <place0.ｬ>.
+@7746.1
+We must not miss this chance. My unit marches on to <place0.ｬ>.
+@7746.2
+<place0.ｬ> is a key point we must take. We will keep attacking.
+@7747
+<place0.ｬ> is right ahead... Let us head for <place0.ｬ>.
+@7747.1
+We still have strength to spare. We will keep marching.
+@7747.2
+With the strength we have, we can fight well enough. On to <place0.ｬ>.
+@7749
+I am <officer0.ﾚ>, the mightiest under heaven!\nWhoever wishes to die, step forward!
+@7749.1
+I am the strongest warrior there is!\nLet me show you the height of martial skill!
+@7749.2
+Is there no one who can make me\nfight in earnest?
+@7750
+Enemy general, step forward!\nOr shame your own name!
+@7750.1
+Weaklings of <officer1.ﾚ>'s unit!\nFight me, <officer0.ﾚ>!
+@7750.2
+Whoever does not value his life,\nstep forward and face me!
+@7751
+I am <officer0.#E3>!\nCome at me, enemy general!
+@7751.1
+Is there no one who will\nfight me, <officer0.ﾚ>?
+@7751.2
+<officer0.ﾚ> is here!\nCome and fight me!
+@7752
+<officer0.#E3> is here!\nBehold the edge of my skill!
+@7752.1
+Surely you have heard\nthe name <officer0.ﾚ>?
+@7752.2
+Is there anyone who can\nstand against me, <officer0.ﾚ>?
+@7753
+I am <officer0.#E3>!\nEnemy general, face me fairly!
+@7753.1
+Whoever trusts his skill, come!\nI, <officer0.ﾚ>, will face you!
+@7753.2
+My name is <officer0.#E3>!\nI demand a duel!
+@7754
+Who will cross blades\nwith me, <officer0.ﾚ>?
+@7754.1
+Enemy general, come out and fight!\nI, <officer0.ﾚ>, will be your opponent!
+@7754.2
+Enemy general, step forward!\nLet a duel decide this!
+@7755
+There is no need for pointless slaughter!\nLet us settle this with a duel!
+@7755.1
+<officer0.ﾚ> is here!\nEnemy general, step forward bravely!
+@7755.2
+I am <officer0.#E3>!\nNow, fight me!
+@7756.1
+The strongest warrior is right here!\nI will show you the height of martial skill!
+@7756.2
+Is there no one who can make me\nfight in earnest?
+@7757
+Enemy general, step forward!\nHave you lost your nerve?
+@7757.1
+Weaklings of <officer1.ﾚ>'s unit!\nFight me, <officer0.ﾚ>!
+@7758.1
+Is there no one who will\nfight me, <officer0.ﾚ>?
+@7759
+<officer0.ﾚ> has arrived!\nBehold the edge of my skill!
+@7759.2
+Is there anyone who can\nstand against me, <officer0.ﾚ>?
+@7760.1
+Whoever trusts his skill, come!\n<officer0.ﾚ> will face you!
+@7761
+Is there no one who will\ncross blades with me, <officer0.ﾚ>?
+@7761.1
+Enemy general, come out and fight!\n<officer0.ﾚ> will face you!
+@7761.2
+Enemy general, step forward!\nLet a duel decide who is stronger!
+@7762
+No need for pointless slaughter!\nLet us settle this with a duel!
+@7762.1
+<officer0.ﾚ> is here!\nEnemy general, step forward like a man!
+@7763
+Prepare yourself, enemy general!\n<officer0.ﾚ> is coming!
+@7763.1
+The swordplay I learned from Father and\nmy brothers... now I will show it!
+@7763.2
+I am not called the Bow Princess\nfor nothing! Fight me fairly!
+@7764
+I'll treat you kindly,\nso come out already!
+@7764.1
+Anyone will do!\nIs there no one who can fire me up?
+@7764.2
+<officer0.ﾚ>, heir of the fire god, is here!\nI will rage until I burn out!
+@7765
+I am <officer0.ﾚ>!\nHeir to the skill of the Splendid!
+@7765.1
+I wonder if I will meet anyone\naround here stronger than my brother.
+@7765.2
+I am <officer0.ﾚ> of Xi Liang!\nAnyone sure of his skill, come!
+@7766
+<officer0.ﾚ>, daughter of <c25>Qiao Xuan</c>,\nhere I come!
+@7766.1
+Two flowers bloom in Jiang Dong,\nand I am the elder, <officer0.ﾚ>!
+@7766.2
+My name is <officer0.ﾚ>.\nPlease go easy on me.
+@7767
+<officer0.ﾚ>, daughter of <c25>Qiao Xuan</c>,\nhere I come!
+@7767.1
+Two flowers bloom in Jiang Dong,\nand I am the younger, <officer0.ﾚ>!
+@7767.2
+My name is <officer0.ﾚ>.\nDon't you dare hold back!
+@7768
+The daughter of the mightiest under heaven,\n<officer0.ﾚ>, is here!
+@7768.1
+Come on, then!\nI'll give you a little workout!
+@7768.2
+Behold the skill of my father,\nthe one they called the Flying General!
+@7769
+<c25><officer0.ﾚ></c> of Wu Yuan is here!\nWhoever wants to die, come at me!
+@7769.1
+I am <officer0.ﾚ>, mightiest under heaven!\nWhoever wants to die, step forward!
+@7769.2
+I will take on any challenger!\nCome on, then!
+@7770
+I am <officer0.ﾚ> of Yan!\nAnyone who doesn't need his life, step up!
+@7770.1
+Small fry are no match for me.\nSomeone with a name, fight me!
+@7770.2
+Come on, then.\nLet us fight with our lives at stake!
+@7771
+<c25><officer0.ﾚ></c> of He Dong is here!\nMy great blade thirsts for your blood!
+@7771.1
+If you have courage, step forward!\n<officer0.ﾚ> is right here!
+@7771.2
+Enemy general, where are you?!\nI will not run, and I will not hide!
+@7772
+Look upon me! Hear my name!\nThe Splendid of Xi Liang is here!
+@7772.1
+I am <c25><officer0.ﾚ></c>!\nEnemy general, step forward!
+@7772.2
+<c25><officer0.ﾚ></c> of Xi Liang has come!\nCan you follow the speed of my spear?
+@7773
+<c25><officer0.ﾚ></c> of Chang Shan is here!\nBehold my lightning-fast spear!
+@7773.1
+Whoever blocks our army's path\nwill face me, <officer0.ﾚ>!
+@7773.2
+.....................\n.................Here I come.
+@7774
+Enemy general, where are you?!\n<officer0.ﾚ> will take you on!
+@7774.1
+Out of my way, small fry!\nYou are a waste of my time!
+@7774.2
+You face <officer0.ﾚ>,\nthe pride of Ji Province!
+@7775
+<c25><officer0.ﾚ></c> of Qiao is here!\nEnemy generals, come out and fight!
+@7775.1
+Whoever threatens the <force0.ﾇ> army\nwill answer to me, <officer0.ﾚ>!
+@7775.2
+Enemy general, come out!\n<officer0.ﾚ> will take you on!
+@7776
+<c25><officer0.ﾚ></c> of Yan Men has come!\nBehold the height of martial skill!
+@7776.1
+Warriors should act like warriors.\nLet our blades do the talking!
+@7776.2
+Enemy general, step forward!\n<officer0.ﾚ> will not run or hide!
+@7777
+Is there anyone among you\nwho can strike me down?
+@7777.1
+Is there anyone who can\nstand up to me, <officer0.ﾚ>?!
+@7777.2
+<c25><officer0.ﾚ></c> of Yi Yang is here!\nWho will feed my glaive?
+@7778
+Where the bells ring, <officer0.ﾚ> is near!\nCome on, fight me, fight me!
+@7778.1
+I will show you the arms of the rover\nwho ruled the river!
+@7778.2
+<c25><officer0.ﾚ></c> of Ba Jun is here!\nAnyone sure of his skill, come!
+@7779
+Enemy general, have you washed your neck?\n<officer0.ﾚ> will take your head!
+@7779.1
+<c25><officer0.ﾚ></c>, the Yellow Beard, is here!\nFeel my might!
+@7779.2
+The valor I forged on the northern frontier,\nI'll show you before you die!
+@7780
+<c25><officer0.ﾚ></c> of Dong Lai has come!\nEnemy general, step forward bravely!
+@7780.1
+I want no pointless slaughter!\nLet a duel decide who is stronger!
+@7780.2
+I am <c25><officer0.ﾚ></c> of Dong Lai!\nEnemy general, I demand a duel!
+@7781
+No one under heaven can match my bow:\n<officer0.ﾚ> of Nan Yang is here!
+@7781.1
+I am <c25><officer0.ﾚ></c> of Nan Yang!\nCome on, I'll take you on!
+@7781.2
+Today I will not use my bow.\nI will fight with this glaive!
+@7782
+Here comes <officer0.ﾚ>, King of the Nanman!\nStop me if you can!
+@7782.1
+Elephants, snakes, bring them all!\n<officer0.ﾚ> of the Nanman will fight you!
+@7782.2
+I'll show you the strength of <officer0.ﾚ>\nto take with you to the grave!
+@7783
+<c25><officer0.ﾚ></c> of Jiang Dong has come!\nThose who want to die, come first!
+@7783.1
+I am <c25><officer0.ﾚ></c>!\nSee the strength of the tiger's cub!
+@7783.2
+Is anyone a match for me?\nI will show you true strength!
+@7784
+<c25><officer0.ﾚ></c> of Jiu Jiang is here!\nEnemy general, step forward!
+@7784.1
+I have survived countless brushes with death.\nBehold my valor!
+@7784.2
+Enemy general, come out!\nYou will be another scar of honor on me!
+@7785
+<c25><officer0.ﾚ></c> of He Dong is here!\nMy great axe thirsts for your blood!
+@7785.1
+My blow can split the very earth.\nCan any of you withstand it?
+@7785.2
+My great axe\nhungers for your heads!
+@7786
+...My wound is aching.\nLet's get this started!
+@7786.1
+I am <c25><officer0.ﾚ></c>!\nBorn in Qiao of Pei!
+@7786.2
+Men, stay out of this!\nThis is <officer0.ﾚ>'s moment!
+@7787
+No one gets past this point!
+@7787.1
+My might has been likened to <c25>E Lai</c>.\nBehold it well!
+@7787.2
+Hidden weapons have no place in single combat.\nThis halberd will decide it!
+@7788
+A man's battle needs no tricks!\nLet us settle this with a duel!
+@7788.2
+No need for my bow!\nI will end this at once!
+@7789
+<c25><officer0.ﾚ></c> of He Jian is here!\nWho will face me?
+@7789.1
+This is the moment that decides it.\nMy instincts for battle tell me so.
+@7789.2
+My name is <officer0.ﾚ>!\nI hail from He Jian!
+@7790
+The bravest general of Bo Hai,\n<officer0.ﾚ>, that's me!
+@7790.1
+If you are any kind of general, come out!\nI will make an example of you!
+@7790.2
+Whoever trusts his skill, come!\n<officer0.ﾚ> will teach you your place!
+@7791
+The qilin born of Tian Shui,\n<c25><officer0.ﾚ></c>, that is me!
+@7791.1
+I am <officer0.ﾚ>, courtesy name <c25>Boyue</c>!\nNow, fight me fairly!
+@7791.2
+I am <officer0.ﾚ> of Tian Shui!\nHere I come!
+@7792
+Will you face the fangs\nof the Tiger of Jiang Dong?
+@7792.1
+I am <officer0.ﾚ>, courtesy name <c25>Wentai</c>!\nBehold the might of the Sun of Wu!
+@7792.2
+I am <officer0.ﾚ>!\nI hail from Fu Chun in Wu Jun!
+@7793
+Now, fight me!
+@7793.1
+My name is <officer0.ﾚ>!
+@7793.2
+I am <officer0.ﾚ> of Yang Ping!
+@7794
+I am <c25><officer0.ﾚ></c>!\nI will take on any number of you!
+@7794.1
+Enemy general, come on out!\n<officer0.ﾚ> will have your coffin ready!
+@7794.2
+<officer0.ﾚ> of Nan An is here!\nI seek a duel with a general of renown!
+@7795
+<officer1.ﾚ>, say nothing!\nI will be your opponent...
+@7795.2
+Forgive me, Brother!\nI'm the one you'll be fighting!
+@7795.3
+Forgive me, Brother!\nI'm the one you'll be fighting!
+@7795.4
+Forgive me, Brother...\nI shall be your opponent.
+@7795.5
+<officer1.ﾚ>...\nI will be your opponent...
+@7795.6
+Gongjin, say nothing!\nI'm your opponent!
+@7795.7
+Forgive me, Bofu...\nI will come at you with all I have!
+@7797
+I will be your opponent!\nI am not finished yet!
+@7797.1
+Even my own child gets no mercy!\nYou face <officer0.#E3>!
+@7797.2
+<officer0.ﾚ> will face you!\n<officer1.ﾚ>, don't hold back!
+@7798
+I, <officer0.ﾚ>, will face you.\nMother, don't hold back!
+@7798.1
+Parent and child, but enemies all the same.\nMother, I am coming at you with all I have!
+@7798.2
+...I, <officer0.ﾚ>,\nwill surpass you, Mother!
+@7799
+I, <officer0.ﾚ>, will face you.\nFather, don't hold back!
+@7799.1
+Parent and child, but enemies all the same.\nFather, I am coming at you with all I have!
+@7799.2
+...I, <officer0.ﾚ>,\nwill surpass you, Father!
+@7800
+I, <officer0.ﾚ>, will face you.\nDon't hold back!
+@7800.1
+Let us fight with all we have,\nso as not to shame our family name!
+@7800.2
+Kin we may be, but we are enemies.\nI, <officer0.ﾚ>, will face you!
+@7801
+<officer0.ﾚ> will face you.\nLet me see your skill!
+@7801.1
+I, <officer0.ﾚ>,\nwill be your opponent!
+@7801.2
+<officer0.ﾚ> will face you!\n<officer1.ﾚ>, no need for restraint!
+@7802
+Gladly!\nI will teach you true valor!
+@7802.1
+Bad luck for you,\nfacing me, <officer0.ﾚ>!
+@7802.2
+I will teach you that there is\nalways someone better!
+@7803
+<officer0.ﾚ> will face you!\nYou should feel honored!
+@7803.1
+<officer0.ﾚ> accepts\nthis challenge!
+@7803.2
+Challenging me, <officer0.ﾚ>?\nYou really know nothing of the world!
+@7804
+As long as <officer0.ﾚ> stands,\nyou will never win!
+@7804.1
+I accept your challenge!\n<officer0.ﾚ> will face you!
+@7804.2
+I, <officer0.#E3>,\nwill take you on!
+@7805
+A worthy opponent!\n<officer0.ﾚ> will face you!
+@7805.1
+I am <officer0.ﾚ>.\nLet me see what you can do!
+@7805.2
+I am <officer0.#E3>.\nThis fight is mine!
+@7806
+Spare me your boasting!\n<officer0.ﾚ> will face you!
+@7806.1
+Gladly!\nNow, ready your weapon!
+@7806.2
+I am <officer0.#E3>.\nI shall face you with all my strength!
+@7807
+For our army's victory,\n<officer0.ﾚ> will face you!
+@7807.1
+I, <officer0.#E3>,\nwill teach you your place!
+@7807.2
+If you challenge <officer0.ﾚ>,\nyou must be ready for the worst!
+@7808
+Gladly!\n<officer0.ﾚ> is coming!
+@7808.1
+I will judge for myself\njust how skilled you are!
+@7808.2
+I, <officer0.#E3>,\nwill be your opponent!
+@7809
+It has come to this.\nI have no choice but to fight.
+@7809.1
+I cannot retreat.\nI will face you!
+@7809.2
+I cannot make a fool of myself\nin front of my soldiers.
+@7810
+I will face you!\nI am not finished yet!
+@7810.1
+Even my own child gets no mercy!\nYou face <officer0.#E3>!
+@7810.2
+<officer0.ﾚ> will face you!\n<officer1.ﾚ>, hold nothing back!
+@7811.1
+Parent and child, but enemies all the same.\nMother, I am coming with all my strength!
+@7811.2
+Mother, let us fight!\nBehold the strength of <officer0.ﾚ>!
+@7812.1
+Parent and child, but enemies all the same.\nFather, I am coming with all my strength!
+@7812.2
+Father, let us fight!\nBehold the strength of <officer0.ﾚ>!
+@7813
+I, <officer0.ﾚ>, shall face you!\nHold nothing back!
+@7813.2
+Kin we may be, but we are enemies.\nI, <officer0.ﾚ>, shall face you!
+@7814
+<officer0.ﾚ> will face you.\nShow me your skill!
+@7814.1
+I, <officer0.ﾚ>,\nwill be your opponent!
+@7814.2
+<officer0.ﾚ> will face you!\n<officer1.ﾚ>, no need to hold back!
+@7815
+Gladly!\nI will teach you true valor!
+@7815.1
+Bad luck for you,\nfacing me, <officer0.ﾚ>!
+@7815.2
+I will teach you that there is\nalways someone stronger!
+@7816
+<officer0.ﾚ> will face you!\nConsider yourself honored!
+@7816.1
+<officer0.ﾚ> accepts\nthis challenge!
+@7816.2
+Challenging me, <officer0.ﾚ>?\nYou truly know nothing of the world!
+@7817
+As long as <officer0.ﾚ> stands,\nyou will never win!
+@7817.1
+I accept your challenge!\n<officer0.ﾚ> will face you!
+@7817.2
+I, <officer0.#E3>,\nwill take you on!
+@7818
+A worthy opponent!\n<officer0.ﾚ> will face you!
+@7818.1
+I am <officer0.ﾚ>.\nShow me what you can do!
+@7818.2
+I am <officer0.#E3>.\nThis fight is mine!
+@7819
+Spare me your boasting!\n<officer0.ﾚ> will face you!
+@7819.1
+Gladly!\nNow, ready your weapon!
+@7819.2
+I am <officer0.#E3>.\nI will face you with all my strength!
+@7820
+For our army's victory,\n<officer0.ﾚ> will face you!
+@7820.1
+I, <officer0.#E3>,\nwill teach you your place!
+@7820.2
+If you challenge <officer0.ﾚ>,\nyou had better be ready for the worst!
+@7821
+Gladly!\n<officer0.ﾚ> is coming!
+@7821.1
+I will judge for myself\njust how skilled you are!
+@7821.2
+I, <officer0.#E3>,\nwill be your opponent!
+@7822
+It has come to this.\nI have no choice but to fight.
+@7822.1
+I cannot retreat.\nI will face you.
+@7822.2
+I cannot disgrace myself\nin front of my soldiers.
+@7823
+A duel, here...\nI went too far forward.
+@7823.1
+Running into an enemy general\nin a place like this... Bad luck.
+@7823.2
+I can't run away now.\nI must get through this somehow.
+@7824
+A duel, here...\nI pushed too far forward.
+@7824.1
+Meeting an enemy general\nin a place like this... Bad luck.
+@7824.2
+No escaping now.\nI must get through this somehow.
+@7825
+...An empty victory...
+@7825.2
+Damn!\n...Brother, forgive me...
+@7825.3
+Damn!\n...Brother, forgive me...
+@7825.4
+.....Brother,\nforgive me...
+@7825.5
+.....<officer1.ﾚ>,\nforgive me...
+@7825.6
+Of everyone I have fought,\nyou were the strongest...
+@7825.7
+I have truly received\nwhat you wished to tell me...
+@7827
+That is not enough\nto surpass me.
+@7827.1
+You still leave openings.\nCome back when you are ready.
+@7827.2
+<officer1.ﾚ>, too bad for you.
+@7828
+Mother...\nThis is the way of a world at war.
+@7828.1
+Mother, this victory is\nhow I honor you as your child.
+@7828.2
+Mother, this fight\nis mine.
+@7829
+Father...\nThis is the way of a world at war.
+@7829.1
+Father, this victory is\nhow I honor you as your child.
+@7829.2
+Father, this fight\nis mine.
+@7830
+Please do not think ill of me...\nThis is the way of a world at war.
+@7830.1
+Next time we meet, I hope\nwe can ride side by side.
+@7830.2
+It seems that today,\nI was the stronger.
+@7831
+Don't think ill of me.\nThis is the way of a world at war.
+@7831.1
+Next time we meet, I hope\nwe can ride side by side.
+@7831.2
+It seems that today,\n<officer0.ﾚ> was the stronger.
+@7832.2
+Challenging me with that little skill?\nDon't make me laugh!
+@7833
+Not much of an opponent!\nIs there no one stronger?
+@7833.1
+With strength like that,\nyou are no match for me!
+@7833.2
+It seems your bravado\nonly lasted at the start!
+@7834
+I knew the outcome before we fought.\nYou will regret your recklessness.
+@7834.1
+This will lift our army's spirits\ngreatly!
+@7834.2
+Pathetic.\nChoose your opponents more carefully.
+@7835
+Heh heh...\nThat's what you get for underestimating me!
+@7835.1
+I did it!\nI win!
+@7835.2
+This fight goes\nto <officer0.ﾚ>!
+@7836
+That is not enough\nto surpass me.
+@7836.1
+You still leave openings.\nCome back when you are ready.
+@7836.2
+<officer1.ﾚ>, too bad for you.
+@7837.2
+Mother, this fight\nis mine.
+@7838.2
+Father, this fight\nis mine.
+@7839
+Please do not think ill of me...\nThis is the way of a world at war.
+@7839.1
+Next time we meet, I hope\nwe can ride side by side.
+@7839.2
+It seems that today,\nI had the upper hand.
+@7840
+Don't think ill of me.\nThis is the way of a world at war.
+@7840.1
+Next time we meet, I hope\nwe can ride side by side.
+@7840.2
+It seems that today,\n<officer0.ﾚ> was the stronger.

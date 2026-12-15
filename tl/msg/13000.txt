@@ -1,0 +1,856 @@
+@13000
+Thank you. I will repay this kindness without fail.
+@13001
+<officer0.ﾚ> spared the families of the officers who sided with <officer1.ﾚ>.
+@13002
+Brother... I am grateful...
+@13003
+The <force0.ﾇ> army is praised for trying to soften this feud between kin.
+@13004
+<officer0.ﾚ> sent <item0.C> to <officer1.ﾚ>.
+@13005
+I cannot spare the kin of one who turns his blade on me. Prepare yourself.
+@13006
+...I am prepared. Do as you will.
+@13007
+<officer0.ﾚ> harshly punished the families of the officers who sided with <officer1.ﾚ>.
+@13008
+Curse you, <officer1.ﾚ>! You are no brother of mine!
+@13009
+The <force0.ﾇ> army is condemned for deepening this feud between kin.
+@13010
+Isn't that <officer1.ﾚ> and his brother <officer2.ﾚ>? They might listen.
+@13011
+Call on <officer0.ﾚ> and <officer1.ﾚ> to defect?
+@13012
+<officer1.ﾚ>, <officer2.ﾚ>, do you truly believe <officer3.ﾚ> is the heir? \p Since ancient times, the heir has been the eldest son. Stay under <officer3.ﾚ> and you will be ruined.
+@13013
+W-well, that is true. It seems wiser to follow <officer1.ﾚ> here.
+@13014
+<officer1.ﾚ>, we take your side. Please accept us as your vassals.
+@13015
+I cannot trust men who once sided with <officer1.ﾚ>. Leave them be.
+@13016
+<officer0.ﾚ> ignored <officer1.ﾚ> and <officer2.ﾚ>.
+@13017
+<officer1.ﾚ>, an envoy has come from the <force0.ﾇ> army to offer peace.
+@13018
+Peace?! What has brought this on?
+@13019
+The <officer1.ﾚ> army defies the elder brother, they say, so they will help us. \p How will you answer?
+@13020
+Accept peace with the <force0.ﾇ> army?
+@13021
+Very well. For now, we join hands with <officer1.ﾚ> and destroy the <officer2.ﾚ> army. \p We can defeat <officer1.ﾚ> after that.
+@13022
+<officer0.ﾚ> and <officer1.ﾚ> made peace.
+@13023
+Borrowing our enemy's strength would shame the House of Yuan. Send them away at once.
+@13024
+<officer0.ﾚ> refused to make peace with <officer1.ﾚ>.
+@13025
+<officer0.ﾚ>'s residence
+@13026
+My husband, how long will this war go on?
+@13027
+Now it can only go on until one of us falls. But things cannot stay like this. \p By rights, we should be joining hands to fight <officer2.ﾚ>.
+@13028
+As a woman, all I can do is pray for your fortune in battle. \p Please keep this <item0.C> with you always, and think of it as me.
+@13029
+Oh, this is a precious thing. I will treasure it.
+@13032
+The <officer1.ﾚ> army throws the north into chaos, they say, so they will help us. \p How will you answer?
+@13034
+Very well. Just this once, I will make peace. \p We defeat the <officer1.ﾚ> army and unite the north, then settle things with <officer2.ﾚ>!
+@13036
+Nonsense! The <officer1.ﾚ> army and the <officer2.ﾚ> army are both our enemies! \p There will be no peace talks! Send that envoy away at once!
+@13038
+<officer1.ﾝ>, is it true that you will go to war with the <force0.ﾇ> army?
+@13039
+Sister, you are here? You know about the war already? News travels fast to your ears.
+@13040
+They say the <force0.ﾇ> army is over a million strong. Do you have any chance of victory?
+@13041
+I hear <officer1.ﾚ> will stop the war if we two sisters give ourselves up. If so...
+@13042
+Please do not look like that. How could I hand you two over as hostages? \p That traitor speaks nonsense. I will not let him set one foot on the land of Wu. \p Before long, I will return with news of victory. Prepare a feast and wait for me.
+@13043
+<officer1.ﾚ>, a man calling himself <officer2.ﾚ>, your old schoolmate, has come to see you.
+@13044
+<officer1.ﾚ>? I heard he had joined <officer2.ﾚ>. ...A ploy, then. \p Shall I turn it against the enemy, or send him away...?
+@13046
+Very well, I will see him. Bring him in.
+@13047
+<officer0.ﾚ> feasted <officer1.ﾚ> at the river fort. That night <officer1.ﾚ> spied on the camp. As <officer0.ﾚ> guessed, he was <officer2.ﾚ>'s spy.
+@13048
+Their forces are well prepared, and morale is not low. This will not be easy. \p Hm? Wh-what is this? A secret letter from our own <officer1.ﾚ> and <officer2.ﾚ>! \p ...How can this be? So <officer1.ﾚ> and the others mean to defect!
+@13049
+With the secret letter in hand, <officer0.ﾚ> went straight back to <officer1.ﾚ>'s camp. The letter was a forgery prepared by <officer2.ﾚ>.
+@13050
+News! <officer1.ﾚ> and <officer2.ﾚ> of <force0.ﾇ> were executed!
+@13051
+Heh, they fell for it. Now they have no one who can fight on the water.
+@13052
+<officer0.ﾚ> and <officer1.ﾚ> of the <force0.ﾇ> army are dead.
+@13053
+I cannot meet a man who has joined the enemy. Send him away!
+@13054
+<officer0.ﾚ> sent <officer1.ﾚ> away.
+@13055
+News! <officer0.ﾚ> and <officer1.ﾚ> of <force0.ﾇ> surrender to us.
+@13056
+<officer1.ﾚ> and <officer2.ﾚ>? Kin of the late <officer3.ﾚ>. \p Their cousin died, so they surrender in fear. Is that the tale? \p ...<officer4.ﾚ> never learns. What shall I do with them?
+@13057
+What will you do with <officer0.ﾚ> and <officer1.ﾚ>?
+@13058
+Good, tell them they are welcome. But first, tell our side: the "hidden poison" has arrived.
+@13059
+<officer0.ﾚ> and <officer1.ﾚ> joined <officer2.ﾚ>'s service.
+@13060
+They need not see any more of our army's secrets. Seize them and execute them!
+@13061
+<officer0.ﾚ> and <officer1.ﾚ> were executed.
+@13062
+My lord, a man calling himself <officer1.ﾚ> asks to see you.
+@13063
+I am <officer0.ﾚ>. Today I bring you a plan to defeat <officer1.ﾚ>.
+@13064
+A plan from the famous Fledgling Phoenix himself? That is reassuring. Let me hear it.
+@13065
+Only fire can destroy <officer1.ﾚ>'s great fleet. \p So chain the enemy ships together and stop them from moving. That is the "chain stratagem."
+@13066
+Carry out the chain stratagem?
+@13067
+I see. A splendid idea. Let us put it into action at once. \p <officer1.ﾚ>, I would like you to stay with our army from now on. Will you?
+@13068
+It is to drive <officer1.ﾚ> out of <place0.ｨ>. I will gladly help.
+@13069
+<officer0.ﾚ> went straight to <officer1.ﾚ>'s camp and urged him to chain his ships together against seasickness. \p <officer1.ﾚ>'s men, new to fighting on water, suffered from seasickness, so <officer1.ﾚ> took up <officer0.ﾚ>'s plan without a doubt.
+@13070
+The chain stratagem left the <force0.ﾇ> army's ship units in Disarray.
+@13071
+<officer0.ﾚ> joined <officer1.ﾚ>'s service.
+@13072
+Such a plan would never work on <officer1.ﾚ>. Please leave.
+@13073
+I see. Then it cannot be helped. Farewell.
+@13074
+<officer0.ﾚ> left.
+@13075
+<officer1.ﾚ>, <officer2.ﾚ> has come to see you.
+@13076
+<officer1.ﾚ>, I have served three generations of the Sun family, ready to die at any time. \p You have already set plans like the hidden poison in motion. Is there nothing I can do?
+@13077
+...There is one grave task. You would be perfect for it, but it calls for a painful act.
+@13078
+I gladly accept that task. If these old bones can be of use, I care not what I must suffer.
+@13079
+Accept <officer0.ﾚ>'s offer?
+@13080
+Very well. I leave it to you.
+@13081
+At the next war council, <officer0.ﾚ> openly criticized <officer1.ﾚ>'s command and got a hundred blows. \p <officer0.ﾚ> then offered to surrender to <officer2.ﾚ>, who heard of the beating from <officer3.ﾚ> and <officer4.ﾚ> and believed him.
+@13082
+<officer1.ﾚ>, <officer2.ﾚ> trusts me completely, but it will not last forever. \p I will have the fire attack ready. Come to the front-line base at <place0.ｫ> before the year is out.
+@13083
+The self-inflicted ruse succeeded, and the fire attack is ready.
+@13084
+No, let us not do it after all. I will think of another plan.
+@13085
+I see... Then it cannot be helped.
+@13086
+<officer0.ﾚ> called off the plot.
+@13087
+<officer1.ﾚ>, your retainers have arrived from <place0.ｫ>.
+@13088
+Ah, at last. I have been waiting. I cannot settle down without it.
+@13089
+"It," my lord?
+@13090
+<c25>Zuo Qiuming</c>'s <c25>Spring and Autumn Commentary</c>. I read it even on the march and in bed. \p People around me call it my "Zuo Zhuan habit."
+@13091
+<officer1.ﾚ>, scouts report that <force0.ﾇ> has chained off the river and sunk iron spikes in it. \p If we sail on, our hulls will be torn open!
+@13092
+Calm down. Build large rafts at once, a hundred thousand of them. \p If we let them all float down together, the spikes will stick in the rafts and be swept downstream.
+@13093
+On <officer0.ﾚ>'s orders, the <force0.ﾇ> army built a huge number of rafts and set them all adrift from up the Yangtze. \p Just as <officer0.ﾚ> intended, the rafts swept away every spike the <force1.ﾇ> army had laid.
+@13094
+How can this be! Now we have no way to stop the <force0.ﾇ> army!
+@13095
+The <force0.ﾇ> army's morale rose.
+@13096
+The <force0.ﾇ> army's morale fell.
+@13097
+Enemy general, the defeat of <force0.ﾇ> is certain. Surrender and live out your days.
+@13098
+As you say, <force0.ﾇ> may fall. \p But if no one died for the realm as it fell, I could not face the ancestors who founded <force0.ﾇ>.
+@13099
+A noble resolve. Then all that is left is for both of us to fight with all our might.
+@13100
+Gladly. I will face you to the end.
+@13101
+The morale of <unit0.z> and <officer1.ﾚ>'s unit rose.
+@13102
+<officer1.ﾚ>, <place0.ｫ> is pressing us to send food.
+@13103
+What? The army's food is supposed to be shared out evenly.
+@13104
+It seems <officer1.ﾚ>'s tyranny has left the people of <place0.ｫ> short of food. \p They say the people are crowding the camp, begging for food.
+@13105
+Send 5000 food to the people of <place0.ｫ>?
+@13106
+We are not like <officer1.ﾚ>. Send the food at once.
+@13107
+At last, the people of <place0.ｫ> had food every day. They cheered <officer0.ﾚ>, leader of the alliance.
+@13108
+Among <officer0.ﾚ>'s officers, those who approved of <officer0.ﾚ>'s choice grew more loyal.
+@13109
+Our army has nothing to spare. Let the commanders on the spot handle it.
+@13110
+<officer0.ﾚ> did not give the people food. They were disappointed by <officer0.ﾚ>, who cared no more for them than <officer1.ﾚ>.
+@13111
+Among <officer0.ﾚ>'s officers, those disappointed by <officer0.ﾚ>'s choice grew less loyal.
+@13112
+<officer1.ﾚ>, have you heard? They say <officer2.ﾚ> has obtained the <c25>Imperial Seal</c>.
+@13113
+What?! The <c25>Imperial Seal</c> is proof of the true emperor. \p If that is true, should he not have reported it to me? <officer1.ﾚ>, what does this mean?
+@13114
+This is groundless slander. I know nothing of it!
+@13115
+Press the matter of the <c25>Imperial Seal</c> further?
+@13116
+So you will play dumb to the end! You treat me with contempt! I will not stand for it!
+@13117
+What kind of alliance cannot trust its comrades? It is doomed!
+@13118
+The clash over the <c25>Imperial Seal</c> between <officer0.ﾚ> and <officer1.ﾚ> broke the unity of the alliance.
+@13119
+If a man like <officer1.ﾚ> says he knows nothing, it must be a mistake. \p Forgive me, <officer1.ﾚ>. I still need your help to strike down <officer2.ﾚ>.
+@13120
+I am glad the misunderstanding is cleared up. Let us keep working to defeat <officer1.ﾚ>.
+@13121
+The clash over the <c25>Imperial Seal</c> between <officer0.ﾚ> and <officer1.ﾚ> was settled, and the alliance grew more united.
+@13122
+In <place0.ｫ>, where <officer0.ﾚ> came, stood the mansion of <officer2.ﾚ>, Lady of Weiyang, granddaughter of <officer1.ﾚ>.
+@13123
+H-hello...
+@13124
+A grand mansion and land for so young a girl. That is how <officer1.ﾚ> abuses power. \p Should I let her go...?
+@13124.1
+A grand mansion and land for so young a girl. That is how <officer1.ﾚ> abuses power. \p Should I let her go...?
+@13125
+Spare <officer0.ﾚ>?\nOfficer: <officer1.ﾚ>
+@13126
+The crime is <officer1.ﾚ>'s, not this child's. \p She cannot keep living like this, but I will make sure she has what she needs.
+@13127
+Th-thank you. Please take this <item0.C> as thanks. \p Grandfather gave it to me, but I cannot use it.
+@13128
+<officer0.ﾚ> was treated fairly, and hopes for the <force0.ﾇ> army rose.
+@13129
+Woman and child or not, I cannot let this pass. Tear the mansion down.
+@13130
+H-how cruel...
+@13131
+<officer0.ﾚ> banished <officer2.ﾚ>, of <officer1.ﾚ>'s family, and tore down her mansion.
+@13132
+She is of <officer0.ﾚ>'s family, but she is an innocent girl. The <force0.ﾇ> army is condemned for treating her so harshly.
+@13133
+My lord, word has come that <officer1.ﾚ>'s party will pass along the road.
+@13134
+Oh, really?! At last he has come!
+@13135
+Welcome <officer0.ﾚ> as ruler?
+@13136
+I will go to greet him at once. Lead the way.
+@13137
+<officer0.ﾚ> rode out to the road. When <officer1.ﾚ> and the others came into view, <officer0.ﾚ> was moved as never before.
+@13138
+<officer1.ﾚ>, we have been waiting for you!
+@13139
+<officer1.ﾚ>, thank you for coming to meet us.
+@13140
+We have secured a base for your next rise, <officer1.ﾚ>. Please accept us as your retainers!
+@13142
+<officer0.ﾚ> and his officers joined the <c25>Liu Bei</c> army.
+@13143
+The scenario's defeat condition has changed.\nWas: <officer0.ﾚ> dies\nNow: <officer0.ﾚ> or <officer1.ﾚ> dies
+@13144
+(This army is already mine. What good would it do to welcome <officer1.ﾚ> now...?)
+@13145
+<officer1.ﾚ>, are you sure you should not go to greet him?
+@13146
+...I will pretend I did not hear that. Tell no one.
+@13147
+<officer0.ﾚ> turned <officer1.ﾚ>'s party away.
+@13148
+Among <officer0.ﾚ>'s officers, those who favor <officer1.ﾚ> grew less loyal.
+@13149
+One day, <officer0.ﾚ> swore brotherhood with a man named <officer1.ﾚ> and visited his home.
+@13150
+Welcome to my home. First, have a cup of wine.
+@13151
+<officer1.ﾚ>, who is this?
+@13152
+This is <officer1.ﾚ>, my late brother's wife. I seek a new husband for her. \p <officer2.ﾚ>, what do you say? Will you take <officer1.ﾚ> as your wife?
+@13153
+Accept the marriage to <officer0.ﾚ>?
+@13154
+I could ask for nothing better. To have such a beauty as my wife is any man's dream.
+@13155
+<officer0.ﾚ> accepted the marriage to <officer1.ﾚ>. But for marrying his sworn brother's sister-in-law, <officer0.ﾚ> drew public scorn. \p To save face, <officer0.ﾚ> called off the marriage, but the bad name, once earned, did not fade easily.
+@13156
+<officer0.ﾚ>'s conduct shook the prestige of the <force0.ﾇ> army.
+@13157
+Marrying my sworn brother's sister-in-law would bring public scorn. I must decline.
+@13158
+If it would not serve you well, <officer1.ﾚ>, I will give up. \p As an apology for my rude offer, please take this.
+@13159
+Thank you. I will treasure it. May you find happiness too.
+@13160
+Enemy troops swarmed around <officer0.ﾚ> like a cloud.
+@13161
+Out of my way if you value your life!
+@13161.1
+Clear the way! I will strike down any who stand in my path!
+@13161.2
+Taste the spear of <officer0.ﾚ>!
+@13162
+\nLone Charge\n
+@13163
+<officer0.ﾚ> broke through the enemy lines alone, and the units broken through fell into Disarray.
+@13164
+Before the army surrounding <place0.ｫ>, <officer0.ﾚ> stood alone in the way.
+@13165
+Come at me, if you do not value your life!
+@13165.1
+No one passes here unless they break my spear!
+@13165.2
+Who will face <officer0.ﾚ>?
+@13166
+\nAll Courage\n
+@13167
+Struck with fear by <officer0.ﾚ>'s might, the units surrounding <place0.ｫ> fell into Disarray.
+@13168
+<officer0.ﾚ>, a prisoner of the <force0.ﾇ> army, flatly refused to surrender and was executed.
+@13169
+<officer0.ﾚ>, a prisoner of the <force0.ﾇ> army, died of battle wounds.
+@13170
+\nVictory Ending\n
+@13171
+\nDefeat Ending\n
+@13172
+Ha ha ha, how splendid! I am master of the Central Plain. I owe it all to <officer1.ﾚ>.
+@13173
+<officer1.ﾚ>, <officer2.ﾚ> is not our only enemy. \p <officer3.ﾚ> in the north, <officer4.ﾚ> in the south... strong foes still remain.
+@13174
+Ah, so they do. We must not lose this momentum. I will give the order at once. \p <officer1.ﾚ>, with you at my side I fear nothing. I am counting on you.
+@13175
+History had a new leading role. Having beaten <officer0.ﾚ> and taken the Central Plain, <officer1.ﾚ> won victory after victory, north and south. \p <officer1.ﾚ> always heeded <officer2.ﾚ>, and <officer2.ﾚ> never once failed that trust. \p Their bond was handed down to later ages as a model for lord and vassal.
+@13176
+It was 199 AD, the fourth year of Jian'an under the Han. <officer0.ﾚ> fought on against <officer1.ﾚ>, but remained a small force in a corner of the Central Plain. \p <officer1.ﾚ> had beaten <officer2.ﾚ>, <officer3.ﾚ> and others and held nearly all of the Central Plain. \p In the north, <officer4.ﾚ> had beaten <c25>Gongsun Zan</c> and was even stronger than <officer1.ﾚ>. The realm was falling to these two powers. \p <officer0.ﾚ>'s forces were no match for either. The only paths left were surrender or ruin. \p ...History's leading roles did not change.
+@13177
+See that, <officer1.ﾚ>! You fawned on Father, but you are no match for your elder brother! \p Had you not meddled, I would have given you some land. Repent in the next world!
+@13178
+The Yuan succession struggle ended in victory for the eldest son, <officer0.ﾚ>. \p <officer0.ﾚ> gathered the remnants of the Yuan clan and came to rule the north, if only in name. \p History records that even after the defeat at Guan Du, <officer1.ﾚ> was still stronger than <officer2.ﾚ>. \p But the fighting among themselves had reversed the balance of power. \p Before long, <officer2.ﾚ> would finish the war with <officer3.ﾚ> and invade the north again. \p As the last head of the great Yuan family, <officer0.ﾚ> was about to begin his fight...
+@13179
+It was 204 AD, the ninth year of Jian'an under the Han. The Yuan succession struggle had become a quagmire with no end in sight. \p The great Yuan family had once ruled the north and seemed about to take the realm. \p Now its might was gone, and the gap with its old rival <officer2.ﾚ> could no longer be closed. \p <officer2.ﾚ>, having finished the war with <officer3.ﾚ>, was about to invade the north again. \p Whether <officer1.ﾚ> or <officer0.ﾚ> won, the Yuan family had little time left...
+@13180
+See that, <officer1.ﾚ>! Father knew it would end like this. That is why he did not choose you. \p My foolish brother cost me time, but at last I can rebuild the House of Yuan. \p Watch over me, Father! With my own hands I will restore the glory of the Yuan!
+@13181
+The Yuan succession struggle ended in victory for the third son, <officer0.ﾚ>. \p <officer0.ﾚ> gathered the remnants of the Yuan clan and came to rule the north, if only in name. \p History records that even after the defeat at Guan Du, <officer1.ﾚ> was still stronger than <officer2.ﾚ>. \p But the fighting among themselves had reversed the balance of power. \p Before long, <officer2.ﾚ> would finish the war with <officer3.ﾚ> and invade the north again. \p As the last head of the great Yuan family, <officer0.ﾚ> was about to begin his fight...
+@13182
+Well done, all of you. The traitor's ambition is crushed, and peace in Jiang Dong is kept. \p That the great work of my father and brother was not lost in my time is all thanks to your efforts.
+@13183
+My lord, first let me congratulate you on the victory. \p But we must not let go of the upper hand we have won. We should advance at once. \p Half of the realm that <officer1.ﾚ> lost still lies before us.
+@13184
+Yes, yes, well said, <officer1.ﾝ>! \p I have given you full command of the army. Fight as you see fit.
+@13186
+With the defeat at Chi Bi, <officer0.ﾚ> lost his chance to unite the land forever. \p The <c25>Sun Quan</c> army, led by <officer1.ﾚ>, marched into <officer0.ﾚ>'s lands. After fierce fighting, it drove the <c25>Cao Cao</c> army out of southern <place0.ｨ>. \p But <officer1.ﾚ> himself died of the wounds he took in that fight, at the age of thirty-six. \p <officer2.ﾚ>, who later became emperor, always praised <officer1.ﾚ>'s grand strategy and mourned the brother-in-arms who died so young.
+@13187
+It was 210 AD, the fifteenth year of Jian'an under the Han. The <c25>Cao Cao</c> and <c25>Sun Quan</c> armies still faced each other across the Yangtze. \p The <c25>Sun Quan</c> army fought well against a foe several times its size, but could not close the gap in strength. \p In time, <officer0.ﾚ> trained a great navy and poured into Jiang Dong with all his might. The <c25>Sun Quan</c> army was helpless. \p War ravaged Jiang Dong, and the banners of Wu vanished from the land. History fell into the hands of the overwhelmingly strong.
+@13188
+Your Majesty, <c25>Wu</c> has been subdued. \p The wicked ruler has fallen. Now the people of Jiang Dong can live in peace.
+@13189
+You have done well. \p We have subdued <c25>Wu</c>, which even <officer1.ﾚ> of <c25>Wei</c> and <officer2.ﾚ> of <c25>Shu</c> could not. \p We are truly proud of your work, but seeing <c25>Wu</c> end so easily, We cannot help but feel torn.
+@13190
+If I may, it is said that a country first falls from within. \p <c25>Wu</c> also fell because its government was in disorder. \p I pray Your Majesty will go on ruling well and leave good counsel for your heirs.
+@13191
+Yes, that is why We learn from the mistakes of <c25>Wei</c> and reform the government. \p We ask you to go on supporting Us and Our heirs.
+@13192
+<c25>Jin</c> united the land that had split into the three kingdoms of <c25>Wei</c>, <c25>Shu</c> and <c25>Wu</c>. \p Having watched <c25>Wei</c> weaken its imperial family and destroy itself, <c25>Jin</c> made the imperial family strong. But this backfired. \p After <officer0.ﾚ>'s death, imperial princes broke away one after another. Amid the chaos, foreign peoples invaded, and <c25>Jin</c> fell. \p So the age passed to the Sixteen Kingdoms era. Another three hundred years would pass before the divided land was united again.
+@13193
+It was 280 AD, the first year of Taikang under the <c25>Jin</c>. A year had passed since the <c25>Jin</c> army attacked <c25>Wu</c>, but the <c25>Wu</c> stronghold still stood. \p <c25>Wu</c> was driven to the brink of ruin, but then something happened. \p Foreign peoples from the north swept south in great numbers and struck the <c25>Jin</c> army from behind. \p With most of its strength turned south, the <c25>Jin</c> army could hardly resist, and even the capital, <c25>Luo Yang</c>, fell. \p Unable to recover, <c25>Jin</c> perished before <c25>Wu</c> did. \p Without fulfilling its historic task of reuniting the land split into three kingdoms, <c25>Jin</c> came to an all too sudden end...
+@13194
+Lords who joined the alliance against <officer1.ﾚ>, you have done well. \p Now that the evil minister is gone, the day the House of Han regains its old glory cannot be far off. \p I ask you all to work together more than ever for the House of Han!
+@13195
+The alliance against <officer0.ﾚ> brought <officer0.ﾚ> down. The lords had fought in the name of restoring the Han, but each had his own aims. \p Some truly wanted the Han restored, some wished to remake the world themselves, some sought only their own ambitions. \p With such hidden hopes, the House of Han set out on a new path. \p In history, some thirty years passed from the rise of <officer0.ﾚ> to the fall of the Han. \p Would the alliance's victory make the life of the Han longer or shorter? \p The true test of <officer1.ﾚ>, leader of the alliance, was only beginning.
+@13196
+It was 192 AD, the fourth year of Chuping under the Han. The alliance against <officer0.ﾚ> greeted a new year without breaking <officer0.ﾚ>'s hold. \p The alliance was a match for the <c25>Dong Zhuo</c> army in strength, but its lords each had their own aims. \p Its leader, <officer1.ﾚ>, came from a great family that had given the court Excellencies for four generations, but he could not hold the lords together. \p And so the alliance began to fall apart, without bringing down <officer0.ﾚ>...
+@13197
+Well done, all of you. Now the Central Plain is ours.
+@13198
+<officer0.ﾚ> and <officer1.ﾚ>. At first, whichever of these two powers won was expected to rule the Central Plain. \p But the <force0.ﾇ> army suddenly stepped into their struggle, reaped the profit like the fisherman, and came out on top. \p <officer2.ﾚ> was a true general of wisdom and courage, yet the official history says little of him. \p Still, the tales of his valor were handed down, and many survive across the land to this day.
+@13199
+<officer1.ﾚ>, congratulations. Now the Central Plain is ours.
+@13200
+Yes, now we can restore the prestige of the Han court. It is all thanks to you. \p Nothing I could give you would ever repay you enough.
+@13201
+You are too kind. It is enough for me to have served you, <officer1.ﾚ>. \p Please go on loving the people and rule so that you prosper together with them.
+@13202
+I will. I am fortunate to have a general like you. \p <officer1.ﾚ>, you are a true warrior, a man among men!
+@13203
+<officer0.ﾚ> and <officer1.ﾚ>. At first, whichever of these two powers won was expected to rule the Central Plain. \p But the <force0.ﾇ> army suddenly stepped into their struggle and, through the deeds of <officer2.ﾚ> and others, came out on top. \p <officer2.ﾚ> was a true general of wisdom and courage, yet the official history says little of him. \p Still, the tales of his valor were handed down, and they bring color to the great scenes of the Three Kingdoms.
+@13204
+It was 203 AD, the eighth year of Jian'an under the Han. The struggle for the Central Plain grew ever more chaotic. \p Soon <officer0.ﾚ> in the south and <officer1.ﾚ> in the west joined the fight, and for decades a storm of civil war raged across the land. \p The court's authority was no longer worth using, and the people could only despair at a war that seemed to have no end.
+@13205
+It was the year <num0>. <officer0.ﾚ> had won the age of rival warlords and taken full control of the Central Plain. \p <officer0.ﾚ> then fought north and south, and after some years the banners of <officer0.ﾚ> covered the whole land. \p A new order ruled the world, and the name of a new dynasty was written on a page of history.
+@13206
+<place0.｢>'s Trust fell to <num0> (-<num1>),\nDraft Pool Growth to <num2> (-<num3>).
+@13207
+<place0.｢>'s Trust rose to <num0> (+<num1>),\nDraft Pool Growth to <num2> (+<num3>).
+@13210
+Two challenge scenarios have been added!\n- <call 60>\n- <call 70>
+@13211
+Lord <c25>Yuan Shao</c>, terrible news! Angered by the fall of the Han, the lords are leaving the alliance!
+@13212
+Ugh... How could this happen...
+@13213
+The alliance against <c25>Dong Zhuo</c> had vowed to restore the Han, but that chance was lost forever. Its reason to exist gone, the alliance fell apart.
+@13214
+Have we missed the chance of the southeast wind...? \p Had the conditions been right, I would have burned the enemy fleet. I must think of another plan.
+@13215
+There was a man called "an able minister in times of peace, a cunning hero in times of chaos." His name was Cao Cao, his courtesy name Mengde. Having failed to assassinate the strongman Dong Zhuo, he fled the capital Luo Yang and joined the coalition against him. Later he broke with its leader Yuan Shao and withdrew. Dong Zhuo, ironically, was killed by his own adopted son, Lu Bu, and power passed to Dong Zhuo's aides Li Jue and Guo Si. Cao Cao felt keenly how weak he still was. So he made Yan Province his base and gathered talent, awaiting his chance to rule the realm...
+@13216
+While Cao Cao was gathering talent in Yan Province, grievous news reached him. His father, Cao Song, had been killed in Xu Province by Tao Qian's men on his way to Yan. Bent on revenge, Cao Cao led a great army toward Xu under the banner "Avenge the wrong, wash away the grudge." Tao Qian pleaded that it had been his subordinates' crime and begged him to withdraw, but Cao Cao's fury would not be stilled. Terrified of the approaching army, Tao Qian called on the other lords for help. Yet fearing Cao Cao's might, not one of them would move. And then...
+@13217
+<c25>Tao Qian</c>, what grudge did you hold that you killed my father?!
+@13218
+Th-this is a misunderstanding. I never meant to have your father killed.
+@13219
+I will hear no excuses. Do you have any idea of my grief, of my rage?!
+@13220
+Ah, is there no one who will save me...?
+@13221
+My lord, while searching the area we found this.
+@13222
+Why, this is the <c25>Lu's Mirror</c> of legend.
+@13223
+Ho, ho, ho. What you have found is a treasure beyond compare.
+@13224
+Wh-who are you?! Where did you come from?
+@13225
+Do not treat it lightly... Ho, ho, ho.
+@13226
+He vanished... Hmm, how uncanny...
+@13227
+My lord, terrible news. Enemy reinforcements have appeared at <c25>Dong Wu</c>.
+@13228
+<c25>Cao Cao</c>, stop this pointless fighting.
+@13229
+Y-you are <c25>Liu Bei</c>. Stay out of my way!
+@13230
+Lord <c25>Cao Cao</c>, I, <c25>Guan Yu</c>, shall be your opponent.
+@13231
+Prepare yourself! <c25>Zhang Fei</c> of Yan is here!
+@13232
+I am <c25>Zhao Yun</c> of <c25>Chang Shan</c>. I come to aid Lord <c25>Tao Qian</c>.
+@13233
+Bah, what a nuisance. I will destroy you along with <c25>Tao Qian</c>!
+@13234
+I am grateful. So there are still men of virtue in this age of chaos.
+@13235
+They say <c25>Lu Bu</c> is marching on <c25>Pu Yang</c>. My lord, please return at once!
+@13236
+What? That <c25>Lu Bu</c>...
+@13237
+Make peace with the <c25>Tao Qian</c> army?
+@13238
+Throw away a battle I can win? Never!
+@13239
+It cannot be helped... Lord <c25>Tao Qian</c>, let us make peace here.
+@13240
+I am grateful. So you see this fight is pointless.
+@13241
+It galls me, but I give up on taking <c25>Xu</c>. We march on <c25>Pu Yang</c>!
+@13242
+Striking while my back was turned... <c25>Lu Bu</c>, I will not forgive this!
+@13243
+To defend <c25>Pu Yang</c> from <c25>Lu Bu</c>, <c25>Cao Cao</c> turned his army around, with a new fury in his heart...
+@13244
+Father... I have avenged you.
+@13245
+My lord, word has come that <c25>Pu Yang</c> has fallen.
+@13246
+Yes. I let my feelings rule me and lost precious land.
+@13247
+What was taken can simply be taken back. We still have <c25>Xu</c>.
+@13248
+You mean I should build my strength and press on along the path of conquest.
+@13249
+<c25>Cao Cao</c> made <c25>Xu</c> his base and set out to expand his power. Then came astonishing news...
+@13250
+Cao Cao defeated Tao Qian, avenging his father and taking Xu Province. But someone had been waiting for him to leave home: Lu Bu, who had betrayed Dong Zhuo and risen as a warlord. Cao Cao wanted to strike back at once for the loss of Pu Yang, but he could not leave Xu while remnants of Tao Qian's forces were still there. Reluctantly, he made a pact with Lu Bu. Then astonishing news arrived: Yuan Shu of Huai Nan had falsely proclaimed himself emperor. To show his own authority, Cao Cao resolved to crush him.
+@13251
+<c25>Yuan Shu</c>'s army is not to be taken lightly. With the forces we have, I am uneasy...
+@13252
+He is arrogant and has many enemies. Someone will surely come over to our side.
+@13253
+When that man appears, that is the moment to go on the attack.
+@13254
+We found this inside the castle.
+@13255
+Why, this is the famous <c25>Dragon Ring</c>.
+@13256
+Ho, ho, ho. Do not let that beautiful jade steal your heart.
+@13257
+My lord, that old man has appeared again!
+@13258
+Do not forget... Ho, ho, ho.
+@13259
+How strange. Do you mean to lead me astray?!
+@13260
+What is wrong? The soldiers' morale seems to be falling.
+@13261
+The flood has turned the ground to mud. The men keep getting stuck...
+@13262
+So that is why they are tired. This is bad.
+@13263
+My lord, reports say <c25>Shi Ting</c> is the treasury of the <c25>Yuan Shu</c> army.
+@13264
+I can just picture the face of that miser <c25>Yuan Shu</c> when he hears. Good, share it out among the soldiers.
+@13265
+How generous. Lord <c25>Cao Cao</c> is truly great.
+@13266
+Villain who falsely calls himself <c25>Emperor</c>, taste the halberd of <c25>Lu Bu</c>!
+@13267
+What? Enemy reinforcements?!
+@13268
+<c25>Sun Ce</c> is here! <c25>Yuan Shu</c>, I will have back the <c25>Imperial Seal</c> of the dynasty!
+@13269
+<c25>Yuan Shu</c>, it seems you have made a few too many enemies. Your head is mine!
+@13270
+Now there is nothing for it but to use that. If it is <c25>Lu Bu</c>...
+@13271
+<c25>Yuan Shu</c>, you are finished too. Prepare yourself!
+@13272
+W-wait! I have the <c25>Imperial Seal</c> here. I will give it to you if you let me go.
+@13273
+The <c25>Imperial Seal</c>? Truly?
+@13274
+H-here it is.
+@13275
+This is indeed the <c25>Imperial Seal</c> of the dynasty. Very well, I will withdraw.
+@13276
+Th-thank goodness... I hate to lose the <c25>Imperial Seal</c>, but my life is worth more.
+@13277
+<c25>Lu Bu</c> is pulling back? That man... I will not forgive this!
+@13278
+<c25>Lu Bu</c>, betraying us so easily...
+@13279
+If he keeps the <c25>Imperial Seal</c> and calls himself emperor just like <c25>Yuan Shu</c>...
+@13280
+I will not let him do any such thing! Gather the troops! We march against <c25>Lu Bu</c>.
+@13281
+When <c25>Cao Cao</c> invaded, <c25>Lu Bu</c> met him with his whole army. A battle fiercer than any before began.
+@13282
+To be so insolent as to try to become emperor... What a fool you are, <c25>Yuan Shu</c>.
+@13283
+With the defeat of this false emperor, the lords seem to recognize your power, my lord.
+@13284
+Not a bad first step on the path of conquest.
+@13285
+His power restored, <c25>Cao Cao</c> aimed ever higher. But a mighty enemy stood in his way...
+@13287
+Hurry the army! If we let the likes of <c25>Lu Bu</c> take <c25>Pu Yang</c>, we will be shamed for generations!
+@13288
+A fine attack that seized its chance. Hard to believe it was <c25>Lu Bu</c>'s plan.
+@13289
+Yes, he is not to be taken lightly... He may have an advisor.
+@13290
+We know who <c25>Lu Bu</c>'s advisor is. It is <c25>Chen Gong</c>, who was once in our camp.
+@13291
+So this scheme was <c25>Chen Gong</c>'s...
+@13298
+My lord, <c25>Qiao Xian</c> seems to be occupied by Yellow Turban remnants.
+@13299
+Leave them. What can those Yellow Turbans do now?
+@13300
+They say there is a man fighting that Yellow Turban army alone. What shall we do?
+@13301
+What? There is such a man?
+@13302
+Interesting. So <c25>Qiao Xian</c> has a hero like that...
+@13303
+Look at that great figure of a man. He is the one who drove off the Yellow Turbans alone.
+@13304
+Someone, bring that man to me.
+@13305
+At once.
+@13306
+Summoning me like this... Who are you?
+@13307
+I am <c25>Cao Cao</c>. Well, will you serve me?
+@13308
+The Yellow Turbans are beaten, and my task is done. I could ask for nothing better.
+@13309
+Curse you, <c25>Cao Cao</c>... I-it galls me...
+@13310
+Is the dream I entrusted to Lord <c25>Lu Bu</c> fated to vanish in a place like this...?
+@13311
+So we have finally beaten <c25>Lu Bu</c>. It took a long time...
+@13312
+A man like that will never appear again.
+@13313
+<c25>Lu Bu</c> is not our only enemy. It is too soon to rest easy.
+@13314
+I know that. Who do you take me for?
+@13315
+The death of the fierce <c25>Lu Bu</c> marked the dawn of a new age. But another man had his eye on <c25>Cao Cao</c>...
+@13316
+That was close. We barely held <c25>Pu Yang</c>, but...
+@13317
+We let <c25>Lu Bu</c> get away.
+@13318
+I will not leave it at this. Begin the pursuit at once!
+@13319
+As the <c25>Cao Cao</c> army fell upon them, the <c25>Lu Bu</c> army struck back desperately. A fierce battle unfolded.
+@13321
+<c25>Lu Bu</c> is a rat in a trap now. We will crush him in one blow.
+@13322
+But would a man like <c25>Chen Gong</c> shut himself in a castle with no plan?
+@13323
+All the more reason to destroy them before they make a move.
+@13324
+My lord, a sinister aura hangs over the north...
+@13325
+My lord, we found another one of these.
+@13326
+What is this... Oh, is this not the <c25>Bronze Pheasant</c>?
+@13327
+Ho, ho, ho. You even found the <c25>Bronze Pheasant</c>. What a lucky man you are.
+@13328
+My lord, he has appeared again!
+@13329
+Do not waste your luck... Ho, ho, ho.
+@13330
+Gone again... What is he after?
+@13331
+Wh-what is this strange army?!
+@13332
+Too soon to be surprised. Taste my blow!
+@13333
+Oh, reinforcements are here. We will sally out too!
+@13334
+These are <c25>Wuwan</c> soldiers. My lord, be careful.
+@13335
+You there, you are the <c25>Wuwan King</c>, are you not?\nFight me!
+@13336
+Such big talk.\nYou will be sorry!
+@13340
+Gwaaah!
+@13341
+You think the likes of you\ncan beat me?!
+@13347
+It galls me... To die in a place like this...
+@13348
+So we have finally beaten <c25>Lu Bu</c>.
+@13349
+A warrior truly worth a thousand men. Well fought.
+@13350
+My lord, terrible news. <c25>Yuan Shao</c> has defeated <c25>Gongsun Zan</c> and taken <c25>He Bei</c>.
+@13351
+<c25>Yuan Shao</c>'s next target will be me.
+@13352
+My lord!
+@13353
+There is no need to wait for him to attack. We will go and attack him!
+@13354
+For <c25>Cao Cao</c>, who sought the realm, <c25>Yuan Shao</c> was an enemy he could not avoid. <c25>Cao Cao</c> gathered his advisors to devise a plan.
+@13355
+We have finally beaten <c25>Lu Bu</c>.
+@13356
+He was a truly fearsome man.
+@13357
+Our next great enemy is <c25>Yuan Shao</c>. How will that man move...?
+@13358
+Terrible news. <c25>Liu Bei</c> has joined <c25>Yuan Shao</c>.
+@13359
+<c25>Liu Bei</c>, is it? An unwelcome man has appeared. This battle may come sooner than I thought.
+@13360
+<c25>Yuan Shao</c> stood before <c25>Cao Cao</c> as a mighty foe. <c25>Cao Cao</c> sought a way out through cunning.
+@13362
+Fire! It is spreading!
+@13363
+What is all this noise? Do not make a fuss over a fire in camp.
+@13364
+My lord, this is grave. <c25>Zhang Xiu</c> has rebelled.
+@13365
+What is going on? <c25>Zhang Xiu</c> only just surrendered.
+@13366
+<c25>Cao Cao</c>, how dare you make eyes at a woman of my family! You have shamed me!
+@13367
+So I was fooled by a man like this. We withdraw for now to regroup!
+@13374
+I will hold them here. Father, flee quickly!
+@13375
+Where is <c25>Cao Cao</c>? Where is he?!
+@13376
+Quiet, get back.
+@13377
+You mean to stand in my way?! Take this!
+@13378
+Gah!
+@13379
+C-<c25>Cao Ang</c>! <c25>Cao Ang</c>!
+@13380
+My lord, terrible news. Word has come that an army is marching from <c25>Xiang Yang</c>!
+@13381
+<c25>Xiang Yang</c>... The <c25>Liu Biao</c> army!
+@13382
+<c25>Cao Cao</c>, I will not let you have your way.
+@13383
+Oh, reinforcements! Everyone, reinforcements have come!
+@13384
+<c25>Cao Cao</c>, do not run!\nLeave your head behind!
+@13385
+If you want the <c25>Prime Minister</c>,\nyou must defeat me first!
+@13386
+Big words!\nTake a look at what I have here.
+@13387
+Th-that is my weapon!\nYou stole it?!
+@13388
+I-it galls me...\nIf only I had my weapon...
+@13389
+Tch, he got away.
+@13396
+<c25>Dian Wei</c>, this is your grave!
+@13397
+Even at the cost of my life,\nI will protect the <c25>Prime Minister</c>!
+@13398
+You think you can face me\nwithout a weapon?!
+@13401
+Ugh!
+@13402
+Gwahahaha!\nI have slain <c25>Dian Wei</c>!
+@13408
+Dian Wei's unit was wiped out.
+@13409
+My lord, I share your grief. To lose your eldest son, Lord <c25>Cao Ang</c>...
+@13410
+No. What I grieve for is the loss of <c25>Dian Wei</c>.
+@13411
+My lord, you thought so highly of <c25>Dian Wei</c>...
+@13412
+My own mistake cost that great warrior his life. No regret can ever be enough.
+@13413
+If <c25>Dian Wei</c> could hear those words, he would be glad.
+@13414
+I will not let his death be in vain. I will see the path of conquest through.
+@13415
+After betraying <c25>Cao Cao</c>, <c25>Zhang Xiu</c> vanished from sight. <c25>Cao Cao</c> went on along the road to the realm.
+@13416
+My lord, the death of Lord <c25>Cao Ang</c>... I do not know what to say...
+@13417
+<c25>Cao Ang</c> died in my place... For his sake too, I must press on along the path of conquest.
+@13418
+Still, that advisor, <c25>Jia Xu</c>... A fearsome man.
+@13419
+So there was still a talent like that in the world.
+@13420
+Rising above his grief, <c25>Cao Cao</c> set his sights on the realm. His next enemy was <c25>Yuan Shao</c> of <c25>He Bei</c>.
+@13422
+We will strike <c25>Cao Cao</c> at <c25>Le Ling</c>.
+@13423
+But <c25>Cao Cao</c>'s men are all fierce generals. It will not be easy.
+@13424
+Hmm, what to do...
+@13425
+The match for a lion is a tiger. We may have no tiger, but we do have a tiger's cub.
+@13426
+Well said. You mean to use that man.
+@13427
+Ho, ho, ho. Lord <c25>Cao Cao</c>, the end game is at hand.
+@13428
+Curse you, specter. You have appeared again.
+@13429
+Specter? How unkind. And I thought I would reward you for finding all my treasures.
+@13430
+A reward...?
+@13431
+I bestow virtue in Heaven's stead. Hyaah!
+@13432
+All officers of the <c25>Cao Cao</c> army now have maximum tactic mastery.
+@13433
+All soldiers of the <c25>Cao Cao</c> army now have maximum morale.
+@13434
+It cannot be... What happened?
+@13435
+Ho, ho, ho. That is all I can do. Now, Lord <c25>Cao Cao</c>, good fortune in battle.
+@13436
+W-wait. Will you serve me...? Ah, he has vanished.
+@13437
+My lord, terrible news. The <c25>Sun Ce</c> army is advancing from An Ping.
+@13438
+Is that true?! Why is <c25>Sun Ce</c> in a place like that?!
+@13439
+You fool, <c25>Cao Cao</c>! I read your moves and called him here from <c25>Jiang Dong</c>.
+@13440
+Curse you, <c25>Yuan Shao</c>. Such a cheap trick!
+@13441
+My lord, the units of <c25>Yuan Tan</c>, <c25>Yan Liang</c> and <c25>Wen Chou</c> seem to be marching on <c25>Bei Hai</c>.
+@13442
+Calm down! What can <c25>Yuan Shao</c>'s son do?
+@13443
+<c25>Cao Cao</c>, you are all talk. Your soldiers are in a panic.
+@13444
+Grr, if you insist on talking... Scatter them!
+@13445
+So you are <c25>Guan Yu</c>!\nLet me see how good you are!
+@13446
+That confidence of yours\nwill be the death of you!
+@13451
+Ugh...\nThat I should lose...
+@13452
+Your arrogance was your undoing.
+@13457
+<c25>Guan Yu</c>, wait!\nI will avenge my comrade, <c25>Yan Liang</c>!
+@13458
+I do not run or hide!
+@13462
+Go and join <c25>Yan Liang</c>!
+@13469
+<c25>Yuan Shao</c> and I often used to talk about winning the realm.
+@13470
+Now that you mention it, my lord, you and <c25>Yuan Shao</c> were old friends.
+@13471
+<c25>Yuan Shao</c> said he would take <c25>He Bei</c> and win the realm from there. I said talent was what mattered.
+@13472
+So your view was the right one, my lord.
+@13473
+For the sake of the fallen <c25>Yuan Shao</c> too, I must win the realm.
+@13474
+After that, <c25>Cao Cao</c> held sway over the realm. From that time on, the world entered a new age.
+@13475
+Yuan Shao of Ji Province and his army were in high spirits, for they had defeated the army of Gongsun Zan, the famous general of You Province, after a fierce struggle. With He Bei now pacified, Yuan Shao's next target was Cao Cao, said to be the man closest to ruling the realm. At this time, too, Liu Bei, driven out by Cao Cao, came to Yuan Shao seeking protection. Guan Yu and Zhang Fei joined Yan Liang and Wen Chou in his camp. With Liu Bei's forces added, the Yuan Shao army was a match for Cao Cao's. His confidence growing, Yuan Shao at last resolved to crush Cao Cao.
+@13476
+Now is the time to finish <c25>Cao Cao</c> for good.
+@13477
+Please wait. Attacking <c25>Cao Cao</c> right now would put us at a disadvantage.
+@13478
+Lord <c25>Yuan Shao</c>, if you leave <c25>Cao Cao</c> be, you will lose the trust of the realm.
+@13479
+I too believe <c25>Tian Feng</c> is right.
+@13480
+Say no more... My mind is made up. Now, we march!
+@13491
+Forward! We fight on the side of the <c25>Yuan Shao</c> army.
+@13492
+My lord! A <c25>Wuwan</c> army has appeared.
+@13493
+What?! <c25>Yuan Shao</c>, you dragged the <c25>Wuwan</c> into this!
+@13494
+Welcome reinforcements indeed!
+@13495
+You have a fine face on you.\nWill you fight me?
+@13496
+Gladly!

@@ -1,0 +1,560 @@
+@1500
+History of Women
+@1502
+Annals of Lu Buwei
+@1504
+Wu Yue's Annals
+@1506
+Huai Nan Zi
+@1508
+Analects
+@1510
+Books of Poetry
+@1512
+Book of History
+@1514
+Book of Changes
+@1516
+Book of Rites
+@1518
+Lao Tzu
+@1520
+Zhuang Zi
+@1522
+The Commentaries
+@1524
+Treatise on Society
+@1526
+Treatise on Chance
+@1528
+Treatise on Times
+@1530
+Treatise on Policy
+@1532
+Treatise on Magic
+@1534
+Treatise on Seasons
+@1536
+Classic of Filial Piety
+@1538
+Treatise on War
+@1540
+Map of Western Shu
+@1542
+Map of Nanman
+@1544
+Books of Healing
+@1546
+Hua Tuo's Journal
+@1548
+Book of Herbs and Healing
+@1550
+Book of Illusions
+@1552
+Way of Peace
+@1554
+Canon of Sea and Mountain
+@1556
+Imperial Seal
+@1558
+Awards of Valor
+@1560
+Bronze Pheasant
+@1562
+Feather Fan
+@1564
+He Shi Jade
+@1566
+Kneeling Lady
+@1568
+Boshan Censer
+@1570
+Dragon Vase
+@1572
+Gold Vase
+@1574
+Bull Lantern
+@1576
+Faerie Stone
+@1578
+Dragon Ring
+@1580
+Lacquered Kettle
+@1582
+Blue Vase
+@1584
+Abacus
+@1586
+Wine Cup
+@1588
+Tea
+@1590
+Lu's Mirror
+@1592
+Gold Earrings
+@1594
+Scent Pouch
+@1596
+Zither
+@1598
+Kusanagi Sword
+@1600
+Eastern Horsebow
+@1602
+Gold Lance
+@1604
+Fanged Scimitar
+@1606
+Elephant Whip
+@1608
+Ginseng
+@1610
+Olive Charm
+@1612
+Olive Charm
+@1614
+Olive Charm
+@1616
+Olive Charm
+@1618
+Olive Charm
+@1620
+Olive Charm
+@1622
+Peony Charm
+@1624
+Peony Charm
+@1626
+Peony Charm
+@1628
+Peony Charm
+@1630
+Peony Charm
+@1632
+Peony Charm
+@1634
+Horse Charm
+@1636
+Horse Charm
+@1638
+Horse Charm
+@1640
+Horse Charm
+@1642
+Horse Charm
+@1644
+Horse Charm
+@1646
+Carp Charm
+@1648
+Minister Charm
+@1650
+Minister Charm
+@1652
+Minister Charm
+@1654
+Minister Charm
+@1656
+Minister Charm
+@1658
+Minister Charm
+@1660
+Minister Charm
+@1662
+Minister Charm
+@1664
+Minister Charm
+@1666
+Minister Charm
+@1668
+Minister Charm
+@1670
+Minister Charm
+@1672
+Minister Charm
+@1674
+Minister Charm
+@1676
+Minister Charm
+@1678
+Advisor Charm
+@1680
+Advisor Charm
+@1682
+Advisor Charm
+@1684
+Advisor Charm
+@1686
+Advisor Charm
+@1688
+Advisor Charm
+@1690
+Advisor Charm
+@1692
+Advisor Charm
+@1694
+Advisor Charm
+@1696
+Advisor Charm
+@1698
+Advisor Charm
+@1700
+Advisor Charm
+@1702
+Star Charm
+@1704
+Star Charm
+@1706
+Star Charm
+@1708
+Avatar Charm
+@1785
+Emperor
+@1787
+King
+@1789
+Duke
+@1791
+Grand Marshal
+@1793
+Grand General
+@1795
+Household General
+@1797
+Governor
+@1799
+Lt. Governor
+@1811
+Ahui
+@1812
+Nan
+@1815
+Wei
+@1816
+Zhao
+@1817
+Hongsi
+@1819
+Yi
+@1820
+Ji
+@1821
+Jibo
+@1823
+Yin
+@1824
+Shang
+@1827
+Yin
+@1828
+Damu
+@1831
+Yin
+@1832
+Mo
+@1833
+Siqian
+@1835
+Yu
+@1836
+Jin
+@1837
+Wenze
+@1839
+Yu
+@1840
+Quan
+@1843
+Wei
+@1844
+Guan
+@1845
+Boyu
+@1847
+Yuan
+@1848
+Yi
+@1849
+Boye
+@1851
+Yuan
+@1852
+Yin
+@1855
+Yan
+@1856
+Yu
+@1857
+Wenping
+@1859
+Yuan
+@1860
+Xi
+@1861
+Xianyi
+@1863
+Yan
+@1864
+Rou
+@1867
+Yuan
+@1868
+Shu
+@1869
+Gonglu
+@1871
+Yuan
+@1872
+Shang
+@1873
+Xianfu
+@1875
+Yuan
+@1876
+Shao
+@1877
+Benchu
+@1879
+Yan
+@1880
+Xiang
+@1883
+Yuan
+@1884
+Tan
+@1885
+Xiansi
+@1887
+Yan
+@1888
+Pu
+@1891
+Yuan
+@1892
+Yao
+@1895
+Wang
+@1896
+Wei
+@1899
+Wang
+@1900
+Yun
+@1901
+Zishi
+@1903
+Wang
+@1904
+Han
+@1907
+Wang
+@1908
+Ji
+@1909
+Boyu
+@1911
+Wang
+@1912
+Qi
+@1913
+Kongshuo
+@1915
+Wang
+@1916
+Kuang
+@1917
+Gongjie
+@1919
+Wang
+@1920
+Ye
+@1923
+Wang
+@1924
+Jing
+@1925
+Yanwei
+@1927
+Wang
+@1928
+Kang
+@1931
+Wang
+@1932
+Hun
+@1933
+Xuanchong
+@1935
+Wang
+@1936
+Can
+@1937
+Zhongxuan
+@1939
+Wang
+@1940
+Xiu
+@1941
+Shuzhi
+@1943
+Wang
+@1944
+Rong
+@1945
+Junchong
+@1947
+Wang
+@1948
+Su
+@1949
+Ziyong
+@1951
+Wang
+@1952
+Jun
+@1953
+Shizhi
+@1955
+Wang
+@1956
+Xiang
+@1957
+Xiuzheng
+@1959
+Wang
+@1960
+Shen
+@1961
+Chudao
+@1963
+Wang
+@1964
+Shuang
+@1965
+Ziquan
+@1967
+Wang
+@1968
+Zhong
+@1971
+Wang
+@1972
+Chang
+@1973
+Wenshu
+@1975
+Wang
+@1976
+Tao
+@1979
+Wang
+@1980
+Dun
+@1983
+Wang
+@1984
+Mai
+@1987
+Wang
+@1988
+Ping
+@1989
+Zijun
+@1991
+Wang
+@1992
+Fu
+@1993
+Guoshan
+@1995
+Wang
+@1996
+Men
+@1999
+Wang
+@1750
+Item
+@1751
+Item
+@1752
+<empty>
+@1753
+Picture ID
+@1754
+Type
+@1755
+Type
+@1756
+Stats
+@1757
+Effect
+@1758
+Effect 1
+@1759
+Increase
+@1760
+Tactics
+@1761
+Tactics
+@1762
+Owner
+@1763
+Owner
+@1764
+Status ID
+@1765
+Area ID
+@1766
+Location
+@1767
+Colored Item
+@1768
+Colored Officer
+@1769
+Colored Tactic
+@1770
+Charm Flag
+@1771
+LDR
+@1772
+WAR
+@1773
+INT
+@1774
+POL
+@1775
+Foot
+@1776
+Horse
+@1777
+Horsebow
+@1778
+Bow
+@1779
+Navy
+@1780
+Siege
+@1781
+Protect
+@1782
+Schemes
+@1783
+Ploys
+@1784
+Owner / Location
+@1803
+Title
+@1804
+Title
+@1805
+<empty>
+@1806
+Rapport Up
+@1807
+Repute
+@1808
+Command
+@1809
+Info
+@1810
+Force

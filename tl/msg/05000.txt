@@ -1,0 +1,704 @@
+@5355
+Prime Minister
+@5357
+Minister of Works
+@5359
+Supreme Commander
+@5361
+Minister of Interior
+@5363
+Grand Commander
+@5365
+Guard General
+@5367
+Cavalry General
+@5369
+Chariot General
+@5371
+Chancellor
+@5373
+Sub-chancellor
+@5375
+Guard Officer
+@5377
+Court Officer
+@5379
+E Off. (conquest)
+@5381
+S Off. (conquest)
+@5383
+W Off. (conquest)
+@5385
+N Off. (conquest)
+@5387
+Secretary General
+@5389
+Chief Secretary
+@5391
+Undersecretary
+@5393
+Court Counselor
+@5395
+E Off. (subjugation)
+@5397
+S Off. (subjugation)
+@5399
+W Off. (subjugation)
+@5401
+N Off. (subjugation)
+@5403
+Jnr Minister
+@5405
+Chief of Records
+@5407
+Finance Advisor
+@5409
+Jnr Prefect
+@5411
+E Off. (defense)
+@5413
+S Off. (defense)
+@5415
+W Off. (defense)
+@5417
+N Off. (defense)
+@5419
+Security Chief
+@5421
+Commandant
+@5423
+Records Officer
+@5425
+Fellow
+@5427
+E Commander
+@5429
+W Commander
+@5431
+Fore Commander
+@5433
+Rear Commander
+@5435
+Snr Advisor
+@5437
+City Officer
+@5439
+Attendant
+@5441
+Records Secretary
+@5443
+Off. (strategy)
+@5445
+Off. (defense)
+@5447
+Off. (prisoners)
+@5449
+Off. (negotiation)
+@5451
+Senior Secretary
+@5453
+Secretary
+@5455
+Jnr Secretary
+@5457
+Major
+@5459
+E Off. (might)
+@5461
+S Off. (might)
+@5463
+W Off. (might)
+@5465
+N Off. (might)
+@5467
+Administrator
+@5469
+Treasury Officer
+@5471
+Armory Officer
+@5473
+Snr Guard
+@5475
+Gatekeeper
+@5477
+Guard
+@5479
+Lieutenant
+@5481
+2nd Lieutenant
+@5483
+Senior Officer
+@5485
+Negotiator
+@5487
+Chief Retainer
+@5489
+Retainer
+@5491
+Colonel
+@5493
+Colonel
+@5495
+Colonel
+@5497
+Colonel
+@5499
+Colonel
+@5151
+Officer
+@5152
+Surname
+@5153
+Given Name
+@5154
+Officer
+@5155
+Style
+@5156
+<empty>
+@5157
+Face ID
+@5158
+Unique ID
+@5159
+Debut
+@5160
+Birth Year
+@5161
+Age
+@5162
+Service
+@5163
+Base
+@5164
+Base
+@5165
+Location
+@5166
+Force
+@5167
+Force
+@5168
+District
+@5169
+District
+@5170
+Former Force ID
+@5171
+Unit
+@5172
+Status
+@5173
+Status
+@5174
+Commander Flag
+@5175
+CMDR
+@5176
+Gender
+@5177
+Gender
+@5178
+LDR
+@5179
+WAR
+@5180
+INT
+@5181
+POL
+@5182
+Force 0 Rapport
+@5183
+Force 1 Rapport
+@5184
+Force 2 Rapport
+@5185
+Force 3 Rapport
+@5186
+Force 4 Rapport
+@5187
+Force 5 Rapport
+@5188
+Force 6 Rapport
+@5189
+Force 7 Rapport
+@5190
+Force 8 Rapport
+@5191
+Force 9 Rapport
+@5192
+Force 10 Rapport
+@5193
+Force 11 Rapport
+@5194
+Force 12 Rapport
+@5195
+Force 13 Rapport
+@5196
+Force 14 Rapport
+@5197
+Force 15 Rapport
+@5198
+Force 16 Rapport
+@5199
+Force 17 Rapport
+@5200
+Force 18 Rapport
+@5201
+Force 19 Rapport
+@5202
+Force 20 Rapport
+@5203
+Force 21 Rapport
+@5204
+Force 22 Rapport
+@5205
+Force 23 Rapport
+@5206
+Force 24 Rapport
+@5207
+Force 25 Rapport
+@5208
+Force 26 Rapport
+@5209
+Force 27 Rapport
+@5210
+Force 28 Rapport
+@5211
+Force 29 Rapport
+@5212
+Force 30 Rapport
+@5213
+Force 31 Rapport
+@5214
+Force 32 Rapport
+@5215
+Force 33 Rapport
+@5216
+Force 34 Rapport
+@5217
+Force 35 Rapport
+@5218
+Force 36 Rapport
+@5219
+Force 37 Rapport
+@5220
+Force 38 Rapport
+@5221
+Force 39 Rapport
+@5222
+Force 40 Rapport
+@5223
+Force 41 Rapport
+@5224
+Force 42 Rapport
+@5225
+Force 43 Rapport
+@5226
+Force 44 Rapport
+@5227
+Force 45 Rapport
+@5228
+Force 46 Rapport
+@5229
+Force 47 Rapport
+@5230
+Force 48 Rapport
+@5231
+Force 49 Rapport
+@5232
+LOY
+@5233
+Rapport
+@5234
+Rank
+@5235
+Command
+@5236
+Stipend
+@5237
+Lifespan
+@5238
+Health
+@5239
+Health
+@5240
+Kin ID
+@5241
+Parent
+@5242
+Child
+@5243
+Affinity
+@5244
+Honor
+@5245
+Ambition
+@5246
+Personality
+@5247
+Personality
+@5248
+Foot
+@5249
+Mastery
+@5250
+Horse
+@5251
+Mastery
+@5252
+Horsebow
+@5253
+Mastery
+@5254
+Bow
+@5255
+Mastery
+@5256
+Navy
+@5257
+Mastery
+@5258
+Siege
+@5259
+Mastery
+@5260
+Protect
+@5261
+Mastery
+@5262
+Schemes
+@5263
+Mastery
+@5264
+Ploys
+@5265
+Mastery
+@5266
+Tactics
+@5267
+Orders
+@5268
+Orders
+@5269
+Goal
+@5270
+Target
+@5271
+Terms
+@5272
+Strike
+@5273
+Assault
+@5274
+Melee
+@5275
+Sortie
+@5276
+Charge
+@5277
+Onslaught
+@5278
+Mounted
+@5279
+Running
+@5280
+Flying
+@5281
+Volley
+@5282
+Barrage
+@5283
+Arrowstorm
+@5284
+Ramship
+@5285
+Arrowship
+@5286
+Warship
+@5287
+Tower
+@5288
+Ram
+@5289
+Catapult
+@5290
+Elephants
+@5291
+Construct
+@5292
+Golems
+@5293
+Dismantle
+@5294
+Shield
+@5295
+Confuse
+@5296
+Trap
+@5297
+Cajole
+@5298
+Illusion
+@5299
+Taunt
+@5300
+Rally
+@5301
+Heal
+@5302
+Magic
+@5303
+Arrowrain
+@5304
+Arrowgale
+@5305
+Boarding
+@5306
+Storm Board
+@5307
+Pit
+@5308
+Fire
+@5309
+Whirlpool
+@5310
+Rockslide
+@5311
+Rockfall
+@5312
+Platform
+@5313
+Learned
+@5314
+Item
+@5315
+Flag Letter ID
+@5316
+Registered
+@5317
+ETA
+@5318
+Deployment
+@5319
+Colored Name
+@5320
+Colored Surname
+@5321
+Colored Given Name
+@5322
+Colored Courtesy Name
+@5323
+Colored Force
+@5324
+Colored District
+@5325
+Colored Facility
+@5326
+ETA
+@5327
+ETA
+@5328
+Rank
+@5329
+Rank
+@5330
+Rest
+@5331
+LOY
+@5332
+Orders
+@5333
+Target
+@5334
+Goal
+@5335
+ETA
+@5336
+LDR
+@5337
+WAR
+@5338
+INT
+@5339
+POL
+@5340
+LDR
+@5341
+WAR
+@5342
+INT
+@5343
+POL
+@5344
+LDR
+@5345
+WAR
+@5346
+INT
+@5347
+POL
+@5348
+LDR
+@5349
+WAR
+@5350
+INT
+@5351
+POL
+@5352
+Learned
+@5353
+Promotion
+@5354
+Edit
+@5000
+63
+@5003
+Male
+@5004
+64
+@5007
+Male
+@5008
+65
+@5011
+Male
+@5012
+66
+@5015
+Male
+@5016
+67
+@5019
+Male
+@5020
+68
+@5023
+Male
+@5024
+69
+@5027
+Male
+@5028
+70
+@5031
+Female
+@5032
+1
+@5035
+Female
+@5036
+2
+@5039
+Female
+@5040
+3
+@5043
+Female
+@5044
+4
+@5047
+Female
+@5048
+5
+@5051
+Female
+@5052
+6
+@5055
+Female
+@5056
+7
+@5059
+Female
+@5060
+8
+@5063
+Female
+@5064
+9
+@5067
+Female
+@5068
+10
+@5071
+Female
+@5072
+11
+@5075
+Female
+@5076
+12
+@5079
+Female
+@5080
+13
+@5083
+Female
+@5084
+14
+@5087
+Female
+@5088
+15
+@5091
+Female
+@5092
+16
+@5095
+Female
+@5096
+17
+@5099
+Female
+@5100
+18
+@5103
+Female
+@5104
+19
+@5107
+Female
+@5108
+20
+@5111
+Female
+@5112
+21
+@5115
+Female
+@5116
+22
+@5119
+Female
+@5120
+23
+@5123
+Female
+@5124
+24
+@5127
+Female
+@5128
+25
+@5131
+Female
+@5132
+26
+@5135
+Female
+@5136
+27
+@5139
+Female
+@5140
+28
+@5143
+Female
+@5144
+29
+@5147
+Female
+@5148
+30

@@ -1,0 +1,996 @@
+@11004
+\nHow to Play\n
+@11017
+\nReading the Info Screens\n
+@11032
+\nForces and Districts\n
+@11046
+\nMarching\n
+@11050
+\nRetreating\n
+@11053
+\nNavy\n
+@11054
+\nHolding Out\n
+@11061
+\nGifts\n
+@11068
+\nBuilding\n
+@11077
+\nPlots\n
+@11085
+\nSieges\n
+@11102
+\nThe Battle for <c25>Xia Pi</c>\n
+@11114
+Introduction
+@11120
+Domestic Affairs
+@11121
+Personnel
+@11122
+Building
+@11123
+Plots
+@11124
+Diplomacy
+@11125
+Appointments
+@11126
+Marching
+@11130
+The Aim?
+@11131
+Ending the Game
+@11132
+Map
+@11133
+Overview Map
+@11134
+Gold and Food
+@11135
+Commerce and Cultivation
+@11136
+1. Call and Move
+@11137
+2. Search and Employ
+@11138
+Units and Officers
+@11139
+1. Plot Tips
+@11140
+2. Raze and Raid
+@11141
+3. Alienate and Rumor
+@11142
+4. Mislead and Disrupt
+@11143
+5. Inspire and Rescue
+@11144
+What Is Diplomacy?
+@11145
+4. Reward and Award
+@11146
+5. Execute and Dismiss
+@11172
+\nRepairs\n
+@11188
+Repute
+@11190
+Keep in Mind!
+@11191
+3. Buy and Sell
+@11244
+Ranks
+@11260
+\nBattle of <c25>Xin Ye</c>: Introduction\n
+@11261
+\nBattle of <c25>Xin Ye</c>: Domestic Affairs\n
+@11262
+\nBattle of <c25>Xin Ye</c>: Preparations\n
+@11263
+\nBattle of <c25>Xin Ye</c>: Marching\n
+@11264
+\nBattle of <c25>Xin Ye</c>: The Siege\n
+@11301
+Training
+@11302
+1. Training Tips
+@11303
+Experience and Charms
+@11308
+Strategy Tips
+@11309
+What Is Experience?
+@11310
+What Are Charms?
+@11311
+1. Patrol Tips
+@11312
+Domestic Basics
+@11313
+2. Commerce and Cultivation
+@11314
+Population and Income
+@11315
+What Is the Market Rate?
+@11316
+4. Draft and Drill
+@11317
+What Is Morale?
+@11318
+What Is Durability?
+@11319
+Arrival?
+@11320
+Hold On!
+@11321
+1. Into Battle!
+@11322
+Declaring War?
+@11323
+2. Picking Officers
+@11324
+Picking Tips
+@11325
+3. Picking Tactics
+@11326
+What Is a Combo?
+@11327
+4. Picking a Formation
+@11328
+What Do They Do?
+@11329
+5. Changing Orders
+@11330
+Retreat When Needed
+@11331
+6. Holding Out
+@11332
+Home Ground?
+@11333
+1. Building Tips
+@11334
+What Is Demolish?
+@11335
+2. Build a Facility
+@11336
+Facilities Matter
+@11337
+3. Build Obstructions
+@11338
+Buying Time
+@11339
+Who Commands?
+@11340
+When to Use Them
+@11341
+Who Is the Target?
+@11342
+Protect Your Allies
+@11343
+Keys to Success
+@11344
+1. Diplomacy Tips
+@11345
+What Are Relations?
+@11346
+2. Gift Tips
+@11347
+3. Request Tips
+@11348
+4. Exchange Tips
+@11349
+Negotiate at Once
+@11350
+5. Ultimatum Tips
+@11351
+Choose Your Target
+@11352
+1. Delegation Tips
+@11353
+District Policy?
+@11354
+2. Appoint an Advisor
+@11355
+Useful Info
+@11356
+3. Appoint Ranks
+@11357
+Who Can Command
+@11358
+Loyalty to 100!
+@11378
+5. Repair Tips
+@11379
+TP?
+@11422
+<officer0.ﾚ> employed <officer1.ﾚ>.
+@11423
+<officer0.ﾚ> failed to employ <officer1.ﾚ>.
+@11424
+<officer1.ﾚ> employed the prisoner <officer0.ﾚ>.
+@11425
+<officer0.ﾚ> defected to <force0.ﾇ>.
+@11426
+<force0.ﾋ> District has run out of food.
+@11427
+<unit0.z> fell to 0 morale and was wiped out.
+@11428
+<place0.ｬ> is gone.
+@11429
+<unit0.z> was routed.
+@11430
+<officer0.ﾚ> answered <officer1.ﾚ>'s request.
+@11431
+<force0.ﾇ> canceled its request with <force1.ﾇ>.
+@11432
+<place0.?> completed in <place0.｢>.
+@11433
+<officer0.ﾚ>'s unit destroyed <place0.ｬ>.
+@11434
+<unit0.z> wiped out <force0.ﾇ>'s <officer0.ﾚ> unit.
+@11435
+<officer0.ﾚ> was taken prisoner by <force0.ﾇ>.
+@11435.1
+<officer0.ﾚ> and others captured by <force0.ﾇ>.
+@11436
+Captured <officer0.ﾚ> of <force0.ﾇ>.
+@11436.1
+Captured <officer0.ﾚ> and others of <force0.ﾇ>.
+@11437
+<officer0.ﾚ>'s unit is now engaged in battle.
+@11438
+<place0.ｬ> is now engaged in battle.
+@11439
+<officer0.ﾚ> returned to <place0.ｬ>.
+@11439.1
+<officer0.ﾚ> arrived at <place0.ｬ>.
+@11439.2
+<officer0.ﾚ> and others returned to <place0.ｬ>.
+@11439.3
+<officer0.ﾚ> and others arrived at <place0.ｬ>.
+@11440
+<officer0.ﾚ> learned <tactic0.a>.
+@11441
+Someone stole <officer0.ﾚ>'s <item0.C>.
+@11442
+The prisoner <officer0.ﾚ> has escaped.
+@11443
+A raid by unknown hands cut gold to <num0> (-<num1>).
+@11444
+<place0.ｬ> was razed by unknown hands.
+@11445
+<officer0.ﾚ>'s unit was misled and retreated.
+@11446
+<officer1.ﾚ>'s unit was disrupted by unknown hands.
+@11447
+<officer0.ﾚ>'s LDR rose to <num2> (+<num1>).
+@11447.1
+<officer0.ﾚ>'s WAR rose to <num2> (+<num1>).
+@11447.2
+<officer0.ﾚ>'s INT rose to <num2> (+<num1>).
+@11447.3
+<officer0.ﾚ>'s POL rose to <num2> (+<num1>).
+@11448
+<officer0.ﾚ> spread rumors against <force0.ﾇ>.
+@11449
+<officer0.ﾚ> alienated <officer1.ﾚ>.
+@11450
+<officer0.ﾚ> seized <officer1.ﾚ>'s <item0.C>.
+@11451
+<officer0.ﾚ> released the prisoner <officer1.ﾚ>.
+@11452
+<officer0.ﾚ> seized <num0> gold from <force0.ﾇ>.
+@11453
+<officer0.ﾚ> razed <place0.ｬ>.
+@11454
+<officer0.ﾚ> misled <officer1.ﾚ>'s unit.
+@11455
+<officer0.ﾚ> disrupted <officer1.ﾚ>'s unit.
+@11456
+<officer1.ﾚ> came to the rescue of <officer0.ﾚ>'s unit.
+@11457
+<officer1.ﾚ> inspired <officer0.ﾚ>'s unit.
+@11458
+<officer0.ﾚ> reportedly meets <force0.ﾇ> in secret.
+@11459
+<officer0.ﾚ> kept the damage to a minimum.
+@11460
+<officer0.ﾚ> saw through the tactic.
+@11461
+<officer0.ﾚ> calmed the confused troops.
+@11462
+<officer0.ﾚ> kept the formation in order.
+@11463
+The people of <place0.｢> welcome <force0.ﾇ>.
+@11464
+The people of <place0.｢> resist <force0.ﾇ>.
+@11465
+<force0.ﾇ> began building a <place0.?> in <place0.ｫ>.
+@11466
+<officer0.ﾚ> gave up on <str0>.
+@11467
+<officer0.ﾚ>'s unit cannot advance and retreats.
+@11468
+<officer0.ﾚ>'s unit cannot build and retreats.
+@11469
+<officer0.ﾚ>'s unit cannot transport and retreats.
+@11470
+<place0.ｬ> fell to 0 morale; its troops deserted.
+@11471
+<place0.ｬ> has fallen; the request is void.
+@11472
+<place0.ｬ> changed hands; the request is void.
+@11473
+<force0.ﾇ> was destroyed; the request is void.
+@11474
+<officer0.ﾚ>'s unit cannot build and stands by.
+@11475
+Transport raised the troops in <place0.ｫ> to <num0>.
+@11476
+<place0.ｬ> under construction is gone.
+@11477
+<officer1.ﾚ> rescued the prisoner <officer0.ﾚ>.
+@11478
+<officer0.ﾚ> was sniped by <officer1.ﾚ>: <str0>.
+@11479
+<officer0.ﾚ> was wounded: <str0>.
+@11480
+<officer0.ﾚ> failed to spread rumors against <force0.ﾇ>.
+@11481
+<officer0.ﾚ> failed to alienate <officer1.ﾚ>.
+@11482
+<officer0.ﾚ> failed to raid <place0.ｬ>.
+@11483
+<officer0.ﾚ> failed to raze <place0.ｬ>.
+@11484
+<officer0.ﾚ> failed to mislead <officer1.ﾚ>'s unit.
+@11485
+<officer0.ﾚ> failed to disrupt <officer1.ﾚ>'s unit.
+@11486
+<officer1.ﾚ>'s rescue of <officer0.ﾚ>'s unit cost men.
+@11487
+<officer0.ﾚ> failed to inspire <officer1.ﾚ>'s unit.
+@11488
+<officer0.ﾚ>'s unit retreated.
+@11489
+<officer0.ﾚ>'s unit retreated as ordered.
+@11491
+<officer0.ﾚ>'s unit retreated against orders.
+@11493
+<officer0.ﾚ>'s unit attacks as ordered.
+@11494
+<officer0.ﾚ>'s unit attacks against orders.
+@11495
+<officer0.ﾚ>'s unit retreats: no enemies nearby.
+@11497
+The prisoner <officer0.ﾚ> was employed by <force0.ﾇ>.
+@11498
+Saw through <force0.ﾇ>'s rumors.
+@11499
+Saw through <force0.ﾇ>'s attempt to alienate.
+@11209
+<c9>[Choose a Formation!]</c>\n The formation changes a unit's <c10>Mobility</c>, <c10>Offense</c>, <c10>Defense</c>, <c10>Destructive Power</c> (against structures) and more. Some formations are made for sieges only.\n\n You can also arrange the officers within the formation as you like. Officers in the <c10>front</c> are more likely to fight duels and to trigger tactics. Officers in the <c10>rear</c> are safer, but trigger tactics less often.
+@11210
+<c9>[Change Orders When Needed]</c>\n Press the <g F0BC> button on a unit in the field to change its orders. "<c10>Attack</c>" changes its target, "<c10>Advance</c>" changes where it is heading.\n\n Choose one of your own facilities with "<c10>Advance</c>" to make the unit retreat. If its troops run low or its morale drops, do not push your luck: pull back.
+@11211
+<c9>[Hold Your Facilities]</c>\n A facility falls when its troops reach 0. Always keep troops in your facilities.\n\n A facility's troops grow stronger when its commander has high <c10>Leadership</c>. A facility with no officer loses most of its attack strength, so keep at least one officer in each.\n\n The higher a facility's <c10>Durability</c>, the higher the <c10>Defense</c> of the troops inside.
+@11212
+<c9>[Avoid Careless Wars]</c>\n Once you attack a facility of another force, you have <c10>declared war</c>, and the relationship is hard to mend. Do not surround yourself with enemies: choose your targets carefully before you attack.
+@11213
+<c9>[Choose Your Officers Carefully]</c>\n Put fierce warriors you want in <c10>duels</c> in the front, and clever officers you want kept out of them in the middle or rear. An officer in the front will always be challenged to duels.\n\n To aim for a <c10>tactic combo</c>, team up <c10>officers with good affinity</c> and have them pick the same tactic.\n Giving one or two officers Scheme Tactics to set up the combo <c10>Scheme</c> -> <c10>enemy status ailment</c> -> <c10>attack tactics</c> also works well.
+@11214
+<c9>[Aim for Combos]</c>\n Put several officers with the same tactic in one unit and a <c10>combo</c> may occur. A <c10>combo</c> deals heavy damage to the enemy. When you face elite enemy troops, try to match your tactics.\n\n Facilities only trigger <c10>Horsebow</c>, <c10>Bow</c>, <c10>Scheme</c> (except traps) and <c10>Ploy</c> tactics. Choose these tactics when you attack an enemy facility.
+@11215
+<c9>[Pick the Right Tool for the Job]</c>\n Some formations have special effects. Understand them and choose your formation to suit the situation, and victory will follow.\n\n <c9>[Examples]</c>\n Best for defense... <c10>Guard</c>\n High Defense, resists status ailments\n\n To rout a large army with few troops... <c10>Wedge</c>\n Tactics combo easily
+@11216
+<c9>[Retreat in Good Order]</c>\n Retreat early. Pull back <c10>before the morale gauge turns red</c>. A unit loses morale while retreating too, and if its morale hits 0 before it reaches a facility, it is wiped out.
+@11217
+<c9>[Sometimes, Sally Forth...]</c>\n Around your own cities, morale does not drop and tactics trigger more easily.\n\n When the enemy attacks, build up morale with "<c10>Drill</c>" and strike once they are inside your territory. An enemy worn out by a long march may well be beaten. This is the stratagem of "<c10>meeting the weary with rested troops</c>".
+@11218
+<c9>[Groundwork Before War]</c>\n To build, select a facility and choose "<c10>Military</c>" -> "<c10>Build</c>".\n A new facility gives you a base inside enemy territory. You can "<c10>Drill</c>" inside it too, so you can strike the enemy city in top condition.\n\n An obstruction blocks the enemy's path and buys time.\n However, each area can hold only one facility and one obstruction you "<c10>Build</c>".
+@11219
+<c9>[Why Build Facilities]</c>\n They are stepping stones for taking enemy facilities. Inside, <c10>wounded troops recover</c>, and you can "<c10>Drill</c>" to raise morale.\n\n Units holding out in a Compound, Outpost or Fort trigger Bow tactics automatically. A Fort can also drop rocks. Facilities built around your own city act as a protective wall for it.
+@11220
+<c9>[Why Build Obstructions]</c>\n Placed on the enemy's line of march, they <c10>hold the enemy up</c>. While the enemy breaks through, its morale drops, making it easier to fight.\n If two routes lead to one of your cities, block one with an obstruction and the defense gets easier.
+@11221
+<c9>[When to Demolish]</c>\n Select an unneeded facility and choose "<c10>Facility</c>" -> "<c10>Demolish</c>".\n Tear down facilities you no longer need before the enemy can take them.
+@11222
+<c9>[The Race to Build]</c>\n The enemy knows the value of facilities too. If it starts building inside your territory, attack at once. <c10>Building units are weaker than normal marching units</c>, so you can drive them off.\n\n The enemy may also attack while you build. Keep reinforcements ready to march at any time to protect your building unit.
+@11223
+<c9>[Terrain and Obstructions]</c>\n Obstructions work well in rocky, mountainous land such as <c10>Yi Province</c> or the <c10>Nanman</c> lands. Even against a large army they buy time and narrow the routes, making the defense easier.
+@11224
+<c9>[War Is Not Only Fighting]</c>\n Choose "<c10>Plot</c>" at a facility with officers to launch all kinds of plots.\n Before any war, always use plots to keep your losses as low as possible.
+@11225
+<c9>[Damage Enemy Facilities]</c>\n "<c10>Raze</c>" lowers the <c10>Durability</c> of an enemy facility. Sometimes it burns <c10>food</c> as well.\n\n "<c10>Raid</c>" steals <c10>gold</c>. Sometimes it brings back other things too.\n If either one fails, <c10>the officer is wounded</c>.
+@11226
+<c9>[Sow Discord and Reap the Gains]</c>\n "<c10>Alienate</c>" drives a wedge between an <c10>officer and the ruler</c> of another force. If it works, the officer's loyalty drops, and an officer with low loyalty is easier to employ.\n\n "<c10>Rumor</c>" drives a wedge between <c10>two forces</c> and worsens their relations. With luck, the two may go to war.
+@11227
+<c9>[Confuse Enemy Units]</c>\n "<c10>Mislead</c>" sends an enemy unit a false order to <c10>retreat to where it came from</c>.\n "<c10>Disrupt</c>" <c10>breaks</c> an enemy unit's <c10>formation</c>. If it works, the unit falls into <c10>Disarray</c>: its abilities drop sharply and it cannot trigger tactics.\n\n Neither works if the target unit has an officer who chose the tactic "<c10>Shield</c>".
+@11228
+<c9>[Support Your Units]</c>\n A successful "<c10>Inspire</c>" makes an allied unit "<c10>Elated</c>". Its <c10>morale rises</c>, and so does its <c10>chance to trigger tactics</c> for a while.\n But when the elation ends, morale plunges, so pick the moment well.\n\n "<c10>Rescue</c>" sends <c10>3000</c> troops to an allied unit. It works best on a unit in trouble, and it also cures status ailments.
+@11229
+<c9>[Watch the Enemy's Abilities]</c>\n When plotting against a facility, look at <c10>the facility's commander</c>; against a unit, look at <c10>the unit's commander</c>. The more able the enemy commander, the harder the plot is to pull off.
+@11230
+<c9>[When to Use Them]</c>\n Use "<c10>Raze</c>" before a war. Send in officers with high War one after another and <c10>Durability</c> falls fast. Then send a "<c10>Ram</c>" unit, and the city is easily yours.\n\n "<c10>Raid</c>" is useful <c10>early in the game when gold is short</c>. Build up your strength with the stolen gold, then raid again... You weaken the enemy while you grow stronger.
+@11231
+<c9>[What Decides Success]</c>\n <c10>Alienate</c>... The target's Honor and affinity are key. An officer with low Honor, or poor affinity with the ruler of his force, falls for it easily.\n Honor cannot be seen in the game, but in "<c10>Historical</c>" play it follows the "<c10>Romance of the Three Kingdoms</c>".\n\n <c10>Rumor</c>... Fails easily when the target force has an <c10>Advisor with high Intelligence</c>. Pick forces with no Advisor.
+@11232
+<c9>[Rescue Your Units]</c>\n "<c10>Mislead</c>" can save an allied unit surrounded by a large army. Use it on units led only by <c10>officers who look dim</c>.\n\n Use "<c10>Disrupt</c>" on an enemy unit fighting your own. If it works, the enemy falls into <c10>Disarray</c> and the win comes easily.
+@11233
+<c9>[Tips for Success]</c>\n Have an officer with the tactic "<c10>Rally</c>" carry out "<c10>Inspire</c>": it succeeds more often.\n\n "<c10>Rescue</c>" is best done by an officer with high Leadership. If it fails, only a few troops, <c10>3000 or fewer</c>, are sent, and they will not help much.
+@11234
+<c9>[More Friends, Fewer Foes]</c>\n Choose "<c10>Diplomacy</c>" at a facility to open all kinds of talks.\n When you have gold or food to spare, use "<c10>Gift</c>" often to raise relations with the forces around you. However mighty you are, you cannot stand against enemies on every side.
+@11235
+<c9>[Build Trust With Others]</c>\n A successful "<c10>Gift</c>" raises relations. With good relations you are less likely to be attacked, and the force is more willing to accept a diplomatic "<c10>Request</c>".
+@11236
+<c9>[Use the Power of Others]</c>\n A successful "<c10>Request</c>" brings reinforcements from another force. When you face a huge enemy, sound out the forces around you.
+@11237
+<c9>[Win Back Your Prisoners!]</c>\n "<c10>Exchange</c>" wins back officers taken prisoner. The <c10>more able the prisoner</c>, the more gold is demanded. Sometimes an item is demanded instead.
+@11238
+<c9>[Avoid Needless Battles]</c>\n A successful "<c10>Ultimatum</c>" makes the enemy ruler your vassal and brings you some of his cities and officers. It needs a large gap in <c10>Repute</c> between you and the other force. It rarely works early in the game, so try it once your force has grown.
+@11239
+<c9>[Reading Relations]</c>\n Relations with other forces come in five states, best first:\n\n <c10>Trusted</c>... Full trust\n <c10>Amicable</c>... Will hardly ever attack\n <c10>Neutral</c>... Friend or foe, as diplomacy decides\n <c10>Uneasy</c>... May attack\n <c10>Hostile</c>... Enemies. Hard to mend
+@11240
+<c9>[Tips for Gifts]</c>\n 1. High <c10>relations</c> with the receiving force\n 2. High <c10>Politics</c> of the envoy\n 3. A large gift\n (for gold and food)
+@11241
+<c9>[Tips for Requests]</c>\n Relations with the force you ask (the target force) and geography both matter.\n\n 1. The <c10>target force</c> is on bad terms with <c10>the force holding the enemy facility</c>\n 2. Good relations with the target force\n 3. The enemy facility is <c10>close</c> to the target force's territory\n 4. High <c10>Politics</c> of the envoy
+@11242
+<c9>[Win Your Officers Back Fast!]</c>\n A captive officer's loyalty keeps falling. If one of yours is captured, use "<c10>Exchange</c>" quickly to get him back.\n\n Enemy officers you capture lose loyalty as well. Keep trying to "<c10>Employ</c>" them: they may open their hearts.
+@11243
+<c9>[Choose Whom to Warn]</c>\n An "<c10>Ultimatum</c>" fails against a ruler with high <c10>Ambition</c>. Ambition cannot be seen in the game, but heroes such as Cao Cao, Liu Bei, Sun Quan and Yuan Shao almost never yield.\n\n A failed "<c10>Ultimatum</c>" also lowers relations, adding to your enemies. Be careful.
+@11000
+If you lose all your cities, the game is over.
+@11001
+Welcome to the world of the Three Kingdoms! I will explain how the game flows and the basics.
+@11002
+This is my castle, <c25>Xin Ye</c>. It is small, with few people, but I am fond of it.
+@11003
+<c25>Xin Ye</c> has a mere 2000 soldiers... Boo hoo...
+@11005
+To rule cities, you must prepare your forces and build up your strength.
+@11006
+The period for these preparations is the "Strategy Phase". When "Strategy Phase" appears on screen, press the <g F0BC> button on a facility. The command menu opens, and here you can give your officers all kinds of commands. Time stands still during the Strategy Phase, so take your time.
+@11007
+When you have given your commands in the Strategy Phase, press the <g F0BE> button to go to the "Action Phase", where time really moves. In the Action Phase the commands set in the Strategy Phase are carried out as time passes: units and officers act on their orders. Of course, other forces carry out their commands at the same time. Watch closely what strategy the enemy chooses.
+@11008
+When you have given your commands in the Strategy Phase, press the <g F0BE> button to go to the "Action Phase", where time really moves. In the Action Phase the commands set in the Strategy Phase are carried out as time passes: units and officers act on their orders. Of course, other forces carry out their commands at the same time. Watch closely what strategy the enemy chooses.
+@11009
+In the Action Phase the commands set in the Strategy Phase are carried out. Units and officers act on their orders.
+@11010
+Of course, other forces carry out their commands at the same time. Keep an eye on the enemy's strategy.
+@11011
+When the next ten-day period begins, the Strategy Phase returns. You can give commands three times a month.
+@11012
+Now let's play. Press the <g F0BC> button on a city to open the command menu. You don't need to give any commands this time: look through them, then press the <g F0BD> button to close the menu. You may give commands if you like, but you can learn them by playing in the other tutorials. When you have finished looking, press the <g F0BE> button to end the Strategy Phase.
+@11013
+<c25>Xin Ye</c> is surrounded by enemies...
+@11014
+The commands are explained in detail in another tutorial.
+@11015
+Keep a close eye on my archrival, <c25>Cao Cao</c>!
+@11016
+You repeat this until China is united.
+@11018
+Here is how to read the game screen. Move the cursor onto a building on the map to see its information. The same goes for units. Next, here is what each building does.
+@11019
+Ports are key points on the water. To cross a river or the sea, you must pass through a port. Holding the ports cuts the enemy's routes of attack and makes it easier to plan your strategy.
+@11245
+<c9>[Leave It to a Viceroy!]</c>\n "<c10>Delegate</c>" creates and changes districts. The officer with the most <c10>Command</c> is chosen as the district's ruler, the "<c10>Viceroy</c>". Raise the rank of loyal officers you can trust.\n\n As your force grows, governing every city yourself gets hard. It is more efficient to let a Viceroy govern several cities.
+@11246
+<c9>[Heed Your Advisor]</c>\n "<c10>Advisor</c>" appoints or changes your Advisor. Officers with Intelligence of <c10>70 or more</c> can serve.\n\n The Advisor gives the ruler all kinds of advice. Always listen to it in diplomacy and when employing officers. The higher the Advisor's <c10>Intelligence</c>, the sounder the advice.
+@11247
+<c9>[Raise Loyalty!]</c>\n "<c10>Reward</c>" gives gold and "<c10>Award</c>" gives items to your officers. Their <c10>loyalty</c> rises, and loyal officers are less likely to betray you.\n\n "<c10>Confiscate</c>" takes an officer's item for yourself. But the officer's loyalty drops sharply.
+@11248
+<c9>[Farewell, Officer!]</c>\n A prisoner you "<c10>Execute</c>" never appears in the game again.\n\n "<c10>Dismiss</c>" sends <c10>your officers</c> away to roam free and releases <c10>prisoners</c>. A dismissed officer is hard to employ again. Releasing a prisoner raises relations with the prisoner's force.
+@11249
+<c9>[District Policies]</c>\n When you leave a district to a Viceroy, you can set its general policy.\n\n <c10>Delegate</c>... Marches when the time is right. Balanced domestic work.\n <c10>Develop</c>... Domestic work comes first.\n <c10>Conquer</c>... Frequent plots and marches. Ultimatums to the enemy force too.\n <c10>Seize</c>... Plots against the enemy facility, then attacks it hard.
+@11250
+<c9>[Watch the Start of the Strategy Phase]</c>\n When the "<c10>Strategy Phase</c>" begins, your Advisor sometimes passes on useful news.\n Enemy movements, hidden talents and items in the land, the lifespans of officers: the news covers all kinds of things.\n\n If you miss it, press the <g F0B8><g F0B9> buttons and choose "<c10>Overview Map</c>" to read it at your leisure.
+@11251
+<c9>[Grant Ranks!]</c>\n "<c10>Rank</c>" grants ranks to your officers. A higher rank raises the number of troops they can lead and their loyalty. It also raises the stipend you pay.\n\n Ranks are either "<c10>military</c>" or "<c10>civil</c>". Military ranks raise the troops an officer can lead; civil ranks raise abilities.\n The <c10>higher the ruler's court title</c>, the more ranks you can grant your officers.
+@11252
+<c9>[What Decides the Commander]</c>\n The officer with the most Command is made commander of a facility or unit automatically. Give officers with high Leadership high ranks to prepare them for war.\n\n The order of precedence:\n 1. The ruler and Viceroys come first\n 2. Most <c10>Command</c>\n 3. Highest <c10>military rank</c>\n 4. Highest <c10>Leadership</c>
+@11253
+<c9>[Loyalty to 100!]</c>\n Officers you lured away with "<c10>Employ</c>" start with lowish loyalty. As soon as they arrive at your facility, give them a "<c10>Reward</c>". Grant a "<c10>Rank</c>" at the same time to raise their loyalty even further.
+@11254
+<c9>[Execute or Dismiss?]</c>\n Even the most dutiful officer starts to waver <c10>after a long time in captivity</c>. Take your time trying to "<c10>Employ</c>" him. Or "<c10>Dismiss</c>" him once: a dismissed officer is grateful to you, and may switch sides if you "<c10>Employ</c>" him after he goes home.\n\n Some officers will never accept "<c10>Employ</c>", though. If such an officer is a threat, you may have no choice but to "<c10>Execute</c>" him.
+@11255
+Your unit is not after <c25>Lu Kuang</c>. Next Strategy Phase, press <g F0BC> on the unit and make <c25>Lu Kuang</c> its target.
+@11256
+At the start of the game, focus on domestic affairs. Whether for war or for diplomacy, you need national strength to match the other forces.\n This chapter explains how to carry out the commands that build that strength, "Employ", "Patrol", "Cultivate / Commerce" and "Search", and what they do.
+@11257
+Once domestic affairs have raised your strength, start preparing for war: put the gold and food you saved into your armies.\n This chapter explains how to carry out the commands to use before a war, "Draft", "Drill", "Repair" and "Gift", and what they do.
+@11258
+With the preparations done, it is time for war. Carry out "March" to send out your units. Give sound orders and pull victory to your side.\n In this chapter, an actual battle teaches you how to use the "March" command, what formations and tactics do, and how to change a unit's orders.
+@11259
+To scatter the other forces and unify the land, the key is to take cities quickly at the smallest cost.\n This chapter explains how to carry out "Build" and "Raze", what they do, and how to use siege weapons.
+@11265
+Good work!
+@11266
+Next it's my turn to show what I can do!
+@11267
+I won't lose next time!
+@11268
+See you in the real game!
+@11269
+Now I fear nothing!
+@11270
+"Know your enemy and know yourself, and you will not be in danger in a hundred battles."\n Master the basics and how to read the information, and unifying China is no idle dream.\n This chapter explains what you need to enjoy the game: the victory conditions, the flow of the phases, how to read the map and more.
+@11271
+The biggest factor in battle is "tactics". Triggering them well is the key question when you march.\n [1. Triggers in Front] Put officers with strong tactics or high War in the front.\n [2. Formation and Tactics] Each formation favors some tactics: plan the mix.\n [3. Aim for Combos] Officers with the same tactic can set off a combo.\n [4. Home Ground] Tactics trigger more easily near your own cities (a yellow ring shows around the unit).\n Keep at least these four points in mind, then find your own tricks as you play.
+@11272
+A unit is stronger when its commander has high Leadership. Before marching, use the "Rank" command to give high military ranks to officers with high Leadership.\n War decides the power of attack tactics and duel strength. Give officers with high War attack tactics and put them in the front.\n Intelligence decides the power of Ploy and Scheme tactics, and an officer with high Intelligence in a unit makes it harder to fall for plots. Put at least one such officer in the middle or rear.
+@11273
+A unit that is Confused or in Disarray loses most of its attack strength, and you cannot change its orders.\n Other forces know this well and will often use plots or the tactic "Confuse" on you. Countermeasures such as adding clever officers to your units matter.
+@11274
+A city's domestic values (Durability, Trust, Revenue...) fall day by day while it is under attack, and a long siege means a long recovery.\n A unit holed up in a city triggers only some tactics, such as Volley, Trap and Cajole, plus City Tactics.\n Unless you are clearly outmatched, it is better to leave the walls and meet the enemy in the field.
+@11275
+Diplomatic talks can also settle the fate of prisoners. The diplomatic "Exchange" trades gold, food or items for prisoners.\n When one of your officers is captured, send an envoy for an exchange before he is executed. Able officers come at a higher price, though.
+@11276
+In war, soldiers die or are wounded. The wounded heal in a facility, as those in <c25>Xin Ye</c> do every ten days.
+@11277
+To gather soldiers, use "Draft". Press the <g F0BC> button on <c25>Xin Ye</c> to give the order.
+@11278
+This time, under "Facility"...
+@11279
+choose "Draft".
+@11280
+The officers you choose decide how many troops you can draft; the more officers, the better the result.\n Drafting costs gold for every soldier, and afterwards every soldier eats food.\n "Draft" is a costly command.
+@11281
+After that, press the <g F0BE> button to advance the turn. This time, repeat "Draft" until you have 18000 troops.
+@11282
+Keep an eye on food expenses when you draft: more soldiers eat more food.\n You can check your yearly food expense in Force Info.
+@11283
+Food expense is now about 2000 higher than before the draft. At the very least, make sure expense does not exceed income.\n You also cannot draft once the "Draft Pool" reaches 0. The Draft Pool grows in months 1, 4, 7 and 10.
+@11284
+Your standing with other forces is shown as "relations". From best to worst: "Trusted", "Amicable", "Neutral", "Uneasy", "Hostile". "Gift" raises relations.\n Press <g F0BC> on <c25>Xin Ye</c> and choose "Gift" under "Diplomacy". As the target, pick "<c25>Liu Biao</c>", who holds the land south of <c25>Xin Ye</c>.\n Next, the envoy and the gift. <c25>Xu Shu</c>, with his high Politics, will do as envoy. The more gold or food, the better. Press OK once your Advisor says it will succeed.\n This time, repeat "Gift" until relations with <c25>Liu Biao</c> reach "Trusted".
+@11285
+Now we march. The <c25>Lu Kuang</c> unit of the <c25>Cao Cao</c> army is coming from north of <c25>Xin Ye</c>. March against it. "Military" -> "March" opens the march screen.
+@11286
+First choose five officers. The commander is chosen automatically, in this order:\n 1. Ruler, Viceroy\n 2. Highest military rank (most Command)\n 3. Same rank: highest Leadership\n The commander's Leadership decides the unit's strength; War and Intelligence affect the power of tactics. Pick the ablest officers you can.\n Formation and positions are already set so you can march at once: leave them as they are this time.\n To change them, press the <g F0BA><g F0BB> buttons on the march screen for help and give it a try.
+@11287
+After pressing "OK", choose the unit to attack: the "<c25>Lu Kuang</c> unit" between <c25>Xin Ye</c> and <c25>Wan</c>.
+@11288
+The unit's route is shown: check it. Select the <c25>Lu Kuang</c> unit again to confirm.\n Leave the last setting, the policy, as it is.\n That completes the march order. Press the <g F0BE> button to advance time: the war begins in the Action Phase.
+@11289
+To bring an officer who serves no force into your service, use the "Employ" command. Here is how to do it.\n To give a command, first select a facility. Press the <g F0BC> button on <c25>Xin Ye</c> and the commands appear.
+@11290
+"Employ" is under "Personnel". Choose "Personnel".
+@11291
+Now choose "Employ".
+@11292
+The Employ screen opens. Choose one officer to carry it out and press "OK".\n Anyone will do, but the higher his Politics, the better the chance of success.\n <c25>Xu Shu</c> is the only possible target, so he is already selected.
+@11293
+"Employ" is now ready. It happens in the Action Phase, so press the <g F0BE> button to advance time. Let's try it.
+@11294
+To build up your strength, start by growing the population: raise the city's reputation (Trust) to draw people in.\n "Patrol" is the key command for raising Trust. When Trust rises, the population grows every season (months 1, 4, 7 and 10), and so does the city's income.
+@11295
+This time, press "Facility" in the commands...
+@11296
+and choose "Patrol".
+@11297
+You can choose up to five officers; the more, the more Trust rises. If you can spare the gold, send all five.
+@11298
+"Patrol" can be ordered only once a turn. This time, repeat it until Trust reaches 500.
+@11299
+Raising Revenue and Harvest improves your force's balance: income minus officers' stipends (gold) and soldiers' rations (food). Check it in Force Info.
+@11300
+If you have too many officers or soldiers for your income, for example, your balance goes negative.\n Raise each city's Revenue and Harvest regularly and keep your balance in the black.
+@11304
+<c9>[Train Your Officers]</c>\n Want to raise an officer's stats and tactics as you please? Then use "<c10>Train</c>".\n\n "<c10>Train</c>" spends training points to <c10>raise an officer's stats and tactics freely</c> (learning a tactic takes some mastery; tactics that can be learned are marked "<g F0DA>" in the list).\n Make your favorite officer a mighty warrior, or lift the stats of your whole force. Train them any way you like.
+@11305
+<c9>[What Are Training Points?]</c>\n Training officers takes "<c10>training points</c>".\n Taking a city, port or gate earns many of them, and more still if you take it quickly. Lower its Durability with plots before you attack and aim for a short fight.\n They are also earned by a successful "<c10>Ultimatum</c>", <c10>luring away enemy commanders</c>, the "<c10>Exchange</c>" or "<c10>Dismiss</c>" of prisoners, tactic <c10>combos</c> and more, and sometimes in <c10>events</c>.
+@11306
+<c9>[What Is Experience?]</c>\n To raise an officer's stats with "<c10>Train</c>", he must first gather "<c10>experience</c>" to raise his stat caps.\n "<c10>Experience</c>" grows when he carries out commands. When it passes a set value, the stat cap rises by 1.\n\n An officer who sits idle gains no "<c10>experience</c>", of course. Give the officers you want to train plenty of commands.
+@11307
+<c9>[What Are Charms?]</c>\n An officer holding a "<c10>Charm</c>" item gains <c10>about three times</c> the experience or mastery when carrying out commands.\n\n Which stat's experience or which class's mastery rises depends on the charm. Give the officers you train charms that suit the stats and tactics you want to raise.
+@11359
+Check the command menu, then press the <g F0BE> button to continue.
+@11360
+Check how to move around the map, then press the <g F0BE> button to continue.
+@11361
+Bring Xu Shu into your service with Personnel "Employ".
+@11362
+Raise Trust to 500 with Facility "Patrol".
+@11363
+Raise Revenue and Harvest to 200 with "Commerce" and "Cultivate".
+@11364
+Bring Zhao Yun into your service with Personnel "Search".
+@11365
+Raise your troops to 18000 with Facility "Draft".
+@11366
+Raise morale to 95 with Facility "Drill".
+@11367
+Raise Durability to 500 with Facility "Repair".
+@11368
+Raise relations with Liu Biao to "Trusted" with Diplomacy "Gift".
+@11369
+Drive off the Lu Kuang unit with Military "March".
+@11370
+Press the <g F0BC> button on a unit and "Advance" to Xin Ye.
+@11371
+Intercept the Li Dian unit (Catapult) with half your troops.
+@11372
+Bring your prisoners to 0 with "Employ", "Execute" or "Dismiss".
+@11373
+Build a Camp between Xin Ye and Wan with Military "Build".
+@11374
+Lower the Durability of Wan with the plot "Raze".
+@11375
+Attack Wan with Rams and take it.
+@11376
+Take Xia Pi within six months.
+@11377
+You must have 98 or fewer custom officers to receive the "reward". Continue this chapter anyway?
+@11380
+Crush the Cao Ren unit in a pincer between Xin Ye and the Guan Yu unit.
+@11381
+Select all the officers with the <g F0BC> button, then press OK.
+@11382
+Choose "Personnel" -> "Employ".
+@11383
+Choose "Facility" -> "Patrol".
+@11384
+Choose "Facility" -> "Commerce" or "Cultivate".
+@11385
+Choose "Personnel" -> "Search".
+@11386
+Press the <g F0BE> button to move on to the Action Phase.
+@11391
+Choose Liu Biao.
+@11392
+Choose an officer with high Politics (Xu Shu).
+@11393
+Choose the gift (1000 to 2000 gold is about right).
+@11394
+The Liu Bei army is good at Foot tactics: Cross or Lure is recommended.
+@11395
+Put fierce warriors such as Guan Yu and Zhang Fei in the front.
+@11396
+Choose the ships (no change needed this time).
+@11397
+Choose "Military" -> "March".
+@11398
+Choose any five officers, then press OK.
+@11399
+No change needed this time (you may try it with HELP).
+@11400
+Set the troops (no change needed this time).
+@11401
+Press the <g F0BC> button on the Lu Kuang unit at the upper right.
+@11402
+Choose the Lu Kuang unit as the target.
+@11403
+Press OK as it is this time.
+@11404
+Advance time until the Lu Kuang unit is wiped out.
+@11405
+Leave Liu Bei in Xin Ye and march with Guan Yu, Zhang Fei, Xu Shu and others.
+@11406
+Give Guan Yu and Zhang Fei Melee, and Xu Shu Trap.
+@11407
+March with half your troops this time.
+@11408
+Press the <g F0BC> button on the Li Dian unit (Catapult unit).
+@11409
+Choose the Li Dian unit as the target.
+@11410
+Set the next orders to "Attack" this time.
+@11411
+Let's build north of <c25>Xin Ye</c> and south of <c25>Wan</c> (Bo Wang).\n (Follow the quick help as you go.)
+@11412
+Choose Camp.
+@11413
+Choose the area between Xin Ye and Wan (Bo Wang, upper right valley) with <g F0BC>.
+@11414
+Choose Bo Wang W.
+@11415
+Include Guan Yu or Xu Shu, who have learned Ram.
+@11416
+Choose Ram.
+@11417
+In a siege, Bow, Horsebow, Ploy and Scheme tactics trigger.
+@11418
+Choose Xin Ye.
+@11419
+Choose the area of Xin Ye (inside the border) with the <g F0BC> button.
+@11420
+Data cannot be edited in the tutorial.
+@11421
+Rules cannot be set in the tutorial.
+@11020
+Gates are important facilities too. A unit stationed in a gate recovers many of its wounded. Their Durability is high, so you can also hold out in one against a large army. Besides these there are buildings you can build yourself, such as camps and forts ("facilities"), and "obstructions" that block the enemy's advance.
+@11021
+The small map at the top right of the screen is the "Radar Map". Each force has its own color, so you can see the state of the land at a glance. Press the <g F0BC> button on the Radar Map to jump to that spot.
+@11022
+Now back to <c25>Xin Ye</c>. To move to a facility, the "Jump List" is handy. Open it with the <g F0B4> button, choose a facility and press the <g F0BC> button to jump there. The <g F0B0> and <g F0B2> buttons go through your own cities in turn: handy when giving commands in several cities.
+@11023
+Finally, the map. You can change the map display freely. Choose the map that is easiest to read for the situation and your aims.
+@11024
+Now let's play. This time, try moving around the map. Move the map cursor with the directional buttons or the left stick. Hold the <g F0BF> button while using them to scroll a screen at a time. The right stick moves the cursor on the Radar Map, for even smoother movement. When you have tried moving around the map, press the <g F0BE> button to go on to the Action Phase.
+@11025
+The port south of <c25>Xin Ye</c>, <c25>Long Zhong</c>!
+@11026
+<c25>Long Zhong</c>... I have a feeling I will be coming here many times.
+@11027
+This is the famous <c25>Hu Lao Gate</c>!
+@11028
+Right, jump to <c25>Bei Hai</c>!
+@11029
+So this is <c25>Bei Hai</c>, the easternmost land. What could lie beyond this sea...
+@11030
+Next, to the <c25>Nanman</c>!
+@11031
+So these are the <c25>Nanman</c> I have heard of... Whoa! What is that strange beast?
+@11033
+A ruler, his officers and the cities he rules: all of these together are called a "force".
+@11034
+When your force grows large and hard to manage as a whole, you can leave the government of cities to a Viceroy. This is called "Delegate". The cities and troops left to a Viceroy act on their own as one "District".
+@11035
+The top left of the screen shows the gold and food of the District the ruler belongs to. If the gold or food value turns red, it means you will run out before the next income arrives. Early in the game, gold and food are always short. Follow the tutorials in the next chapters and work first on building up your nation.
+@11036
+Finally, "Repute". Every force has a value called "Repute", which stands for the people's trust in it and its fame. Repute rises when you govern for the people and when you rule many cities. As Repute grows, your court title rises too. At the maximum, 1000, you may even become emperor... You can check Repute at any time under Force Info.
+@11037
+Now, let's take just a quick look at war.
+@11038
+My force is still small next to <c25>Cao Cao</c>'s... But my officers are a mighty help!
+@11039
+I value honor more than my three meals a day! The champion of He Dong, <c25>Guan Yunchang</c>, that's me!
+@11040
+I love wine more than my three meals a day! The wild beast of Zhuo, <c25>Zhang Yide</c>, that's me!
+@11041
+... Wait, there's only the two of you?!
+@11042
+When there is only one District, the force and the District are the same. That is where we stand now.
+@11043
+One day I too may be emperor... Heh heh... N-no, no! I will strive to restore the Han!
+@11044
+Well done. This ends this chapter of the tutorial. The commands and how to wage war are explained in the other tutorials. Be sure to play them too.
+@11047
+I, <c25>Xu Shu</c>, will show you step by step how to march out!
+@11048
+You have marched out! Now, on to the next step!
+@11049
+Let us march out at once!
+@11051
+About "mobility" and "morale": Each unit has a mobility: the higher it is, the sooner the unit reaches its goal. Mobility depends on the formation. Each unit also has its morale, which affects its offense and defense. Drill raises morale. Morale slowly drops while a unit is in the field: on long campaigns, enter a friendly facility to restore it.
+@11052
+Hu Yang lies east of <c25>Xin Ye</c> (bottom right of the screen).
+@11055
+Cao Ren's unit from the north and Li Dian's from the east: 25,000 men in all. You lack the soldiers to meet both, and if you hold out, Li Dian's catapults are a threat. Split your soldiers in half: with one half form a unit under Guan Yu and march against Li Dian; keep the other half in the city to hold out against Cao Ren. The "Catapult" formation is weak in the field, so Guan Yu's unit should beat it. Then change its orders at once and bring it back to <c25>Xin Ye</c>. If <c25>Xin Ye</c> has held out against Cao Ren until Guan Yu returns, victory will be in sight.
+@11056
+I am worried about <c25>Xin Ye</c>.
+@11057
+We must hold <c25>Xin Ye</c> at all costs... It is all the land we have.
+@11058
+Now we are safe, even if Cao Cao attacks.
+@11059
+You have no intention of defending, it seems.
+@11060
+This ends the armament part of the tutorial. Early in the game, building up your strength is urgent: do it quickly while keeping an eye on the other forces. From the next chapter on, war begins at last. Be sure to enjoy it.
+@11062
+Hey, advisor! I'm itching for action. Let's pick a fight already!
+@11063
+Now, now, don't be so hasty. To stand up to <c25>Cao Cao</c>, we must first secure our rear...
+@11064
+<c25>Liu Biao</c>, as I expected. A man who understands.
+@11065
+Just like me! Now we can throw everything against the <c25>Cao Cao</c> army.
+@11066
+It seems he dislikes us...
+@11067
+Do you dislike <c25>Liu Biao</c>, my lord?
+@11069
+Facilities such as camps and outposts are your "bases" in war: there soldiers can rest and Drill to restore their morale. To make a facility, choose "Build" under "Military". As officers, choose "the 5 who will attack <c25>Wan</c>" later. As the structure, choose "Camp": when you need a stopover, as now, the cheap and quick "Camp" is best. Next, decide where to build the structure. This time...
+@11070
+Advisor! Now is the time to strike. Give the order to pursue!
+@11071
+Now, no haste... Let us torment <c25>Cao Ren</c> little by little.
+@11072
+Well done, everyone! Go and enjoy some wine!
+@11073
+Heh heh, we have a foothold for taking <c25>Wan</c>.
+@11074
+We should finish building before the enemy notices.
+@11075
+So they don't notice... Advance quietly...
+@11076
+Let us send a unit to build.
+@11078
+There are 8 plots in all, every one of them made to give you the edge in war. Use them boldly. This time, carry out "Raze" under "Plots". It lowers a city's Durability and makes it easier to attack. As "Target Facility" choose <c25>Wan</c>, north of <c25>Xin Ye</c>. As officers, choose ones with high War such as <c25>Zhang Fei</c> and <c25>Guan Yu</c>: it raises the chance of success. Then wait for the result in the Action Phase. This time <c25>Guan Yu</c> or <c25>Zhang Fei</c> may be in the camp. If so, press the <g F0BC> button on the camp, not on Xin Ye, to give the command.
+@11079
+<c25>Wan</c> looks well defended. How would you attack it, advisor?
+@11080
+To my eyes it is as good as naked! Lower its Durability a little more and <c25>Wan</c> will fall into your hands, my lord!
+@11081
+Heh heh, <c25>Wan</c> is in tatters.
+@11082
+The battle is as good as won... Now is the time to march out!
+@11083
+The plot failed... To think I chose the wrong man...
+@11086
+<c9>[Clear Conditions]</c> Take <c25>Wan</c> <c9>[Points]</c> 1. Tactics that work against facilities: "Bow Tactics" and "Ploy Tactics" 2. A facility falls when: - its Durability is 0 - <c25>Wan</c>'s troops are 0
+@11087
+With siege weapons such as the <c25>Ram</c>, which lowers a city's Durability, and the <c25>Tower</c>, strong against the soldiers defending a city, you can take cities with ease. This time, let's use the <c25>Ram</c>. Form a unit with "March", and be sure to put "<c25>Guan Yu</c>" or "<c25>Xu Shu</c>" in it: to use a siege weapon, the unit needs an officer who has learned that tactic, and both have learned <c25>Ram</c>. The rest is the same as before. March the <c25>Ram</c> unit out against <c25>Wan</c>, whose Durability is now low.
+@11088
+When you take a city, if your force's Repute is higher than that of the force that ruled it, the people welcome you and Trust rises. If your Repute is lower, Trust drops, and governing the city and its domestic affairs becomes hard. Always try to keep your Repute high.
+@11089
+Now we take <c25>Wan</c>! Are you ready?
+@11090
+You bet! I'm sick of waiting!
+@11091
+Put your backs into it!
+@11092
+Smash the gate!
+@11093
+Heh heh, <c25>Wan</c> is in our hands!
+@11094
+What is the matter? The people of <c25>Wan</c> await you, my lord!
+@11095
+Hooray! We took it!
+@11096
+Just as expected.
+@11097
+This is a sturdy castle.
+@11098
+One more push!
+@11099
+Their soldiers should start deserting soon.
+@11100
+The enemy has few troops left. Let us finish them in one stroke!
+@11101
+This ends the siege part of the tutorial. Use what you learned here and aim to "win efficiently". The next chapter moves the stage to the "<c25>Cao Cao</c> army" for a full review of everything so far. Be sure to play it too.
+@11103
+[Take <c25>Xia Pi</c>\nwithin 6 months]
+@11104
+In this chapter you play the <c25>Cao Cao</c> force. Your goal: take <c25>Xia Pi</c>, ruled by <c25>Lu Bu</c>, within 6 months. This time there will be no step-by-step explanations as before. Use what you have learned and play the way you like. Good luck!
+@11105
+At last we have <c25>Lu Bu</c> cornered!
+@11106
+But for <c25>Lu Bu</c> of all people to hole up in his castle... This will be a hard nut to crack.
+@11107
+My lord, building up our strength must come first. Order a "Draft" in every city!
+@11108
+<c25>Lu Bu</c>'s army is mighty. March from every city to <c25>Dong Wu</c> port and gather our officers and troops there.
+@11109
+To focus on the fight with <c25>Lu Bu</c>, it would be wise to make peace with our other neighbors.
+@11110
+This will be a long war. Our first task is to build facilities around <c25>Xia Pi</c>.
+@11111
+Congratulations! You have taken <c25>Xia Pi</c>. This completes the whole tutorial. Put what you have learned to use in the real game and enjoy "Romance of the Three Kingdoms IX with Power Up Kit"!
+@11112
+I'm afraid the custom officer list is full. Reduce it to 98 or fewer and try again.
+@11113
+Choose the explanation you want to see from the items on the right.
+@11115
+<c9>[Aim of the Game]</c> Uniting China is the victory condition. Destroy the other rulers and make your force the sole ruler of the land. You do not need to rule the cities of the foreign tribes. <c9>[How the Game Runs]</c> The game is made of the "<c10>Strategy Phase</c>" and the "<c10>Action Phase</c>". Decide your commands in the "<c10>Strategy Phase</c>" and let time pass in the "<c10>Action Phase</c>". To go to the "<c10>Action Phase</c>", press the <g F0BE> button on the map.
+@11116
+<c9>[Ending the Game]</c> To end the game midway, press the <g F0B8><g F0B9> buttons to open the menu and choose "<c10>End Game</c>". You can also "<c10>Save</c>" and "<c10>Load</c>" there. <c9>[Viewing Information]</c> Choose "<c10>Info Lists</c>" in the menu to see all kinds of information in lists.
+@11117
+<c9>[Jumping to Any Place]</c> The small map at the top right is the <c10>Radar Map</c>. Press the <g F0BC> button on the <c10>Radar Map</c> to jump to that spot. The right stick also moves the cursor on the Radar Map. The <g F0B4> button opens the <c10>Jump List</c>. It lists the facilities of your force: choose one to jump there. Press the <g F0B4> button again to switch to the unit list.
+@11118
+<c9>[Overview Map]</c> Choose "<c10>Overview Map</c>" in the menu (<g F0B8><g F0B9> buttons) to see a map of the whole land. You can also check the "<c10>Progress Reports</c>" shown during the "<c10>Action Phase</c>". Under "<c10>Settings</c>" in the menu you can adjust the <c10>cursor speed</c> on the map and show or hide the <c10>Radar Map</c> at the top right and the <c10>Boundaries</c> on the map.
+@11119
+<c9>[Gold and Food]</c> The top left of the screen shows the District's "<c10>gold</c>" and "<c10>food</c>". Gold comes in <c10>months 1, 4, 7 and 10</c>, food in <c10>month 7</c>. How much depends on the city's "<c10>Population</c>", "<c10>Revenue</c>" and "<c10>Harvest</c>". Without gold you cannot pay your officers' stipends, and their Loyalty drops. Without food the soldiers' morale drops and they slowly desert.
+@11127
+Super Three Kingdoms officer <officer0.ﾚ> has been registered!
+@11128
+We have entered a facility we did not plan to... Well, never mind.
+@11129
+We have entered a facility we did not plan to... Let us go back to <c25>Xin Ye</c> once.
+@11147
+My lord, <c25>Liu Bei</c> will be the key to this battle. Why not send an envoy to request his aid?
+@11148
+They say strong tactics come out of a "Compound". (4 months left)
+@11149
+<c25>Lu Bu</c>? <c25>Mengde</c> and I will shoot him through with our "<c25>Volley</c>"!
+@11150
+When we storm <c25>Xia Pi</c>, the "Tower" formation will show its power.
+@11151
+Some of <c25>Lu Bu</c>'s officers seem to bear him no goodwill. If we can win them over, <c25>Xia Pi</c>'s discipline will crumble. (3 months left)
+@11152
+If we surround them with many units, the enemy soldiers will be spread thin and their offense will drop.
+@11153
+Support from the rear decides the battle. Siege units long for "Rescue".
+@11154
+Officers who know horsebow tactics will shine both in the field and in sieges. (2 months left)
+@11155
+All I can do now is "Inspire" the soldiers and raise their morale.
+@11156
+Against enemy plots, the "Shield" tactic will work wonders.
+@11157
+One month left. <c25>Lu Bu</c>! That is also all the life you have left!
+@11158
+20 days left! Watch, <c25>Lu Bu</c>! I will surely destroy you!
+@11159
+10 days left... Everyone! Give it all you have left!
+@11160
+You will get no reward. Continue anyway?
+@11161
+Finally, as a reward for coming this far, custom officers have been added.
+@11162
+Ah, without <c25>Guo Jia</c> my army is a tiger without fangs... All forces, withdraw...
+@11163
+Ah... To lose my advisor...
+@11164
+What! My brother, who swore we would die together...
+@11165
+"Employ" is not only for free officers: you also use it to add officers of other forces and prisoners to your service. Unless you start with a force rich in talent, finding officers is urgent early in the game, since everything needs officers. Every ten days, open the Employ screen anyway and look for officers you could hire among the free officers and those of other forces.
+@11166
+If a city's Trust is higher than other cities', word spreads, people move in and the population grows. If it is lower, the people leave. In short, the rule for Trust is "keep it higher than other cities'". Check the other cities' Trust often.
+@11167
+Raising Revenue and Harvest also raises your force's balance. The balance is your income minus the officers' stipends (gold) and the soldiers' rations (food). If you have too many officers or soldiers for your income, the balance goes negative. When your gold or food will reach 0 before the next income, the values at the top of the screen are shown "in the red". You can check your force's income and spending under Force Info. Raise each city's Revenue and Harvest often and keep the balance in the black.
+@11168
+"Search" sometimes triggers an event with choices. Choose carefully: your answer can change the result a lot.
+@11169
+Draft with an eye on your food spending: more soldiers eat more food. Also, when the "Draft Pool" is 0, you cannot draft. The Draft Pool grows in months 1, 4, 7 and 10.
+@11170
+Always Drill before you march out. In the field a unit's morale slowly drops, and at 0 the unit is destroyed. With high Repute, newly drafted soldiers start with higher morale too: a little Drill makes a strong army, and you can strike quickly.
+@11171
+Forces whose Relations are "Uneasy" or "Hostile" are called hostile forces. With them, war can break out at any time. On the other hand, if you make war on a force whose Relations are "Trusted" or "Amicable", your Repute drops and your officers lose trust in you. Plan your strategy: keep Relations high with forces you cannot afford to have attack you, and refuse gifts from forces you may have to fight.
+@11173
+The "Repair" command raises Durability. Durability shows how solid the walls are; at 0 the facility falls. You raise Durability with "Repair" under "Facility". This time, Repair until Durability reaches 500.
+@11174
+High Durability also strengthens the defenders. Raise it before you hold out against the enemy.
+@11175
+Now, advisor, what shall we do next?
+@11176
+To be safe, let us strengthen the city.
+@11177
+Now that's rock solid!
+@11178
+Rock solid indeed!
+@11179
+Some of them seem to be slacking off...
+@11180
+Hic... Bring me more wine...
+@11182
+When you attack another force's city, build a facility near it: a base where your units can restore morale and wounded. Likewise, if another force starts building near one of your cities, attack at once. Building units are weak and easy to drive off.
+@11183
+Only one structure such as a Camp or Obstacle can be built in each area, and none in an area with a port, a city or another structure. Before you "Build", show the "Boundaries" in Settings and check that the area inside the boundary has no structure.
+@11184
+Among the obstructions there are "Golems". Golems are special: whoever tries to destroy them takes damage instead. Built in a spot like this one, they are ideal for holding the enemy up. You can build Golems if you have learned the "Golems" tactic.
+@11185
+If "Raze" or "Raid" fails, relations with the target force drop and the officers who carried it out are injured. A serious injury lowers their abilities a lot and takes 2 months or more to heal. When you carry out a plot and your Advisor's advice is negative, hold off.
+@11186
+A facility falls when its troops or its Durability reach 0. Before you attack an enemy facility, decide which one you will bring to 0. To lower Durability, attack with "<c25>Ram</c>", "<c25>Catapult</c>" or "<c25>Elephants</c>". To cut down troops, "<c25>Tower</c>" is best. But siege weapons have low defense and are not suited to field battles or long fights. March them out together with an escort unit.
+@11187
+In sieges, choose your tactics with care too. Against facilities only ranged attacks are possible, so foot and horse tactics do not trigger. For attack tactics, choose bow tactics such as "<c25>Volley</c>" or horsebow tactics such as "<c25>Mounted</c>". Scheme and ploy tactics trigger as usual.
+@11189
+<c9>[What Is Repute?]</c> A value you need to rule China. When it is high, diplomacy, hiring and the like succeed more easily, and newly "<c10>Draft</c>"ed soldiers have higher morale. Check <c10>Repute</c> under Force Info. It rises slowly as you raise your cities' <c10>Trust</c> with "<c10>Patrol</c>". It drops when you break promises to other forces or attack a force whose Relations are "Trusted" or "Amicable".
+@11192
+<c9>[Trust Comes First]</c> "<c10>Patrol</c>" raises <c10>Trust</c> (max 1000). With higher Trust, the people think better of their ruler and the city's population grows. Population grows in <c10>months 1, 4, 7 and 10</c>. A larger population brings many benefits. If you can, Patrol every turn.
+@11193
+<c9>[Revenue and Harvest]</c> "<c10>Commerce</c>" raises <c10>Revenue</c> (a measure of gold income). "<c10>Cultivate</c>" raises <c10>Harvest</c> (a measure of food income). The maximum Revenue and Harvest are fixed for each city. Domestic or military, you always need gold and food. Early in the game, do "<c10>Commerce</c>" and "<c10>Cultivate</c>" along with "<c10>Patrol</c>" and work to raise Revenue and Harvest.
+@11194
+<c9>[Buying and Selling Food]</c> If there is a merchant in a city, you can "<c10>Buy</c>" and "<c10>Sell</c>". Merchants travel across China every ten days. Some large cities have a merchant who stays there ("<c10>Resident</c>" in the list; a <c10>coin mark</c> shows on the city). <c9>[Reading the Market Rate]</c> 15 food per gold (food is cheap) 5 food per gold (food is dear)
+@11195
+<c9>[Soldiers and Morale]</c> "<c10>Draft</c>" adds soldiers; it needs Draft Pool and gold. If your force's <c10>Repute</c> is high, drafted soldiers have higher morale, and "<c10>Drill</c>" raises it further. Morale strongly affects offense. Even a large army with low morale can fall to the enemy's elite. Always Drill before you march out.
+@11196
+<c9>[Don't Forget to Repair]</c> "<c10>Repair</c>" raises a facility's <c10>Durability</c>. Higher Durability raises the soldiers' defense and makes the city harder to take. The maximum Durability is fixed for each city. At 0 Durability the facility falls.
+@11197
+<c9>[Domestic Basics]</c> A larger city population: 1. raises the <c10>Draft Pool</c>, making drafting easier 2. raises gold and food income 3. raises <c10>Repute</c>, making diplomacy easier
+@11198
+<c9>[Combine with Patrol]</c> Raising <c10>Revenue</c> and <c10>Harvest</c> while the population grows raises income more efficiently. Also, officers who get along well, sent together on "<c10>Patrol</c>", "<c10>Commerce</c>" and the like, may trigger an event that doubles the effect. Try all kinds of pairings.
+@11199
+<c9>[Know the Market]</c> If you have food to spare, sell it in <c10>months 5 and 6</c>. To buy food, <c10>months 7 and 8</c> are best. The food price peaks in <c10>months 5 and 6</c>, just before the <c10>harvest</c>, and tends to fall right after it.
+@11200
+<c9>[Why Morale Matters]</c> Morale does not drop around your own cities (home ground), but away from them it drops every day. When attacking a distant enemy facility, build a facility such as a camp or outpost on the way and "Drill" there to stop morale falling. The enemy knows the value of morale too. If the enemy tries to build a facility in your territory, march out and stop it.
+@11201
+<c9>[Strike Before Repairs]</c> A city with low Durability looks battered. Take it before the enemy can "<c10>Repair</c>" it. A city with high Durability is hard to take even with few defenders: lower its Durability first with plots such as "<c10>Raze</c>", then attack.
+@11202
+<c9>[Call vs. Move]</c> "<c10>Call</c>" gathers officers at the facility that gives the command: handy for massing officers on the front line. "<c10>Move</c>" sends officers from the facility that gives the command to another one: useful to leave one or two officers inland and move the rest to the front.
+@11203
+<c9>[Talent Is Everything]</c> "<c10>Search</c>" seeks out hidden talent and items. It cannot be done in areas ruled by other forces. "<c10>Employ</c>" adds officers of other forces, free officers (who serve no force) and prisoners to your service.
+@11204
+<c9>[Allow for Travel Time]</c> Officers given commands such as "<c10>Call</c>" travel during the "<c10>Action Phase</c>". The travel time is shown before you carry out the command (<c10>Arrival</c>); the farther the target facility, the more days it takes. Moving officers in a hurry when the enemy attacks may be too late: the city can fall before they arrive. Make a habit of moving officers to weakly held cities early.
+@11205
+<c9>[Time and Persistence]</c> Before going to the Action Phase, have officers without orders "<c10>Search</c>". They may find <c10>gold</c>, a precious source of funds early in the game. Though an event during a "<c10>Search</c>" can also cost you <c10>gold</c>... Be persistent with "<c10>Employ</c>". Visit again and again and the officer will warm to your force. Prisoners, too, slowly open their hearts.
+@11206
+<c9>[Time to March!]</c> War is waged by marching out units. You form a unit with "<c10>March</c>" under "<c10>Military</c>". In this game, preparation before war is the key. Decide the officers, tactics, formation and unit policy, then send the unit out.
+@11207
+<c9>[Choose Your Officers!]</c> Up to 5 officers can join one unit. The officer with the highest <c10>Command</c> becomes the commander automatically; with equal Command, the one with the <c10>higher rank</c> is chosen. A unit's strength depends on the commander's Leadership, morale, troop count and formation.
+@11208
+<c9>[Choose Your Tactics!]</c> Tactics are an officer's "<c10>skills</c>". Some are learned during war. <c9>1. Tactics that damage the enemy</c> They trigger automatically when certain conditions are met in battle. The higher the tactic's Mastery, the greater its power. <c9>2. Tactics for special units</c> Put an officer who knows a tactic such as "<c10>Ram</c>" in a unit to form a unit of that weapon.

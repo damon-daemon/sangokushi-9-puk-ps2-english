@@ -1,0 +1,796 @@
+@13500
+I am beaten.\nKill me and be done with it!
+@13501
+The <c25>Prime Minister</c> told me not to kill\nanyone who shows promise.
+@13502
+Wh-what...
+@13503
+Surrender.\nYou will be treated well.
+@13504
+It cannot be helped.\nI will go over to <c25>Cao Cao</c>.
+@13507
+<c25>Cao Cao</c>, you and I are old friends. For old times' sake, spare my life at least.
+@13508
+If you surrender, I will spare you.
+@13509
+Oh, thank you.
+@13510
+Father, the fort at <c25>Dun Qiu</c> has fallen and <c25>Xu You</c> has betrayed us!
+@13511
+That <c25>Xu You</c>... After all the favor I showed him.
+@13512
+This is bad. The soldiers are shaken.
+@13513
+At last we have taken <c25>He Bei</c>.
+@13514
+Ambition knows no end. <c25>He Bei</c> alone will not satisfy me.
+@13515
+Well said. We will follow you anywhere, <c25>Prime Minister</c>.
+@13516
+Our goal... is the realm.
+@13517
+Behind <c25>Cao Cao</c>'s string of victories were always the deeds of able men. <c25>Cao Cao</c>'s triumph was a triumph of talent.
+@13519
+Still, it is a mystery. That <c25>Liu Biao</c> would attack us... I can hardly believe it.
+@13520
+My lord, reports say <c25>Zhang Xiu</c> has joined the <c25>Liu Biao</c> army.
+@13521
+I thought so. This is the perfect chance. There is no better time to avenge <c25>Dian Wei</c>!
+@13532
+My lord, this is grave. A <c25>Qiang</c> army is advancing from <c25>He Nan</c>.
+@13533
+I never thought <c25>Liu Biao</c> would join hands with the <c25>Qiang</c>... He got us!
+@13534
+To win, one uses every means. Is that not so, <c25>Cao Cao</c>, master of war?
+@13535
+Who do you think you are talking to? Do not take me, <c25>Cao Cao</c>, lightly! I will crush you along with the <c25>Qiang</c>.
+@13536
+My lord, reports say <c25>Zhang Xiu</c>'s unit has set out from <c25>Jiang Xia</c>!
+@13537
+So he has come out after all. This is a battle to avenge <c25>Dian Wei</c>. Everyone, do not fall behind!
+@13538
+Let me be the one to avenge Lord <c25>Dian Wei</c>!
+@13539
+Very well. Show them how fearsome our army is!
+@13540
+Halt, <c25>Zhang Xiu</c>! I will avenge\n<c25>Dian Wei</c> here and now.
+@13541
+Insolent fool!\nCome on, then!
+@13545
+Ugh, gwaaah!
+@13546
+<c25>Dian Wei</c>, you are avenged...\nThis will please the <c25>Prime Minister</c>.
+@13552
+Still, that <c25>Liu Biao</c>... He should have surrendered, but he let <c25>Zhang Xiu</c> talk him into this...
+@13553
+Thanks to that, we have gained a key part of <c25>Jing</c>.
+@13554
+So we are one step closer to the realm.
+@13555
+After that, <c25>Cao Cao</c> fought on, until the realm lay in his hands...
+@13556
+There was a man who ruled Jiang Dong, a land blessed with natural defenses. His name was Sun Quan, his courtesy name Zhongmou. He had lost in quick succession his father Sun Jian, who made his name in a single generation, and his brother Sun Ce, the Little Conqueror of great promise, and so he had to shoulder Jiang Dong while still young. Luckily, Sun Quan had many able retainers: Gan Ning and Huang Gai in war, Zhou Yu and Lu Su in government. Supported by them, Sun Quan steadily grew stronger. Then grave news reached him: Cao Cao was coming to attack with a vast army.
+@13558
+The decisive hour has come, yet there is no sign of reinforcements from Lord <c25>Liu Bei</c>. What has happened?
+@13559
+I, <c25>Kongming</c>, ask you to trust me.
+@13560
+Nonsense. With my wits, I, <c25>Zhou Yu</c>, will smash <c25>Cao Cao</c>'s great army even without reinforcements.
+@13561
+It is that conceit I cannot stand. A greenhorn putting on airs, passing over me, <c25>Huang Gai</c>.
+@13562
+Those words are a grave breach of discipline. Someone, seize this man. He will be flogged!
+@13563
+(<c25>Huang Gai</c> is a famous general of <c25>Wu</c>. To punish him in front of everyone... That is not like <c25>Zhou Yu</c>...)
+@13564
+My lord, this turned up.
+@13565
+Why, it is the <c25>Boshan Censer</c>. So this is where it was.
+@13566
+You gain a thing and rejoice. How auspicious, how auspicious.
+@13567
+Who are you?! Appearing out of nowhere...
+@13568
+The ways of Heaven are endless, and in time they will show. How auspicious, how auspicious.
+@13569
+Where did he vanish to...? How very strange.
+@13570
+Our plan to sow discord has worked. <c25>Huang Gai</c> has come over to our side.
+@13571
+Well done. Speak of the devil... It seems <c25>Huang Gai</c>'s unit is here.
+@13572
+Be careful! Something is wrong.
+@13573
+<c25>Cao Cao</c>, did you think I would betray <c25>Wu</c>? Prepare yourself!
+@13574
+Gwah! <c25>Huang Gai</c>, you tricked me!
+@13575
+This is Viceroy <c25>Zhou Yu</c>'s self-inflicted ruse. Now do you understand?!
+@13576
+H-help me!
+@13577
+My lord, the <c25>Liu Bei</c> army has appeared at <c25>Jiang Xia</c>.
+@13578
+We made it in time! It was just as <c25>Zhuge Liang</c> said.
+@13579
+<c25>Cao Cao</c>, I will be your opponent!
+@13580
+Curse it! Is this another of <c25>Kongming</c>'s schemes?!
+@13581
+We should be safe now that we have come this far.
+@13582
+<c25>Prime Minister</c>, it has been a long time. On the orders of Advisor <c25>Zhuge</c>, I have been waiting for you.
+@13583
+Gah! <c25>Guan Yu</c>!
+@13584
+Hand over your head with good grace.
+@13585
+Will you not let me go? Surely you remember the favor I once showed you.
+@13587
+Lord <c25>Guan Yu</c>, I beg you.
+@13588
+<c25>Prime Minister</c>, you may go. But when next we meet, I will show no mercy.
+@13589
+I am in your debt. <c25>Guan Yu</c>...
+@13590
+What?! <c25>Guan Yu</c> of the <c25>Liu Bei</c> army let <c25>Cao Cao</c> go?!
+@13591
+Curse him! He has betrayed us!
+@13592
+So they let <c25>Guan Yu</c> repay his debt. Soft, how soft you are, <c25>Liu Bei</c> army.
+@13593
+<c25>Cao Cao</c> got away, but the victory is ours.
+@13594
+When I recall that I thought of surrendering, this went well. It is all thanks to <c25>Zhou Yu</c>.
+@13595
+You are too kind. It is owed to your authority, my lord, and to the efforts of our generals.
+@13596
+Still, what worries me is <c25>Liu Bei</c>'s next move. I cannot read that man's mind.
+@13597
+His victory at Chi Bi opened the road to the realm before <c25>Sun Quan</c>. But his first enemy was an unexpected one.
+@13598
+Now <c25>Cao Cao</c> knows how strong we are.
+@13599
+Now is our chance. I suggest we ride this momentum and attack <c25>Cao Cao</c>.
+@13600
+Yes, I was just thinking the same.
+@13601
+At the order to strike <c25>Cao Cao</c>, <c25>Sun Quan</c>'s soldiers took heart. Their goal was <c25>He Fei</c>.
+@13603
+<c25>Taishi Ci</c>, you are the one who can defeat <c25>Zhang Liao</c>. I am counting on you.
+@13604
+Yes, my lord, even if it costs my life.
+@13605
+Lord <c25>Taishi Ci</c>, there is no need to speak of dying before a battle.
+@13606
+Nonsense. Just watch. I will scatter the <c25>Cao Cao</c> army without fail.
+@13607
+My lord, we found another one of these.
+@13608
+What is this... Is it not the <c25>Kneeling Lady</c> lamp of legend?
+@13609
+Voices of joy overflow. How auspicious, how auspicious.
+@13610
+Ah, you!
+@13611
+Do not forget the wondrous ways of Heaven. How auspicious, how auspicious.
+@13612
+Vanished again... Who is he?
+@13613
+They fled in fear before us. All troops, after them!
+@13614
+It is dangerous to charge ahead carelessly!
+@13615
+You fell for our trap. Now, loose!
+@13616
+Gwaaah!
+@13617
+Lord <c25>Taishi Ci</c>!
+@13618
+Born a man in an age of chaos, and yet... must I die with my ambition unfulfilled...?
+@13619
+My lord, <c25>Taishi Ci</c> has fallen in battle...
+@13620
+It cannot be... That such a hero should die...
+@13621
+It is my fault. If only I had stopped him, <c25>Taishi Ci</c> would not have died.
+@13622
+Victory and defeat are a matter of fortune. Please do not blame yourself.
+@13624
+More importantly, we must not give up this fight, for the sake of <c25>Taishi Ci</c>, too.
+@13625
+Nodding deeply at <c25>Zhou Yu</c>'s words, <c25>Sun Quan</c> pressed on to the north. It was also the road to the realm.
+@13626
+<c25>Cao Cao</c> is not as strong as he claims.
+@13627
+The war has only just begun. Do not underestimate <c25>Cao Cao</c>'s strength.
+@13628
+To defeat <c25>Cao Cao</c>, we must make our land stronger still. And for that...
+@13629
+We invade <c25>Jing</c>, then.
+@13630
+Seeking more power, <c25>Sun Quan</c> set his sights on the rich land of <c25>Jing</c>. A mighty enemy awaited him there.
+@13631
+After his victory at Chi Bi, one thing weighed on Sun Quan's mind. Liu Bei was still stationed in southern Jing Province, which had belonged to Cao Cao. Before the battle, Liu Bei had promised that if they won at Chi Bi, Sun Quan would rule Nan Jun in Jing. But whenever Sun Quan asked him to hand Nan Jun over, Liu Bei only put off his answer. At the end of his patience, Sun Quan at last decided to march. On his orders, his army headed for Jiang Ling, the cornerstone of the Yangtze.
+@13632
+I trusted <c25>Liu Bei</c> and fought at Chi Bi. And now he betrays me...
+@13633
+Brother, I will win <c25>Jing</c> back without fail.
+@13634
+My lady, this will be no easy battle.
+@13635
+<c25>Zhou Yu</c>, you always treat me like a child. Just you watch.
+@13642
+My lord, an enemy ambush. <c25>Liu Qi</c>'s unit has appeared at <c25>Xia Kou</c>.
+@13643
+What?! That sickly son of <c25>Liu Biao</c> had that much strength?
+@13644
+Uncle! I have come to help.
+@13645
+Ah, well done for coming!
+@13646
+Stop running away\nand fight me!
+@13647
+Well, well. If you put it like that,\nI have no choice.
+@13658
+You are a hundred years too early\nto take me on!
+@13659
+Stop talking and kill me already!
+@13660
+Fine. I do not go easy on anyone, not even a woman.
+@13661
+Stop, <c25>Zhang Fei</c>!
+@13662
+B-Brother...
+@13663
+You are Lord <c25>Sun Quan</c>'s sister. You fought well. Go back to your camp.
+@13664
+Do not look down on me because I am a woman!
+@13665
+Man or woman, life is precious!
+@13667
+A splendid victory... My lord, you look pale.
+@13668
+Yes, something troublesome has come up.
+@13669
+Now that you mention it, you seemed to be talking with your sister.
+@13670
+The truth is, <c25>Shangxiang</c>...
+@13671
+What <c25>Sun Quan</c> said was enough to astonish <c25>Zhou Yu</c>: <c25>Sun Shangxiang</c> was to take a husband.
+@13672
+<c25>Liu Bei</c> is more stubborn than I thought.
+@13673
+<c25>Guan Yu</c>, entrenched in <c25>Jing</c>... If only that man were gone.
+@13674
+Is there no one who can defeat <c25>Guan Yu</c>?
+@13675
+I have someone in mind.
+@13676
+<c25>Sun Quan</c> was delighted by <c25>Lu Meng</c>'s advice. This was the very moment a new <c25>Sun Quan</c> army was born.
+@13678
+I must tell my brother that the <c25>Shanyue</c> army means to strike from behind.
+@13679
+That has already been put in a letter and sent by fast horse to Lord <c25>Sun Quan</c>.
+@13680
+A letter alone may be taken for a <c25>Cao Cao</c> trap. I will go myself.
+@13681
+But then...
+@13682
+Guard this place as you were told. Do not worry about me.
+@13683
+Please wait!
+@13684
+My lord, this came out of the ground.
+@13685
+What is this... Is it not the <c25>He Shi Jade</c>?
+@13686
+Treasure gained from the earth. How auspicious, how auspicious.
+@13687
+My lord, it is that man again!
+@13688
+Heaven sees all. How auspicious, how auspicious.
+@13689
+What is that man after...?
+@13690
+My lord, a letter has come from your sister in <c25>Yong An</c>.
+@13691
+A letter from <c25>Shangxiang</c>... What? The <c25>Shanyue</c> mean to strike our army from behind?!
+@13692
+The <c25>Shanyue</c>! But my lord, this could be a trap laid by <c25>Cao Cao</c>.
+@13693
+Hmm...
+@13694
+My lord, enemy reinforcements. The <c25>Shanyue</c> army has appeared at <c25>Po Yang</c>.
+@13695
+So <c25>Cao Cao</c> even won the <c25>Shanyue</c> army over to his side.
+@13696
+Forgive me. It was my oversight.
+@13697
+So the letter was true!
+@13698
+You there, I take it you are <c25>Cao Pi</c>,\nthe son of <c25>Cao Cao</c>.
+@13699
+Fight me!
+@13700
+What?! You have nerve.\nCome on, then!
+@13711
+You have lost. Prepare yourself!
+@13712
+Damn... I will not lose! Now!
+@13713
+<c25>Shangxiang</c>, behind you!
+@13714
+Take this!
+@13715
+Aaaah!
+@13716
+Sh-<c25>Shangxiang</c>! Curse you, you coward!
+@13717
+Ugh, <c25>Shangxiang</c>... I will not forgive you, <c25>Cao Pi</c>. I will crush you along with <c25>Cao Cao</c>.
+@13718
+Lord <c25>Liu Bei</c> has offered to avenge your sister together with us.
+@13719
+I am grateful... Join up with the <c25>Liu Bei</c> army at once. This is a battle of vengeance!
+@13720
+<c25>Sun Shangxiang</c>, the lovely flower who had joined the camps of <c25>Sun Quan</c> and <c25>Liu Bei</c>. Her death united the hearts of both.
+@13721
+<c25>Cao Cao</c> stirring up the <c25>Shanyue</c>... That was close.
+@13722
+It is not only <c25>Cao Cao</c>. <c25>Liu Bei</c> too stands in your way to the realm, my lord.
+@13723
+Victorious, <c25>Sun Quan</c> challenged <c25>Cao Cao</c> to a decisive battle once more, at Chi Bi, the place where their fates had crossed before.
+@13724
+For Sun Quan, who had his eye on Jing Province, there was one thorn in his side: Guan Yu, the fierce general of Liu Bei's camp, who governed Jing on Liu Bei's orders. As long as Guan Yu was there, Jing could not be taken. But was there a general able to defeat Guan Yu, a man of both wisdom and courage, in battle? Then Viceroy Lu Meng recommended a young man to Sun Quan. His name was Lu Xun, and he himself asked to lead the attack on Guan Yu. Seeing the light of brilliance in his clear eyes, Sun Quan entrusted Lu Xun with the army bound for Jiang Xia in Jing.
+@13725
+<c25>Lu Xun</c>, our enemy is <c25>Guan Yu</c>, a hero of countless battles. Can you win?
+@13726
+The stronger the warrior, the more surely there is a gap somewhere in his heart. Only...
+@13727
+Only what?
+@13728
+There are reports of suspicious movements in the south. We must hurry.
+@13735
+I-I cannot hold out any longer. I am running, I am getting out! What do I care about <c25>Guan Yu</c>?
+@13736
+I served for years together with my brother, but my life comes first. I think I will run, too.
+@13737
+Father, terrible news! <c25>Mi Fang</c> and <c25>Fu Shiren</c> have deserted!
+@13738
+It galls me! I was a fool to trust them...
+@13739
+Is there no one who will break through the siege and go for reinforcements?
+@13740
+I will go.
+@13741
+<c25>Liao Hua</c>, I leave it to you. Do not die.
+@13742
+<c25>Liao Hua</c>'s unit is trying to escape from <c25>Jiang Xia</c>.
+@13743
+He means to call for reinforcements. I will not allow it. Crush <c25>Liao Hua</c>'s unit!
+@13744
+My lord, the <c25>Shanyue</c> army has appeared at <c25>Po Yang</c>.
+@13745
+Have they come to help <c25>Guan Yu</c>?!
+@13746
+I underestimated <c25>Guan Yu</c>. To think he had a move like this prepared...
+@13747
+I did it! General Guan, hold on a little longer. I will bring reinforcements soon.
+@13748
+Rejoice, it seems Lord <c25>Liao Hua</c> has broken through the siege.
+@13749
+Well done, <c25>Liao Hua</c>! Hurry!
+@13750
+Blast, he got away!
+@13751
+General Guan, look! Reinforcements!
+@13752
+<c25>Guan Yu</c>, we have come to save you!
+@13753
+Oh! Brother!
+@13754
+Grr, to be outdone by the likes of <c25>Liao Hua</c>!
+@13755
+This is awful. So many more enemies...
+@13756
+<c25>Guan Yu</c> got away. <c25>Lu Meng</c>, shall we pursue him?
+@13757
+They say a cornered rat will bite the cat. I think it best not to press him too hard.
+@13758
+Yes, let us avoid a pointless fight. After all, <c25>Jing</c> is already ours.
+@13759
+With the land of <c25>Jing</c> in his hands, <c25>Sun Quan</c> resolved to march north in earnest. The battlefield was Chi Bi once again.
+@13760
+Had <c25>Guan Yu</c> surrendered, he would have been a valuable asset.
+@13761
+<c25>Guan Yu</c> would never surrender. That is the kind of man he is. More to the point, something worries me...
+@13762
+Terrible news, the <c25>Liu Bei</c> army is attacking! They say they will avenge <c25>Guan Yu</c>.
+@13763
+So they have come after all!
+@13764
+So this is what worried you...
+@13765
+<c25>Sun Quan</c> at once ordered his army to meet the <c25>Liu Bei</c> army. The decisive battle would be at <c25>Yi Ling</c>.
+@13766
+Sun Quan grieved deeply for his beloved sister Sun Shangxiang. Even more stricken was her husband, Liu Bei. Every officer and soldier in both camps blamed himself for failing to protect her. Then Sun Quan made a decision: to march on Xu Du, the capital of Wei, to avenge Sun Shangxiang. Hearing this, the men of both camps took heart. Far from shrinking before the mighty enemy, they vied with one another to lead the van in this battle of vengeance. The strongest army of all was taking shape.
+@13767
+Look at the spirit of these soldiers. <c25>Shangxiang</c> was our treasure.
+@13768
+To think she was so loved...
+@13769
+Sun Tzu says, "Seek victory in momentum." This march is the very momentum of victory.
+@13770
+<c25>Shangxiang</c>, I swear I will avenge you.
+@13771
+How auspicious, Lord <c25>Sun Quan</c>. This is truly the decisive battle.
+@13772
+Curse you, what have you come out for?
+@13773
+As a reward for finding all of my treasures, I will lend you a little help.
+@13774
+As Heaven decrees, let fortune turn your way!
+@13775
+All officers of the <c25>Sun Quan</c> army now have maximum tactic mastery.
+@13776
+All soldiers of the <c25>Sun Quan</c> army now have maximum morale.
+@13777
+Wh-who would have thought this could happen...
+@13778
+Such are Heaven's wondrous ways. Now I can only pray for your fortune. How auspicious, how auspicious.
+@13779
+<c25>Cao Pi</c>, I put all my hatred\ninto this blow!
+@13780
+What can you do?!
+@13785
+<c25>Shangxiang</c>, you are avenged...
+@13791
+<c25>Shangxiang</c>, you are avenged. Now rest in peace.
+@13792
+Will a peaceful time without war ever truly come?
+@13793
+What are you saying? We will create it, for the sake of those who died, too.
+@13794
+The war was over. It is said that <c25>Sun Quan</c>, who had known much sorrow, became an emperor full of compassion.
+@13796
+So we meet the <c25>Cao Cao</c> army here once again.
+@13797
+Over ten years have passed since then... It must stir many memories.
+@13798
+Ha ha. I have not given up on the realm yet.
+@13799
+Then let us make our first move for the realm anew. We will win, this time too.
+@13808
+Fools of the <c25>Cao Cao</c> army, trusting in numbers alone! Tremble before my power!
+@13809
+What is this?! Are we caught in a spell?!
+@13810
+Waaah!
+@13811
+So you are the daughters of the <c25>Qiao</c> family. I have found you at last.
+@13812
+You are <c25>Cao Cao</c>!
+@13813
+I will treat you well. Come with me.
+@13814
+How vile. Let go of me.
+@13815
+Take these two to the camp.
+@13816
+Yes, sir!
+@13817
+<c25>Xiao Qiao</c>, this way!
+@13818
+Yes, Sister!
+@13819
+Ah, they jumped into the river!
+@13820
+What are you doing? Launch the boats and find them!
+@13821
+The two sisters were chased by <c25>Cao Cao</c> and jumped into the Yangtze?!
+@13822
+They are still missing.
+@13823
+How terrible! I pray they are alive.
+@13824
+Oh, there are Lady <c25>Da Qiao</c> and Lady <c25>Xiao Qiao</c>!
+@13825
+That voice, it is Lord <c25>Lu Xun</c>. <c25>Xiao Qiao</c>, we are saved.
+@13826
+Oh, thank goodness.
+@13827
+I am so glad you are safe.
+@13828
+A fishing boat rescued us.
+@13829
+My lord, I have brought Lady <c25>Da Qiao</c> and Lady <c25>Xiao Qiao</c>.
+@13830
+Thank goodness you are safe! Everyone has been longing for your return.
+@13831
+In this battle I felt the realm within my reach.
+@13832
+Shall we go on, then, to greater heights?
+@13833
+Yes. All troops, head north!
+@13834
+With unstoppable force, <c25>Sun Quan</c> began his campaign to the north, to press on along his own path of conquest.
+@13835
+Burning with rage over the killing of Guan Yu, Liu Bei ordered his whole army to invade Wu. Sun Quan sensed the move and prepared to meet it. Just then, two generals of Shu, Fan Jiang and Zhang Da, came over to Wu. Astonishingly, they said they had killed Zhang Fei. Fearing Liu Bei's wrath would grow even greater, some advised making peace with him by sending him their heads. But Sun Quan flatly rejected the idea. He believed war with Liu Bei could no longer be avoided. The hour of the decisive battle was drawing near.
+@13836
+Without <c25>Guan Yu</c> and <c25>Zhang Fei</c>, <c25>Liu Bei</c> is no better than a bird with its wings torn off.
+@13837
+Even so, an army bent on vengeance fights with uncommon strength.
+@13838
+<c25>Lu Xun</c>, what would you do?
+@13839
+Make allies behind the enemy... That too is a standard move, but...
+@13840
+Very well, I leave it to you.
+@13849
+My lord, it galls me that I could not be of use...
+@13850
+It is because I pushed you too hard. <c25>Huang Zhong</c>, forgive me.
+@13851
+No, Your Majesty. Serving you has made me a happy man...
+@13852
+H-<c25>Huang Zhong</c>!
+@13853
+Mm, ugh!
+@13854
+Even <c25>Huang Zhong</c> has left my side...
+@13855
+My lord, please fall back to <c25>Zi Tong</c>.
+@13856
+<c25>Kongming</c>, this is the end.
+@13857
+I have a plan. Please do not give up hope.
+@13858
+<c25>Liu Bei</c>'s unit is trying to escape from <c25>Yong An</c>.
+@13859
+It is nothing but a last struggle. After him, crush him!
+@13860
+All just as I foresaw. <c25>Sun Quan</c> army, prepare yourselves!
+@13861
+S-so this is the genius of <c25>Zhuge Liang</c>...
+@13862
+Yes, it seems we got away somehow.
+@13863
+<c25>Liu Bei</c> escaped?! Outwitted by <c25>Zhuge Liang</c> once again...
+@13864
+My lord, do not worry. We still have plans left.
+@13865
+Well done, <c25>Lu Xun</c>. You must be the only one who can beat <c25>Zhuge Liang</c>.
+@13866
+What is this... <c25>Nanman</c> soldiers!
+@13867
+Wahaha! <c25>Liu Bei</c>, you are finished!
+@13868
+Even moving the <c25>Nanman</c>... <c25>Lu Xun</c> truly means to crush my lord...
+@13869
+Splendid, <c25>Lu Xun</c>. Look how they panic.
+@13870
+We have the upper hand, but do not let your guard down. Our enemy is <c25>Zhuge Liang</c>, after all.
+@13871
+So even <c25>Liu Bei</c> misjudged things.
+@13872
+His great cause was to defeat <c25>Wei</c> together with our army. Yet he drowned in his own feelings.
+@13873
+I hope I can go forward without losing my way.
+@13874
+You can, my lord.
+@13875
+Having conquered the realm, <c25>Sun Quan</c> took the throne. It is said that in his later years, whenever he drank, he would fondly recall his old enemies.
+@13876
+There was a man of imperial blood who longed to restore the Han dynasty. His name was Liu Bei, his courtesy name Xuande. At twenty-four he went out into a world at war with Guan Yu and Zhang Fei, with whom he had sworn in the peach garden to die together. After many hardships he gained the advisor Zhuge Liang, and like a fish that has found water he surged ahead. At last he won the lands of Shu and Jing, standing alongside Cao Cao of Wei and Sun Quan of Wu as one of three rival powers. But just as he set out on a new war to restore the Han, a great tragedy struck him.
+@13877
+Liu Bei was sunk in deep grief, for he had lost both Guan Yu and Zhang Fei, his beloved sworn brothers who had vowed in the peach garden to die with him. To lay their souls to rest, Liu Bei declared war on Wu. Advisor Zhuge Liang and General Zhao Yun desperately tried to stop him: restoring the Han was Shu's duty, a war on Wu was only a private matter, and they should rather make peace with Wu and face Wei. But Liu Bei, burning with rage, would not listen. He led the army himself and set off toward Wu.
+@13878
+Whatever happens, we must never forgive the traitors.
+@13879
+<c25>Mi Fang</c> and <c25>Fu Shiren</c>, my father's foes... I will strike them down without fail.
+@13880
+<c25>Guan Yu</c>'s spirit must be watching over us.
+@13881
+My lord, we found this.
+@13882
+How rare. Is this not the <c25>Abacus</c> of legend?
+@13883
+Mm-hm, mm-hm. To find that, you are a fortunate one.
+@13884
+You there, where did you come from?!
+@13885
+Mm-hm, mm-hm. A fortunate one.
+@13886
+He vanished... What was that?
+@13887
+You who drowned in love for your kin and forgot the greater cause! Here I come!
+@13888
+What happened?! Calm down, calm down!
+@13889
+Wh-what!
+@13890
+This is too much!
+@13891
+Well done, <c25>Lu Xun</c>. Everyone, do not miss this chance!
+@13892
+My lord, an enemy ambush. <c25>Gan Ning</c>'s unit has appeared at <c25>Yi Du</c>.
+@13893
+Here too! <c25>Xu Sheng</c>'s unit is at <c25>Ba Xi</c>!
+@13894
+Blast, we have been tricked!
+@13895
+<c25>Liu Bei</c>, I, <c25>Gan Ning</c>, am your opponent. Prepare yourself!
+@13896
+There is no escape now. Hand over your head!
+@13897
+You there, show your faces!
+@13898
+Whoa, you are <c25>Guan Xing</c>!
+@13899
+I knew it: <c25>Mi Fang</c> and <c25>Fu Shiren</c>!
+@13900
+Th-this is bad!
+@13901
+To meet my father's foes in a place like this... Accept your fate!
+@13902
+Gwah!
+@13903
+Aaargh!
+@13904
+I have slain <c25>Mi Fang</c> and <c25>Fu Shiren</c>, my father's foes!
+@13905
+Found you, <c25>Pan Zhang</c>! Now I will avenge\nmy father!
+@13906
+Whelp!\nI will cut you down instead!
+@13911
+I have slain <c25>Pan Zhang</c>, my father's foe!
+@13917
+I never thought <c25>Yong An</c> would fall... Ugh! The p-pain...
+@13918
+Your Majesty! Stay with us!
+@13919
+<c25>Guan Yu</c>, <c25>Zhang Fei</c>... I will soon be with you.
+@13920
+Your Majesty, stay strong. Do not give up.
+@13921
+Enough. We came this far. I am grateful to you, <c25>Kongming</c>.
+@13922
+You are too kind...
+@13923
+Your talent is ten times that of <c25>Cao Pi</c>. If my son proves incapable, you must become the master of <c25>Shu</c>.
+@13924
+I will only ever serve the house of Liu.
+@13925
+That is my <c25>Kongming</c>. I l-leave the rest to you...
+@13926
+Your Majesty!
+@13927
+Many grieved at <c25>Liu Bei</c>'s death. <c25>Liu Chan</c> took the throne, and under <c25>Zhuge Liang</c> his officers stood united.
+@13928
+In a moment of anger, I caused the deaths of so many...
+@13929
+Your Majesty, please calm your heart. Grieving will harm your health.
+@13930
+<c25>Kongming</c>, forgive me, but leave me alone for a while.
+@13931
+With his vengeance done, <c25>Liu Bei</c> could not even attend to affairs of state. Now he could rely only on <c25>Zhuge Liang</c>.
+@13933
+<c25>Prime Minister</c>, can we defeat the rebel army?
+@13934
+Rebellions are born of people's unease in the first place. Please be calm.
+@13935
+Very well, I leave it to you.
+@13936
+<c25>Prime Minister</c>, we found this in the castle.
+@13937
+What is this... Is it not the <c25>Bull Lantern</c> of legend?
+@13938
+Mm-hm, mm-hm. It seems the one meant to find it has found it.
+@13939
+<c25>Prime Minister</c>, it is the old man who appeared before!
+@13940
+Mm-hm, mm-hm. Well found.
+@13941
+Wait, I would speak with you... Ah, he has vanished.
+@13942
+Are you Lord <c25>E Huan</c>, famed as the hero of <c25>Yi Nan</c>?
+@13943
+... Why do you not kill me?
+@13944
+You there, untie Lord <c25>E Huan</c> and treat him with every courtesy.
+@13947
+I know well how loyal you and Lord <c25>Gao Ding</c> are...
+@13948
+<c25>E Huan</c>, were you not captured by the enemy?
+@13949
+Lord <c25>Gao Ding</c>, I have something to tell you. The truth is...
+@13950
+Hmm, hmm... What? Such a thing... Very well. Let us surrender to <c25>Shu</c> together.
+@13951
+<c25>Kongming</c> is a man far beyond the likes of <c25>Yong Kai</c>. A wise decision.
+@13952
+Terrible news! <c25>Gao Ding</c> and <c25>E Huan</c> have gone over to <c25>Shu</c>!
+@13953
+<c25>Zhuge Liang</c>, you tricked me! I will not let this stand!
+@13954
+Well, we have no chance of winning this. The march is called off.
+@13955
+Yes, sir!
+@13956
+Why does <c25>Meng Huo</c> not move?! So that man has broken his promise!
+@13957
+<c25>Prime Minister</c>, the <c25>Meng Huo</c> army shows no sign of moving.
+@13958
+As I thought... Everything is just as I foresaw.
+@13959
+Now we can win this. March out at once!
+@13960
+Right!
+@13961
+<c25>Prime Minister</c>, t-terrible news! The <c25>Meng Huo</c> army is on the move.
+@13962
+We were too late... But we have not lost yet.
+@13963
+<c25>Prime Minister Zhuge</c>, congratulations on putting down the rebels.
+@13964
+It is I who should thank you. We won only because we had local men like you.
+@13965
+We must build on this victory. For that, take this...
+@13966
+Why, this is... the "<c25>Map of Nanman</c>"!
+@13967
+Having crushed the rebellion, <c25>Zhuge Liang</c> was already planning his next move: the pacification of the <c25>Nanman</c>.
+@13969
+<c25>Prime Minister</c>, thank you. It seems I was mistaken.
+@13970
+I believed Your Majesty would come to see it.
+@13971
+My duty is to fight. Grieving would not please <c25>Guan Yu</c> and the others.
+@13972
+I see a general's star in the direction of <c25>Tian Shui</c>. I expect to bring you good news from this battle.
+@13974
+Oh, is this not the <c25>Bull Lantern</c> of legend?
+@13976
+<c25>Prime Minister</c>, it is the old man from before!
+@13979
+<c25>Kongming</c>, an enemy unit has appeared at <c25>Zi Wu Valley</c>.
+@13980
+They struck where it hurts. I never imagined anyone on their side would see through that move...
+@13981
+The unit's commander is <c25>Jiang Wei</c>, called the prodigy of <c25>Tian Shui</c>!
+@13982
+So that is <c25>Jiang Wei</c>...
+@13983
+<c25>Jiang Wei</c>, I have been searching for a wise man like you.
+@13984
+Wh-what are you saying?
+@13985
+If you join our army, I will teach you all the arts I have learned.
+@13986
+As things stand, your talent will go to waste. Can you not see that?
+@13987
+You think that highly of me... Very well. I will surrender to <c25>Shu</c>.
+@13988
+Terrible news! <c25>Jiang Wei</c> has surrendered to <c25>Shu</c>!
+@13989
+That <c25>Jiang Wei</c>... Taken in by <c25>Zhuge Liang</c>!
+@13990
+To be recognized by a man as great as <c25>Prime Minister Zhuge</c>... I am truly fortunate.
+@13991
+My teaching is harsh. Can you keep up?
+@13992
+I have no place left to return to. I will follow you anywhere...
+@13993
+The future of <c25>Shu</c> will rest on your shoulders.
+@13994
+<c25>Liu Bei</c> had <c25>Zhuge Liang</c> devise a plan to conquer <c25>Wei</c>. At last the true northern campaign began.
+@13995
+<c25>Kongming</c>, is that <c25>Jiang Wei</c> truly such a man?
+@13996
+Yes, he will make me a fine successor. I have already made my move.
+@13997
+That man <c25>Jiang Wei</c> has come asking to surrender.
+@13998
+Well done, <c25>Kongming</c>.
+@13999
+With new talent joining, morale rose in <c25>Liu Bei</c>'s camp. Seizing the moment, <c25>Liu Bei</c> ordered a campaign to the north.

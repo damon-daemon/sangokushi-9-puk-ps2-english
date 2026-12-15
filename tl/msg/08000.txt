@@ -1,0 +1,1928 @@
+@8392
+The Chain Stratagem, Part 1
+@8393
+The Chain Stratagem, Part 2
+@8394
+Three Visits, Part 1
+@8395
+Three Visits, Part 2
+@8396
+The Battle of Guan Du
+@8397
+The Battle of Chi Bi
+@8398
+Gazing at Penglai
+@8399
+The Feng and Shan Rites
+@8400
+King of Han Zhong
+@8401
+Duke of Shan Yang
+@8402
+The Memorial on Deploying the Army
+@8403
+Five Tiger Generals
+@8404
+The Two Qiaos
+@8405
+Sun Shangxiang
+@8406
+Ending
+@8407
+Opening
+@8408
+Setup
+@8409
+Scenario Opening
+@8410
+Spring, Small Force
+@8411
+Summer, Small Force
+@8412
+Autumn, Small Force
+@8413
+Winter, Small Force
+@8414
+Spring, Large Force
+@8415
+Summer, Large Force
+@8416
+Autumn, Large Force
+@8417
+Winter, Large Force
+@8418
+Battle, Small Force
+@8419
+Battle, Large Force
+@8420
+Advance, Small Force
+@8421
+Advance, Large Force
+@8422
+Domestic Affairs
+@8423
+Intrigue
+@8424
+Incident
+@8425
+Friendship
+@8426
+Promotion
+@8427
+Diplomacy
+@8428
+Prelude to the Ending
+@8429
+Ending
+@8382
+Your data has not been saved.\nIs this all right?
+@8383
+Quit the game.\nAre you sure?
+@8384
+Make this officer a member of the force\nthat rules this city?
+@8385
+Press <g F0BC> to start the game
+@8386
+Other officers have this officer as a parent.\nDelete this officer anyway?
+@8387
+The age gap to the parent is too small. Make it at least 15 years.
+@8388
+The age gap to the child is too small. Make it at least 15 years.
+@8389
+No Romance of the Three Kingdoms VIII data
+@8390
+Officer data exported.
+@8391
+No officer data to load.
+@8430
+Set to appear.
+@8431
+Set not to appear.
+@8432
+Officer data loaded.
+@8433
+<officer0.ﾚ> has been registered.
+@8434
+<officer0.ﾚ> is already registered.
+@8435
+<c0>No memory card (8MB)(for PlayStation 2) is inserted.\nYou can play this game without saving, but to save data you need a memory card (8MB)(for PlayStation 2) with </c><c2>at least %4dKB free</c><c0>.\nOnly MEMORY CARD slot 1 is supported.</c>
+@8436
+You will not be able to save.\nStart anyway?
+@8437
+<c0>There is not enough free space.\nYou can play this game without saving, but to save data you need a memory card (8MB)(for PlayStation 2) with </c><c2>at least %4dKB free</c><c0>.\nOnly MEMORY CARD slot 1 is supported.</c>
+@8438
+Checking the memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1.\nDo not remove the memory card (8MB)(for PlayStation 2), switch off the power or press reset.
+@8439
+No memory card (8MB)(for PlayStation 2) is inserted in MEMORY CARD slot 1.
+@8440
+Loading from the memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1.\nDo not remove the memory card (8MB)(for PlayStation 2), switch off the power or press reset.
+@8441
+You have viewed every item.\nAs a bonus, you can now give new officers an unlimited number of tactics when you register them.
+@8442
+Load the custom officer data of\n"Romance of the Three Kingdoms VIII with Power Up Kit"?
+@8443
+The memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1 holds no custom officer data of "Romance of the Three Kingdoms VIII with Power Up Kit".
+@8444
+All custom officers of "Romance of the Three Kingdoms VIII" will be loaded.\nInsert the destination memory card (8MB)(for PlayStation 2) into MEMORY CARD slot 1.
+@8445
+Load the custom officer data of\n"Romance of the Three Kingdoms VIII"?
+@8446
+The memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1 holds no custom officer data of "Romance of the Three Kingdoms VIII".
+@8447
+The game data of "Romance of the Three Kingdoms IX" on the PlayStation BB Unit cannot be read.
+@8448
+Please repair the PlayStation BB Unit as described in the instruction manual supplied with the PlayStation BB Unit.
+@8449
+From now on, data will be read from the disc.
+@8450
+The version of the "Romance of the Three Kingdoms IX" game data on the PlayStation BB Unit does not match the game data on the disc.
+@8451
+Please uninstall it first, then install it again.
+@8452
+Install the game data of "Romance of the Three Kingdoms IX" on the PlayStation BB Unit?\nAre you sure?
+@8453
+Installation canceled.
+@8454
+Installing the game data of "Romance of the Three Kingdoms IX".\nDo not switch off the power or disconnect the PlayStation BB Unit.\nTo stop the installation, press <g F0BD>.\n\n%2d%% complete
+@8455
+Installation complete.
+@8456
+The PlayStation BB Unit is not connected properly.
+@8457
+The PlayStation BB Unit is not formatted.\nPlease format the PlayStation BB Unit as described in the instruction manual supplied with the PlayStation BB Unit.
+@8458
+The game data of "Romance of the Three Kingdoms IX" is already installed.
+@8459
+There is not enough free space on the PlayStation BB Unit.\nTo install the game data of "Romance of the Three Kingdoms IX", you need\n<c2>at least %4dMB free</c>.
+@8460
+A problem was found with the PlayStation BB Unit.
+@8461
+Please delete data you no longer need, then install again.
+@8462
+Stop installing the game data of "Romance of the Three Kingdoms IX"?\nAre you sure?
+@8463
+Installation stopped.
+@8464
+Uninstall the game data of "Romance of the Three Kingdoms IX" from the PlayStation BB Unit?\nAre you sure?
+@8465
+Uninstallation canceled.
+@8466
+Uninstalling the game data of "Romance of the Three Kingdoms IX".
+@8467
+Uninstallation complete.
+@8468
+Uninstallation failed.
+@8469
+Continue uninstalling the game data of "Romance of the Three Kingdoms IX"?
+@8470
+Uninstallation stopped.
+@8471
+The item collection data has been updated.\nSave it to the memory card (8MB)(for PlayStation 2)?
+@8472
+A memory card (8MB)(for PlayStation 2) has been inserted.
+@8473
+Please insert a memory card (8MB)(for PlayStation 2) into MEMORY CARD slot 1.
+@8474
+Saving to the memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1.\nDo not remove the memory card (8MB)(for PlayStation 2), switch off the power or press reset.
+@8475
+The memory card (8MB)(for PlayStation 2) was removed from MEMORY CARD slot 1, so %s was stopped.
+@8476
+%s failed.
+@8477
+Save your progress so far to the memory card (8MB)(for PlayStation 2)?
+@8478
+The clear record data has been updated.\nSave it to the memory card (8MB)(for PlayStation 2)?
+@8479
+The memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1 is not formatted.
+@8480
+Format it?
+@8481
+Formatting the memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1.\nDo not remove the memory card (8MB)(for PlayStation 2), switch off the power or press reset.
+@8482
+Data already exists here.\nOverwrite it?
+@8483
+<c0>Creating shared data on the memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1.</c><c25>\nThis will take a while.</c><c0>\nDo not remove the memory card (8MB)(for PlayStation 2), switch off the power or press reset.</c>
+@8484
+The memory card (8MB)(for PlayStation 2) in MEMORY CARD slot 1 holds no data.
+@8485
+There is not enough free space.
+@8486
+<c0>To save, you need a memory card (8MB)(for PlayStation 2) with </c><c2>at least %4dKB</c><c0> free in MEMORY CARD slot 1.</c>
+@8487
+Update the new officer data.\nAre you sure?
+@8488
+Continue %s?
+@8489
+You can't save like this.\nYou're starting anyway?
+@8490
+Should've put it in from the start.\nCome on, let's get going.
+@8491
+Then I'll have a drink\nwhile I wait.
+@8492
+As things stand,\nyou will not be able to save.\nShall we begin regardless?
+@8493
+Hmm.\nGood, good.
+@8494
+What a troublesome one you are...
+@8495
+As things stand,\nyou will not be able to save.\nDo you still wish to begin?
+@8496
+A wise decision.\nAfter all, those who prepare\nhave nothing to fear.
+@8497
+What do you intend to do?
+@8498
+As things stand, you cannot save.\nDo you still say we should begin?
+@8499
+So you had one after all.\nThen let us begin.
+@8252
+I hear that <place0.ｫ>, near <place1.ｫ>, holds a treasure the like of which is rarely seen.
+@8252.1
+I saw a lucky omen over <place0.ｫ>, near <place1.ｫ>. Something wonderful must be there.
+@8252.2
+Reports say <place0.ｫ>, close to <place1.ｫ>, holds one of the finest treasures in the land.
+@8253
+I hear that <place0.ｫ>, near <place1.ｫ>, holds a treasure the like of which is rarely seen.
+@8253.1
+A lucky omen appeared over <place0.ｫ>, near <place1.ｫ>. Something fine must lie there.
+@8253.2
+Reports say <place0.ｫ>, close to <place1.ｫ>, holds one of the finest treasures in the land.
+@8254
+I have heard that <place0.ｫ>, near <place1.ｫ>, holds a treasure of rare quality.
+@8254.1
+An auspicious sign was seen over <place0.ｫ>, near <place1.ｫ>. Something splendid must be there.
+@8254.2
+According to reports, <place0.ｫ>, close to <place1.ｫ>, holds one of the finest treasures in the land.
+@8256
+The <force0.ﾇ> army seems to be marching on <place0.ｬ> in <place1.ｫ>.
+@8256.1
+Reports say the <force0.ﾇ> army is heading for <place0.ｬ>, near <place1.ｫ>.
+@8256.2
+The <force0.ﾇ> army has entered <place1.ｫ>. It looks like they are after <place0.ｬ>.
+@8257
+The <force0.ﾇ> army appears to be marching on <place0.ｬ> in <place1.ｫ>.
+@8257.1
+Reports say the <force0.ﾇ> army is heading for <place0.ｬ>, near <place1.ｫ>.
+@8257.2
+The <force0.ﾇ> army has invaded <place1.ｫ>. Their target seems to be <place0.ｬ>.
+@8258
+The <force0.ﾇ> army appears to be advancing on <place0.ｬ> in <place1.ｫ>.
+@8258.1
+According to reports, the <force0.ﾇ> army is heading for <place0.ｬ>, near <place1.ｫ>.
+@8258.2
+The <force0.ﾇ> army has invaded <place1.ｫ>. Their target appears to be <place0.ｬ>.
+@8259
+Ties between <force0.ﾇ> and <force1.ﾇ> have grown closer.
+@8260
+Ties between <force0.ﾇ> and <force1.ﾇ> have cracked.
+@8261
+Having finished the transport, <officer0.ﾚ> returns to <place0.ｫ>.
+@8262
+Thanks to the transport by the <place0.｢> unit, the troops in <place0.ｫ> now number <num0> (+<num1>).
+@8263
+<officer0.ﾚ> is now the commander of <unit0.z>.
+@8264
+I would love to win some glory, but there is no enemy to fight. We pull back!
+@8265
+As <officer0.ﾚ> and <officer1.ﾚ> have joined the alliance, the request from <officer2.ﾚ> to <officer0.ﾚ> has been withdrawn.
+@8266
+The <force0.ﾇ> and <force1.ﾇ> forces are no longer hostile. Units that were targeting each other have begun to withdraw.
+@8267
+The <force0.ﾇ> and <force1.ﾇ> forces are no longer hostile. The policy of districts that were targeting each other is now Delegate.
+@8268
+Decide whether to recruit or not.
+@8270
+W-we cannot hold against this...
+@8270.1
+Th-this is a disaster. <place0.ｬ> as it is now cannot possibly hold...
+@8270.2
+I-if it comes to this, we can only abandon <place0.ｬ>...
+@8271
+W-we have no way to hold this...
+@8271.1
+Th-this is a disaster. <place0.ｬ> as it stands cannot hold them off...
+@8272
+W-we have no means of holding them off...
+@8272.1
+Th-this is grave indeed. <place0.ｬ> as it is now cannot possibly hold...
+@8273
+W-we have no way of stopping them, I fear...
+@8275
+Guarding a port does not suit me. I will meet them on the water!
+@8275.1
+Here they come! I will teach them firsthand what a naval battle is!
+@8275.2
+Naval battles are my specialty. I will give them a nasty surprise!
+@8276
+Guarding a port is not my way. I will meet them on the water!
+@8276.1
+So they have come! I will show them firsthand what war on the water means!
+@8276.2
+Naval battles are my specialty. I will give them a nasty shock!
+@8277
+Guarding a port does not suit me. Let me meet them on the water!
+@8277.1
+Let me go out and meet them! I will teach them firsthand what a naval battle is!
+@8277.2
+Leave naval battles to me, <officer0.ﾚ>! I will give them a nasty surprise!
+@8278
+Guarding a port is not for me. Pray let me meet them on the water!
+@8278.1
+Pray let me go out and meet them! I will teach them what a naval battle truly is!
+@8278.2
+In naval battles, you may rely on me, <officer0.ﾚ>! I will give them a nasty surprise!
+@8279
+A port is hard to defend. Only by meeting them on the water can we win.
+@8279.1
+I will sail out myself and show the enemy what a naval battle is.
+@8279.2
+On the water we have a chance. We should go out and meet them.
+@8280
+A port is poorly suited to defense. Only by meeting them on the water can we hope to win.
+@8280.1
+I will sail out in person and show them what war on the water means.
+@8280.2
+On the water we have a chance. We should go out and meet them.
+@8281
+A port is poorly suited to defense. Only by meeting them on the water can we hope to win.
+@8281.1
+Let us show the enemy what a naval battle is. Give the order to sail out!
+@8281.2
+On the water we stand a chance. Let us go out and meet them.
+@8283
+The enemy seems to be a great host. Challenging them in the field would be hopeless.
+@8283.1
+If it has come to this, we must fight from behind the defenses of <place0.ｬ>.
+@8283.2
+Sallying out gives us little chance. Fighting from our defenses would be wiser, but...
+@8284
+The enemy is a great host. Challenging them rashly in the field would be hopeless.
+@8284.1
+If it has come to this, we have no choice but to fight from behind the defenses of <place0.ｬ>.
+@8284.2
+Sallying out gives us little chance. Fighting from our defenses would be wiser, but...
+@8285
+The enemy is a great host. In the field we would be no match for them.
+@8285.1
+If it has come to this, we have no choice but to use the defenses of <place0.ｬ>.
+@8285.2
+Rather than sally out, it would be wiser to fight from our defenses, but...
+@8286
+If we fight from behind the defenses of <place0.ｬ>, we can hold out for some time.
+@8286.1
+The defenses of <place0.ｬ> will not crumble easily. What matters now is keeping our losses down.
+@8286.2
+The defenses of <place0.ｬ> are intact. Let us think about how to drive them off efficiently.
+@8287
+If we fight from behind the defenses of <place0.ｬ>, we can hold out for a while.
+@8287.1
+The defenses of <place0.ｬ> will not fall easily. What matters now is keeping our losses down.
+@8287.2
+The defenses of <place0.ｬ> stand firm. Let us think about how best to drive them off.
+@8288
+The enemy seems to be a great host. We should consider fighting from the defenses of <place0.ｬ>.
+@8288.1
+Shutting ourselves in <place0.ｬ> will hold them off for a time, but there are limits.
+@8288.2
+The defenses of <place0.ｬ> are intact. If we stay calm, we can find a way to win.
+@8290
+Merely shutting ourselves in <place0.ｬ> gives us little hope. We must do something.
+@8290.1
+If we just fall back and defend, we will destroy ourselves. We must act at once.
+@8290.2
+The enemy is a great host. Shutting ourselves in <place0.ｬ> is hardly the wisest course.
+@8291
+Merely shutting ourselves in <place0.ｬ> gives us little hope. Let us do something.
+@8291.1
+If we just fall back and defend, we will only destroy ourselves. We should act quickly.
+@8291.2
+The enemy is a great host. Shutting ourselves in <place0.ｬ> would not be wise.
+@8292
+Merely shutting ourselves in <place0.ｬ> gives us little hope. We must take some measure.
+@8292.1
+If we just fall back and defend, we will only destroy ourselves. We should act at once.
+@8292.2
+The enemy is a great host. Shutting ourselves in <place0.ｬ> would be unwise.
+@8294
+I will smash their siege weapons with ease. Prepare to sally out!
+@8294.1
+We cannot just let their siege weapons tear us apart.
+@8294.2
+Against siege weapons we would not last a moment. Let us crush them in the field!
+@8295
+I will smash their siege weapons with ease. Prepare to sally out!
+@8295.1
+We cannot simply let their siege weapons have their way with us.
+@8295.2
+Against siege weapons we would not stand a chance. I will crush them in the field!
+@8296
+I will smash their siege weapons with ease. Let me sally out!
+@8296.1
+We cannot just let their siege weapons tear us apart. Send me, <officer0.ﾚ>, out to fight!
+@8296.2
+Against siege weapons we would not stand a chance. Order us to sally out!
+@8297
+I shall smash their siege weapons with ease. Pray let me sally out!
+@8297.2
+Against siege weapons we would not stand a chance. Pray order us to sally out!
+@8298
+If the enemy brings siege weapons, we should settle it in the field. Let us prepare to sally out.
+@8298.1
+If we sit and wait, their siege weapons will break us. We must go out and meet them.
+@8298.2
+Siege weapons at our walls would be trouble. We should go out and meet them.
+@8299
+If the enemy brings siege weapons, we will settle it in the field. We must prepare to sally out.
+@8299.1
+If we sit and wait, their siege weapons will break us. We have to meet them outside.
+@8299.2
+Siege weapons at our walls would be trouble. We should meet them outside.
+@8300
+If the enemy brings siege weapons, let us settle it in the field. Please order a sortie.
+@8300.1
+If we sit and wait, their siege weapons will break us. Give the order to meet them!
+@8300.2
+Siege weapons at our walls would be trouble. Let us go out and meet them.
+@8302.1
+Here they come! I will teach them firsthand what war is!
+@8302.2
+Waiting does not suit me. Let us prepare to meet them.
+@8303
+No need to wait for the enemy to come. We go out and meet them!
+@8303.1
+So they have come! I will show them firsthand what war means!
+@8303.2
+Waiting is not my way. Let us prepare to meet them.
+@8304
+No need to wait for the enemy to come. Let me sally out!
+@8304.1
+Victory is something we seize ourselves. Order me, <officer0.ﾚ>, to sally out!
+@8304.2
+Waiting does not suit me. Let me go out and meet them!
+@8305
+There is no need to wait for the enemy to come. Pray let me sally out!
+@8305.1
+Victory is something one seizes oneself. Pray order me, <officer0.ﾚ>, to sally out!
+@8305.2
+Waiting does not suit me. Pray let me go out and meet them!
+@8306
+If they reach the walls of <place0.ｬ>, we will suffer heavy damage. Let us watch for a chance to sally out.
+@8306.1
+We have every chance in the field too. Let us fight once, if only to see how the enemy moves.
+@8306.2
+We must not let them strike first. Let us meet them and blunt their advance.
+@8307
+If they reach the walls of <place0.ｬ>, we will suffer heavy damage. Watch for a chance to sally out.
+@8307.1
+We have every chance in the field too. Shall we fight once, if only to see how the enemy moves?
+@8307.2
+We must not let them strike first. We should meet them and blunt their advance.
+@8308
+If they reach the walls of <place0.ｬ>, we will suffer heavy damage. Please order a sortie.
+@8308.1
+We have every chance in the field too. Let me fight once, if only to see how the enemy moves.
+@8308.2
+We must not let them strike first. Let us meet them and blunt their advance.
+@8310
+Something is stirring in <place1.ｬ>. They may be planning to attack <place0.ｬ>.
+@8310.1
+The <force0.ﾇ> army is massing troops in <place1.ｬ>. Could they be after <place0.ｬ>...?
+@8310.2
+The troops in <place1.ｬ> are a threat. We should strengthen the defenses of <place0.ｬ>.
+@8311
+Something is stirring in <place1.ｬ>. They may well be planning to attack <place0.ｬ>.
+@8311.1
+The <force0.ﾇ> army is gathering troops in <place1.ｬ>. Could they be after <place0.ｬ>...?
+@8311.2
+The troops in <place1.ｬ> are a threat. We ought to strengthen the defenses of <place0.ｬ>.
+@8312
+There is unrest in <place1.ｬ>. They may be planning to attack <place0.ｬ>.
+@8312.1
+The <force0.ﾇ> army is massing troops in <place1.ｬ>. Could they be aiming for <place0.ｬ>...?
+@8312.2
+The troops in <place1.ｬ> are a threat. We should strengthen the defenses of <place0.ｬ>.
+@8314
+<place1.ｬ> is lightly held. If we take it, we drive a wedge into the <force0.ﾇ> army.
+@8314.1
+The <force0.ﾇ> army has neglected the defenses of <place1.ｬ>. Our chance to take it.
+@8314.2
+<place1.ｬ> is thinly defended. Why not look for a chance to send troops from <place0.ｬ>?
+@8315
+<place1.ｬ> is lightly held. Taking it would drive a wedge into the <force0.ﾇ> army.
+@8315.1
+The <force0.ﾇ> army has neglected the defenses of <place1.ｬ>. A fine chance to take it.
+@8315.2
+<place1.ｬ> is thinly defended. Why not watch for a chance to send troops from <place0.ｬ>?
+@8316
+<place1.ｬ> is lightly held. Taking it would drive a wedge into the <force0.ﾇ> army.
+@8316.1
+The <force0.ﾇ> army has neglected the defenses of <place1.ｬ>. A good chance to take it.
+@8316.2
+<place1.ｬ> is thinly defended. Let us watch for a chance to send troops from <place0.ｬ>.
+@8318
+Mind your food balance. At this rate we cannot feed the soldiers.
+@8318.1
+At this rate our food will not last until the next harvest. Let us take some measure.
+@8318.2
+Without food, the soldiers will scatter. Let us keep an eye on our food balance.
+@8319
+Mind the food balance. At this rate we cannot feed the soldiers.
+@8319.1
+At this rate our food will not last until the next harvest. We must take some measure.
+@8319.2
+Without food, the soldiers will scatter. Keep an eye on the food balance.
+@8320
+Please mind the food balance. At this rate we cannot feed the soldiers.
+@8320.2
+Without food, the soldiers will desert. Please mind the food balance.
+@8322
+Mind your gold balance. At this rate we cannot pay the stipends.
+@8322.1
+At this rate our gold will not last until next season. Let us take some measure.
+@8322.2
+If we cannot pay stipends, the officers will grow discontent. Let us mind our gold balance.
+@8323
+Mind the gold balance. At this rate we cannot pay the stipends.
+@8323.1
+At this rate our gold will not last until next season. We must take some measure.
+@8323.2
+If we cannot pay stipends, the officers will grumble. Keep an eye on the gold balance.
+@8324
+Please mind the gold balance. At this rate we cannot pay the stipends.
+@8324.2
+If we cannot pay stipends, the officers will grow discontent. Please mind the gold balance.
+@8325
+<officer0.ﾚ> has returned with the troops.
+@8326
+Traits: <str0>
+@8327
+<officer0.ﾚ> is now the commander of the unit.
+@8328
+Found the <item0.C> that <force0.ﾇ> had kept hidden away.
+@8329
+<officer0.ﾚ> has learned <tactic0.a> and <tactic1.a>.
+@8329.1
+<officer0.ﾚ> has learned <tactic0.a>, <tactic1.a> and <tactic2.a>.
+@8329.2
+<officer0.ﾚ> has learned <tactic0.a>, <tactic1.a>, <tactic2.a> and <tactic3.a>.
+@8329.3
+<officer0.ﾚ> has learned <tactic0.a>, <tactic1.a>, <tactic2.a>, <tactic3.a> and more.
+@8330
+All movie events have now appeared!\nAs a bonus, from now on you get extra training points and Charms at the start of a scenario!
+@8335
+Returning them without conditions would raise our reputation, but...
+@8335.1
+Even if we agree, I would rather not accept too readily...
+@8335.2
+I am not sure we should free someone hostile to us so easily...
+@8336
+It would be best to think this over carefully before answering.
+@8336.1
+Returning them without conditions would raise our reputation.
+@8336.2
+There is no need to answer right away. Let us think it over.
+@8337.1
+Returning them without asking anything in return would raise our reputation.
+@8337.2
+Why not set no conditions and show everyone how generous we are?
+@8338
+Raising our reputation by asking for nothing is one option, but...
+@8338.1
+Even if we agree, I would rather not accept too readily...
+@8338.2
+I am not sure we should free an enemy of ours so easily...
+@8339
+It would be best to think this over carefully before answering.
+@8339.1
+Returning them without conditions would raise our reputation.
+@8339.2
+There is no need to answer at once. Let us think it over.
+@8340.1
+Returning them without asking anything in return would raise our reputation.
+@8340.2
+Why not set no conditions and show everyone how generous we are?
+@8341
+Raising our reputation by asking for nothing is one option, but...
+@8341.1
+Even if we agree, I would rather not accept too readily...
+@8341.2
+I wonder whether we should free an enemy of ours so easily.
+@8342
+It would be best to think this over carefully before you answer.
+@8342.1
+Returning them without conditions would raise our reputation.
+@8342.2
+There is no need to answer right away. Let us think it over.
+@8343.1
+Returning them without asking anything in return would raise our reputation.
+@8343.2
+Might I suggest setting no conditions, to show everyone how generous we are?
+@8344
+<officer0.ﾚ>'s max Intelligence is now <num0> (+<num1>).
+@8345
+<officer0.ﾚ>'s max War is now <num0> (+<num1>).
+@8347
+The <force0.ﾋ> District is suffering from a lack of food. Let us do something.
+@8347.1
+The <force0.ﾋ> District is running short of food. Why not change its delegation?
+@8347.2
+Mind the food balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8348
+The <force0.ﾋ> District is suffering from a lack of food. Do something about it.
+@8348.1
+The <force0.ﾋ> District is running short of food. Why not change its delegation?
+@8348.2
+Watch the food balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8349
+The <force0.ﾋ> District is suffering from a lack of food. Please help them.
+@8349.1
+The <force0.ﾋ> District is running short of food. Perhaps you should change its delegation.
+@8349.2
+Please mind the food balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8351
+The <force0.ﾋ> District is suffering from a lack of gold. Let us do something.
+@8351.1
+The <force0.ﾋ> District is running short of gold. Why not change its delegation?
+@8351.2
+Mind the gold balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8352
+The <force0.ﾋ> District is suffering from a lack of gold. Do something about it.
+@8352.1
+The <force0.ﾋ> District is running short of gold. Why not change its delegation?
+@8352.2
+Watch the gold balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8353
+The <force0.ﾋ> District is suffering from a lack of gold. Please help them.
+@8353.1
+The <force0.ﾋ> District is running short of gold. Perhaps you should change its delegation.
+@8353.2
+Please mind the gold balance of the <force0.ﾋ> District. It is in danger as things stand.
+@8355
+Our relations with the <force0.ﾇ> forces are not exactly good. Be careful.
+@8355.1
+Our ties with the <force0.ﾇ> forces are far from solid. Let us plan how to deal with them.
+@8355.2
+No one knows how things will turn. Trusting the <force0.ﾇ> forces too much is dangerous.
+@8356
+Our relations with the <force0.ﾇ> forces are not exactly good. Be careful.
+@8356.1
+Our ties with the <force0.ﾇ> forces are far from solid. Let us plan how to deal with them.
+@8356.2
+No one knows how things will turn. Trusting the <force0.ﾇ> forces too far is dangerous.
+@8357
+Our relations with the <force0.ﾇ> forces are not exactly good. Please take care.
+@8357.1
+Our ties with the <force0.ﾇ> forces are far from solid. Let us plan how to deal with them.
+@8357.2
+No one knows how things will turn. It is dangerous to trust the <force0.ﾇ> forces too much.
+@8359
+It would be dangerous if <force0.ﾇ> joined hands with other forces. Let us stay on guard.
+@8359.1
+Regrets come too late once we are attacked. Keep an eye on <force0.ﾇ>.
+@8359.2
+If we show an opening, <force0.ﾇ> may make a move. We must not let our guard down.
+@8360
+It would be dangerous if <force0.ﾇ> joined hands with other forces. Let us stay on guard.
+@8360.1
+Regrets come too late once we are attacked. Let us watch what <force0.ﾇ> does.
+@8360.2
+If we show an opening, <force0.ﾇ> may well move. We must not let our guard down.
+@8361
+It would be dangerous if <force0.ﾇ> joined hands with other forces. Let us stay on guard.
+@8361.1
+Regret after we are attacked would come too late. Please keep an eye on <force0.ﾇ>.
+@8361.2
+If we show an opening, <force0.ﾇ> may make a move. We must not let our guard down.
+@8363
+It seems <officer2.ﾚ> in <place0.ｫ> has not yet found a lord to serve.
+@8363.1
+It seems the free officer <officer2.ﾚ> is in <place0.ｫ>. Shall we invite them?
+@8363.2
+It seems the free officer <officer2.ﾚ> is staying in <place0.ｫ>.
+@8364
+It seems <officer2.ﾚ> in <place0.ｫ> has not yet found a lord to serve.
+@8364.1
+The free officer <officer2.ﾚ> seems to be in <place0.ｫ>. Shall we invite them?
+@8364.2
+The free officer <officer2.ﾚ> appears to be staying in <place0.ｫ>.
+@8365
+It seems <officer2.ﾚ> in <place0.ｫ> has not yet found a lord to serve.
+@8365.1
+It seems the free officer <officer2.ﾚ> is in <place0.ｫ>. Will you invite them?
+@8365.2
+It appears the free officer <officer2.ﾚ> is staying in <place0.ｫ>.
+@8367
+<officer2.ﾚ> in <place0.ｬ> seems discontent and is unfit to be commander.
+@8367.1
+There are troubling rumors about <officer2.ﾚ> in <place0.ｬ>. Better be careful.
+@8367.2
+If <officer2.ﾚ> turns traitor, <place0.ｬ> will fall to the enemy. Better act now.
+@8368
+<officer2.ﾚ> in <place0.ｬ> seems discontent. Hardly fit to be commander, no?
+@8368.1
+There are troubling rumors about <officer2.ﾚ> in <place0.ｬ>. Be careful.
+@8368.2
+If <officer2.ﾚ> turns traitor, <place0.ｬ> will fall to the enemy. We should act.
+@8369
+<officer2.ﾚ> in <place0.ｬ> seems discontent. Perhaps unfit to be commander.
+@8369.1
+There are troubling rumors about <officer2.ﾚ> in <place0.ｬ>. Please be careful.
+@8369.2
+If <officer2.ﾚ> turns traitor, <place0.ｬ> will fall to the enemy. Perhaps you should act.
+@8371
+Put <officer2.ﾚ> and <officer3.ﾚ> in one unit and they will outdo their numbers.
+@8371.1
+With the same tactics, <officer2.ﾚ> and <officer3.ﾚ> would work well together.
+@8371.2
+<officer2.ﾚ> and <officer3.ﾚ> know the same tactics and work together splendidly.
+@8372
+Put <officer2.ﾚ> and <officer3.ﾚ> in one unit and they will outdo their numbers.
+@8372.1
+With the same tactics, <officer2.ﾚ> and <officer3.ﾚ> should work well together.
+@8372.2
+<officer2.ﾚ> and <officer3.ﾚ> know the same tactics and work together splendidly.
+@8373
+Put <officer2.ﾚ> and <officer3.ﾚ> in one unit and they will outdo their numbers.
+@8373.2
+<officer2.ﾚ> and <officer3.ﾚ> share tactics and work splendidly together.
+@8375
+<officer2.ﾚ> and <officer3.ﾚ> of <unit0.z> fight well together.
+@8375.1
+<officer2.ﾚ> and <officer3.ﾚ> make a fine pair. Let us send them out together again.
+@8375.2
+<officer2.ﾚ> and <officer3.ﾚ> in <unit0.z> work together splendidly.
+@8376
+<officer2.ﾚ> and <officer3.ﾚ> of <unit0.z> fight well together.
+@8376.1
+<officer2.ﾚ> and <officer3.ﾚ> make a fine pair. We should send them out together again.
+@8376.2
+<officer2.ﾚ> and <officer3.ﾚ> in <unit0.z> work together splendidly.
+@8377
+<officer2.ﾚ> and <officer3.ﾚ> of <unit0.z> are fighting well together.
+@8377.1
+<officer2.ﾚ> and <officer3.ﾚ> make a fine pair. Let us send them out together again.
+@8377.2
+<officer2.ﾚ> and <officer3.ﾚ> in <unit0.z> work together splendidly.
+@8379
+The time is ripe. Why not try training our officers?
+@8379.1
+If we train our officers, they will serve even better. Do give it a try.
+@8379.2
+Training now would also be a fine way to reward our officers for their deeds.
+@8380
+The time is ripe. Why not train our officers?
+@8380.1
+If we train our officers, they will serve even better. Give it a try.
+@8380.2
+Training now would also be a good way to reward our officers for their deeds.
+@8381
+The time is ripe. Would you consider training our officers?
+@8381.1
+If we train our officers, they will serve even better. I urge you to do so.
+@8381.2
+Might I suggest training now, if only to reward our officers for their deeds?
+@8373.1
+With the same tactics, <officer2.ﾚ> and <officer3.ﾚ> would work well together.
+@8000
+The new ruler of the <force0.ﾇ> army will now be chosen.
+@8001
+Choose the new ruler.
+@8003
+Everyone, from now on you will follow the orders of <officer0.ﾚ>.
+@8003.1
+I, <officer0.ﾚ>, am the successor. Entrust your lives to me.
+@8003.2
+I, <officer0.ﾚ>, carry on the will of our late lord. Everyone, lend me your strength!
+@8003.3
+While I, <officer0.ﾚ>, live, our late lord's dream will not end. Now is the time to stand united.
+@8004
+I, <officer0.ﾚ>, take up the seat of our lord. Everyone, I am counting on you.
+@8004.1
+I, <officer0.ﾚ>, will succeed our late lord and fulfill his dream of unifying the land.
+@8004.2
+Everyone, from now on, let us fulfill our late lord's will together with me, <officer0.ﾚ>.
+@8004.3
+I, <officer0.ﾚ>, am the successor. Everyone, let us walk this path together.
+@8005
+Everyone, from now on you will obey the orders of <officer0.ﾚ>!
+@8005.1
+I, <officer0.ﾚ>, am the successor. Entrust your lives to me.
+@8005.2
+I, <officer0.ﾚ>, have inherited our late lord's will! Everyone, give me your strength!
+@8005.3
+While I, <officer0.ﾚ>, live, our late lord's dream shall not end. Now is the time to stand united!
+@8006
+I, <officer0.ﾚ>, take up the seat of our lord. Everyone, I'm counting on you.
+@8006.1
+I, <officer0.ﾚ>, shall succeed our late lord and realize his dream of unifying the land.
+@8006.2
+Everyone, from now on we fulfill our late lord's will together, with me, <officer0.ﾚ>.
+@8006.3
+I, <officer0.ﾚ>, am the successor. Come, everyone, let us march on together.
+@8007
+<officer0.ﾚ> has succeeded <officer1.ﾚ>.
+@8008
+<officer0.ﾚ> has been appointed Viceroy.
+@8009
+The ruler, <officer0.ﾚ>, has died.
+@8010
+<officer0.ﾚ> of the <force0.ﾇ> army, <force1.ﾎ> District, has died.
+@8010.1
+<officer0.ﾚ> of the <force0.ﾇ> army has died.
+@8011
+The <force0.ﾇ> army has been destroyed.
+@8012
+All forces have been destroyed.
+@8013
+Gold <num0> and food <num1> of the <force0.ﾇ> army passed into the hands of the <force1.ﾇ> army.
+@8015
+Ugh, they got the better of me.
+@8015.1
+Damn you...
+@8015.2
+It seems my luck in war has run out.
+@8016
+For <officer0.ﾚ> of all people to...
+@8016.1
+Nngh...
+@8016.2
+Struggling now would only shame me further.
+@8017
+A defeated general has nothing to say. Do as you please.
+@8017.1
+I am prepared. I will say nothing more.
+@8017.2
+Now all I can do is leave my fate to Heaven...
+@8018
+Th-this must be some mistake.
+@8018.1
+I just had bad luck this time. That must be it.
+@8018.2
+P-please, I beg you. Spare my life...
+@8019.2
+So my luck in war has run out.
+@8020.1
+Nnnngh...
+@8020.2
+Struggling now would only add to my shame.
+@8021
+A defeated general has nothing to say. Do as you will.
+@8021.1
+I am ready. I shall say no more.
+@8022
+Th-this must be some mistake.
+@8022.1
+I simply had bad luck this time. That must be it.
+@8022.2
+P-please, I beg you. Spare my life...
+@8023
+To be captured like this...
+@8023.1
+Is this a cruel joke of Heaven...
+@8023.2
+I did not want us to meet like this...
+@8024
+<officer0.ﾚ>, decide what to do with <officer1.ﾚ>.
+@8025
+Decide what to do with the captives.
+@8027
+Release me?! What is the meaning of this?
+@8027.1
+How naive. If you think I'll be grateful for this, you're sorely mistaken.
+@8027.2
+What?! Do you mean to mock <officer0.ﾚ>?!
+@8028
+To receive mercy from the enemy...
+@8028.1
+You will regret not taking my life here.
+@8028.2
+I lost this time, but next time I will win.
+@8029
+I thank you. But mercy has no place in war. Remember that.
+@8029.1
+Don't think you'll always have room to be so generous.
+@8029.2
+For now, I'll simply be glad to be alive.
+@8030
+You're letting me go? How kind of you.
+@8030.1
+As long as I'm alive, anything is possible.
+@8030.2
+Next time won't go so easily.
+@8031
+Release me?! What are you playing at?
+@8031.1
+How soft. If you think I'll be grateful for this, you're sorely mistaken.
+@8031.2
+What?! Do you mean to mock <officer0.ﾚ>?!
+@8032
+To receive mercy from the enemy...
+@8032.1
+You will come to regret not taking my life here.
+@8032.2
+I lost this time, but next time I shall win. Farewell.
+@8033
+I thank you. But mercy has no place in war. Remember that.
+@8033.1
+Do not think you will always have room to be so generous.
+@8033.2
+For now, I shall simply be glad to be alive.
+@8034
+You're letting me go? Much obliged.
+@8034.1
+As long as I live, anything is possible.
+@8034.2
+Next time will not go so easily.
+@8035
+Thank you. I won't forget this kindness.
+@8035.1
+I hope we meet under different circumstances next time.
+@8035.2
+I will repay this debt someday, without fail.
+@8036
+I thank you. I will not forget this kindness.
+@8036.1
+I hope we meet under different circumstances next time.
+@8036.2
+I will repay this debt someday, without fail.
+@8037
+I thank you. I shall not forget this kindness.
+@8037.1
+I hope we meet in some other way next time.
+@8037.2
+I shall repay this debt someday, without fail.
+@8038
+I am most grateful. I will not forget this kindness.
+@8039
+Forgive me... I can no longer keep the oath of the Peach Garden...
+@8039.1
+Such bitterness. I can no longer keep the oath of the Peach Garden...
+@8039.2
+Forgive me, Brother. I can no longer keep the oath of the Peach Garden...
+@8039.3
+Why did Heaven have me born in this age...
+@8041
+I fought well. I have no regrets.
+@8041.1
+My luck in battle ends here. Still, I have no regrets.
+@8041.2
+I'll be waiting for you in the next world.
+@8041.3
+My body may perish, but my spirit will not! Remember that.
+@8042
+At least I'm spared the shame of being bound in ropes...
+@8042.1
+Watch well how <officer0.ﾚ> meets her end.
+@8042.2
+This too is a warrior's fate.
+@8042.3
+In death I shall become a spirit that guards the realm.
+@8043
+Compared to all the blood I have shed, this is nothing...
+@8043.1
+Has Heaven abandoned me...
+@8043.2
+I have no regrets in my life...
+@8043.3
+It cannot be helped...
+@8044
+Argh!
+@8044.1
+Eek, eeeek!
+@8044.2
+Ugh!
+@8045
+I fought well. I have no regrets.
+@8045.1
+So my luck in battle ends here. Yet I have no regrets.
+@8045.2
+I will be waiting for you in the next world.
+@8045.3
+My body may rot, but my spirit will not die! Remember that well.
+@8046
+At least I am spared the shame of being bound in ropes...
+@8046.1
+Watch well how <officer0.ﾚ> meets his end.
+@8046.2
+This too is a warrior's fate.
+@8047
+Compared to all the blood I have shed, this is a trifle...
+@8047.1
+Has Heaven forsaken me...
+@8048.2
+Gwah!
+@8049
+<officer0.ﾚ> has learned <tactic0.a>.
+@8051
+<officer0.ﾚ>'s unit has come to its senses.
+@8052
+<officer1.ﾚ>'s unit has returned to <place0.｣>.
+@8052.1
+<officer0.ﾚ>, <officer1.ﾚ>'s unit has returned to <place0.｣>.
+@8052.2
+<officer1.ﾚ>'s unit has entered <place0.｣>.
+@8052.3
+<officer0.ﾚ>, <officer1.ﾚ>'s unit has entered <place0.｣>.
+@8053
+It was the year <num0> AD. With no new master to rule it, China let the years pass in vain. The age of heroes was over.\pYet the people would tell of how they lived for generations to come...
+@8054
+Relations of <force0.ﾇ> and <force1.ﾇ> are now <str0>.
+@8057
+According to reports, a person named <officer2.ﾚ> is in <place0.ｫ>.
+@8057.1
+I've heard that someone named <officer2.ﾚ> is in <place0.ｫ>.
+@8057.2
+I've heard of a hidden talent named <officer2.ﾚ> living in <place0.ｫ>.
+@8058
+According to reports, a man named <officer2.ﾚ> is in <place0.ｫ>.
+@8058.1
+I have heard that a person named <officer2.ﾚ> is in <place0.ｫ>.
+@8058.2
+I have heard that a talent named <officer2.ﾚ> lies hidden in <place0.ｫ>.
+@8059
+According to reports, a person named <officer2.ﾚ> is in <place0.ｫ>.
+@8059.1
+I have heard that a person named <officer2.ﾚ> resides in <place0.ｫ>.
+@8059.2
+I have heard that a hidden talent named <officer2.ﾚ> lives in <place0.ｫ>.
+@8061
+According to reports, there's someone hidden in <place0.ｫ>.
+@8061.1
+I've heard there's a hidden talent in <place0.ｫ>.
+@8061.2
+Last night I saw a general's star shining over <place0.ｫ>. Someone must be hiding there.
+@8062
+According to reports, there is someone hidden in <place0.ｫ>.
+@8062.1
+I have heard there is a hidden talent in <place0.ｫ>.
+@8062.2
+Last night I saw a general's star shining over <place0.ｫ>. Someone must lie hidden there.
+@8063
+According to reports, there is a hidden talent in <place0.ｫ>.
+@8063.1
+I have heard that a talent lies hidden in <place0.ｫ>.
+@8063.2
+Last night I saw a general's star shining over <place0.ｫ>. Someone surely lies hidden there.
+@8065
+According to reports, there's someone hidden near <place0.ｫ>.
+@8065.1
+I've heard there's a hidden talent around <place0.ｫ>.
+@8065.2
+Last night I saw a general's star shining near <place0.ｫ>. Someone must be hiding there.
+@8066
+According to reports, there is someone hidden near <place0.ｫ>.
+@8066.1
+I have heard there is a hidden talent around <place0.ｫ>.
+@8066.2
+Last night I saw a general's star shining near <place0.ｫ>. Someone must lie hidden there.
+@8067
+According to reports, there is a hidden talent near <place0.ｫ>.
+@8067.1
+I have heard that a talent lies hidden around <place0.ｫ>.
+@8067.2
+Last night I saw a general's star shining near <place0.ｫ>. Someone surely lies hidden there.
+@8069
+I've heard that <item0.C> is in <place0.ｫ>.
+@8069.1
+I've heard a rumor of a fine treasure, <item0.C>, in <place0.ｫ>.
+@8069.2
+According to reports, <item0.C> seems to be in <place0.ｫ>.
+@8070
+I have heard that <item0.C> is in <place0.ｫ>.
+@8070.1
+I have heard a rumor that a fine treasure, <item0.C>, is in <place0.ｫ>.
+@8070.2
+According to reports, <item0.C> seems to be in <place0.ｫ>.
+@8071
+I have heard that <item0.C> can be found in <place0.ｫ>.
+@8071.1
+I have heard rumors of a fine treasure, <item0.C>, in <place0.ｫ>.
+@8071.2
+According to reports, <item0.C> is in <place0.ｫ>.
+@8072
+I've heard that the horse <item0.C> is in <place0.ｫ>.
+@8072.1
+I've heard a rumor of a fine horse, <item0.C>, in <place0.ｫ>.
+@8072.2
+According to reports, the horse <item0.C> seems to be in <place0.ｫ>.
+@8073
+I have heard that the horse <item0.C> is in <place0.ｫ>.
+@8073.1
+I have heard a rumor that a fine horse, <item0.C>, is in <place0.ｫ>.
+@8073.2
+According to reports, the horse <item0.C> seems to be in <place0.ｫ>.
+@8074
+I have heard that the horse <item0.C> can be found in <place0.ｫ>.
+@8074.1
+I have heard rumors of a fine horse, <item0.C>, in <place0.ｫ>.
+@8074.2
+According to reports, the horse <item0.C> is in <place0.ｫ>.
+@8076
+I've heard there's a rare treasure in <place0.ｫ>.
+@8076.1
+Recently I saw a lucky omen over <place0.ｫ>. Something wonderful must be there.
+@8076.2
+According to reports, there's a peerless treasure in <place0.ｫ>.
+@8077
+I have heard there is a rare treasure in <place0.ｫ>.
+@8077.1
+Recently I saw a lucky omen over <place0.ｫ>. Something wonderful may be there.
+@8077.2
+According to reports, there is a peerless treasure in <place0.ｫ>.
+@8078
+I have heard that a rare treasure is in <place0.ｫ>.
+@8078.1
+Recently a lucky omen appeared over <place0.ｫ>. Something wonderful must be there.
+@8078.2
+According to reports, a peerless treasure is in <place0.ｫ>.
+@8080
+I've heard there's a rare treasure near <place0.ｫ>.
+@8080.1
+Recently I saw a lucky omen near <place0.ｫ>. Something wonderful must be there.
+@8080.2
+According to reports, there's a peerless treasure near <place0.ｫ>.
+@8081
+I have heard there is a rare treasure near <place0.ｫ>.
+@8081.1
+Recently I saw a lucky omen near <place0.ｫ>. Something wonderful may be there.
+@8081.2
+According to reports, there is a peerless treasure near <place0.ｫ>.
+@8082
+I have heard that a rare treasure is near <place0.ｫ>.
+@8082.1
+Recently a lucky omen appeared near <place0.ｫ>. Something wonderful must be there.
+@8082.2
+According to reports, a peerless treasure is near <place0.ｫ>.
+@8084
+You look pale. Don't push yourself; rest and recover.
+@8084.1
+Last night I read the heavens and saw an ill star flickering over this land. Take care of yourself.
+@8084.2
+Aren't you working too hard? Everyone needs rest now and then.
+@8085
+You look pale. Don't push yourself. Rest and recover.
+@8085.1
+Last night I read the heavens and saw an ill star flickering over this land. Take care of yourself.
+@8085.2
+Aren't you overworking? Sometimes you need some rest.
+@8086
+My lord, you look pale. Please don't push yourself; rest and recover...
+@8086.1
+Last night I read the heavens and saw an ill star flickering over this land. My lord, please take care of yourself...
+@8086.2
+My lord, are you not working too hard of late? I believe some rest is needed now and then.
+@8088
+My star shines so brightly... like a star just before it fades...
+@8088.1
+You've done so much for me. ...No, it's nothing. I just wanted to thank you.
+@8088.2
+Lately I can't stop thinking about the age to come... an age when the war is over...
+@8088.3
+The realm is still not at peace. ...We must hurry. We must...
+@8089
+My star shines so brightly... like a star just before it dies out...
+@8089.1
+You've done a lot for me. ...No, it's nothing. Just my thanks.
+@8089.2
+Lately I think only of the next age... an age when the war is over...
+@8089.3
+The realm is not yet at peace. ...Let us hurry. We must hurry...
+@8090
+My star shines so brilliantly... as if it were about to burn out...
+@8090.1
+Thank you for all you have done for me. ...No, it is nothing. Only my gratitude.
+@8090.2
+Of late I think only of the age to come... an age when the fighting has ended...
+@8090.3
+The realm is not yet at peace. ...Let us hurry. We must hurry...
+@8092
+<officer2.ﾚ>'s star is losing its light.
+@8092.1
+<officer2.ﾚ> seems to be overdoing it... and looks rather unwell.
+@8092.2
+Lately I sense something like impatience in <officer2.ﾚ>. I can't shake an ominous feeling.
+@8093
+The star of my mother, <officer2.ﾚ>, is losing its light.
+@8093.1
+Mother seems to be overdoing it... and looks rather unwell.
+@8093.2
+Lately I sense something like impatience in Mother. I can't shake an ominous feeling.
+@8094
+The star of my father, <officer2.ﾚ>, is losing its light.
+@8094.1
+Father seems to be overdoing it... and looks rather unwell.
+@8094.2
+Lately I sense something like impatience in Father. I can't shake an ominous feeling.
+@8095
+The star of my sister, <officer2.ﾚ>, is losing its light.
+@8095.1
+Sister seems to be overdoing it... and looks rather unwell.
+@8095.2
+Lately I sense something like impatience in Sister. I can't shake an ominous feeling.
+@8096
+The star of my brother, <officer2.ﾚ>, is losing its light.
+@8096.1
+Brother seems to be overdoing it... and looks rather unwell.
+@8096.2
+Lately I sense something like impatience in Brother. I can't shake an ominous feeling.
+@8097
+The star of <officer2.ﾚ> is losing its light.
+@8097.1
+<officer2.ﾚ> seems to be overdoing it... and looks quite unwell.
+@8097.2
+Lately I sense a kind of impatience in <officer2.ﾚ>. I can't shake this ominous feeling.
+@8098
+It seems <officer2.ﾚ>'s star is losing its light.
+@8098.1
+<officer2.ﾚ> seems to be overdoing it, and may be quite unwell...
+@8098.2
+Lately I sense something like impatience in <officer2.ﾚ>. I cannot shake an ominous feeling.
+@8099
+It seems the star of my mother, <officer2.ﾚ>, is losing its light.
+@8099.1
+Mother seems to be overdoing it. She may be quite unwell...
+@8099.2
+Lately I sense something like impatience in Mother. I cannot shake an ominous feeling.
+@8100
+It seems the star of my father, <officer2.ﾚ>, is losing its light.
+@8100.1
+Father seems to be overdoing it. He may be quite unwell...
+@8100.2
+Lately I sense something like impatience in Father. I cannot shake an ominous feeling.
+@8101
+It seems the star of my sister, <officer2.ﾚ>, is losing its light.
+@8101.1
+Sister seems to be overdoing it. She may be quite unwell...
+@8101.2
+Lately I sense something like impatience in Sister. I cannot shake an ominous feeling.
+@8102
+It seems the star of my brother, <officer2.ﾚ>, is losing its light.
+@8102.1
+Brother seems to be overdoing it. He may be quite unwell...
+@8102.2
+Lately I sense something like impatience in Brother. I cannot shake an ominous feeling.
+@8103
+It seems the star of <officer2.ﾚ> is losing its light.
+@8103.1
+<officer2.ﾚ> seems to be overdoing it, and may be quite unwell...
+@8103.2
+Lately I sense a kind of impatience in <officer2.ﾚ>. I cannot shake this ominous feeling.
+@8104
+<officer2.ﾚ>'s star is losing its light.
+@8104.1
+<officer2.ﾚ> appears to be overdoing it... Could the illness be serious...
+@8104.2
+Of late I sense something like impatience in <officer2.ﾚ>. I cannot shake an ominous feeling.
+@8105
+The star of my mother, <officer2.ﾚ>, is losing its light.
+@8105.1
+Mother appears to be overdoing it. Could her illness be serious...
+@8105.2
+Of late I sense something like impatience in Mother. I cannot shake an ominous feeling.
+@8106
+The star of my father, <officer2.ﾚ>, is losing its light.
+@8106.1
+Father appears to be overdoing it. Could his illness be serious...
+@8106.2
+Of late I sense something like impatience in Father. I cannot shake an ominous feeling.
+@8107
+The star of my sister, <officer2.ﾚ>, is losing its light.
+@8107.1
+Sister appears to be overdoing it. Could her illness be serious...
+@8107.2
+Of late I sense something like impatience in Sister. I cannot shake an ominous feeling.
+@8108
+The star of my brother, <officer2.ﾚ>, is losing its light.
+@8108.1
+Brother appears to be overdoing it. Could his illness be serious...
+@8108.2
+Of late I sense something like impatience in Brother. I cannot shake an ominous feeling.
+@8109
+The star of <officer2.ﾚ> is losing its light.
+@8109.1
+<officer2.ﾚ> appears to be overdoing it. Could the illness be serious...
+@8109.2
+Of late I sense a kind of impatience in <officer2.ﾚ>. I cannot shake this ominous feeling.
+@8111
+It seems the <force0.ﾇ> army is marching on our <place0.ｬ>.
+@8111.1
+Urgent word from our scouts: the <force0.ﾇ> army is heading for <place0.ｬ>.
+@8111.2
+The <force0.ﾇ> army has invaded our territory. It seems to be after <place0.ｬ>.
+@8112
+The <force0.ﾇ> army appears to be marching on our <place0.ｬ>.
+@8112.1
+Urgent news from our scouts! The <force0.ﾇ> army is heading for <place0.ｬ>.
+@8112.2
+The <force0.ﾇ> army has invaded our lands! Their target seems to be <place0.ｬ>.
+@8113
+It appears the <force0.ﾇ> army is marching on our <place0.ｬ>.
+@8113.1
+An urgent report has come from our scouts. The <force0.ﾇ> army is heading for <place0.ｬ>.
+@8113.2
+The <force0.ﾇ> army has invaded our territory. Their target appears to be <place0.ｬ>.
+@8115
+I see a lucky omen over <place0.ｫ>. Let us await good news.
+@8115.1
+From what we know now, we can expect results.
+@8115.2
+A good idea. Let us put it into action at once.
+@8116
+I see a lucky omen over <place0.ｫ>. Let's wait for good news.
+@8116.1
+From what we know now, we can expect results.
+@8116.2
+Good idea. Let's put it into action right away.
+@8117.1
+Judging from what we know, we may expect results.
+@8117.2
+An excellent idea. Let us put it into action at once.
+@8119
+The rest is up to luck...
+@8119.1
+Success or failure depends on fortune...
+@8119.2
+They say only Heaven knows the outcome, but...
+@8120
+The rest is up to luck, but...
+@8120.1
+Success or failure is a matter of fortune...
+@8120.2
+Only Heaven knows the outcome, they say, but...
+@8121
+The rest is up to luck, but...
+@8121.1
+Success or failure depends on fortune...
+@8121.2
+They say only Heaven knows the outcome, but...
+@8123
+There is hope. In all likelihood it will succeed.
+@8123.1
+Surely they will gladly accept.
+@8123.2
+That person is surely waiting for our invitation.
+@8124
+There's hope. Nine times out of ten, it will succeed.
+@8124.1
+They will surely accept gladly.
+@8124.2
+That one is surely waiting for an invitation from us.
+@8125.2
+That person must be awaiting an invitation from us.
+@8126
+With your virtue, my lord, even the impossible becomes possible.
+@8126.1
+No one can say no to your mysterious charm, my lord.
+@8126.2
+You moved the heart of even the Sleeping Dragon. Success is beyond doubt.
+@8128
+It would be best to reconsider. I cannot see it succeeding.
+@8128.1
+Regrettably, I do not think they will willingly serve us.
+@8128.2
+It will be hard to win that person over.
+@8129
+Better to reconsider. I can't see it succeeding.
+@8129.1
+Too bad, but I doubt they'll willingly serve us.
+@8129.2
+It will be hard to win that one over.
+@8130
+Please reconsider. I cannot see it succeeding.
+@8130.1
+Regrettably, I do not believe they will willingly serve us.
+@8131
+Forgive me, but even with your virtue, my lord, persuasion seems impossible.
+@8131.1
+If they will not listen, even you could not move their heart, my lord.
+@8131.2
+This one is too difficult. Even with your power, my lord, persuasion will be hard.
+@8133
+No need to worry. Nine times out of ten, it will succeed.
+@8133.1
+You've picked a good target. We have every chance of success.
+@8133.2
+The best decision for breaking the deadlock.
+@8133.3
+This will change the whole situation around us. A brilliant move indeed.
+@8133.4
+Success is certain. We should think about our next step.
+@8134
+No need to worry. Nine times out of ten, it will succeed.
+@8134.1
+You've chosen well. We have every chance of winning.
+@8134.2
+The best decision for breaking the deadlock.
+@8134.3
+This will turn the whole situation around. A masterful move indeed.
+@8134.4
+Success is certain. We should plan our next move.
+@8135
+There is no need to worry. In all likelihood, it will succeed.
+@8135.1
+You have chosen well. Our chances are excellent.
+@8135.2
+I believe it is the best decision for breaking the deadlock.
+@8135.3
+This will change the whole situation around us. A brilliant move indeed.
+@8135.4
+Success is certain. Let us consider our next step.
+@8137
+I'm sorry, but this will be hard to achieve. You'd better reconsider.
+@8137.1
+I see what you're aiming for, but I can't promise success.
+@8137.2
+I can't agree to this... We'd do better to try some other means.
+@8137.3
+Relying on careless plots will only bring about your own ruin.
+@8137.4
+We can't expect success as things stand. Let's wait for another chance.
+@8138
+Too bad, but this will be hard to achieve. Better to reconsider.
+@8138.1
+I see your aim, but I can't promise success.
+@8138.2
+I can't agree to this... Better to find some other means.
+@8138.3
+Relying on careless plots will be your own undoing.
+@8138.4
+We can't expect success as things are. Let's wait for a better chance.
+@8139
+I regret that it will be hard to achieve. Please reconsider.
+@8139.1
+I understand your aim, but I cannot promise success.
+@8139.2
+I cannot agree to this... It would be better to try other means.
+@8139.3
+We cannot expect success as things stand. Let us wait for another chance.
+@8139.4
+Relying on careless plots may bring about our own ruin.
+@8141
+Whether it works is up to Heaven's will.
+@8141.1
+I'm afraid I can't judge from the information we have.
+@8141.2
+This time, I really can't say either way.
+@8142
+Whether it works is up to the will of Heaven.
+@8142.1
+Unfortunately, I cannot judge from what we know now.
+@8142.2
+This time I cannot say either way.
+@8143
+Whether it succeeds depends on Heaven's will.
+@8143.1
+I regret I cannot judge from the information we have.
+@8143.2
+This time, I cannot say either way.
+@8145
+They'll probably set conditions.
+@8145.1
+I doubt they'll agree without any conditions.
+@8145.2
+We should expect some sort of conditions.
+@8146
+They will probably set conditions.
+@8146.1
+Surely they won't agree unconditionally.
+@8146.2
+We should be ready for some conditions.
+@8147
+They will probably present conditions.
+@8147.1
+I doubt they will agree without conditions.
+@8147.2
+We should be prepared for some conditions.
+@8149
+It would be best to think this over carefully before replying.
+@8149.1
+Even if we accept, I'd rather not agree too easily...
+@8149.2
+There's no need to answer right away. Let's think it over carefully.
+@8150
+Better to think it over well before we reply.
+@8150.1
+Even if we accept, I'd rather not agree too readily...
+@8150.2
+No need to answer at once. Let's think it over.
+@8151
+I advise you to consider this carefully before replying.
+@8151.1
+Even if we accept, I would rather not agree too readily...
+@8151.2
+There is no need to answer at once. Let us consider it carefully.
+@8153
+Conditions like these are no problem. They should be satisfied.
+@8153.1
+A fair offer. They shouldn't refuse it.
+@8153.2
+With this we should get more than our money's worth.
+@8154
+Conditions like these are no problem. They'll be satisfied.
+@8154.1
+A reasonable offer. They won't refuse this.
+@8154.2
+This should more than pay for itself.
+@8155
+Conditions such as these pose no problem. They should be satisfied.
+@8155.1
+I believe this is a fair offer. They should not refuse it.
+@8155.2
+This should more than repay the cost.
+@8157
+You underestimate them. I can't imagine them accepting conditions like these.
+@8157.1
+Haggling over terms is the art of diplomacy... You'd better reconsider.
+@8157.2
+That demand is reckless. It will only make needless enemies.
+@8158
+You take them too lightly. I can't see them accepting such conditions.
+@8158.1
+Bargaining over terms is the art of diplomacy... Better to reconsider.
+@8158.2
+That demand is reckless. It will only make us more enemies for nothing.
+@8159
+You underestimate them. I cannot imagine them accepting such conditions.
+@8159.1
+Bargaining over terms is the art of diplomacy... Please reconsider.
+@8159.2
+That demand is reckless. It will only create needless enemies.
+@8161
+In the current state of the war, the <force0.ﾇ> army will have to accept.
+@8161.1
+Good idea. We should get the answer we hope for.
+@8161.2
+You have a sharp eye. This negotiation will almost surely succeed.
+@8162
+As the war stands, the <force0.ﾇ> army will have no choice but to accept.
+@8162.1
+Good idea. We'll get the answer we're hoping for.
+@8162.2
+You've a keen eye. Nine times out of ten, this negotiation will succeed.
+@8163
+In the present state of the war, the <force0.ﾇ> army will have to accept.
+@8163.1
+An excellent idea. We should receive the answer we hope for.
+@8163.2
+A truly wise view. This negotiation will almost surely succeed.
+@8165
+As the war stands now, I don't think they'll agree to this.
+@8165.1
+There's nothing in this for the <force0.ﾇ> army. They'll probably refuse.
+@8165.2
+Asking for troops now is really expecting too much.
+@8166
+As the war stands, I doubt they'll agree to this.
+@8166.1
+This deal holds nothing for the <force0.ﾇ> army. They'll likely refuse.
+@8166.2
+Requesting troops in this situation is asking too much.
+@8167
+In the current state of the war, I do not believe they will agree.
+@8167.1
+This offers no benefit to the <force0.ﾇ> army. They will probably refuse.
+@8167.2
+A request for troops now is surely asking too much.
+@8169
+Hoping for the release of captives now is asking too much.
+@8169.1
+I'm sorry, but the talks will break down. We can't expect results.
+@8169.2
+Even the <force0.ﾇ> army won't be foolish enough to set a tiger free.
+@8170
+Asking for the captives' release now is expecting too much.
+@8170.1
+Too bad, but the talks will break down. Don't expect results.
+@8170.2
+Even the <force0.ﾇ> army won't go so far as to set a tiger free.
+@8171
+Hoping for the release of captives now is surely asking too much.
+@8171.1
+I regret the talks will break down. We cannot expect results.
+@8171.2
+Even the <force0.ﾇ> army would not dare to set a tiger free.
+@8173
+They will surely accept it gladly.
+@8173.1
+A splendid decision. We will surely receive a favorable reply.
+@8173.2
+Given the circumstances... they will not refuse.
+@8174
+They'll surely accept it gladly.
+@8174.1
+A splendid decision. We'll surely get a favorable answer.
+@8174.2
+Given the situation... they won't refuse.
+@8177
+Given the circumstances... I just hope they don't grow suspicious.
+@8177.1
+I can't agree to this... As things stand, they'll refuse for sure.
+@8177.2
+Better not. It would only be a wasted trip.
+@8178
+Given the circumstances... I only hope they don't grow suspicious.
+@8178.1
+I can't agree to this... As things are, they're sure to refuse.
+@8178.2
+Better not. It'll just be a wasted trip.
+@8179
+Given the circumstances... I hope they do not grow suspicious.
+@8179.1
+I cannot agree... As things stand, they will surely refuse.
+@8179.2
+It would be best not to. It would only be a wasted trip.
+@8181
+With terms like these, there's no harm in accepting.
+@8181.1
+It's a kind gesture. Let's accept it.
+@8181.2
+They show our army such respect. We should simply accept.
+@8182
+With terms like these, there's no harm in accepting.
+@8182.1
+It's a kind gesture. We may as well accept it.
+@8182.2
+They respect our army this much. We should simply accept.
+@8183
+With terms like these, there should be no harm in accepting.
+@8183.2
+They show our army such respect. We should simply accept it.
+@8185
+Trying to win us over with so little... They take our army too lightly.
+@8185.1
+I think there's something behind this gift.
+@8185.2
+Should we really just accept it? We ought to think it over.
+@8186
+Trying to win us over with so little... They think little of our army.
+@8186.1
+I think there's more to this gift than it seems.
+@8186.2
+Should we just accept it like this? We ought to think again.
+@8187
+To try to win us over with so little... They underestimate our army.
+@8187.1
+It appears there is something behind this gift.
+@8187.2
+Is it wise to simply accept? We should think it over once more.
+@8189
+They will surely submit to our army.
+@8189.1
+Winning without fighting... That's the ideal war.
+@8189.2
+Faced with our army's might, they'll have no choice but to prepare to surrender.
+@8190
+They will surely surrender to our army.
+@8190.1
+To win without fighting... That's the ideal war.
+@8190.2
+Before our army's might, they have no choice but to prepare to surrender.
+@8191.1
+To win without fighting... That is the ideal war.
+@8191.2
+Faced with our army's might, they will have no choice but to prepare to surrender.
+@8193
+You'd better reconsider. I can't see it succeeding at all.
+@8193.1
+Demanding their surrender now is utter folly. It will only anger them for nothing.
+@8193.2
+As things stand, the <force0.ﾇ> army won't give up.
+@8194
+Better to reconsider. I can't see it succeeding.
+@8194.1
+Demanding surrender now is the height of folly. It'll only stir up needless anger.
+@8194.2
+As things are, the <force0.ﾇ> army won't give up.
+@8195
+Please reconsider. I cannot see it succeeding.
+@8195.1
+An ultimatum now would be utter folly. It would only provoke needless anger.
+@8195.2
+As things stand, the <force0.ﾇ> army will not give up.
+@8197
+The difference in strength is clear... Perhaps we should quietly surrender...
+@8197.1
+It's bitter, but we're no match for them... Let's swallow our tears and surrender.
+@8197.2
+We can't waste our people's lives any longer... Please make the wise choice.
+@8198
+The gap in strength is plain... Best that we quietly surrender...
+@8198.1
+It's bitter, but we're no match for them... Let us swallow our tears and surrender.
+@8198.2
+We cannot throw away any more of our people's lives... Make the wise choice, I beg you.
+@8199
+The difference in strength is clear... It may be best to surrender quietly...
+@8199.1
+It is bitter, but we are no match for them... Let us swallow our tears and surrender.
+@8199.2
+We cannot waste any more of our people's lives... I beg you to make the wise choice.
+@8201
+Why hesitate?! Such a rude envoy should be sent away at once!
+@8201.1
+Our army is not beaten yet! Let's fight to the last soldier!
+@8201.2
+We must not forget the hopes of those who died! ...Now, give the order to march!
+@8202
+Why hesitate?! Send this rude envoy packing at once!
+@8202.1
+Our army is not beaten yet! Let us fight to the last soldier!
+@8202.2
+Do not forget the hopes of those who have fallen! ...Now, give the order to march!
+@8203
+Why do you hesitate?! Such an insolent envoy should be sent away at once!
+@8203.1
+Our army is not yet defeated! Let us fight to the last soldier!
+@8203.2
+We must not forget the hopes of those who died! ...Now is the time to order the march!
+@8204
+<officer0.ﾚ>'s unit morale is now <num0> (-<num1>).
+@8205
+<officer0.ﾚ>'s unit morale is now <num0> (+<num1>).
+@8206
+The <force0.ﾇ> army has taken <place0.｣>.
+@8207
+<place0.｣> has come under the control of the <force0.ﾇ> army, which dealt the most damage.
+@8208
+<place0.｣> of the <force0.ﾇ> army has been taken by <officer0.ﾚ> of the <force1.ﾇ> army.
+@8209
+<place0.｣> now belongs to the <force0.ﾇ> army, which dealt the most damage.
+@8210
+<officer0.ﾚ> has gained their trust.
+@8211
+<place0.｣>, the target, is gone, so <officer0.ﾚ>'s request to <officer1.ﾚ> is canceled.
+@8212
+<place0.｣>, the target, has changed hands, so <officer0.ﾚ>'s request to <officer1.ﾚ> is canceled.
+@8213
+The <force0.ﾇ> army has been destroyed, so the request to attack is canceled.
+@8215
+We were too late... It can't be helped. Let's pull back.
+@8215.1
+If we'd set out a little sooner we'd have made it... We pull back for now.
+@8215.2
+Hmm... Now <str0> is impossible. Let's return to <place0.ｬ>.
+@8216
+Now that it's come to this, there's nothing for it. Let's turn back.
+@8216.1
+Now <str0> is impossible. This was a wasted trip.
+@8216.2
+Since we can't complete the mission, there's no point staying here. Let's return to <place0.ｬ>.
+@8217
+Too late, then... It can't be helped. Let us pull back.
+@8217.1
+Had we set out a bit sooner we might have made it... Sadly, we pull back.
+@8217.2
+Hmm... Now <str0> is impossible. Back to <place0.ｬ>, then.
+@8218
+Now that it has come to this, there is nothing for it. Let us turn back.
+@8218.1
+Now <str0> is impossible. So this was a wasted trip.
+@8218.2
+Since the mission cannot be completed, staying here is pointless. Let us return to <place0.ｬ>.
+@8219
+<force0.ﾎ> District will be dissolved.\nIs this all right?
+@8220
+<officer0.ﾚ> brought back <num0> gold.
+@8221
+<officer0.ﾚ> brought back <num0> food.
+@8222
+<officer0.ﾚ> brought back <item0.C>.
+@8223
+<officer1.ﾚ> has returned to <place0.｣>.
+@8223.1
+<officer0.ﾚ>, <officer1.ﾚ> has returned to <place0.｣>.
+@8223.2
+<officer1.ﾚ> has entered <place0.｣>.
+@8223.3
+<officer0.ﾚ>, <officer1.ﾚ> has entered <place0.｣>.
+@8223.4
+<officer1.ﾚ> and <officer2.ﾚ> have returned to <place0.｣>.
+@8223.5
+<officer0.ﾚ>, <officer1.ﾚ> and <officer2.ﾚ> have returned to <place0.｣>.
+@8223.6
+<officer1.ﾚ> and <officer2.ﾚ> have entered <place0.｣>.
+@8223.7
+<officer0.ﾚ>, <officer1.ﾚ> and <officer2.ﾚ> have entered <place0.｣>.
+@8223.8
+<officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ> have returned to <place0.｣>.
+@8223.9
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ> have returned to <place0.｣>.
+@8223.10
+<officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ> have entered <place0.｣>.
+@8223.11
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ> and <officer3.ﾚ> have entered <place0.｣>.
+@8223.12
+<officer1.ﾚ>, <officer2.ﾚ> and <num1> others have returned to <place0.｣>.
+@8223.13
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ> and <num1> others have returned to <place0.｣>.
+@8223.14
+<officer1.ﾚ>, <officer2.ﾚ> and <num1> others have entered <place0.｣>.
+@8223.15
+<officer0.ﾚ>, <officer1.ﾚ>, <officer2.ﾚ> and <num1> others have entered <place0.｣>.
+@8224
+You are going to <c25>Long Zhong</c>, then? I shall await good news.
+@8225
+I hear that <c25>Kongming</c> has returned to <c25>Long Zhong</c>. Please, do persuade him.
+@8226
+<officer0.ﾚ>'s loyalty to <officer1.ﾚ> has wavered.
+@8228
+<force0.ﾇ> already agreed to attack <place0.ｫ>? ...A wasted trip, then.
+@8228.1
+It seems the <force0.ﾇ> army agreed to attack <place0.ｬ>. Then there's no need to stay.
+@8228.2
+The <force0.ﾇ> army has already agreed to attack <place0.ｫ>. Let's return at once.
+@8229
+The <force0.ﾇ> army already agreed to attack <place0.ｫ>? ...A wasted trip, then.
+@8229.1
+It seems the <force0.ﾇ> army has agreed to attack <place0.ｬ>. Then there is no need to linger.
+@8229.2
+The <force0.ﾇ> army has already agreed to attack <place0.ｫ>. Let us return at once.
+@8230
+<officer0.ﾚ> gave up on <str0> and will now return to <place0.｣>.
+@8232
+I hoped to win merit for <force0.ﾇ>, but falling back to <place0.ｫ> is wiser now.
+@8232.1
+No need to rush for glory here. Let's return to <place0.ｬ>.
+@8232.2
+If I fail by rushing for glory, I'll have no standing in the <force0.ﾇ> army. Let's return to <place0.ｬ>.
+@8233
+I hoped to earn merit for <force0.ﾇ>, but falling back to <place0.ｫ> is wiser.
+@8233.1
+There is no need to rush for glory here. Let us return to <place0.ｬ>.
+@8233.2
+If I fail by rushing for glory, I will have no standing in the <force0.ﾇ> army. Back to <place0.ｬ>.
+@8234
+<officer0.ﾚ>, held captive by the <force0.ﾇ> army, has died.
+@8235
+<officer0.ﾚ> of <place0.｢> has died.
+@8237
+According to reports, someone named <officer2.ﾚ> is in <place0.ｫ> near <place1.ｫ>.
+@8237.1
+I've heard that someone named <officer2.ﾚ> is in <place0.ｫ> near <place1.ｫ>.
+@8237.2
+I've heard there's a person named <officer2.ﾚ> in <place0.ｫ>, close to <place1.ｫ>.
+@8238
+According to reports, a person named <officer2.ﾚ> is in <place0.ｫ> near <place1.ｫ>.
+@8238.1
+I have heard that a person named <officer2.ﾚ> is in <place0.ｫ> near <place1.ｫ>.
+@8238.2
+I have heard there is someone named <officer2.ﾚ> in <place0.ｫ>, close to <place1.ｫ>.
+@8239
+Reports say that a person named <officer2.ﾚ> is in <place0.ｫ> near <place1.ｫ>.
+@8239.1
+I have heard that a person named <officer2.ﾚ> resides in <place0.ｫ> near <place1.ｫ>.
+@8239.2
+I have heard there is a person named <officer2.ﾚ> in <place0.ｫ>, close to <place1.ｫ>.
+@8241
+According to reports, there's someone hidden in <place0.ｫ> near <place1.ｫ>.
+@8241.1
+I've heard there's a hidden talent in <place0.ｫ> near <place1.ｫ>.
+@8241.2
+I saw a general's star shining over <place0.ｫ>, close to <place1.ｫ>. Someone must be hiding there.
+@8242
+According to reports, there is someone hidden in <place0.ｫ> near <place1.ｫ>.
+@8242.1
+I have heard there is a hidden talent in <place0.ｫ> near <place1.ｫ>.
+@8242.2
+I saw a general's star shining over <place0.ｫ>, close to <place1.ｫ>. Someone must lie hidden there.
+@8243
+According to reports, there is a hidden talent in <place0.ｫ> near <place1.ｫ>.
+@8243.1
+I have heard that a talent lies hidden in <place0.ｫ> near <place1.ｫ>.
+@8243.2
+I saw a general's star shining over <place0.ｫ>, close to <place1.ｫ>. Someone surely lies hidden there.
+@8245
+I've heard that <item0.C> is in <place0.ｫ> near <place1.ｫ>.
+@8245.1
+I've heard of a fine treasure, <item0.C>, in <place0.ｫ> near <place1.ｫ>.
+@8245.2
+According to reports, <item0.C> seems to be in <place0.ｫ>, close to <place1.ｫ>.
+@8246
+I have heard that <item0.C> is in <place0.ｫ> near <place1.ｫ>.
+@8246.1
+I have heard that a fine treasure, <item0.C>, is in <place0.ｫ> near <place1.ｫ>.
+@8246.2
+According to reports, <item0.C> seems to be in <place0.ｫ>, close to <place1.ｫ>.
+@8247
+I have heard that <item0.C> can be found in <place0.ｫ> near <place1.ｫ>.
+@8247.1
+I have heard of a fine treasure, <item0.C>, in <place0.ｫ> near <place1.ｫ>.
+@8247.2
+According to reports, <item0.C> is in <place0.ｫ>, close to <place1.ｫ>.
+@8248
+I've heard that the horse <item0.C> is in <place0.ｫ> near <place1.ｫ>.
+@8248.1
+I've heard of a fine horse, <item0.C>, in <place0.ｫ> near <place1.ｫ>.
+@8248.2
+According to reports, the horse <item0.C> seems to be in <place0.ｫ>, close to <place1.ｫ>.
+@8249
+I have heard that the horse <item0.C> is in <place0.ｫ> near <place1.ｫ>.
+@8249.1
+I have heard that a fine horse, <item0.C>, is in <place0.ｫ> near <place1.ｫ>.
+@8249.2
+According to reports, the horse <item0.C> seems to be in <place0.ｫ>, close to <place1.ｫ>.
+@8250
+I have heard that the horse <item0.C> can be found in <place0.ｫ> near <place1.ｫ>.
+@8250.1
+I have heard of a fine horse, <item0.C>, in <place0.ｫ> near <place1.ｫ>.
+@8250.2
+According to reports, the horse <item0.C> is in <place0.ｫ>, close to <place1.ｫ>.
