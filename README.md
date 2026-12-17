@@ -87,6 +87,32 @@ Long names and labels are shortened, or squeezed, where the game's boxes are too
 The patched image has the same serial, so it uses the same memory card saves as the
 Japanese game.
 
+## Bonus save (optional)
+
+Some officers can only be registered with save data from other Koei games, by clearing
+challenges, or by typing secret names in kanji (not possible with the English name
+entry). The release page has a separate download,
+`Sangokushi_9_PUK_English_bonus_save.zip`, with a play-data save in which they are
+already registered and everything is unlocked. The game made this save itself.
+
+- **40 officers registered** (40 of 100 slots): Da Qiao, Xiao Qiao, Diao Chan, Lu Lingqi,
+  Cai Yan, Ma Yunlu, Huang Yueying; Lady Zou, Lady Zhen, Bao Sanniang, Hua Man, Dong Bai,
+  Lady Fan, Xin Xianying, Xiahou Lingnu; and the 25 figures from other eras (Kong Qiu,
+  Sun Bin, Xiang Ji, Liu Bang, Han Xin, Zhang Liang, Yue Fei, Genghis Khan and others).
+- **Unlocks**: the 5 extra What If scenarios and 2 extra Challenge scenarios, all movies
+  and items in the Gallery, unlimited tactics and the higher stat / tactic caps in the
+  officer editor, and the choice of starting place.
+
+The zip contains `BISLPM-65673SAN9WPK.psu` (the save: import it with a memory card
+manager, e.g. [mymcplus](https://github.com/thestr4ng3r/mymcplus) for PCSX2 card images,
+or uLaunchELF on a PS2) and `Sangokushi_9_PUK_bonus.ps2` (a PCSX2 memory card that holds
+only this save: put it in PCSX2's memcards folder and select it for slot 1).
+Importing **replaces your own play data** (registered officers and unlocks): back it up
+first. The registered officers can still be edited or deleted in the game.
+
+The save is for the English patch: on the unpatched Japanese game it loads, but the
+officers' names are blank.
+
 ## Building from source
 
 Requirements: Python 3.10+, `xdelta3` (for the patch file).
@@ -136,6 +162,9 @@ patch and a plain-text README.txt. The disc image itself is never packaged.
 - Officer name entry offers the letters A–Z and a–z instead of kanji, with up to 4
   letters for the surname and for the given name. The item name entry of the editor
   keeps its Japanese pages (full-width letters work there).
+- The 25 secret officers that the Japanese game registers when their kanji names are
+  typed in Create Officer cannot be made this way in English; they come with the
+  bonus save, a separate download on the release page.
 - Some labels are squeezed to fit narrow boxes, and some terms are shortened.
 - Installing to the PlayStation 2 hard disk has not been tested.
 
