@@ -99,6 +99,9 @@ already registered and everything is unlocked. The game made this save itself.
   Cai Yan, Ma Yunlu, Huang Yueying; Lady Zou, Lady Zhen, Bao Sanniang, Hua Man, Dong Bai,
   Lady Fan, Xin Xianying, Xiahou Lingnu; and the 25 figures from other eras (Kong Qiu,
   Sun Bin, Xiang Ji, Liu Bang, Han Xin, Zhang Liang, Yue Fei, Genghis Khan and others).
+  Bao Sanniang, Hua Man, Xin Xianying and Xiahou Lingnu have no portrait on the game disc
+  (blank pictures), so the save gives them portraits from the custom officer set; these can
+  be changed under Register New Officer > Edit > Face.
 - **Unlocks**: the 5 extra What If scenarios and 2 extra Challenge scenarios, all movies
   and items in the Gallery, unlimited tactics and the higher stat / tactic caps in the
   officer editor, and the choice of starting place.
