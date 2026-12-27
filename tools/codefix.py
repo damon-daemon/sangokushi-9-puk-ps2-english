@@ -63,6 +63,13 @@ IMM[0x3951C8] = (0xDE, 0x136)     # View Items header pill width 222 -> 310 (nam
 # our 286-px lines -> frame 302 px, splitter 26 cells (= sink desc-item width)
 IMM[0x39BA00] = (0xEC, 0x12E)
 IMM[0x39BA40] = (0x14, 0x1A)
+# Command menu on the map (class vtable 0x48C050, GitHub issue #2): the button width is strlen * 11 + 16 of the longest
+# label (JP: 2 kanji = 60 px), the submenu buttons are 60 px and the preview picture sits at a fixed x = 105, right of a
+# 60-px menu. "Diplomacy" made the menu 115 px, under the picture. One fixed width for both menus, picture moved with it.
+MENU_W = 88
+CODE = {0x36F30C: (0x24420010, 0x24020000 | MENU_W)}   # addiu v0,v0,16 -> addiu v0,zero,MENU_W
+IMM[0x370078] = (0x3C, MENU_W)                          # submenu button width
+IMM[0x36FC64] = IMM[0x370864] = (0x69, 0x69 + MENU_W - 0x3C)   # preview picture x: main menu, submenu
 
 def _loads(elf, seg):
     made = {}
@@ -95,7 +102,10 @@ def _layout(elf):
         w = elfseg.word(elf, va)
         assert w & 0xFFFF == old, 'codefix immediate %x changed: %08x' % (va, w)
         elfseg.patch(elf, va, struct.pack('<I', w & 0xFFFF0000 | new))
-    return len(WORDS) + len(IMM)
+    for va, (old, new) in CODE.items():
+        assert elfseg.word(elf, va) == old, 'codefix code %x changed' % va
+        elfseg.patch(elf, va, struct.pack('<I', new))
+    return len(WORDS) + len(IMM) + len(CODE)
 
 def _short(elf, seg):
     strs = {}

@@ -32,8 +32,8 @@ e452b78	Glossary
 e452b88	Settings
 e452b98	End Game
 e452ba8	Title Screen
-e452bb8	Army
-e452bc0	Staff
+e452bb8	Military
+e452bc0	Personnel
 e452bc8	Plots
 e452bd0	Diplomacy
 e452bd8	Appoint
@@ -148,7 +148,7 @@ e453140	Area
 e453148	Target Area
 e453158	Unit
 e453160	Target Unit
-e453170	Base
+e453170	Facility
 e453178	Target
 e453188	Enemy
 e453198	Pool +
@@ -307,8 +307,8 @@ e453c40	Confused
 e453c48	Routed
 e453c50	Elated
 e453c58	Patrol
-e453c60	Trade
-e453c68	Farm
+e453c60	Commerce
+e453c68	Cultivate
 e453c70	Repair
 e453c78	Draft
 e453c80	Drill
